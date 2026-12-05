@@ -1,8 +1,6 @@
 #EXTM3U url-tvg="http://epg.one/epg.xml.gz,https://dearbulut.github.io/iptv/epg/ru.xml.gz"
 #EXTINF:0 group-title="Самара и область",Губерния (Самара)
 http://dmi3y-tv.online/hls/region/CH_GUBERNIA_SAMARA.m3u8
-#EXTINF:0 group-title="Самара и область" tvg-logo="https://i.imgur.com/5jVKopE.png",Тольятти 24
-https://tvtogliatti24.ru/hls/live1080/index.m3u8
 #EXTINF:0 group-title="Поволжье (соседи)",Maidan TV Татарстан
 http://live-maidantv.cdnvideo.ru/maidantv/maidantv.smil/playlist.m3u8
 #EXTINF:0 group-title="Поволжье (соседи)" tvg-logo="https://iptvx.one/picons/vetta24.png",Ветта 24 (Пермь) (EDTV 480p)
@@ -173,8 +171,6 @@ http://stream-msk-04.ott.tricolor.tv/dtv/id747_MSKSG-PVR-1--Nash_khokkey8/01/pls
 http://stream-msk-08.ott.tricolor.tv/dtv/id749_MSKSG-PVR-1--Nash_khokkey9/01/plst.m3u8
 #EXTINF:0 group-title="Москва и Санкт-Петербург",TV Pro (Санкт-Петербург)
 http://rtmp.tvpro-online.ru/hls/ch1.m3u8
-#EXTINF:0 group-title="Москва и Санкт-Петербург",TVM Channel (Москва)
-http://cdn-01.bonus-tv.ru:80/tvm_edge/tracks-v1a1/index.m3u8
 #EXTINF:0 group-title="Москва и Санкт-Петербург",РБК ТВ (Санкт-Петербург)
 http://online-video.rbc.ru/spb/3/chunklist.m3u8
 #EXTINF:0 group-title="СНГ и зарубежные (рус.)",8 канал International
@@ -235,8 +231,6 @@ http://stream.telko.ru/Rogog17_Cam3/tracks-v1/mono.m3u8
 http://stream.telko.ru/Tuhach_30_5_cam2/tracks-v1/mono.m3u8
 #EXTINF:0 group-title="Регионы России",Ставрополь 11
 http://stream.telko.ru/Tuhach_26_2_cam1/tracks-v1/mono.m3u8
-#EXTINF:0 group-title="Регионы России",Ставрополь 12
-http://stream.telko.ru/Tuhach_30_5_cam4/tracks-v1/mono.m3u8
 #EXTINF:0 group-title="Регионы России",Ставрополь 13
 http://stream.telko.ru/Tuhach_26_3_cam2/tracks-v1/mono.m3u8
 #EXTINF:0 group-title="Регионы России",Ставрополь 14
@@ -255,20 +249,14 @@ http://stream.telko.ru/Rogog17_Cam1/tracks-v1/mono.m3u8
 http://stream.telko.ru/Tuhach_30_cam1/tracks-v1/mono.m3u8
 #EXTINF:0 group-title="Регионы России",Ставрополь 21
 http://stream.telko.ru/Tuhach_26_4_cam1/tracks-v1/mono.m3u8
-#EXTINF:0 group-title="Регионы России",Ставрополь 22
-http://stream.telko.ru/Tuhach_28_9_cam1/tracks-v1/mono.m3u8
 #EXTINF:0 group-title="Регионы России",Ставрополь 23
 http://stream.telko.ru/Tuhach_28_9_cam2/tracks-v1/mono.m3u8
 #EXTINF:0 group-title="Регионы России",Ставрополь 3
 http://stream.telko.ru/Rogog17_Cam2/tracks-v1/mono.m3u8
 #EXTINF:0 group-title="Регионы России",Ставрополь 5
 http://stream.telko.ru/rollerpark_cam1/tracks-v1/mono.m3u8
-#EXTINF:0 group-title="Регионы России",Ставрополь 6
-http://stream.telko.ru/rollerpark_cam3/tracks-v1/mono.m3u8
 #EXTINF:0 group-title="Регионы России",Ставрополь 7
 http://stream.telko.ru/Tuhach_30_12_cam1/tracks-v1/mono.m3u8
-#EXTINF:0 group-title="Регионы России",Ставрополь 8
-http://stream.telko.ru/Tuh30_6cam1/tracks-v1/mono.m3u8
 #EXTINF:0 group-title="Регионы России",Ставрополь 9
 http://stream.telko.ru/Tuh30_6cam2/tracks-v1/mono.m3u8
 #EXTINF:0 group-title="Регионы России",Телеканал Краснодар
@@ -399,8 +387,6 @@ http://live-saha.cdnvideo.ru/saha/saha/playlist.m3u8
 http://stitch.teletarget.ru/api/v1/hls/vintera/neplaneta/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9Mi8xNS8yMDI2IDExOjQ5OjIxIFBNJmhhc2hfdmFsdWU9NzBLbWM5SUpMWitZVEplblVPVDFHUT09JnZhbGlkbWludXRlcz00ODA=
 #EXTINF:0 group-title="Прочие каналы" tvg-logo="https://iptvx.one/picons/nika-tv.png",НИКА ТВ
 https://live-nikatv.cdnvideo.ru/nikatv/nikatv.sdp/playlist.m3u8
-#EXTINF:0 group-title="Прочие каналы",Новое ТВ
-http://serv25.vintera.tv:8081/novoetv/nov_tv/playlist.m3u8
 #EXTINF:0 group-title="Прочие каналы" tvg-logo="https://pic.rtbcdn.ru/user/8a/63/8a63f9316e1d8cc618e79963d7c93a2f.jpg?size=s",НТС
 https://bl.rutube.ru/livestream/b4c501ea4129408a3c195f9ae4359c0e/index.m3u8?s=ilQ7EudgVpriraw_5wmtMw&e=2087407098&scheme=https
 #EXTINF:0 group-title="Прочие каналы" tvg-logo="https://i.postimg.cc/1t5RRm05/Pixaloop-09-11-2021-21-03-10-1660000.gif",Обновление:25.03.2025
@@ -436,7 +422,7 @@ https://tv-streaming.bsh.ru:21938/probusiness/probusiness.stream/chunklist.m3u8
 #EXTINF:0 group-title="Прочие каналы" tvg-logo="https://iptvx.one/picons/prodvizhenie.png",Продвижение (D1)
 http://prodvizhenie.bonus-tv.ru/cdn/prodvizhenie/tracks-v1a1/index.m3u8
 #EXTINF:0 group-title="Прочие каналы",Продвижение (Колпашево)
-http://tele2dvrnat01-02.cdnvideo.ru/stream/NAT_Kolpashevo/hls/1024x576@1272/playlist.m3u8
+https://flussonic.mkpnet.ru/tv-86cc4bfff941b275/video.m3u8
 #EXTINF:0 group-title="Прочие каналы",Продвижение (Ленинск-Кузнецкий)
 http://83.166.243.97:8081/ltv1TNT/1/playlist.m3u8
 #EXTINF:0 group-title="Прочие каналы",Просвещение
@@ -463,8 +449,6 @@ http://hls-tvsoyuz.cdnvideo.ru/tvsoyuz/soyuz/playlist.m3u8
 https://bl.rutube.ru/livestream/46c03b7f1a7255326900f4a60a9b44e0/index.m3u8?s=UZld8JdlQCS13LmSmen4iA&e=2075227237&scheme=https
 #EXTINF:0 group-title="Прочие каналы",Танец ТВ
 https://efirtanectv-hls.cdnvideo.ru/hls/61c641b176face0001223636/1080p.m3u8
-#EXTINF:0 group-title="Прочие каналы",Тверской Проспект
-http://stream.fastlnk.ru:88/Tverskojj_prospekt_hd/index.m3u8
 #EXTINF:0 group-title="Прочие каналы" tvg-logo="https://cdn.media.24h.tv/img/ch/43/fa/43faca168c431e2b78a61b229d6e7359.png",Телеканал ЛТВ
 https://bl.rutube.ru/livestream/067561b5754d0b7844762fa92939716b/index.m3u8?s=VkhybvzsPeFenOTeffdd4g&e=2075539823&scheme=https
 #EXTINF:0 group-title="Прочие каналы",Телеканал Радио Страна ФМ
