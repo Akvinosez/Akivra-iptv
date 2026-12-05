@@ -1,35 +1,35 @@
 #EXTM3U url-tvg="http://epg.one/epg.xml.gz,https://dearbulut.github.io/iptv/epg/ru.xml.gz"
-#EXTINF:0 group-title="Федеральные" tvg-rec="3",Домашний orig
+#EXTINF:0 group-title="Федеральные" tvg-rec="3",Домашний
 http://b2zkpmzd.nexeraso.top/iptv/WCCXLCW7ZS8NZH/9104/index.m3u8
-#EXTINF:0 group-title="Федеральные" tvg-rec="3",Пятый канал orig
+#EXTINF:0 group-title="Федеральные" tvg-rec="3",Пятый канал
 http://b2zkpmzd.nexeraso.top/iptv/WCCXLCW7ZS8NZH/9096/index.m3u8
-#EXTINF:0 group-title="Федеральные" tvg-rec="3",Че! orig
+#EXTINF:0 group-title="Федеральные" tvg-rec="3",Че!
 http://b2zkpmzd.nexeraso.top/iptv/WCCXLCW7ZS8NZH/9101/index.m3u8
-#EXTINF:0 group-title="Федеральные" tvg-rec="3",Ю ТВ orig
+#EXTINF:0 group-title="Федеральные" tvg-rec="3",Ю
 http://b2zkpmzd.nexeraso.top/iptv/WCCXLCW7ZS8NZH/9107/index.m3u8
-#EXTINF:0 group-title="Новости" tvg-rec="3",Известия orig
+#EXTINF:0 group-title="Новости" tvg-rec="3",Известия
 http://b2zkpmzd.nexeraso.top/iptv/WCCXLCW7ZS8NZH/9216/index.m3u8
-#EXTINF:0 group-title="Кино: Премьеры и хиты" tvg-rec="3",Viju+ Megahit HD orig
+#EXTINF:0 group-title="Кино: Премьеры и хиты" tvg-rec="3",Viju+ Megahit
 http://b2zkpmzd.nexeraso.top/iptv/WCCXLCW7ZS8NZH/5081/index.m3u8
-#EXTINF:0 group-title="Кино: Премьеры и хиты" tvg-rec="3",Дом Кино orig
+#EXTINF:0 group-title="Кино: Премьеры и хиты" tvg-rec="3",Дом Кино
 http://b2zkpmzd.nexeraso.top/iptv/WCCXLCW7ZS8NZH/9136/index.m3u8
-#EXTINF:0 group-title="Кино: Премьеры и хиты" tvg-rec="3",Любимое Кино orig
+#EXTINF:0 group-title="Кино: Премьеры и хиты" tvg-rec="3",Любимое Кино
 http://b2zkpmzd.nexeraso.top/iptv/WCCXLCW7ZS8NZH/9143/index.m3u8
-#EXTINF:0 group-title="Кино: Премьеры и хиты" tvg-rec="3",Наше Новое Кино orig
+#EXTINF:0 group-title="Кино: Премьеры и хиты" tvg-rec="3",Наше Новое Кино
 http://b2zkpmzd.nexeraso.top/iptv/WCCXLCW7ZS8NZH/9230/index.m3u8
-#EXTINF:0 group-title="Кино: Премьеры и хиты" tvg-rec="3",Родное Кино orig
+#EXTINF:0 group-title="Кино: Премьеры и хиты" tvg-rec="3",Родное Кино
 http://b2zkpmzd.nexeraso.top/iptv/WCCXLCW7ZS8NZH/9127/index.m3u8
-#EXTINF:0 group-title="Кино: Советское и военное" tvg-rec="3",Мосфильм. Золотая коллекция orig
+#EXTINF:0 group-title="Кино: Советское и военное" tvg-rec="3",Мосфильм. Золотая коллекция
 http://b2zkpmzd.nexeraso.top/iptv/WCCXLCW7ZS8NZH/9156/index.m3u8
 #EXTINF:0 group-title="Сериалы и кинозалы" tvg-rec="7",BCU Kinorating HDR
 http://b2zkpmzd.nexeraso.top/iptv/WCCXLCW7ZS8NZH/11037/index.m3u8
-#EXTINF:0 group-title="История и документалистика" tvg-rec="3",Время orig
+#EXTINF:0 group-title="История и документалистика" tvg-rec="3",Время
 http://b2zkpmzd.nexeraso.top/iptv/WCCXLCW7ZS8NZH/9298/index.m3u8
-#EXTINF:0 group-title="Детские: Мультфильмы" tvg-rec="3",СТС Kids HD orig
+#EXTINF:0 group-title="Детские: Мультфильмы" tvg-rec="3",СТС Kids
 http://b2zkpmzd.nexeraso.top/iptv/WCCXLCW7ZS8NZH/9063/index.m3u8
-#EXTINF:0 group-title="Музыка: Хиты и поп" tvg-rec="3",НТВ Хит orig
+#EXTINF:0 group-title="Музыка: Хиты и поп" tvg-rec="3",НТВ Хит
 http://b2zkpmzd.nexeraso.top/iptv/WCCXLCW7ZS8NZH/9146/index.m3u8
-#EXTINF:0 group-title="18+" tvg-rec="3",Penthouse Passion HD
+#EXTINF:0 group-title="18+" tvg-rec="3",Penthouse Passion
 http://b2zkpmzd.nexeraso.top/iptv/WCCXLCW7ZS8NZH/5010/index.m3u8
-#EXTINF:0 group-title="Прочие каналы" tvg-rec="3",ТВ Центр orig
+#EXTINF:0 group-title="Прочие каналы" tvg-rec="3",ТВ Центр
 http://b2zkpmzd.nexeraso.top/iptv/WCCXLCW7ZS8NZH/9095/index.m3u8
