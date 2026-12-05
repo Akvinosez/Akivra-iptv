@@ -1,15 +1,15 @@
-name: Auto-Update Samara IPTV
+name: Auto-Heal & Update All 3 IPTV Playlists
 
 on:
   schedule:
-    - cron: '0 0 * * *'
+    - cron: '0 */6 * * *'
   workflow_dispatch:
 
 permissions:
   contents: write
 
 jobs:
-  update:
+  heal-and-update:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
@@ -20,97 +20,219 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: Rebuild auto-updating playlist
+      - name: Deep-check, self-heal with verified video segments, and clean all 3 playlists
         run: |
           python3 - << 'EOF'
-          import os, re, ssl, urllib.request
-          from urllib.parse import urlparse
+          import os, re, ssl, time, urllib.request, urllib.error
+          from urllib.parse import urljoin
+          from collections import defaultdict
+          from concurrent.futures import ThreadPoolExecutor, as_completed
 
-          BASE_FILE = "samara_fast_tv.m3u"
-          OUT_FILE = "samara_auto.m3u"
-          MAX_CHANNELS = 1200
-
-          AUTO_URLS = [
+          TARGET_FILES = [
+              "russian_iptv_with_archive_tizen_ok.m3u",
+              "russian_iptv_live_only_tizen_ok.m3u",
+              "vod_movies_tizen_ok.m3u",
+          ]
+          RESERVE_FILE = "russian_iptv_ready.m3u"
+          FRESH_MIRROR_URLS = [
               "https://iptv-org.github.io/iptv/subdivisions/ru-sam.m3u",
+              "https://iptv-org.github.io/iptv/countries/ru.m3u",
+              "https://dearbulut.github.io/iptv/playlists/country/ru.m3u",
               "https://raw.githubusercontent.com/slava-67/TV/IPTV/avto.m3u",
               "https://raw.githubusercontent.com/slava-67/TV/IPTV/sport.m3u",
               "https://raw.githubusercontent.com/slava-67/TV/IPTV/kino-plus.m3u",
-              "https://raw.githubusercontent.com/slava-67/TV/IPTV/avtox.m3u",
-              "https://iptv.org.ua/iptv/avto.m3u",
-              "https://tva.in.ua/iptv/s/avto.m3u",
-              "https://smart-iptv.ru/russia.m3u",
-              "https://smart-iptv.ru/hd.m3u",
-              "https://dearbulut.github.io/iptv/playlists/country/ru.m3u",
           ]
 
-          HEADERS = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) VLC/3.0"}
-          ctx = ssl.create_default_context()
-          ctx.check_hostname = False
-          ctx.verify_mode = ssl.CERT_NONE
+          TIMEOUT = 3.0
+          WORKERS = 60
+          HEADERS = {"User-Agent": "Mozilla/5.0 (SMART-TV; Linux; Tizen 5.0) AppleWebKit/537.36"}
+          STRICT_SSL = ssl.create_default_context()
+          BAD_CODECS = ("av01", "vp09", "vp9", "hev1", "hvc1")
 
-          def parse_m3u(text):
-              items, lines = [], [l.strip() for l in text.splitlines() if l.strip()]
+          def get_name(ext: str) -> str:
+              c = re.sub(r'\s*tvg-logo="data:[^"]*"', "", ext)
+              lq = c.rfind('"')
+              cp = c.find(",", lq + 1) if lq != -1 else c.find(",")
+              return c[cp + 1:].strip() if cp != -1 else ""
+
+          def canon_key(name: str) -> str:
+              n = name.lower().replace("х", "x")
+              n = re.sub(r"\s*\([^)]*\)", " ", n)
+              n = re.sub(r"\b(hd|fhd|uhd|4k|sd|fd|orig|original|tv|тв|канал|ru|rus)\b", "", n)
+              n = re.sub(r"[^a-zа-яё0-9]+", "", n)
+              return n
+
+          def is_ottplayer_ok(url: str) -> bool:
+              u = url.lower()
+              if not u.startswith(("http://", "https://")) or ".m3u8" not in u:
+                  return False
+              if "ngenix.net" in u and "rt-vlg-samara" not in u:
+                  return False
+              if "jmp2.uk" in u or ".mpd" in u:
+                  return False
+              return True
+
+          def parse_m3u(text: str):
+              out, lines = [], [l.strip() for l in text.splitlines() if l.strip()]
               i = 0
               while i < len(lines):
                   if lines[i].startswith("#EXTINF"):
+                      ext = lines[i]
                       j = i + 1
                       while j < len(lines) and lines[j].startswith("#"):
                           j += 1
                       if j < len(lines) and lines[j].startswith(("http://", "https://")):
-                          items.append((lines[i], lines[j]))
+                          out.append((ext, lines[j]))
                       i = j + 1
                   else:
                       i += 1
-              return items
+              return out
 
-          def sig(u):
-              p = urlparse(u.strip())
-              return (p.netloc + p.path.rstrip("/")).lower()
+          def fetch(url: str, max_bytes: int):
+              req = urllib.request.Request(url, headers=HEADERS)
+              with urllib.request.urlopen(req, timeout=TIMEOUT, context=STRICT_SSL) as resp:
+                  if resp.status != 200:
+                      return None, "", ""
+                  return resp.read(max_bytes), resp.geturl(), (resp.headers.get("Content-Type") or "").lower()
 
-          merged, seen = [], set()
+          def looks_like_video(buf: bytes) -> bool:
+              if len(buf) < 4096:
+                  return False
+              if buf[0] == 0x47 and len(buf) > 188 and buf[188] == 0x47:
+                  return True
+              if b"ftyp" in buf[:32] or b"styp" in buf[:32] or b"moof" in buf[:64] or buf[:3] == b"ID3":
+                  return True
+              return False
 
-          if os.path.exists(BASE_FILE):
-              with open(BASE_FILE, encoding="utf-8", errors="replace") as f:
-                  for e, u in parse_m3u(f.read()):
-                      s = sig(u)
-                      if s not in seen:
-                          seen.add(s)
-                          merged.append((e, u))
+          def bad_hls(txt: str, check_endlist: bool) -> bool:
+              up = txt.upper()
+              if "#EXT-X-KEY" in up:
+                  return True
+              if check_endlist and "#EXT-X-ENDLIST" in up:
+                  return True
+              if re.search(r'#EXT-X-MEDIA:[^\n]*TYPE=AUDIO[^\n]*URI="', txt, re.I):
+                  return True
+              for m in re.finditer(r'CODECS="([^"]+)"', txt, re.I):
+                  if any(b in m.group(1).lower() for b in BAD_CODECS):
+                      return True
+              return False
 
-          for url in AUTO_URLS:
-              if len(merged) >= MAX_CHANNELS:
-                  break
+          def deep_alive(url: str, is_vod: bool = False, allow_403: bool = True) -> bool:
               try:
-                  req = urllib.request.Request(url, headers=HEADERS)
-                  with urllib.request.urlopen(req, timeout=10, context=ctx) as r:
-                      raw = r.read().decode("utf-8", errors="replace")
-                  for e, u in parse_m3u(raw):
-                      if len(merged) >= MAX_CHANNELS:
-                          break
-                      if "zabava-htlive.cdn.ngenix.net" in u.lower() or ".mpd" in u.lower():
-                          continue
-                      if any(k in e.lower() for k in ["radio", "радио", "101.ru", "(vpn)", "-vpn"]):
-                          continue
-                      e_clean = re.sub(r'\s*tvg-logo="data:[^"]*"', "", e)
-                      s = sig(u)
-                      if s not in seen:
-                          seen.add(s)
-                          merged.append((e_clean, u))
-              except Exception as ex:
-                  print("Skip:", url, ex)
+                  data, cur_url, ctype = fetch(url, 8192)
+                  if not data or b"<html" in data[:200].lower() or "text/html" in ctype or not data.lstrip().startswith(b"#EXTM3U"):
+                      return False
+                  txt = data.decode("utf-8", errors="ignore")
+                  if bad_hls(txt, check_endlist=False):
+                      return False
+                  refs = [l.strip() for l in txt.splitlines() if l.strip() and not l.strip().startswith("#")]
+                  if not refs:
+                      return False
+                  if ".m3u8" in refs[0].lower() or "#EXT-X-STREAM-INF" in txt:
+                      d2, u2, _ = fetch(urljoin(cur_url, refs[0]), 8192)
+                      if not d2 or not d2.lstrip().startswith(b"#EXTM3U"):
+                          return False
+                      t2 = d2.decode("utf-8", errors="ignore")
+                      if bad_hls(t2, check_endlist=(not is_vod)):
+                          return False
+                      seg_refs = [l.strip() for l in t2.splitlines() if l.strip() and not l.strip().startswith("#")]
+                      base_u = u2
+                  else:
+                      if (not is_vod) and "#EXT-X-ENDLIST" in txt.upper():
+                          return False
+                      seg_refs = refs
+                      base_u = cur_url
+                  if not seg_refs:
+                      return False
+                  seg_data, _, seg_ct = fetch(urljoin(base_u, seg_refs[0]), 24576)
+                  return bool(seg_data and "text/html" not in seg_ct and looks_like_video(seg_data))
+              except urllib.error.HTTPError as e:
+                  return allow_403 and e.code == 403
+              except Exception:
+                  return False
 
-          header = '#EXTM3U url-tvg="http://epg.one/epg.xml.gz,https://dearbulut.github.io/iptv/epg/ru.xml.gz" cache=1000 m3uautoload=1'
-          with open(OUT_FILE, "w", encoding="utf-8") as f:
-              f.write(header + "\n")
-              for e, u in merged:
-                  f.write(e + "\n" + u + "\n")
-          print(f"Saved {len(merged)} channels to {OUT_FILE}")
+          reserve_pool = defaultdict(list)
+          if os.path.exists(RESERVE_FILE):
+              with open(RESERVE_FILE, "r", encoding="utf-8", errors="replace") as f:
+                  for ext, u in parse_m3u(f.read()):
+                      if is_ottplayer_ok(u):
+                          ck = canon_key(get_name(ext))
+                          if ck and u not in reserve_pool[ck]:
+                              reserve_pool[ck].append(u)
+              print(f"Резервный пул из {RESERVE_FILE}: {len(reserve_pool)} каналов.")
+
+          for murl in FRESH_MIRROR_URLS:
+              try:
+                  req = urllib.request.Request(murl, headers=HEADERS)
+                  with urllib.request.urlopen(req, timeout=8.0, context=STRICT_SSL) as r:
+                      for ext, u in parse_m3u(r.read().decode("utf-8", errors="replace")):
+                          if is_ottplayer_ok(u):
+                              ck = canon_key(get_name(ext))
+                              if ck and u not in reserve_pool[ck]:
+                                  reserve_pool[ck].append(u)
+              except Exception:
+                  pass
+
+          def check_or_heal(idx, ext, url, is_vod):
+              if deep_alive(url, is_vod=is_vod, allow_403=True):
+                  return (idx, "ok", ext, url)
+              ck = canon_key(get_name(ext))
+              for alt_url in reserve_pool.get(ck, [])[:8]:
+                  if alt_url == url:
+                      continue
+                  if deep_alive(alt_url, is_vod=is_vod, allow_403=False):
+                      return (idx, "healed", ext, alt_url)
+              return (idx, "dead", ext, url)
+
+          for fn in TARGET_FILES:
+              if not os.path.exists(fn):
+                  print(f"[Пропуск] {fn} не найден.")
+                  continue
+
+              is_vod = "vod" in fn.lower()
+              with open(fn, "r", encoding="utf-8", errors="replace") as f:
+                  lines = [l.strip() for l in f if l.strip()]
+
+              header = lines[0] if lines and lines[0].startswith("#EXTM3U") else "#EXTM3U"
+              entries = []
+              i = 1 if lines and lines[0].startswith("#EXTM3U") else 0
+              while i < len(lines) - 1:
+                  if lines[i].startswith("#EXTINF") and lines[i + 1].startswith("http"):
+                      entries.append((len(entries), lines[i], lines[i + 1]))
+                      i += 2
+                  else:
+                      i += 1
+
+              kept, healed_cnt, dead_cnt = [], 0, 0
+              with ThreadPoolExecutor(max_workers=WORKERS) as ex:
+                  futs = [ex.submit(check_or_heal, idx, e, u, is_vod) for idx, e, u in entries]
+                  for f in as_completed(futs):
+                      idx, status, e, u = f.result()
+                      if status == "ok":
+                          kept.append((idx, e, u))
+                      elif status == "healed":
+                          kept.append((idx, e, u))
+                          healed_cnt += 1
+                      else:
+                          dead_cnt += 1
+
+              if len(entries) > 0 and len(kept) == 0:
+                  print(f"[Защита] {fn}: 0 ответов — пропуск перезаписи.")
+                  continue
+
+              kept.sort(key=lambda x: x[0])
+              with open(fn, "w", encoding="utf-8") as f:
+                  f.write(header + "\n")
+                  for _, e, u in kept:
+                      f.write(e + "\n" + u + "\n")
+
+              print(f"[OK] {fn}: было {len(entries)} | осталось {len(kept)} | заменено на живые: {healed_cnt} | удалено: {dead_cnt}")
           EOF
 
-      - name: Commit updated playlist
+      - name: Commit healed playlists
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add samara_auto.m3u
-          git diff --staged --quiet || git commit -m "Auto-update Samara IPTV playlist"
+          git add russian_iptv_with_archive_tizen_ok.m3u russian_iptv_live_only_tizen_ok.m3u vod_movies_tizen_ok.m3u 2>/dev/null || true
+          git diff --staged --quiet || git commit -m "Auto-heal and clean IPTV playlists"
           git push
