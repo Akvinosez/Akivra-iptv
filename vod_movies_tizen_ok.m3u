@@ -1,0 +1,227 @@
+#EXTM3U url-tvg="http://epg.one/epg.xml.gz,https://dearbulut.github.io/iptv/epg/ru.xml.gz"
+#EXTINF:0 group-title="Фильмы: Новинки (2020–2026)",Боевой робот номер 4 [США/2020]
+http://dmi3y-tv.online/hls/film/BOEVOY_ROBOT_N4.m3u8
+#EXTINF:0 group-title="Фильмы: Новинки (2020–2026)",Остров фантазий [США/2020]
+http://dmi3y-tv.online/hls/film/OSTROV_FANTAZIY.m3u8
+#EXTINF:0 group-title="Фильмы: Новинки (2020–2026)",Проклятие [США/2020]
+http://dmi3y-tv.online/hls/film/PROKLYATIE.m3u8
+#EXTINF:0 group-title="Фильмы: Новинки (2020–2026)",Соник в кино [США/2020]
+http://dmi3y-tv.online/hls/film/SONIC_V_KINO.m3u8
+#EXTINF:0 group-title="Фильмы: 2010-е" tvg-logo="https://pic.rtbcdn.ru/video/2025-06-27/43/a0/43a0171bb988b184258100dd5c532052.jpg",The Rolling Stones - Bridges to Bremen (2019)
+https://river-4-457.rtbcdn.ru/hls-vod/JEAb_3Vi6tiymxUdXgs7qw/1796584017/2604/0x5000039ce861bca1/3cef96d7a16a43118eadd4c6b47456f6.mp4.m3u8?i=1920x1080_4494&streams=v1a1
+#EXTINF:0 group-title="Фильмы: 2010-е",Аниара: Космическая обитель [США/2018]
+http://dmi3y-tv.online/hls/film/ANIARA_KOSMICHESKAYAOBITEL.m3u8
+#EXTINF:0 group-title="Фильмы: 2010-е",Анна [США/2019]
+http://dmi3y-tv.online/hls/film/ANNA.m3u8
+#EXTINF:0 group-title="Фильмы: 2010-е",Астрал 3 [США/2015]
+http://dmi3y-tv.online/hls/film/ASTRAL3.m3u8
+#EXTINF:0 group-title="Фильмы: 2010-е",Бабушка лёгкого поведения [РОССИЯ/2017]
+http://dmi3y-tv.online/hls/film/BABUSHKA_LEGKOGO_POVEDENIYA.m3u8
+#EXTINF:0 group-title="Фильмы: 2010-е",Вий [РОССИЯ/2014]
+http://dmi3y-tv.online/hls/film/VIY.m3u8
+#EXTINF:0 group-title="Фильмы: 2010-е",Война миров Z [США/2013]
+http://dmi3y-tv.online/hls/film/VOYNA_MIROV_Z.m3u8
+#EXTINF:0 group-title="Фильмы: 2010-е",Восточный ветер 2 [ГЕРМАНИЯ/2015]
+http://dmi3y-tv.online/hls/film/VOSTOCHNY_VETER2.m3u8
+#EXTINF:0 group-title="Фильмы: 2010-е",Восточный ветер 4: Легенда о Воине [ГЕРМАНИЯ/2019]
+http://dmi3y-tv.online/hls/film/VOSTOCHNY_VETER4.m3u8
+#EXTINF:0 group-title="Фильмы: 2010-е",Голодные игры: И вспыхнет пламя [США/2013]
+http://dmi3y-tv.online/hls/film/GOLODNYE_IGRY_I_VSPYHNET_PLAMYA.m3u8
+#EXTINF:0 group-title="Фильмы: 2010-е",Гори. гори ясно [США/2019]
+http://dmi3y-tv.online/hls/film/GORI_GORI_YASNO.m3u8
+#EXTINF:0 group-title="Фильмы: 2010-е",Джек Ричер [США/2012]
+http://dmi3y-tv.online/hls/film/DZHEK_RICHER.m3u8
+#EXTINF:0 group-title="Фильмы: 2010-е",Дивергент [США/2014]
+http://dmi3y-tv.online/hls/film/DIVERGENT.m3u8
+#EXTINF:0 group-title="Фильмы: 2010-е",Дивергент. глава 2: Инсургент [США/2015]
+http://dmi3y-tv.online/hls/film/DIVERGENT2_INSURGENT.m3u8
+#EXTINF:0 group-title="Фильмы: 2010-е",Дивергент. глава 3: За стеной [США/2016]
+http://dmi3y-tv.online/hls/film/DIVERGENT3_ZA_STENOY.m3u8
+#EXTINF:0 group-title="Фильмы: 2010-е",Женщина в черном 2: Ангел смерти [КАНАДА/2014]
+http://dmi3y-tv.online/hls/film/ZHENSHINA_V_CHERNOM2.m3u8
+#EXTINF:0 group-title="Фильмы: 2010-е",Женщина в черном [КАНАДА/2012]
+http://dmi3y-tv.online/hls/film/ZHENSHINA_V_CHERNOM.m3u8
+#EXTINF:0 group-title="Фильмы: 2010-е",Живое [США/2017]
+http://dmi3y-tv.online/hls/film/ZHIVOE.m3u8
+#EXTINF:0 group-title="Фильмы: 2010-е",Зелёный Шершень [США/2011]
+http://dmi3y-tv.online/hls/film/ZELENY_SHERSHEN.m3u8
+#EXTINF:0 group-title="Фильмы: 2010-е",Исчезнувшая [США/2014]
+http://dmi3y-tv.online/hls/film/ISCHEZNUVSHAYA.m3u8
+#EXTINF:0 group-title="Фильмы: 2010-е",Кладбище домашних животных [США/2019]
+http://dmi3y-tv.online/hls/film/KLADBISHE_DOMASHNIH_ZHIVOTNYH.m3u8
+#EXTINF:0 group-title="Фильмы: 2010-е",Кловерфилд 10 [США/2016]
+http://dmi3y-tv.online/hls/film/KLOVERFILD.m3u8
+#EXTINF:0 group-title="Фильмы: 2010-е",Континуум [США/2014]
+http://dmi3y-tv.online/hls/film/KONTINUUM.m3u8
+#EXTINF:0 group-title="Фильмы: 2010-е",Королевский корги [МУЛЬТ/БЕЛЬГИЯ/2019]
+http://dmi3y-tv.online/hls/multfilm/KOROLEVSKIY_KORGI.m3u8
+#EXTINF:0 group-title="Фильмы: 2010-е",Кот Гром и заколдованный дом [МУЛЬТ/США/2013]
+http://dmi3y-tv.online/hls/multfilm/KOT_GROM_I_ZAKOLDOVANNY_DOM.m3u8
+#EXTINF:0 group-title="Фильмы: 2010-е",Ловушка времени [США/2017]
+http://dmi3y-tv.online/hls/film/LOVUSHKA_VREMENI.m3u8
+#EXTINF:0 group-title="Фильмы: 2010-е",Механик [США/2010]
+http://dmi3y-tv.online/hls/film/MEHANIK.m3u8
+#EXTINF:0 group-title="Фильмы: 2010-е",Монстры на каникулах 3. Море зовёт [МУЛЬТ/США/2018]
+http://dmi3y-tv.online/hls/multfilm/MONSTRY_NA_KANIKULAH3.m3u8
+#EXTINF:0 group-title="Фильмы: 2010-е",Морские паразиты [США/2019]
+http://dmi3y-tv.online/hls/film/MORSKIE_PARAZITY.m3u8
+#EXTINF:0 group-title="Фильмы: 2010-е",Напарник [РОССИЯ/2017]
+http://dmi3y-tv.online/hls/film/NAPARNIK.m3u8
+#EXTINF:0 group-title="Фильмы: 2010-е",Новый Человек-паук: Высокое напряжение [США/2014]
+http://dmi3y-tv.online/hls/film/NEW_CHELOVEK_PAUK_VYSOKOENAPRYAZHENIE.m3u8
+#EXTINF:0 group-title="Фильмы: 2010-е",Ной [США/2014]
+http://dmi3y-tv.online/hls/film/NOY.m3u8
+#EXTINF:0 group-title="Фильмы: 2010-е",Облачно... 2. Месть ГМО [МУЛЬТ/США/2013]
+http://dmi3y-tv.online/hls/multfilm/OBLACHNO2.m3u8
+#EXTINF:0 group-title="Фильмы: 2010-е",Отрыв [РОССИЯ/2018]
+http://dmi3y-tv.online/hls/film/OTRYV.m3u8
+#EXTINF:0 group-title="Фильмы: 2010-е",Патруль времени [КИТАЙ/2010]
+http://dmi3y-tv.online/hls/film/PATRUL_VREMENI.m3u8
+#EXTINF:0 group-title="Фильмы: 2010-е",Пиковая дама: Зазеркалье [РОССИЯ/2018]
+http://dmi3y-tv.online/hls/film/PIKOVAYA_DAMA_ZAZERKALE.m3u8
+#EXTINF:0 group-title="Фильмы: 2010-е",Пиксели [США/2015]
+http://dmi3y-tv.online/hls/film/PIKSELI.m3u8
+#EXTINF:0 group-title="Фильмы: 2010-е",Поиск [США/2018]
+http://dmi3y-tv.online/hls/film/POISK.m3u8
+#EXTINF:0 group-title="Фильмы: 2010-е",Помогите. я уменьшил свою училку! [ГЕРМАНИЯ/2015]
+http://dmi3y-tv.online/hls/film/POMOGITE_YA_UMENSHIL_SVOYU_UCHILKU.m3u8
+#EXTINF:0 group-title="Фильмы: 2010-е",После нашей эры [США/2013]
+http://dmi3y-tv.online/hls/film/POSLE_NASHEY_ERY.m3u8
+#EXTINF:0 group-title="Фильмы: 2010-е",Последний рубеж [США/2013]
+http://dmi3y-tv.online/hls/film/POSLEDNIY_RUBEZH.m3u8
+#EXTINF:0 group-title="Фильмы: 2010-е",Приключения Паддингтона 2 [ВЕЛИКОБРИТАНИЯ/2017]
+http://dmi3y-tv.online/hls/film/PRIKLYUCHENIYA_PADDINGTONA2.m3u8
+#EXTINF:0 group-title="Фильмы: 2010-е",Пробуждающая совесть [ДАНИЯ/2016]
+http://dmi3y-tv.online/hls/film/PROBUZHDAYUSHAYA_SOVEST.m3u8
+#EXTINF:0 group-title="Фильмы: 2010-е",Проклятие: Кукла ведьмы [США/2018]
+http://dmi3y-tv.online/hls/film/PROKLYATIE_KUKLA_VEDMY.m3u8
+#EXTINF:0 group-title="Фильмы: 2010-е",Пушки Акимбо [ВЕЛИКОБРИТАНИЯ/2019]
+http://dmi3y-tv.online/hls/film/PUSHKI_AKIMBO.m3u8
+#EXTINF:0 group-title="Фильмы: 2010-е",Разлом времени [США/2017]
+http://dmi3y-tv.online/hls/film/RAZLOM_VREMENI.m3u8
+#EXTINF:0 group-title="Фильмы: 2010-е",Ранго [МУЛЬТ/США/2011]
+http://dmi3y-tv.online/hls/multfilm/RANGO.m3u8
+#EXTINF:0 group-title="Фильмы: 2010-е",Репродукция [США/2018]
+http://dmi3y-tv.online/hls/film/REPRODUKCIYA.m3u8
+#EXTINF:0 group-title="Фильмы: 2010-е",Робин Гуд [США/2010]
+http://dmi3y-tv.online/hls/film/ROBIN_GUD.m3u8
+#EXTINF:0 group-title="Фильмы: 2010-е",Робот по имени Чаппи [США/2015]
+http://dmi3y-tv.online/hls/film/ROBOT_PO_IMENI_CHAPPI.m3u8
+#EXTINF:0 group-title="Фильмы: 2010-е",Рок Дог [МУЛЬТ/США/2016]
+http://dmi3y-tv.online/hls/multfilm/ROK_DOG.m3u8
+#EXTINF:0 group-title="Фильмы: 2010-е",Сингулярность [США/2017]
+http://dmi3y-tv.online/hls/film/SINGULYARNOST.m3u8
+#EXTINF:0 group-title="Фильмы: 2010-е",Смурфики 2 [МУЛЬТ/США/2013]
+http://dmi3y-tv.online/hls/multfilm/SMURFIKI2.m3u8
+#EXTINF:0 group-title="Фильмы: 2010-е",Снеговик [США/2017]
+http://dmi3y-tv.online/hls/film/SNEGOVIK.m3u8
+#EXTINF:0 group-title="Фильмы: 2010-е",Сторожевая застава [УКРАИНА/2017]
+http://dmi3y-tv.online/hls/film/STOROZHEVAYA_ZASTAVA.m3u8
+#EXTINF:0 group-title="Фильмы: 2010-е",Страшно красив [США/2011]
+http://dmi3y-tv.online/hls/film/STRASHNO_KRASIV.m3u8
+#EXTINF:0 group-title="Фильмы: 2010-е",Супергерои [ДОК/ВЕЛИКОБРИТАНИЯ/2018]
+http://dmi3y-tv.online/hls/film/SUPERGEROI.m3u8
+#EXTINF:0 group-title="Фильмы: 2010-е",Трансформеры 3: Темная сторона Луны [США/2011]
+http://dmi3y-tv.online/hls/film/TRANSFORMERY3.m3u8
+#EXTINF:0 group-title="Фильмы: 2010-е",Три богатыря на дальних берегах [МУЛЬТ/РОССИЯ/2012]
+http://dmi3y-tv.online/hls/multfilm/TRIBOGATYRYA_NA_DALNIH_BEREGAH.m3u8
+#EXTINF:0 group-title="Фильмы: 2010-е",Три богатыря. Ход конем [МУЛЬТ/РОССИЯ/2014]
+http://dmi3y-tv.online/hls/multfilm/TRIBOGATYRYA_HOD_KONEM.m3u8
+#EXTINF:0 group-title="Фильмы: 2010-е",Туннель: Опасно для жизни [НОРВЕГИЯ/2019]
+http://dmi3y-tv.online/hls/film/TUNNEL_OPASNO_DLYA_ZHIZNI.m3u8
+#EXTINF:0 group-title="Фильмы: 2010-е",Человек из стали [США/2013]
+http://dmi3y-tv.online/hls/film/CHELOVEK_IZ_STALI.m3u8
+#EXTINF:0 group-title="Фильмы: 2010-е",Человек на Луне [США/2018]
+http://dmi3y-tv.online/hls/film/CHELOVEK_NA_LUNE.m3u8
+#EXTINF:0 group-title="Фильмы: 2010-е",Человек-паук. Возвращение домой [США/2017]
+http://dmi3y-tv.online/hls/film/CHELOVEK_PAUK_VOZVRASHENIEDOMOY.m3u8
+#EXTINF:0 group-title="Фильмы: 2010-е",Человек-паук: Вдали от дома [США/2019]
+http://dmi3y-tv.online/hls/film/CHELOVEK_PAUK_VDALI_OT_DOMA.m3u8
+#EXTINF:0 group-title="Фильмы: 2010-е",Черепашки-ниндзя 2 [США/2016]
+http://dmi3y-tv.online/hls/film/CHEREPASHKI_NINDZYA2.m3u8
+#EXTINF:0 group-title="Фильмы: 2010-е",Ёлки 2 [РОССИЯ/2011]
+http://dmi3y-tv.online/hls/film/ELKI2.m3u8
+#EXTINF:0 group-title="Фильмы: 2010-е",Ёлки 5 [РОССИЯ/2016]
+http://dmi3y-tv.online/hls/film/ELKI5.m3u8
+#EXTINF:0 group-title="Фильмы: 2010-е",Ёлки лохматые [РОССИЯ/2014]
+http://dmi3y-tv.online/hls/film/ELKI_LOHMATYE.m3u8
+#EXTINF:0 group-title="Фильмы: 2010-е",Ёлки новые [РОССИЯ/2017]
+http://dmi3y-tv.online/hls/film/ELKI_NOVYE.m3u8
+#EXTINF:0 group-title="Фильмы: 2000-е",2012 [США/2009]
+http://dmi3y-tv.online/hls/film/2012.m3u8
+#EXTINF:0 group-title="Фильмы: 2000-е",Doom [США/2005]
+http://dmi3y-tv.online/hls/film/DOOM.m3u8
+#EXTINF:0 group-title="Фильмы: 2000-е",Агент Джонни Инглиш [США/2003]
+http://dmi3y-tv.online/hls/film/AGENT_DZHONNI_INGLISH.m3u8
+#EXTINF:0 group-title="Фильмы: 2000-е",Ангелы Чарли 2: Только вперед [США/2003]
+http://dmi3y-tv.online/hls/film/ANGELY_CHARLI2.m3u8
+#EXTINF:0 group-title="Фильмы: 2000-е",Братья Гримм [США/2005]
+http://dmi3y-tv.online/hls/film/BRATYA_GRIMM.m3u8
+#EXTINF:0 group-title="Фильмы: 2000-е",Бросок кобры [США/2009]
+http://dmi3y-tv.online/hls/film/BROSOK_KOBRY.m3u8
+#EXTINF:0 group-title="Фильмы: 2000-е",Герой [КИТАЙ/2002]
+http://dmi3y-tv.online/hls/film/GEROY.m3u8
+#EXTINF:0 group-title="Фильмы: 2000-е",День выборов [РОССИЯ/2007]
+http://dmi3y-tv.online/hls/film/DEN_VYBOROV.m3u8
+#EXTINF:0 group-title="Фильмы: 2000-е",Другой мир. Восстание ликанов [США/2008]
+http://dmi3y-tv.online/hls/film/DRUGOYMIR_VOSSTANIE_LIKANOV.m3u8
+#EXTINF:0 group-title="Фильмы: 2000-е",Затура: Космическое приключение [США/2005]
+http://dmi3y-tv.online/hls/film/ZATURA_KOSMICHESKOE_PRIKLYUCHENIE.m3u8
+#EXTINF:0 group-title="Фильмы: 2000-е",Зеркала [США/2008]
+http://dmi3y-tv.online/hls/film/ZERKALA.m3u8
+#EXTINF:0 group-title="Фильмы: 2000-е",Код апокалипсиса [РОССИЯ/2007]
+http://dmi3y-tv.online/hls/film/KOD_APOKALIPSISA.m3u8
+#EXTINF:0 group-title="Фильмы: 2000-е",Лемони Сникет. 33 несчастья [США/2004]
+http://dmi3y-tv.online/hls/film/LEMONI_SNIKET_33NESCHASTYA.m3u8
+#EXTINF:0 group-title="Фильмы: 2000-е",Мадагаскар [МУЛЬТ/США/2005]
+http://dmi3y-tv.online/hls/multfilm/MADAGASKAR.m3u8
+#EXTINF:0 group-title="Фильмы: 2000-е",Матрица: Революция [США/2003]
+http://dmi3y-tv.online/hls/film/THE_MATRIX_REVOLYUCIYA.m3u8
+#EXTINF:0 group-title="Фильмы: 2000-е",Миссия невыполнима 3 [США/2006]
+http://dmi3y-tv.online/hls/film/MISSIYA_NEVYPOLNIMA3.m3u8
+#EXTINF:0 group-title="Фильмы: 2000-е",Нападение на 13-й участок [США/2005]
+http://dmi3y-tv.online/hls/film/NAPADENIE_NA_13_UCHASTOK.m3u8
+#EXTINF:0 group-title="Фильмы: 2000-е",Невероятный Халк [США/2008]
+http://dmi3y-tv.online/hls/film/NEVEROYATNY_HALK.m3u8
+#EXTINF:0 group-title="Фильмы: 2000-е",Потомство Чаки [США/2004]
+http://dmi3y-tv.online/hls/film/POTOMSTVO_CHAKI.m3u8
+#EXTINF:0 group-title="Фильмы: 2000-е",Сокровище Амазонки [США/2003]
+http://dmi3y-tv.online/hls/film/SOKROVISHE_AMAZONKI.m3u8
+#EXTINF:0 group-title="Фильмы: 2000-е",Тренер Картер [США/2005]
+http://dmi3y-tv.online/hls/film/TRENER_KARTER.m3u8
+#EXTINF:0 group-title="Фильмы: 2000-е",Убить Билла 2 [США/2004]
+http://dmi3y-tv.online/hls/film/UBIT_BILLA2.m3u8
+#EXTINF:0 group-title="Фильмы: 2000-е",Халк [США/2003]
+http://dmi3y-tv.online/hls/film/HALK.m3u8
+#EXTINF:0 group-title="Фильмы: 2000-е",Хроники Риддика [США/2004]
+http://dmi3y-tv.online/hls/film/HRONIKI_RIDDIKA.m3u8
+#EXTINF:0 group-title="Фильмы: 2000-е",Хэнкок [США/2008]
+http://dmi3y-tv.online/hls/film/HENKOK.m3u8
+#EXTINF:0 group-title="Фильмы: 2000-е",Царь скорпионов [США/2002]
+http://dmi3y-tv.online/hls/film/TSAR_SKORPIONOV.m3u8
+#EXTINF:0 group-title="Фильмы: 2000-е",Четыре пера [США/2002]
+http://dmi3y-tv.online/hls/film/CHETYRE_PERA.m3u8
+#EXTINF:0 group-title="Фильмы: 2000-е",Шестой день [США/2000]
+http://dmi3y-tv.online/hls/film/6_DEN.m3u8
+#EXTINF:0 group-title="Фильмы: 2000-е",Школа выживания [США/2008]
+http://dmi3y-tv.online/hls/film/SHKOLA_VYZHIVANIYA.m3u8
+#EXTINF:0 group-title="Фильмы: 2000-е",Шрэк третий [МУЛЬТ/США/2007]
+http://dmi3y-tv.online/hls/multfilm/SHREK_TRETIY.m3u8
+#EXTINF:0 group-title="Фильмы: 2000-е",Эван Всемогущий [США/2007]
+http://dmi3y-tv.online/hls/film/EVAN_VSEMOGUSHIY.m3u8
+#EXTINF:0 group-title="Фильмы: 2000-е",Я легенда [США/2007]
+http://dmi3y-tv.online/hls/film/YA_LEGENDA.m3u8
+#EXTINF:0 group-title="Фильмы: Классика (до 2000)",Бетховен [США/1992]
+http://dmi3y-tv.online/hls/film/BETHOVEN.m3u8
+#EXTINF:0 group-title="Фильмы: Классика (до 2000)",В осаде 2: Темная территория [США/1995]
+http://dmi3y-tv.online/hls/film/V_OSADE2.m3u8
+#EXTINF:0 group-title="Фильмы: Классика (до 2000)",Зелёная миля [США/1999]
+http://dmi3y-tv.online/hls/film/ZELYONAYA_MILYA.m3u8
+#EXTINF:0 group-title="Фильмы: Классика (до 2000)",Лэйк Плэсид: Озеро страха [США/1999]
+http://dmi3y-tv.online/hls/film/LEYK_PLESID_OZERO_STRAHA.m3u8
+#EXTINF:0 group-title="Фильмы: Классика (до 2000)",Люди в черном [США/1997]
+http://dmi3y-tv.online/hls/film/LYUDI_V_CHERNOM.m3u8
+#EXTINF:0 group-title="Фильмы: Классика (до 2000)",Мышиная охота [США/1997]
+http://dmi3y-tv.online/hls/film/MYSHINAYA_OHOTA.m3u8
+#EXTINF:0 group-title="Фильмы: Классика (до 2000)",Рыжая Соня [США/1985]
+http://dmi3y-tv.online/hls/film/RYZHAYA_SONYA.m3u8
