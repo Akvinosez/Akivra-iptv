@@ -1,8 +1,6 @@
 #EXTM3U url-tvg="http://epg.one/epg.xml.gz,https://dearbulut.github.io/iptv/epg/ru.xml.gz"
 #EXTINF:0 group-title="Самара и область",Губерния (Самара)
 http://dmi3y-tv.online/hls/region/CH_GUBERNIA_SAMARA.m3u8
-#EXTINF:0 group-title="Самара и область" tvg-logo="https://i.imgur.com/5jVKopE.png",Тольятти 24
-https://tvtogliatti24.ru/hls/live1080/index.m3u8
 #EXTINF:0 group-title="Поволжье (соседи)",Maidan TV HD Татарстан
 http://live-maidantv.cdnvideo.ru/maidantv/maidantv.smil/playlist.m3u8
 #EXTINF:0 group-title="Поволжье (соседи)" tvg-logo="https://iptvx.one/picons/vetta24.png",Ветта 24 (Пермь) (EDTV 480p)
@@ -65,8 +63,6 @@ http://dmi3y-tv.online/hls/region/CH_TVAIST_LD.m3u8
 http://b2zkpmzd.nexeraso.top/iptv/WCCXLCW7ZS8NZH/31925/index.m3u8
 #EXTINF:0 group-title="Кино: Премьеры и хиты",Госфильмофонд. Машина времени HD
 http://b2zkpmzd.nexeraso.top/iptv/WCCXLCW7ZS8NZH/31929/index.m3u8
-#EXTINF:0 group-title="Кино: Премьеры и хиты",Киножелезо
-https://bl.rutube.ru/livestream/4965b7b928c4a143d708ab424be01d37/index.m3u8?s=09cuASII_HOaxki8OsQxgA&e=2069285053&scheme=https
 #EXTINF:0 group-title="Кино: Премьеры и хиты",КиноСезон
 http://stitch.teletarget.ru/vintera/movieseason/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9Mi8xNS8yMDI2IDExOjQ5OjIxIFBNJmhhc2hfdmFsdWU9NzBLbWM5SUpMWitZVEplblVPVDFHUT09JnZhbGlkbWludXRlcz00ODA=
 #EXTINF:0 group-title="Кино: Премьеры и хиты" tvg-logo="https://pic.rtbcdn.ru/video/2026-11-13/93/62/9362bcbfba90d08146b25b2a50cdd4ff.jpg?width=500",ЛУЧШИЕ ПРИКЛЮЧЕНЧЕСКИЕ ФИЛЬМЫ
@@ -101,18 +97,16 @@ http://b2zkpmzd.nexeraso.top/iptv/WCCXLCW7ZS8NZH/9303/index.m3u8
 https://hls-sibinformburo.cdnvideo.ru/sibinformburo-srt/sibinformburo001/playlist.m3u8
 #EXTINF:0 group-title="Авто, охота и рыбалка",Мото Драйв
 http://stitch.teletarget.ru/vintera/motodrive/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9Mi8xNS8yMDI2IDExOjQ5OjIxIFBNJmhhc2hfdmFsdWU9NzBLbWM5SUpMWitZVEplblVPVDFHUT09JnZhbGlkbWludXRlcz00ODA=
-#EXTINF:0 group-title="Детские: Мультфильмы" tvg-logo="https://www.cableman.ru/sites/default/files/multimania.png",Мультимания
-https://venera.movify.tv/Multimania_16_9/tracks-v1a1/mono.ts.m3u8
 #EXTINF:0 group-title="Детские: Мультфильмы" tvg-logo="https://pic.rtbcdn.ru/userappearance/2024-12-05/14/93/1493d26f2d46ff8187fe54d905146042.jpeg",МУЛЬТИМЕЙШН
 https://bl.rutube.ru/livestream/bc2933d28daf33f5a68257ebc72787cd/index.m3u8?s=o3CrbphtgNLu6Wqwfp9jOg&e=2088683165&scheme=https
 #EXTINF:0 group-title="Детские: Мультфильмы",Тооку
-http://live-saha.cdnvideo.ru/saha/tooky/playlist.m3u8
+http://janina123.ucomist.net/iptv/RB4GVHV8NDC7NCZZXEBQ2DAG/9172/index.m3u8
 #EXTINF:0 group-title="Аниме",StrahTV Фантастика 2.0 HD
 http://b2zkpmzd.nexeraso.top/iptv/WCCXLCW7ZS8NZH/31722/index.m3u8
 #EXTINF:0 group-title="Аниме" tvg-logo="https://pic.rtbcdn.ru/video/2026-10-30/3c/65/3c6546eba5d3e10aff069884cefd2a17.jpg?width=500",ЛУЧШИЕ ФАНТАСТИЧЕСКИЕ ФИЛЬМЫ
 https://bl.rutube.ru/livestream/54de765aeea96a73d23a24b4e2cab07d/index.m3u8?s=uhwmkMiHbWul8lsiCXtZzQ&e=2093635301&scheme=https
 #EXTINF:0 group-title="Музыка: Хиты и поп",VIVA Russia
-https://bl.rutube.ru/livestream/f712ae5ff3db23ec09b3674133d44daa/index.m3u8?s=nFNatjqnT2kdlr0RamCo8w&e=2066519924&scheme=https
+https://183.giatvcdn.com/ssh101/ssh101/vivarussia/playlist.m3u8
 #EXTINF:0 group-title="Музыка: Рок и альтернатива",НАШЕ Music HD
 http://hls-video01.cdnvideo.ru/video01/smil:video01.smil/playlist.m3u8
 #EXTINF:0 group-title="Музыка: Шансон и ретро",Шансон ТВ (512p)
@@ -120,7 +114,7 @@ http://hls.shansontv.cdnvideo.ru/shansontv/shansontv.sdp/playlist.m3u8
 #EXTINF:0 group-title="18+",Blue Hustler
 http://185.23.80.23:8080/BlueHustler/index.m3u8
 #EXTINF:0 group-title="18+",Brazzers TV
-http://185.23.80.23:8080/BrazzersTV/index.m3u8
+http://212.102.38.45/live/test_brazzers_hd_hevc/playlist.m3u8
 #EXTINF:0 group-title="18+",Dorcel Club
 http://b2zkpmzd.nexeraso.top/iptv/WCCXLCW7ZS8NZH/6197/index.m3u8
 #EXTINF:0 group-title="18+",Tviksel Кино 18+ HD
@@ -213,8 +207,6 @@ http://cdn-01.bonus-tv.ru/kriktv_edge/playlist.m3u8
 http://serv25.vintera.tv:8081/liptime/liptime/playlist.m3u8
 #EXTINF:0 group-title="Регионы России",Липецкое время HD720 (Липецк)
 http://dmi3y-tv.online/hls/region/CH_LVREMYAHD720_LIPETSK.m3u8
-#EXTINF:0 group-title="Регионы России",Мир Белогорья HD (Белгород)
-http://dmi3y-tv.online/hls/region/CH_MIR_BLGRYAHD_BELG.m3u8
 #EXTINF:0 group-title="Регионы России",Муром ТВ (Владимир) HD
 http://62.76.73.38/hls/stream.m3u8
 #EXTINF:0 group-title="Регионы России",Ника TV (Калуга)
@@ -247,28 +239,18 @@ http://stream.telko.ru/Tuhach_26_4_cam2/tracks-v1/mono.m3u8
 http://stream.telko.ru/Tuhach_30_5_cam3/tracks-v1/mono.m3u8
 #EXTINF:0 group-title="Регионы России",Ставрополь 18
 http://stream.telko.ru/Tuhach_30_1_cam2/tracks-v1/mono.m3u8
-#EXTINF:0 group-title="Регионы России",Ставрополь 19
-http://stream.telko.ru/Tuhach_26_2_cam2/tracks-v1/mono.m3u8
-#EXTINF:0 group-title="Регионы России",Ставрополь 2
-http://stream.telko.ru/Rogog17_Cam1/tracks-v1/mono.m3u8
 #EXTINF:0 group-title="Регионы России",Ставрополь 20
 http://stream.telko.ru/Tuhach_30_cam1/tracks-v1/mono.m3u8
 #EXTINF:0 group-title="Регионы России",Ставрополь 21
 http://stream.telko.ru/Tuhach_26_4_cam1/tracks-v1/mono.m3u8
 #EXTINF:0 group-title="Регионы России",Ставрополь 22
 http://stream.telko.ru/Tuhach_28_9_cam1/tracks-v1/mono.m3u8
-#EXTINF:0 group-title="Регионы России",Ставрополь 23
-http://stream.telko.ru/Tuhach_28_9_cam2/tracks-v1/mono.m3u8
 #EXTINF:0 group-title="Регионы России",Ставрополь 3
 http://stream.telko.ru/Rogog17_Cam2/tracks-v1/mono.m3u8
 #EXTINF:0 group-title="Регионы России",Ставрополь 5
 http://stream.telko.ru/rollerpark_cam1/tracks-v1/mono.m3u8
-#EXTINF:0 group-title="Регионы России",Ставрополь 6
-http://stream.telko.ru/rollerpark_cam3/tracks-v1/mono.m3u8
 #EXTINF:0 group-title="Регионы России",Ставрополь 7
 http://stream.telko.ru/Tuhach_30_12_cam1/tracks-v1/mono.m3u8
-#EXTINF:0 group-title="Регионы России",Ставрополь 8
-http://stream.telko.ru/Tuh30_6cam1/tracks-v1/mono.m3u8
 #EXTINF:0 group-title="Регионы России",Ставрополь 9
 http://stream.telko.ru/Tuh30_6cam2/tracks-v1/mono.m3u8
 #EXTINF:0 group-title="Регионы России",Телеканал Краснодар
@@ -399,8 +381,6 @@ http://live-saha.cdnvideo.ru/saha/saha/playlist.m3u8
 http://stitch.teletarget.ru/api/v1/hls/vintera/neplaneta/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9Mi8xNS8yMDI2IDExOjQ5OjIxIFBNJmhhc2hfdmFsdWU9NzBLbWM5SUpMWitZVEplblVPVDFHUT09JnZhbGlkbWludXRlcz00ODA=
 #EXTINF:0 group-title="Прочие каналы" tvg-logo="https://iptvx.one/picons/nika-tv.png",НИКА ТВ
 https://live-nikatv.cdnvideo.ru/nikatv/nikatv.sdp/playlist.m3u8
-#EXTINF:0 group-title="Прочие каналы",Новое ТВ
-http://serv25.vintera.tv:8081/novoetv/nov_tv/playlist.m3u8
 #EXTINF:0 group-title="Прочие каналы" tvg-logo="https://pic.rtbcdn.ru/user/8a/63/8a63f9316e1d8cc618e79963d7c93a2f.jpg?size=s",НТС
 https://bl.rutube.ru/livestream/b4c501ea4129408a3c195f9ae4359c0e/index.m3u8?s=ilQ7EudgVpriraw_5wmtMw&e=2087407098&scheme=https
 #EXTINF:0 group-title="Прочие каналы" tvg-logo="https://i.postimg.cc/1t5RRm05/Pixaloop-09-11-2021-21-03-10-1660000.gif",Обновление:25.03.2025
@@ -463,8 +443,6 @@ http://hls-tvsoyuz.cdnvideo.ru/tvsoyuz/soyuz/playlist.m3u8
 https://bl.rutube.ru/livestream/46c03b7f1a7255326900f4a60a9b44e0/index.m3u8?s=UZld8JdlQCS13LmSmen4iA&e=2075227237&scheme=https
 #EXTINF:0 group-title="Прочие каналы",Танец ТВ HD
 https://efirtanectv-hls.cdnvideo.ru/hls/61c641b176face0001223636/1080p.m3u8
-#EXTINF:0 group-title="Прочие каналы",Тверской Проспект HD
-http://stream.fastlnk.ru:88/Tverskojj_prospekt_hd/index.m3u8
 #EXTINF:0 group-title="Прочие каналы" tvg-logo="https://cdn.media.24h.tv/img/ch/43/fa/43faca168c431e2b78a61b229d6e7359.png",Телеканал ЛТВ
 https://bl.rutube.ru/livestream/067561b5754d0b7844762fa92939716b/index.m3u8?s=VkhybvzsPeFenOTeffdd4g&e=2075539823&scheme=https
 #EXTINF:0 group-title="Прочие каналы",Телеканал Радио Страна ФМ
