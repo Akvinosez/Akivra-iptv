@@ -45,6 +45,7 @@ ARCHIVE_PLAYLIST = Path("tv_archive_ottplay.m3u")
 LIVE_PLAYLIST = Path("tv_live_only_ottplay.m3u")
 RESERVE_POOL_FILE = Path("reserve_pool.json")
 CATEGORIES_FILE = Path("categories.json")
+TV_STRIKES_FILE = Path(".tv_strikes.json")
 
 MAX_MIRRORS_PER_CHANNEL = 6
 MAX_SOURCES_TO_SCAN = 120
@@ -86,8 +87,20 @@ BAD_CODECS = ("av01", "vp09", "vp9", "hev1", "hvc1")
 TV_ALLOWED_VIDEO_CODECS = {"h264", "mpeg2video"}
 TV_BLOCKED_AUDIO_CODECS = {"opus", "vorbis", "dts", "flac"}
 TV_MIN_HEIGHT = 240
+TV_MAX_SAFE_BITRATE_KBPS = 25000
 TV_PROBE_TIMEOUT = 10
+TV_MOTION_TIMEOUT = 14
 TV_VERIFY_WORKERS = 12
+DEFAULT_AUDIT_EXISTING = 80
+NETWORK_STRIKE_LIMIT = 2
+
+# Слова-маркеры заглушек ("Subscription expired", AntiFriz, бан, техработы и т.д.)
+STUB_URL_KEYWORDS = (
+    "expired", "antifriz", "stub", "blocked", "denied", "no_access",
+    "nosub", "no_sub", "subscribe", "payment", "banned", "ban.",
+    "offline", "placeholder", "maintenance", "error.m3u", "error.ts",
+    "error.mp4", "plug.ts", "dummy", "limit_exceeded",
+)
 
 # Базовые правила категорий (при первом запуске сохраняются в categories.json)
 DEFAULT_CATEGORIES: dict[str, list[str]] = {
@@ -679,21 +692,37 @@ def parse_ffprobe_tv_compat(probe_json: dict) -> tuple[bool, dict]:
     if not video_streams:
         return False, {"reason": "нет видеодорожки"}
 
-    # Выбираем лучшую по разрешению совместимую видеодорожку
+    # Выбираем лучшую по разрешению совместимую видеодорожку (строго 8-bit для Samsung Tizen)
     valid_videos = []
+    reject_reason = ""
     for vs in video_streams:
         vcodec = str(vs.get("codec_name", "")).lower()
+        pix_fmt = str(vs.get("pix_fmt", "")).lower()
         h = int(vs.get("height") or 0)
         w = int(vs.get("width") or 0)
-        if vcodec in TV_ALLOWED_VIDEO_CODECS and h >= TV_MIN_HEIGHT and w >= 320:
-            br = int(vs.get("bit_rate") or 0)
-            valid_videos.append((h, br, w, vcodec))
+        br = int(vs.get("bit_rate") or 0)
+        if vcodec not in TV_ALLOWED_VIDEO_CODECS:
+            reject_reason = f"несовместимый видеокодек: {vcodec or 'unknown'}"
+            continue
+        if any(tag in pix_fmt for tag in ("10le", "10be", "p10", "12le", "12be")):
+            reject_reason = f"несовместимый 10-bit профиль ({pix_fmt})"
+            continue
+        if h < TV_MIN_HEIGHT or w < 320:
+            reject_reason = f"битое разрешение: {w}x{h}"
+            continue
+        if br > TV_MAX_SAFE_BITRATE_KBPS * 1000:
+            reject_reason = f"слишком высокий битрейт для ТВ ({br // 1000}k)"
+            continue
+        valid_videos.append((h, br, w, vcodec))
 
     if not valid_videos:
         first_v = video_streams[0]
         return False, {
-            "reason": f"несовместимое видео: {first_v.get('codec_name', 'unknown')} "
-                      f"{first_v.get('width', 0)}x{first_v.get('height', 0)}"
+            "reason": reject_reason or (
+                f"несовместимое видео: {first_v.get('codec_name', 'unknown')} "
+                f"{first_v.get('width', 0)}x{first_v.get('height', 0)}"
+            ),
+            "hard_fail": True,
         }
 
     valid_videos.sort(reverse=True)
@@ -781,18 +810,116 @@ def _fallback_python_tv_check(url: str) -> tuple[bool, str]:
     return False, "нет видеоданных"
 
 
-def verify_for_tv(url: str, base_score: float = 0.0) -> tuple[bool, dict]:
+def check_stub_url_or_playlist(url: str) -> tuple[bool, str]:
     """
-    2-я (строгая) ступень проверки перед добавлением канала в основной плейлист ТВ.
-    Возвращает (ok, info_dict) с tv_score, разрешением и скоростью отклика.
+    Быстрый детектор заглушек по URL, редиректу и зацикленным сегментам HLS.
+    Возвращает (is_clean, reason).
+    """
+    low_u = url.lower()
+    for kw in STUB_URL_KEYWORDS:
+        if kw in low_u:
+            return False, f"заглушка в URL ({kw})"
+
+    try:
+        req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
+        with urllib.request.urlopen(req, timeout=STREAM_TIMEOUT) as resp:
+            final_url = resp.geturl().lower()
+            for kw in STUB_URL_KEYWORDS:
+                if kw in final_url:
+                    return False, f"редирект на заглушку ({kw})"
+            head = resp.read(32768)
+    except Exception:
+        return True, ""
+
+    text = head.decode("utf-8", errors="ignore")
+    if "#EXTM3U" in text.upper():
+        low_t = text.lower()
+        for kw in STUB_URL_KEYWORDS:
+            if kw in low_t:
+                return False, f"заглушка в манифесте ({kw})"
+        segs = [ln.strip() for ln in text.splitlines() if ln.strip() and not ln.strip().startswith("#")]
+        if len(segs) >= 3 and len(set(segs)) == 1:
+            return False, "зацикленный одиночный сегмент-заглушка"
+    return True, ""
+
+
+def check_frame_motion(url: str) -> tuple[bool, str]:
+    """
+    Умный детектор статичных заглушек ("AntiFriz — Subscription expired",
+    "Канал недоступен", чёрный экран) через ffmpeg:
+    извлекает 2 уменьшенных кадра (64x36 gray) с интервалом ~3 секунды
+    и проверяет, есть ли реальное движение и картинка в эфире.
+    """
+    ffmpeg_bin = shutil.which("ffmpeg")
+    if not ffmpeg_bin:
+        return True, "ffmpeg-skip"
+
+    frame_size = 64 * 36  # 2304 байта на кадр
+    cmd = [ffmpeg_bin, "-v", "error"]
+    if url.lower().startswith(("http://", "https://")):
+        cmd += [
+            "-user_agent", USER_AGENT,
+            "-rw_timeout", str(int(TV_PROBE_TIMEOUT * 1_000_000)),
+        ]
+    cmd += [
+        "-i", url,
+        "-an", "-sn", "-dn",
+        "-vf", "fps=1/2,scale=64:36,format=gray",
+        "-frames:v", "2",
+        "-f", "rawvideo",
+        "pipe:1",
+    ]
+    try:
+        proc = subprocess.run(
+            cmd,
+            capture_output=True,
+            timeout=TV_MOTION_TIMEOUT,
+        )
+    except subprocess.TimeoutExpired:
+        return False, "таймаут чтения кадров (зависший поток)"
+    except Exception:
+        return True, "motion-skip"
+
+    raw = proc.stdout
+    if len(raw) < frame_size * 2:
+        # Если поток даже 2 кадра за 14 сек не отдал — он битый или мёртвый
+        return False, "не удалось прочитать 2 кадра потока"
+
+    f1 = raw[:frame_size]
+    f2 = raw[frame_size : frame_size * 2]
+
+    # 1. Проверка на полностью чёрный/синий/однотонный экран (разброс яркости < 4)
+    mean1 = sum(f1) / frame_size
+    var1 = sum((px - mean1) ** 2 for px in f1) / frame_size
+    if var1 < 16.0:
+        return False, f"однотонный/чёрный экран (std={var1**0.5:.1f})"
+
+    # 2. Проверка на неподвижную заглушку (среднее отличие пикселей между кадрами < 1.2)
+    mad = sum(abs(a - b) for a, b in zip(f1, f2)) / frame_size
+    if mad < 1.2:
+        return False, f"статичная заглушка/стоп-кадр (diff={mad:.2f})"
+
+    return True, f"motion={mad:.1f}"
+
+
+def verify_for_tv(url: str, base_score: float = 0.0, check_motion: bool = True) -> tuple[bool, dict]:
+    """
+    2-я (строгая) ступень проверки перед добавлением или при аудите основного плейлиста ТВ:
+      1) проверка URL/редиректов/HLS на слова-маркеры заглушек;
+      2) ffprobe: реальный кодек (H.264/MPEG2 8-bit), разрешение, звук, безопасный битрейт;
+      3) ffmpeg: детектор статичных заглушек ("Subscription expired") и чёрного экрана.
     """
     t0 = time.monotonic()
+    clean_url, stub_reason = check_stub_url_or_playlist(url)
+    if not clean_url:
+        return False, {"reason": stub_reason, "hard_fail": True}
+
     ffprobe_bin = shutil.which("ffprobe")
     if not ffprobe_bin:
         ok, reason = _fallback_python_tv_check(url)
         elapsed = max(time.monotonic() - t0, 0.05)
         if not ok:
-            return False, {"reason": reason}
+            return False, {"reason": reason, "hard_fail": False}
         return True, {
             "reason": reason,
             "height": 0,
@@ -808,7 +935,7 @@ def verify_for_tv(url: str, base_score: float = 0.0) -> tuple[bool, dict]:
         "-rw_timeout", str(int(TV_PROBE_TIMEOUT * 1_000_000)),
         "-analyzeduration", "5000000",
         "-probesize", "2000000",
-        "-show_entries", "stream=codec_type,codec_name,width,height,bit_rate:format=bit_rate",
+        "-show_entries", "stream=codec_type,codec_name,pix_fmt,width,height,bit_rate:format=bit_rate",
         "-of", "json",
         url,
     ]
@@ -821,17 +948,26 @@ def verify_for_tv(url: str, base_score: float = 0.0) -> tuple[bool, dict]:
         )
         elapsed = max(time.monotonic() - t0, 0.05)
         if proc.returncode != 0 or not proc.stdout.strip():
-            return False, {"reason": "ffprobe не смог открыть поток"}
+            return False, {"reason": "ffprobe не смог открыть поток", "hard_fail": False}
         data = json.loads(proc.stdout)
         ok, info = parse_ffprobe_tv_compat(data)
-        if ok:
-            info["latency_ms"] = int(elapsed * 1000)
-            info["tv_score"] = round(info["tv_score"] + min(25.0 / elapsed, 25.0), 2)
-        return ok, info
+        if not ok:
+            return False, info
+
+        if check_motion:
+            mot_ok, mot_reason = check_frame_motion(url)
+            if not mot_ok:
+                is_hard = ("заглушка" in mot_reason) or ("однотонный" in mot_reason)
+                return False, {"reason": mot_reason, "hard_fail": is_hard}
+            info["reason"] = f"{info['reason']} {mot_reason}"
+
+        info["latency_ms"] = int(elapsed * 1000)
+        info["tv_score"] = round(info["tv_score"] + min(25.0 / elapsed, 25.0), 2)
+        return True, info
     except subprocess.TimeoutExpired:
-        return False, {"reason": "таймаут ffprobe"}
+        return False, {"reason": "таймаут ffprobe", "hard_fail": False}
     except Exception as e:
-        return False, {"reason": f"ошибка ffprobe: {e}"}
+        return False, {"reason": f"ошибка ffprobe: {e}", "hard_fail": False}
 
 
 def select_best_tv_verified_mirrors(
@@ -891,6 +1027,122 @@ def select_best_tv_verified_mirrors(
     return best_entry, best_info["reason"], passed
 
 
+
+def audit_existing_playlist(
+    entries: list[ChannelEntry],
+    require_archive: bool,
+    reserve_pool: dict[str, list[dict]],
+    checked_by_key: dict[str, list[tuple[dict, ChannelEntry]]],
+    tv_strikes: dict[str, int],
+    max_to_audit: int,
+    label: str,
+) -> tuple[list[ChannelEntry], int, int]:
+    """
+    Умная проверка уже существующих каналов основного плейлиста:
+      - в первую очередь проверяет 4K / UHD и каналы, уже получившие страйк;
+      - далее проверяет порцию остальных каналов по суточной ротации;
+      - если канал битый, несовместимый (HEVC 10-bit) или показывает заглушку ->
+        ищет замену в reserve_pool.json и свежих зеркалах (через verify_for_tv);
+      - если замены нет: при явной заглушке/несовместимом кодеке убирает сразу,
+        при сетевой ошибке — после NETWORK_STRIKE_LIMIT запусков подряд.
+    Возвращает (обновлённый_список, заменено, удалено).
+    """
+    if not entries or max_to_audit <= 0:
+        return entries, 0, 0
+
+    priority_idx: list[int] = []
+    regular_idx: list[int] = []
+    for idx, e in enumerate(entries):
+        k = canon_key(e.name)
+        is_4k = (e.group == "4K / UHD") or bool(re.search(r"\b(4k|uhd|2160p)\b", e.name, re.IGNORECASE))
+        if is_4k or tv_strikes.get(e.url, 0) > 0:
+            priority_idx.append(idx)
+        else:
+            regular_idx.append(idx)
+
+    day_idx = int(time.time() // 86400)
+    if regular_idx:
+        off = (day_idx * max_to_audit) % len(regular_idx)
+        regular_rot = regular_idx[off:] + regular_idx[:off]
+    else:
+        regular_rot = []
+
+    selected_idx = (priority_idx + regular_rot)[:max_to_audit]
+    print(f"Умный аудит существующих каналов [{label}]: {len(selected_idx)} из {len(entries)} (приоритетных 4K/страйков: {len(priority_idx)})...")
+
+    results: dict[int, tuple[bool, dict]] = {}
+    with ThreadPoolExecutor(max_workers=TV_VERIFY_WORKERS) as pool:
+        futs = {pool.submit(verify_for_tv, entries[i].url, 0.0, True): i for i in selected_idx}
+        for fut in as_completed(futs):
+            idx = futs[fut]
+            try:
+                results[idx] = fut.result()
+            except Exception as exc:
+                results[idx] = (False, {"reason": str(exc), "hard_fail": False})
+
+    healed = 0
+    removed = 0
+    new_entries: list[ChannelEntry] = []
+
+    for idx, entry in enumerate(entries):
+        if idx not in results:
+            new_entries.append(entry)
+            continue
+
+        ok, info = results[idx]
+        if ok:
+            tv_strikes.pop(entry.url, None)
+            new_entries.append(entry)
+            continue
+
+        reason = info.get("reason", "сбой")
+        hard_fail = bool(info.get("hard_fail", False))
+        k = canon_key(entry.name)
+
+        # Собираем запасные кандидаты из текущего прогона + reserve_pool.json
+        backup_candidates: list[tuple[dict, ChannelEntry]] = []
+        seen_urls = {entry.url}
+        for m, ce in checked_by_key.get(k, []):
+            if ce.url not in seen_urls:
+                seen_urls.add(ce.url)
+                backup_candidates.append((m, ce))
+        for r in reserve_pool.get(k, []):
+            ru = r.get("url", "")
+            if ru and ru not in seen_urls:
+                seen_urls.add(ru)
+                ce = ChannelEntry(
+                    name=entry.name,
+                    extinf=entry.extinf,
+                    url=ru,
+                    group=entry.group,
+                    has_archive=bool(r.get("has_archive", require_archive)),
+                    extra_lines=list(entry.extra_lines),
+                )
+                backup_candidates.append((r, ce))
+
+        replacement, rep_reason, _ = select_best_tv_verified_mirrors(
+            backup_candidates,
+            require_archive=True if require_archive else None,
+            max_candidates=3,
+        )
+        if replacement:
+            replacement.group = entry.group
+            tv_strikes.pop(entry.url, None)
+            new_entries.append(replacement)
+            healed += 1
+            print(f"  [HEAL-TV {label}] {entry.name}: '{reason}' -> заменён из резерва ({rep_reason})")
+        else:
+            strikes = NETWORK_STRIKE_LIMIT if hard_fail else (tv_strikes.get(entry.url, 0) + 1)
+            tv_strikes[entry.url] = strikes
+            if strikes >= NETWORK_STRIKE_LIMIT:
+                removed += 1
+                print(f"  [REMOVE-TV {label}] {entry.name}: удалён ({reason}, замены нет)")
+            else:
+                new_entries.append(entry)
+                print(f"  [STRIKE {strikes}/{NETWORK_STRIKE_LIMIT} {label}] {entry.name}: {reason}")
+
+    return new_entries, healed, removed
+
 # ============================================================
 # MAIN
 # ============================================================
@@ -898,6 +1150,7 @@ def main() -> None:
     parser = argparse.ArgumentParser(description="Expand IPTV playlists, LLM-edit categories, and maintain reserve pool")
     parser.add_argument("--max-sources", type=int, default=MAX_SOURCES_TO_SCAN)
     parser.add_argument("--max-new", type=int, default=MAX_NEW_CHANNELS_PER_RUN)
+    parser.add_argument("--audit-existing", type=int, default=DEFAULT_AUDIT_EXISTING, help="Сколько существующих каналов проверять через TV-детектор")
     parser.add_argument("--skip-llm", action="store_true", help="Отключить LLM-редактор категорий")
     args = parser.parse_args()
 
@@ -1128,6 +1381,24 @@ def main() -> None:
             dedup_live.append(e)
     live_entries = dedup_live
 
+    # 3.5. Умный аудит уже существующих каналов (4K в приоритете + детектор заглушек + замена из резерва)
+    tv_strikes: dict[str, int] = {}
+    if TV_STRIKES_FILE.exists():
+        try:
+            tv_strikes = json.loads(TV_STRIKES_FILE.read_text(encoding="utf-8"))
+        except Exception:
+            tv_strikes = {}
+
+    arch_budget = max(10, args.audit_existing // 2) if args.audit_existing > 0 else 0
+    live_budget = max(0, args.audit_existing - arch_budget)
+    archive_entries, arch_healed, arch_removed = audit_existing_playlist(
+        archive_entries, True, reserve_pool, checked_by_key, tv_strikes, arch_budget, "архив"
+    )
+    live_entries, live_healed, live_removed = audit_existing_playlist(
+        live_entries, False, reserve_pool, checked_by_key, tv_strikes, live_budget, "live"
+    )
+    TV_STRIKES_FILE.write_text(json.dumps(tv_strikes, ensure_ascii=False, indent=1), encoding="utf-8")
+
     # 4. Запускаем LLM-редактор категорий (досортировка «Другие русские», создание/очистка категорий)
     if not args.skip_llm:
         run_llm_category_editor(archive_entries + live_entries, categories)
@@ -1143,7 +1414,7 @@ def main() -> None:
     )
 
     print(
-        f"Готово! Повышено в архив: {promoted} | Новых каналов (TV-OK): +{added_archive} (архив), "
+        f"Готово! Аудит: вылечено {arch_healed + live_healed}, удалено {arch_removed + live_removed} | Повышено в архив: {promoted} | Новых (TV-OK): +{added_archive} (архив), "
         f"+{added_live} (live) | Отсеяно на TV-проверке: {tv_rejected} | Пересечений: 0 | Категорий: {len(categories)} | "
         f"Каналов в reserve_pool.json: {len(reserve_pool)}"
     )
