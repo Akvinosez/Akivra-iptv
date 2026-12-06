@@ -54,13 +54,13 @@ DOWNLOAD_WORKERS = 25
 STREAM_TIMEOUT = 4.0
 SOURCE_TIMEOUT = 10.0
 
-# LLM-редактор категорий (GitHub Models по умолчанию; можно переопределить через env)
-LLM_API_KEY = (os.environ.get("LLM_API_KEY") or os.environ.get("GITHUB_TOKEN") or "").strip()
+# LLM-редактор категорий (Google AI Studio / Gemini API по умолчанию; можно переопределить через env)
+LLM_API_KEY = os.environ.get("LLM_API_KEY", "").strip()
 LLM_BASE_URL = os.environ.get(
     "LLM_BASE_URL",
-    "https://models.github.ai/inference/chat/completions",
+    "https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
 ).strip()
-LLM_MODEL = os.environ.get("LLM_MODEL", "openai/gpt-4o-mini").strip()
+LLM_MODEL = os.environ.get("LLM_MODEL", "gemini-2.5-flash").strip()
 
 MAX_TOTAL_CATEGORIES = 25
 MIN_CHANNELS_FOR_NEW_CAT = 5
@@ -267,8 +267,7 @@ def call_llm_json(system_prompt: str, user_prompt: str, timeout: int = 45) -> di
         headers={
             "Authorization": f"Bearer {LLM_API_KEY}",
             "Content-Type": "application/json",
-            "Accept": "application/vnd.github+json",
-            "X-GitHub-Api-Version": "2022-11-28",
+            "Accept": "application/json",
             "User-Agent": "Akivra-IPTV/4.0",
         },
         method="POST",
@@ -406,7 +405,7 @@ def run_llm_category_editor(
     categories: dict[str, list[str]],
 ) -> None:
     if not LLM_API_KEY:
-        print("[LLM] пропущен (нет GITHUB_TOKEN / LLM_API_KEY)")
+        print("[LLM] пропущен (нет LLM_API_KEY в GitHub Secrets)")
         return
 
     uncategorized = [e for e in all_entries if e.group == "Другие русские"]
