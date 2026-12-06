@@ -245,7 +245,7 @@ def is_russian_or_cis_channel(name: str, group: str) -> bool:
 # ============================================================
 # LLM-РЕДАКТОР КАТЕГОРИЙ (КОНТРОЛИРУЕМАЯ АВТОНОМИЯ)
 # ============================================================
-def call_llm_json(system_prompt: str, user_prompt: str, timeout: int = 30) -> dict | None:
+def call_llm_json(system_prompt: str, user_prompt: str, timeout: int = 45) -> dict | None:
     if not LLM_API_KEY:
         return None
     payload = json.dumps(
@@ -257,7 +257,6 @@ def call_llm_json(system_prompt: str, user_prompt: str, timeout: int = 30) -> di
             ],
             "temperature": 0.1,
             "max_tokens": 3000,
-            "response_format": {"type": "json_object"},
         },
         ensure_ascii=False,
     ).encode("utf-8")
@@ -268,13 +267,22 @@ def call_llm_json(system_prompt: str, user_prompt: str, timeout: int = 30) -> di
         headers={
             "Authorization": f"Bearer {LLM_API_KEY}",
             "Content-Type": "application/json",
-            "Accept": "application/json",
+            "Accept": "application/vnd.github+json",
+            "X-GitHub-Api-Version": "2022-11-28",
+            "User-Agent": "Akivra-IPTV/4.0",
         },
         method="POST",
     )
+    raw_text = ""
     try:
         with urllib.request.urlopen(req, timeout=timeout) as resp:
-            raw_text = resp.read().decode("utf-8", errors="ignore")
+            raw_bytes = resp.read()
+            if resp.headers.get("Content-Encoding", "").lower() == "gzip":
+                try:
+                    raw_bytes = gzip.decompress(raw_bytes)
+                except Exception:
+                    pass
+            raw_text = raw_bytes.decode("utf-8", errors="ignore")
         if not raw_text.strip():
             print("[LLM] пустой ответ от API")
             return None
@@ -283,7 +291,6 @@ def call_llm_json(system_prompt: str, user_prompt: str, timeout: int = 30) -> di
         if not content:
             print(f"[LLM] пустой content в ответе: {raw_text[:250]}")
             return None
-        # Срезаем markdown-обёртку ```json ... ``` если модель её добавила
         if content.startswith("```"):
             content = re.sub(r"^```(?:json)?\s*", "", content)
             content = re.sub(r"\s*```$", "", content)
@@ -299,6 +306,9 @@ def call_llm_json(system_prompt: str, user_prompt: str, timeout: int = 30) -> di
         except Exception:
             pass
         print(f"[LLM] HTTP {e.code} (оставляем текущие категории): {err_body or e}")
+        return None
+    except json.JSONDecodeError as e:
+        print(f"[LLM] невалидный JSON ({e}); сырой ответ: {repr(raw_text[:250])}")
         return None
     except Exception as e:
         print(f"[LLM] запрос не удался (оставляем текущие категории): {e}")
