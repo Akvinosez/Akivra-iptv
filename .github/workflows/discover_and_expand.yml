@@ -1,0 +1,60 @@
+name: Daily Mega-Discovery & Channel Expansion
+
+on:
+  schedule:
+    # Запуск раз в сутки в 03:00 UTC (чтобы не конфликтовать с 6-часовым update_playlist.yml)
+    - cron: '0 3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  models: read
+
+concurrency:
+  group: akivra-iptv-git-push
+  cancel-in-progress: false
+
+jobs:
+  discover-and-expand:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Ensure ffprobe (ffmpeg) is available for strict TV check
+        run: |
+          if ! command -v ffprobe >/dev/null 2>&1; then
+            sudo apt-get update && sudo apt-get install -y --no-install-recommends ffmpeg
+          fi
+          ffprobe -version | head -n 1
+
+      - name: Run Mega-Discovery (8 sources + validation)
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          SERPER_KEY: ${{ secrets.SERPER_KEY }}
+        run: python3 mega_discovery.py --max 40
+
+      - name: Expand channels, LLM category editor & reserve pool
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 expand_and_reserve.py --max-sources 120 --max-new 40
+
+      - name: Commit and push updates
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add links.txt .discovered_repos.json .dead_sources.json reserve_pool.json categories.json tv_archive_ottplay.m3u tv_live_only_ottplay.m3u
+          if git diff --cached --quiet; then
+            echo "Нет изменений для коммита."
+          else
+            git commit -m "Auto: mega-discovery + LLM categories + reserve pool"
+            git pull --rebase origin main
+            git push
+          fi
