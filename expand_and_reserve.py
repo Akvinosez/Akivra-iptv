@@ -29,6 +29,7 @@ import re
 import shutil
 import subprocess
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor, as_completed
@@ -57,9 +58,9 @@ SOURCE_TIMEOUT = 10.0
 LLM_API_KEY = (os.environ.get("LLM_API_KEY") or os.environ.get("GITHUB_TOKEN") or "").strip()
 LLM_BASE_URL = os.environ.get(
     "LLM_BASE_URL",
-    "https://models.inference.ai.azure.com/chat/completions",
+    "https://models.github.ai/inference/chat/completions",
 ).strip()
-LLM_MODEL = os.environ.get("LLM_MODEL", "gpt-4o-mini").strip()
+LLM_MODEL = os.environ.get("LLM_MODEL", "openai/gpt-4o-mini").strip()
 
 MAX_TOTAL_CATEGORIES = 25
 MIN_CHANNELS_FOR_NEW_CAT = 5
@@ -270,6 +271,14 @@ def call_llm_json(system_prompt: str, user_prompt: str, timeout: int = 30) -> di
             body = json.loads(resp.read().decode("utf-8", errors="ignore"))
         content = body["choices"][0]["message"]["content"]
         return json.loads(content)
+    except urllib.error.HTTPError as e:
+        err_body = ""
+        try:
+            err_body = e.read().decode("utf-8", errors="ignore")[:300]
+        except Exception:
+            pass
+        print(f"[LLM] HTTP {e.code} (оставляем текущие категории): {err_body or e}")
+        return None
     except Exception as e:
         print(f"[LLM] запрос не удался (оставляем текущие категории): {e}")
         return None

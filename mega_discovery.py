@@ -242,6 +242,9 @@ def module_github_code(add_candidate, seen_repos: set[str]) -> None:
         url = f"https://api.github.com/search/code?q={urllib.parse.quote(q)}&per_page=30"
         try:
             data = json.loads(http_get_text(url, headers=headers))
+        except urllib.error.HTTPError as e:
+            print(f"[GitHub-Code] лимит/доступ ({e.code}), пропускаем остаток модуля")
+            return
         except Exception as e:
             print(f"[GitHub-Code] ошибка: {e}")
             continue
@@ -258,7 +261,7 @@ def module_github_code(add_candidate, seen_repos: set[str]) -> None:
             seen_repos.add(key)
             for branch in ("main", "master"):
                 add_candidate(f"https://raw.githubusercontent.com/{full}/{branch}/{path}")
-        time.sleep(2.0)
+        time.sleep(6.0)
 
 
 # ============================================================
@@ -275,6 +278,9 @@ def module_github_social(add_candidate, seen_repos: set[str]) -> None:
                     headers=headers,
                 )
             )
+        except urllib.error.HTTPError as e:
+            print(f"[GitHub-Social] доступ ограничен ({e.code}), пропускаем модуль")
+            return
         except Exception as e:
             print(f"[GitHub-Social] ошибка {seed}: {e}")
             continue
@@ -341,15 +347,15 @@ def module_serper(add_candidate) -> None:
         return
 
     queries = [
-        'русские каналы iptv плейлист m3u архив catchup OR tvg-rec',
-        'iptv russia archive playlist ".m3u" OR ".m3u8"',
-        'site:gist.github.com "EXTM3U" catchup OR "tvg-rec" russia',
-        'site:pastebin.com "EXTM3U" iptv russia',
-        'iptv russia playlist ".m3u" OR ".m3u8"',
-        'site:m3u.su OR site:iptvlist.ru m3u',
+        "русские каналы iptv плейлист m3u архив",
+        "iptv russia archive playlist m3u catchup",
+        "site:gist.github.com EXTM3U iptv russia",
+        "site:pastebin.com EXTM3U iptv russia",
+        "site:reddit.com/r/iptv m3u playlist",
+        "iptv russia playlist m3u8 2026",
     ]
     for q in queries:
-        payload = json.dumps({"q": q, "num": 15, "hl": "ru"}).encode("utf-8")
+        payload = json.dumps({"q": q, "num": 10}).encode("utf-8")
         try:
             _, raw = http_request(
                 "https://google.serper.dev/search",
@@ -362,6 +368,14 @@ def module_serper(add_candidate) -> None:
                 timeout=15,
             )
             data = json.loads(raw.decode("utf-8", errors="ignore"))
+        except urllib.error.HTTPError as e:
+            err_body = ""
+            try:
+                err_body = e.read().decode("utf-8", errors="ignore")[:200]
+            except Exception:
+                pass
+            print(f"[Serper] HTTP {e.code} для '{q}': {err_body or e}")
+            continue
         except Exception as e:
             print(f"[Serper] ошибка для '{q}': {e}")
             continue
@@ -389,7 +403,7 @@ def module_serper(add_candidate) -> None:
                         add_candidate(u)
                 except Exception:
                     pass
-        time.sleep(0.5)
+        time.sleep(1.5)
 
 
 # ============================================================
@@ -531,7 +545,6 @@ def main() -> None:
     module_github_social(add_candidate, seen_repos)
     module_gitlab(add_candidate, seen_repos)
     module_serper(add_candidate)
-    module_reddit(add_candidate)
     module_catalogs(add_candidate)
     module_wayback(add_candidate, dead_sources)
 
