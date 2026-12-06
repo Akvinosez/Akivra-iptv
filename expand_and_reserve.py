@@ -64,7 +64,7 @@ LLM_MODEL = os.environ.get("LLM_MODEL", "openai/gpt-4o-mini").strip()
 
 MAX_TOTAL_CATEGORIES = 25
 MIN_CHANNELS_FOR_NEW_CAT = 5
-LLM_BATCH_SIZE = 60
+LLM_BATCH_SIZE = 40
 LLM_MAX_CHANNELS_PER_RUN = 120
 
 # Защищённые категории: LLM не имеет права их удалять или переименовывать
@@ -229,12 +229,17 @@ def canon_key(name: str) -> str:
     return s.strip()
 
 
+RU_LATIN_RE = re.compile(
+    r"\b(russia|russian|russkiy|rus|ru|belarus|kazakhstan|qazaqstan|ukraine|viju|tv1000|eurosport|discovery|khl|amedia|filmbox|star cinema|epic drama)\b",
+    re.IGNORECASE,
+)
+
+
 def is_russian_or_cis_channel(name: str, group: str) -> bool:
     blob = f"{name} {group}"
     if re.search(r"[А-Яа-яЁё]", blob):
         return True
-    low = blob.lower()
-    return any(k in low for k in ("russia", "rus", "ru ", "viju", "tv1000", "eurosport", "discovery", "khl"))
+    return bool(RU_LATIN_RE.search(blob))
 
 
 # ============================================================
@@ -251,7 +256,7 @@ def call_llm_json(system_prompt: str, user_prompt: str, timeout: int = 30) -> di
                 {"role": "user", "content": user_prompt},
             ],
             "temperature": 0.1,
-            "max_tokens": 1800,
+            "max_tokens": 3000,
             "response_format": {"type": "json_object"},
         },
         ensure_ascii=False,
@@ -263,13 +268,29 @@ def call_llm_json(system_prompt: str, user_prompt: str, timeout: int = 30) -> di
         headers={
             "Authorization": f"Bearer {LLM_API_KEY}",
             "Content-Type": "application/json",
+            "Accept": "application/json",
         },
         method="POST",
     )
     try:
         with urllib.request.urlopen(req, timeout=timeout) as resp:
-            body = json.loads(resp.read().decode("utf-8", errors="ignore"))
-        content = body["choices"][0]["message"]["content"]
+            raw_text = resp.read().decode("utf-8", errors="ignore")
+        if not raw_text.strip():
+            print("[LLM] пустой ответ от API")
+            return None
+        body = json.loads(raw_text)
+        content = (body.get("choices", [{}])[0].get("message", {}).get("content") or "").strip()
+        if not content:
+            print(f"[LLM] пустой content в ответе: {raw_text[:250]}")
+            return None
+        # Срезаем markdown-обёртку ```json ... ``` если модель её добавила
+        if content.startswith("```"):
+            content = re.sub(r"^```(?:json)?\s*", "", content)
+            content = re.sub(r"\s*```$", "", content)
+        start = content.find("{")
+        end = content.rfind("}")
+        if start != -1 and end != -1 and end > start:
+            content = content[start : end + 1]
         return json.loads(content)
     except urllib.error.HTTPError as e:
         err_body = ""
