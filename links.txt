@@ -900,3 +900,17 @@ https://ngrch.github.io/iptv/cartoons.m3u
 http://iptv-cheb.narod.ru/etherway101/etherway101http.m3u
 http://iptv-cheb.narod.ru/chebnet108/chebnet108http.m3u
 https://pastebin.com/raw/w1yLi8RG
+http://85.238.112.40:8810/hls_sec/239.33.16.32-.m3u8
+http://myott.top/stream/1VGPHYLZTH/87.m3u8
+http://myott.top/stream/1VGPHYLZTH/165.m3u8
+http://myott.top/stream/1VGPHYLZTH/89.m3u8
+http://myott.top/stream/1VGPHYLZTH/215.m3u8
+http://myott.top/stream/1VGPHYLZTH/88.m3u8
+https://hls.tv.3angels.ru/stream.m3u8
+https://sitv.ru/hls/s86.m3u8
+https://songtv.hls.iptvdc.com/web-russia/playlist.m3u8
+https://cdn-dvr.ntv.ru/5_minut_tishiny/index.m3u8
+https://stream8.cinerama.uz/1423/tracks-v1a1/mono.m3u8
+https://stream8.cinerama.uz/1407/tracks-v1a1/mono.m3u8
+https://stream8.cinerama.uz/1421/tracks-v1a1/mono.m3u8
+https://stream8.cinerama.uz/1413/tracks-v1a1/mono.m3u8

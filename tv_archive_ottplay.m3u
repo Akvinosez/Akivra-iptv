@@ -1,4 +1,6 @@
 #EXTM3U
+#EXTINF:-1  group-title="Самара",TV ГУБЕРНИЯ
+https://s68149.cdn.ngenix.net/s68149-media-origin/lvs/tvgub/tracks-v1a1/mono.m3u8
 #EXTINF:0 group-title="4K / UHD" tvg-id="4756" tvg-rec="7" catchup-days="7" tvg-logo="http://epg.one/img2/4756.png",BCU Kids 4K
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9MSM7C9DAAU53WUVEM8CLGCG/11035/index.m3u8
 #EXTINF:0 group-title="4K / UHD" tvg-rec="3" catchup-days="3" tvg-logo="http://epg.propg.net/img/channel_icons/19016.png",BCU Premiere 4K HDR
@@ -81,6 +83,8 @@ http://chopin.af-stream.com:1600/s/ibsdizkf/karusel-hd/video.m3u8
 http://l7yc3pim.alfalt.fun/iptv/N8XCZUBS8ZU8C6DXVU5MW58Z/2413/index.m3u8
 #EXTINF:0 group-title="Федеральные" tvg-rec="7" catchup-days="7",Мир
 http://6blz5c3f.virelloso.top/iptv/BL23R8K282QAY4D2U49CYBDW/113/index.m3u8
+#EXTINF:-1 tvg-id="mir-belogoria" catchup="append" tvg-logo="https://mirbelogorya.ru/mb.png" group-title="Федеральные",Мир Белогорья
+https://tvbelgorod.ru:90/mirbelogorya/index.m3u8
 #EXTINF:0 group-title="Федеральные" tvg-rec="7" catchup-days="7",Муз ТВ
 http://6blz5c3f.virelloso.top/iptv/BL23R8K282QAY4D2U49CYBDW/116/index.m3u8
 #EXTINF:0 group-title="Федеральные" tvg-rec="7" catchup-days="7",ОТР HD
