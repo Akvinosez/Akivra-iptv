@@ -8,7 +8,6 @@ on:
 
 permissions:
   contents: write
-  models: read
 
 concurrency:
   group: akivra-iptv-git-push
@@ -43,7 +42,9 @@ jobs:
 
       - name: Expand channels, LLM category editor & reserve pool
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+          LLM_BASE_URL: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions
+          LLM_MODEL: gemini-2.5-flash
         run: python3 expand_and_reserve.py --max-sources 120 --max-new 40
 
       - name: Commit and push updates
