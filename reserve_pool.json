@@ -2822,13 +2822,13 @@
   {
    "url": "http://85.237.89.159:3342/ar-s/Discovery-HD/index.m3u8",
    "name": "Discovery Channel Middle East & Africa (720p)",
-   "score": 262.7,
+   "score": 263.8,
    "height": 720,
-   "bitrate_kbps": 3870,
-   "latency_ms": 178,
+   "bitrate_kbps": 3980,
+   "latency_ms": 233,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-06T12:30:49Z"
+   "checked_at": "2026-12-06T13:07:04Z"
   }
  ],
  "bcuссср": [
@@ -5020,6 +5020,17 @@
    "has_archive": false,
    "tv_verified": false,
    "checked_at": "2026-12-06T12:30:49Z"
+  },
+  {
+   "url": "http://92.114.85.87:8001/play/a00x/index.m3u8",
+   "name": "Viasat Epic Drama (1080p)",
+   "score": 111.44,
+   "height": 0,
+   "bitrate_kbps": 3144,
+   "latency_ms": 316,
+   "has_archive": false,
+   "tv_verified": false,
+   "checked_at": "2026-12-06T13:07:04Z"
   }
  ],
  "форсаж8": [
@@ -6717,13 +6728,13 @@
   {
    "url": "http://181.224.200.5:2277/play/a0bj/index.m3u8",
    "name": "Discovery Theater Latin America (1080p)",
-   "score": 104.92,
+   "score": 100.31,
    "height": 0,
-   "bitrate_kbps": 2492,
-   "latency_ms": 217,
+   "bitrate_kbps": 2031,
+   "latency_ms": 261,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-06T12:30:49Z"
+   "checked_at": "2026-12-06T13:07:04Z"
   }
  ],
  "майкиникиникиэлис": [
@@ -12453,6 +12464,17 @@
    "has_archive": true,
    "tv_verified": true,
    "checked_at": "2026-12-06T12:30:49Z"
+  },
+  {
+   "url": "https://nosignal1.antenaplay.ro/hls/fb-festival-hd/index.m3u8",
+   "name": "FILMBOX+ Festival (1080p)",
+   "score": 80.0,
+   "height": 0,
+   "bitrate_kbps": 0,
+   "latency_ms": 562,
+   "has_archive": false,
+   "tv_verified": false,
+   "checked_at": "2026-12-06T13:07:04Z"
   }
  ],
  "черепашкининдзяпогроммутантов": [
@@ -15232,13 +15254,13 @@
   {
    "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2/live.livx/playlist.m3u8",
    "name": "Eurosport 2 (1080p)",
-   "score": 373.66,
+   "score": 371.09,
    "height": 1080,
    "bitrate_kbps": 8192,
-   "latency_ms": 1165,
+   "latency_ms": 1294,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-06T12:30:49Z"
+   "checked_at": "2026-12-06T13:07:04Z"
   },
   {
    "url": "http://31.148.5.241/Eurosport_2_HD/index.m3u8",
@@ -20265,6 +20287,17 @@
  ],
  "discoverychannellatinamerica": [
   {
+   "url": "https://cdnbarinas.tvzamora.com/discoverychannel/index.m3u8",
+   "name": "Discovery Channel Latin America (1080p)",
+   "score": 346.0,
+   "height": 1080,
+   "bitrate_kbps": 5000,
+   "latency_ms": 323,
+   "has_archive": false,
+   "tv_verified": false,
+   "checked_at": "2026-12-06T13:07:04Z"
+  },
+  {
    "url": "http://45.171.64.30:6060/play/a032/index.m3u8",
    "name": "Discovery Channel Latin America (1080p)",
    "score": 94.89,
@@ -20312,14 +20345,25 @@
   },
   {
    "url": "https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/DISCOVERYCHANNEL/CMAF/index.m3u8",
-   "name": "Discovery Channel (Italy) (1080p)",
+   "name": "Discovery Channel (1080p)",
    "score": 367.19,
    "height": 1080,
    "bitrate_kbps": 7119,
-   "latency_ms": 458,
+   "latency_ms": 169,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-06T12:30:49Z"
+   "checked_at": "2026-12-06T13:07:04Z"
+  },
+  {
+   "url": "http://23.237.104.27:8080/USA_DISCOVERY/index.m3u8",
+   "name": "Discovery Channel (1080p)",
+   "score": 351.1,
+   "height": 1080,
+   "bitrate_kbps": 5510,
+   "latency_ms": 87,
+   "has_archive": false,
+   "tv_verified": false,
+   "checked_at": "2026-12-06T13:07:04Z"
   },
   {
    "url": "http://46.149.222.219:18002/discoverychannel",
@@ -20328,17 +20372,6 @@
    "height": 0,
    "bitrate_kbps": 0,
    "latency_ms": 673,
-   "has_archive": false,
-   "tv_verified": false,
-   "checked_at": "2026-12-06T12:50:57Z"
-  },
-  {
-   "url": "http://213.91.179.28:8000/play/a044",
-   "name": "Discovery Channel",
-   "score": 110.0,
-   "height": 0,
-   "bitrate_kbps": 0,
-   "latency_ms": 974,
    "has_archive": false,
    "tv_verified": false,
    "checked_at": "2026-12-06T12:50:57Z"
@@ -22021,14 +22054,25 @@
  "discoveryturbo": [
   {
    "url": "https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/TURBO/CMAF/index.m3u8",
-   "name": "Discovery Turbo (Italy) (1080p)",
+   "name": "Discovery Turbo (1080p)",
    "score": 367.19,
    "height": 1080,
    "bitrate_kbps": 7119,
-   "latency_ms": 131,
+   "latency_ms": 262,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-06T12:30:49Z"
+   "checked_at": "2026-12-06T13:07:04Z"
+  },
+  {
+   "url": "https://amg00136-wbd-amg00136c57-vizio-us-8927.playouts.now.amagi.tv/playlist.m3u8",
+   "name": "Discovery Turbo (1080p)",
+   "score": 343.16,
+   "height": 1080,
+   "bitrate_kbps": 4715,
+   "latency_ms": 190,
+   "has_archive": false,
+   "tv_verified": false,
+   "checked_at": "2026-12-06T13:07:04Z"
   },
   {
    "url": "http://41.205.93.154/ESPNNEWS/index.m3u8",
@@ -25712,6 +25756,17 @@
  ],
  "discoverykidslatinamerica": [
   {
+   "url": "http://15.204.246.24:8080/DiscoveryKidsHD/index.m3u8",
+   "name": "Discovery Kids Latin America (1080p)",
+   "score": 318.0,
+   "height": 1080,
+   "bitrate_kbps": 2200,
+   "latency_ms": 71,
+   "has_archive": false,
+   "tv_verified": false,
+   "checked_at": "2026-12-06T13:07:04Z"
+  },
+  {
    "url": "http://181.224.200.5:2277/play/a00o/index.m3u8",
    "name": "Discovery Kids Latin America (1080p)",
    "score": 96.1,
@@ -27417,6 +27472,17 @@
    "has_archive": false,
    "tv_verified": false,
    "checked_at": "2026-12-06T12:30:49Z"
+  },
+  {
+   "url": "https://nosignal1.antenaplay.ro/hls/fb-one-sd/index.m3u8",
+   "name": "FILMBOX+ One (576p)",
+   "score": 80.0,
+   "height": 0,
+   "bitrate_kbps": 0,
+   "latency_ms": 562,
+   "has_archive": false,
+   "tv_verified": false,
+   "checked_at": "2026-12-06T13:07:04Z"
   }
  ],
  "мистербаччан2024индия": [
@@ -29419,10 +29485,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 205,
+   "latency_ms": 273,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-06T12:50:57Z"
+   "checked_at": "2026-12-06T13:07:04Z"
   },
   {
    "url": "http://88.212.15.50/live/test_id_hevc_atktv/playlist.m3u8",
@@ -38021,13 +38087,13 @@
   {
    "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1/live.livx/playlist.m3u8",
    "name": "Eurosport 1 (1080p)",
-   "score": 377.92,
+   "score": 371.17,
    "height": 1080,
    "bitrate_kbps": 8192,
-   "latency_ms": 729,
+   "latency_ms": 1290,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-06T12:30:49Z"
+   "checked_at": "2026-12-06T13:07:04Z"
   },
   {
    "url": "http://31.148.5.241/Eurosport_1_HD/index.m3u8",
@@ -40236,13 +40302,13 @@
   {
    "url": "http://38.75.136.137:98/gslb/dsdqpub/fxzl.m3u8?auth=testpub",
    "name": "CND Film Discovery Channel",
-   "score": 80.0,
+   "score": 79.43,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 201,
+   "latency_ms": 1019,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-06T12:50:57Z"
+   "checked_at": "2026-12-06T13:07:04Z"
   }
  ],
  "rustavi2": [
@@ -40278,10 +40344,10 @@
    "score": 110.0,
    "height": 1080,
    "bitrate_kbps": 0,
-   "latency_ms": 596,
+   "latency_ms": 580,
    "has_archive": false,
    "tv_verified": true,
-   "checked_at": "2026-12-06T12:57:58Z"
+   "checked_at": "2026-12-06T13:07:04Z"
   }
  ],
  "eurosportczechia": [
@@ -40343,10 +40409,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 544,
+   "latency_ms": 629,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-06T12:50:57Z"
+   "checked_at": "2026-12-06T13:07:04Z"
   }
  ],
  "nacionalperu": [
@@ -40405,13 +40471,13 @@
   {
    "url": "http://antm.dynu.net:14285/rtp/232.84.1.47:8262",
    "name": "Discovery Channel Southeast Asia (720p)",
-   "score": 450.39,
+   "score": 110.0,
    "height": 406,
    "bitrate_kbps": 0,
-   "latency_ms": 5694,
+   "latency_ms": 876,
    "has_archive": false,
    "tv_verified": true,
-   "checked_at": "2026-12-06T12:50:57Z"
+   "checked_at": "2026-12-06T13:07:04Z"
   }
  ],
  "daabaaru": [
@@ -40483,26 +40549,26 @@
   {
    "url": "https://live.dc.beltelecom.by/trkgomel/trkgomel.stream/playlist.m3u8",
    "name": "Belarus-4 (1080p)",
-   "score": 1127.01,
+   "score": 353.28,
    "height": 1080,
-   "bitrate_kbps": 6650,
-   "latency_ms": 3566,
+   "bitrate_kbps": 6499,
+   "latency_ms": 1346,
    "has_archive": false,
    "tv_verified": true,
-   "checked_at": "2026-12-06T12:50:57Z"
+   "checked_at": "2026-12-06T13:07:04Z"
   }
  ],
  "belarus24": [
   {
    "url": "https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus24.smil/playlist.m3u8",
-   "name": "Belarus-24 HD (1080p)",
-   "score": 345.06,
+   "name": "Belarus-24 (1080p)",
+   "score": 345.95,
    "height": 1080,
    "bitrate_kbps": 5160,
-   "latency_ms": 1092,
+   "latency_ms": 1058,
    "has_archive": false,
    "tv_verified": true,
-   "checked_at": "2026-12-06T12:57:58Z"
+   "checked_at": "2026-12-06T13:07:04Z"
   },
   {
    "url": "http://ott-7.sevstar.net/belarus24/index.m3u8",
@@ -40519,27 +40585,27 @@
  "belarus3": [
   {
    "url": "https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus3.smil/playlist.m3u8",
-   "name": "Belarus-3 HD (1080p) [Not 24/7]",
-   "score": 344.64,
+   "name": "Belarus-3 (1080p)",
+   "score": 345.86,
    "height": 1080,
    "bitrate_kbps": 5160,
-   "latency_ms": 1109,
+   "latency_ms": 1061,
    "has_archive": false,
    "tv_verified": true,
-   "checked_at": "2026-12-06T12:57:58Z"
+   "checked_at": "2026-12-06T13:07:04Z"
   }
  ],
  "belarus1": [
   {
    "url": "https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus1.smil/playlist.m3u8",
-   "name": "Belarus-1 HD (1080p)",
-   "score": 347.6,
+   "name": "Belarus-1 (1080p)",
+   "score": 345.87,
    "height": 1080,
    "bitrate_kbps": 5160,
-   "latency_ms": 589,
+   "latency_ms": 1061,
    "has_archive": false,
    "tv_verified": true,
-   "checked_at": "2026-12-06T12:57:58Z"
+   "checked_at": "2026-12-06T13:07:04Z"
   },
   {
    "url": "https://ngtrk.dc.beltelecom.by/ngtrk/_definst_/smil:belarus1.smil/playlist.m3u8",
@@ -40556,14 +40622,14 @@
  "belarus2": [
   {
    "url": "https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus2.smil/playlist.m3u8",
-   "name": "Belarus-2 HD (1080p)",
-   "score": 342.06,
+   "name": "Belarus-2 (1080p)",
+   "score": 346.02,
    "height": 1080,
    "bitrate_kbps": 5160,
-   "latency_ms": 1226,
+   "latency_ms": 1055,
    "has_archive": false,
    "tv_verified": true,
-   "checked_at": "2026-12-06T12:57:58Z"
+   "checked_at": "2026-12-06T13:07:04Z"
   }
  ],
  "орегонпортлендмосттиликум": [
@@ -54347,6 +54413,149 @@
    "has_archive": false,
    "tv_verified": false,
    "checked_at": "2026-12-06T12:57:58Z"
+  }
+ ],
+ "discoveryworld": [
+  {
+   "url": "http://15.204.246.24:8080/DiscoveryWorldHD/index.m3u8",
+   "name": "Discovery World (1080p)",
+   "score": 1145.0,
+   "height": 1080,
+   "bitrate_kbps": 2010,
+   "latency_ms": 723,
+   "has_archive": false,
+   "tv_verified": true,
+   "checked_at": "2026-12-06T13:07:04Z"
+  }
+ ],
+ "discoverysciencelatinamerica": [
+  {
+   "url": "http://45.171.64.30:6060/play/a007/index.m3u8",
+   "name": "Discovery Science Latin America (720p)",
+   "score": 545.0,
+   "height": 480,
+   "bitrate_kbps": 1522,
+   "latency_ms": 778,
+   "has_archive": false,
+   "tv_verified": true,
+   "checked_at": "2026-12-06T13:07:04Z"
+  }
+ ],
+ "discoveryturbolatinamerica": [
+  {
+   "url": "http://38.134.250.110:8000/play/a01y/index.m3u8",
+   "name": "Discovery Turbo Latin America (1080p)",
+   "score": 1141.1,
+   "height": 1080,
+   "bitrate_kbps": 2985,
+   "latency_ms": 1184,
+   "has_archive": false,
+   "tv_verified": true,
+   "checked_at": "2026-12-06T13:07:04Z"
+  }
+ ],
+ "filmboxemotion": [
+  {
+   "url": "http://88.212.15.50/live/test_filmbox_extra_hd_hun_atk_1200/playlist.m3u8",
+   "name": "FILMBOX+ Emotion (1080p)",
+   "score": 80.0,
+   "height": 0,
+   "bitrate_kbps": 0,
+   "latency_ms": 274,
+   "has_archive": false,
+   "tv_verified": false,
+   "checked_at": "2026-12-06T13:07:04Z"
+  }
+ ],
+ "filmboxhits": [
+  {
+   "url": "http://92.114.85.87:8008/play/a00a/index.m3u8",
+   "name": "FILMBOX+ Hits (576i)",
+   "score": 123.56,
+   "height": 0,
+   "bitrate_kbps": 4356,
+   "latency_ms": 274,
+   "has_archive": false,
+   "tv_verified": false,
+   "checked_at": "2026-12-06T13:07:04Z"
+  }
+ ],
+ "filmboxaction": [
+  {
+   "url": "http://92.114.85.87:8008/play/a007/index.m3u8",
+   "name": "FILMBOX+ Action (720p)",
+   "score": 102.93,
+   "height": 0,
+   "bitrate_kbps": 2293,
+   "latency_ms": 307,
+   "has_archive": false,
+   "tv_verified": false,
+   "checked_at": "2026-12-06T13:07:04Z"
+  }
+ ],
+ "investigationdiscoverylatinamerica": [
+  {
+   "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/41.m3u8",
+   "name": "Investigation Discovery Latin America",
+   "score": 80.0,
+   "height": 0,
+   "bitrate_kbps": 0,
+   "latency_ms": 684,
+   "has_archive": false,
+   "tv_verified": false,
+   "checked_at": "2026-12-06T13:07:04Z"
+  }
+ ],
+ "filmboxcomedy": [
+  {
+   "url": "http://92.114.85.87:8008/play/a009/index.m3u8",
+   "name": "FILMBOX+ Comedy (720p)",
+   "score": 105.43,
+   "height": 0,
+   "bitrate_kbps": 2543,
+   "latency_ms": 280,
+   "has_archive": false,
+   "tv_verified": false,
+   "checked_at": "2026-12-06T13:07:04Z"
+  }
+ ],
+ "discoveryfamily": [
+  {
+   "url": "https://tvsen5.aynaott.com/discoveryfamily/index.m3u8",
+   "name": "Discovery Family (360p)",
+   "score": 477.33,
+   "height": 432,
+   "bitrate_kbps": 1230,
+   "latency_ms": 4688,
+   "has_archive": false,
+   "tv_verified": true,
+   "checked_at": "2026-12-06T13:07:04Z"
+  }
+ ],
+ "filmboxlovecrime": [
+  {
+   "url": "https://webtvstream.bhtelecom.ba/filmbox_stars.m3u8",
+   "name": "FILMBOX+ Love & Crime (720p)",
+   "score": 236.59,
+   "height": 720,
+   "bitrate_kbps": 2223,
+   "latency_ms": 1473,
+   "has_archive": false,
+   "tv_verified": false,
+   "checked_at": "2026-12-06T13:07:04Z"
+  }
+ ],
+ "qazaqstaninternational": [
+  {
+   "url": "https://stream8.cinerama.uz/1431/tracks-v1a1/mono.m3u8",
+   "name": "Qazaqstan International (1080p)",
+   "score": 1124.22,
+   "height": 1080,
+   "bitrate_kbps": 1930,
+   "latency_ms": 5924,
+   "has_archive": false,
+   "tv_verified": true,
+   "checked_at": "2026-12-06T13:07:04Z"
   }
  ]
 }

@@ -13188,6 +13188,8 @@ http://45.171.64.30:6060/play/a032/index.m3u8
 http://85.237.89.159:3342/ar-s/Discovery-HD/index.m3u8
 #EXTINF:-1 tvg-id="DiscoveryChannelSoutheastAsia.sg" tvg-chno="10783" tvg-name="Discovery Channel Southeast Asia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png" tvg-country="SG" tvg-language="jpn;eng;zho;kor;vie;cmn" group-title="Познавательные и природа" nexus-score="92",Discovery Channel Southeast Asia (720p)
 http://antm.dynu.net:14285/rtp/232.84.1.47:8262
+#EXTINF:-1 tvg-id="DiscoveryFamily.us" tvg-chno="9003" tvg-name="Discovery Family" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/1c/Discovery_Family_Channel_%28DFC%29.png" tvg-country="US" tvg-language="eng" group-title="Познавательные и природа" nexus-score="96",Discovery Family (360p)
+https://tvsen5.aynaott.com/discoveryfamily/index.m3u8
 #EXTINF:0 group-title="Познавательные и природа",Discovery Family HD US
 http://6blz5c3f.virelloso.top/iptv/BL23R8K282QAY4D2U49CYBDW/30055/index.m3u8
 #EXTINF:0 group-title="Познавательные и природа",Discovery HD IL
@@ -13200,12 +13202,18 @@ https://wbd-reverseproxy.zappr.stream/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/
 http://mlax7sqv.zyntras.top/iptv/THY6ARA8XRM5Y87SE97B5DSA/30056/index.m3u8
 #EXTINF:0 group-title="Познавательные и природа",Discovery Science
 http://s2.00x00.es/10764/index.m3u8?token=541452D7C056
+#EXTINF:-1 tvg-id="DiscoveryScienceLatinAmerica.us" tvg-chno="9005" tvg-name="Discovery Science Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Discovery_science_new_logo_2017.png/960px-Discovery_science_new_logo_2017.png" tvg-country="US" tvg-language="por;spa" group-title="Познавательные и природа" nexus-score="100",Discovery Science Latin America (720p)
+http://45.171.64.30:6060/play/a007/index.m3u8
 #EXTINF:0 group-title="Познавательные и природа",Discovery Science TR
 http://prokazov.ottolok.net/iptv/R3A7B6MZZFDCUL/6863/index.m3u8
 #EXTINF:0 group-title="Познавательные и природа" tvg-id="DiscoveryTheaterLatinAmerica.us" tvg-logo="https://i.imgur.com/AqR0Jkn.png",Discovery Theater Latin America
 http://181.224.200.5:2277/play/a0bj/index.m3u8
 #EXTINF:0 group-title="Познавательные и природа" tvg-id="DiscoveryTurbo.it" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Discovery_Turbo_Italy.svg/1920px-Discovery_Turbo_Italy.svg.png",Discovery Turbo
 https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/TURBO/CMAF/index.m3u8
+#EXTINF:-1 tvg-id="DiscoveryTurboLatinAmerica.us" tvg-chno="9008" tvg-name="Discovery Turbo Latin America" tvg-logo="https://i.imgur.com/1pQPxu3.png" tvg-country="US" tvg-language="por;spa" group-title="Познавательные и природа" nexus-score="100",Discovery Turbo Latin America (1080p)
+http://38.134.250.110:8000/play/a01y/index.m3u8
+#EXTINF:-1 tvg-id="DiscoveryWorld.us" tvg-chno="9009" tvg-name="Discovery World" tvg-logo="https://i.imgur.com/yNFmUkE.png" tvg-country="US" tvg-language="por;spa" group-title="Познавательные и природа" nexus-score="100",Discovery World (1080p)
+http://15.204.246.24:8080/DiscoveryWorldHD/index.m3u8
 #EXTINF:0 group-title="Познавательные и природа" tvg-logo="http://epg.propg.net/img/channel_icons/35873.png",FREEДОМ UATV
 http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/35873/hlsx/pl.m3u8
 #EXTINF:0 group-title="Познавательные и природа",Investigation Discovery SE
@@ -14105,14 +14113,8 @@ https://bl.webcaster.pro/media/playlist/free_eb0182bd41004b93570aa08119ad9151/4_
 https://bl.rutube.ru/livestream/c0de1d61969a7fbdf6c68ca0b8a67769/index.m3u8?s=K7T_EANSMWzi8ynQcGKLcg&e=2068506959&scheme=https
 #EXTINF:0 group-title="Региональные РФ",ЯПервый HD (Ярославль)
 http://l7yc3pim.alfalt.fun/iptv/N8XCZUBS8ZU8C6DXVU5MW58Z/19220/index.m3u8
-#EXTINF:-1 tvg-id="belarus1" group-title="СНГ (Беларусь, Казахстан, Украина и др.)", Беларусь 1 HD
-https://edge50.dc.beltelecom.by/ngtrk/smil:belarus1.smil/chunklist_b5160000_sleng.m3u8
-#EXTINF:-1 tvg-id="belarus2" group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Беларусь 2 HD
-https://edge50.dc.beltelecom.by/ngtrk/smil:belarus2.smil/chunklist_b5160000_sleng.m3u8
-#EXTINF:-1 group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Беларусь 3 HD
-https://edge50.dc.beltelecom.by/ngtrk/smil:belarus3.smil/chunklist_b5160000_sleng.m3u8
-#EXTINF:-1 tvg-id="belarus5" group-title="СНГ (Беларусь, Казахстан, Украина и др.)", Беларусь 5 HD
-https://ngtrk.dc.beltelecom.by/ngtrk/_definst_/smil:belarus5/playlist.m3u8
+#EXTINF:-1 tvg-id="QazaqstanInternational.kz" tvg-chno="5216" tvg-name="Qazaqstan International" tvg-logo="https://cdn.qazaqstan.tv/qazaqstan.png?w=420&h=196&format=png&resize=aspectfill&g=centeralt=" tvg-country="KZ" tvg-language="eng;rus;kaz" group-title="СНГ (Беларусь, Казахстан, Украина и др.)" nexus-score="100",Qazaqstan International (1080p)
+https://stream8.cinerama.uz/1431/tracks-v1a1/mono.m3u8
 #EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="2100" tvg-logo="http://epg.one/img2/2100.png",К1 HD UA
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9MSM7C9DAAU53WUVEM8CLGCG/15125/index.m3u8
 #EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="2102" tvg-logo="http://epg.one/img2/5611.png",Enter-фільм HD UA
@@ -14155,6 +14157,12 @@ https://kgtv.online/live/lyubimyy/playlist.m3u8
 http://77.235.31.197:8082/0.m3u8
 #EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-logo="https://res.cloudinary.com/drtfotkc8/image/upload/f_auto,q_auto/v1790270058/zxnmyoruldbitdzo3kip.jpg",ЮТС KG
 https://kgtv.online/live/yutc/index.m3u8
+#EXTINF:-1 tvg-id="belarus1" group-title="СНГ (Беларусь, Казахстан, Украина и др.)", Беларусь 1 HD
+https://edge50.dc.beltelecom.by/ngtrk/smil:belarus1.smil/chunklist_b5160000_sleng.m3u8
+#EXTINF:-1 tvg-id="belarus5" group-title="СНГ (Беларусь, Казахстан, Украина и др.)", Беларусь 5 HD
+https://ngtrk.dc.beltelecom.by/ngtrk/_definst_/smil:belarus5/playlist.m3u8
+#EXTINF:-1 group-title="СНГ (Беларусь, Казахстан, Украина и др.)", СТВ | Беларусь
+http://86.57.147.236/HLS/ctvby/playlist.m3u8
 #EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)",1+1 Міжнародний
 http://s2.00x00.es/10604/index.m3u8?token=0C0BB8C458E3
 #EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)",6 Соток UA
@@ -14179,6 +14187,10 @@ http://665fsd.akadatel.com/iptv/Y7SY2SWMEX28SXT9CYF8NVHZ/31771/index.m3u8
 http://665fsd.akadatel.com/iptv/Y7SY2SWMEX28SXT9CYF8NVHZ/15004/index.m3u8
 #EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Афонтово (Красноярск)
 http://dtfcw0dz.vexiumis.top/iptv/QL63XCPSAXD83XW54XEES2PB/15423/index.m3u8
+#EXTINF:-1 tvg-id="belarus2" group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Беларусь 2 HD
+https://edge50.dc.beltelecom.by/ngtrk/smil:belarus2.smil/chunklist_b5160000_sleng.m3u8
+#EXTINF:-1 group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Беларусь 3 HD
+https://edge50.dc.beltelecom.by/ngtrk/smil:belarus3.smil/chunklist_b5160000_sleng.m3u8
 #EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Беларусь 4 HD (Брест) BY
 http://f31d0b76.edemist.com/iptv/F5GDYXTUM2QBV3/32165/index.m3u8
 #EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Беларусь 4 Брест
@@ -14335,8 +14347,6 @@ http://dtfcw0dz.vexiumis.top/iptv/QL63XCPSAXD83XW54XEES2PB/10035/index.m3u8
 http://s2.00x00.es/10621/index.m3u8?token=541452D7C056
 #EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Ісландія HD UA
 http://665fsd.akadatel.com/iptv/Y7SY2SWMEX28SXT9CYF8NVHZ/31769/index.m3u8
-#EXTINF:-1 group-title="СНГ (Беларусь, Казахстан, Украина и др.)", СТВ | Беларусь
-http://86.57.147.236/HLS/ctvby/playlist.m3u8
 #EXTINF:0 group-title="Религиозные",TV ХРАМ
 https://vod1.laki.eu/live/hram/index.m3u8
 #EXTINF:0 group-title="Религиозные",VF Музсоюз

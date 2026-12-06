@@ -914,3 +914,10 @@ https://stream8.cinerama.uz/1423/tracks-v1a1/mono.m3u8
 https://stream8.cinerama.uz/1407/tracks-v1a1/mono.m3u8
 https://stream8.cinerama.uz/1421/tracks-v1a1/mono.m3u8
 https://stream8.cinerama.uz/1413/tracks-v1a1/mono.m3u8
+https://apptrailers.itunes.apple.com/itunes-assets/PurpleVideo221/v4/f9/42/54/f9425468-ac6a-1d81-b671-dbe6e4be6f6f/P1554861001_default.m3u8
+https://apptrailers.itunes.apple.com/itunes-assets/PurpleVideo221/v4/55/69/45/556945e2-64ba-08ce-f053-3195d85033d1/P1560294545_default.m3u8
+https://github.com/Free-TV/IPTV/blob/master/playlists/playlist_russia.m3u8
+https://pastebin.com/raw/aKEP8Rgh
+https://pastebin.com/raw/HRkaYW6j
+https://pastebin.com/raw/vaw6K4mq
+https://pastebin.com/raw/8PPJaZgi
