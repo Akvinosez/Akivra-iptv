@@ -1,6 +1,8 @@
 #EXTM3U
 #EXTINF:0 group-title="Самара",450 (Самара)
 http://6blz5c3f.virelloso.top/iptv/BL23R8K282QAY4D2U49CYBDW/19347/index.m3u8
+#EXTINF:-1 tvg-id="gubernia-samara" tvg-logo="https://iptvx.one/picons/gubernia-samara.png" group-title="Самара",Губерния Самара
+http://live.guberniatv.cdnvideo.ru/guberniatv/guberniatv.sdp/playlist.m3u8
 #EXTINF:0 group-title="Самара",Самара 24
 http://l7yc3pim.alfalt.fun/iptv/N8XCZUBS8ZU8C6DXVU5MW58Z/31893/index.m3u8
 #EXTINF:0 group-title="Самара" tvg-id="gis-samara" tvg-logo="https://iptvx.one/picons/gis-samara.png",Самара ГИС HD
@@ -13,25 +15,19 @@ http://s2.00x00.es/10332/index.m3u8?token=0C0BB8C458E3
 http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/32229/index.m3u8
 #EXTINF:0 group-title="4K / UHD",KLI Новинки 4k
 http://s2.00x00.es/10287/index.m3u8?token=541452D7C056
-#EXTINF:0 group-title="4K / UHD",Liberty Кино UKR 4K
-http://l7yc3pim.alfalt.fun/iptv/N8XCZUBS8ZU8C6DXVU5MW58Z/18045/index.m3u8
-#EXTINF:0 group-title="4K / UHD",Liberty Мульт 4K
-http://l7yc3pim.alfalt.fun/iptv/N8XCZUBS8ZU8C6DXVU5MW58Z/18051/index.m3u8
-#EXTINF:0 group-title="4K / UHD",Liberty Триллер 4K
-http://r9jgzc02.russtv.net/iptv/RDXD2KKG257QK5/15089/index.m3u8
-#EXTINF:0 group-title="4K / UHD",Quadro 4К
-http://r9jgzc02.russtv.net/iptv/RDXD2KKG257QK5/19262/index.m3u8
-#EXTINF:0 group-title="4K / UHD",Venera.TV Детский мир 4K
-http://6blz5c3f.virelloso.top/iptv/BL23R8K282QAY4D2U49CYBDW/30150/index.m3u8
-#EXTINF:0 group-title="4K / UHD",Venera.TV Советская классика 4K
-http://64806bcb.ottrast.com/iptv/E4U2DGXEHR9YCA/30151/index.m3u8
+#EXTINF:0 tvg-rec="0" group-title="4K / UHD",Venera.TV Детский мир 4K
+#EXTGRP:Детские
+http://66a7f85a.amazzin.pw/iptv/RSZ4CMSH483GSAY2FW9QY54E/30150/index.m3u8
+#EXTINF:0 tvg-rec="0" group-title="4K / UHD",Venera.TV Советская классика 4K
+#EXTGRP:Кино
+http://66a7f85a.amazzin.pw/iptv/RSZ4CMSH483GSAY2FW9QY54E/30151/index.m3u8
 #EXTINF:0 tvg-rec="0" group-title="4K / UHD",Venera.TV Том и Джерри 4K
 #EXTGRP:Детские
 http://66a7f85a.amazzin.pw/iptv/RSZ4CMSH483GSAY2FW9QY54E/30162/index.m3u8
-#EXTINF:0 group-title="4K / UHD",Yosso TV 4K HDR
-http://l7yc3pim.alfalt.fun/iptv/N8XCZUBS8ZU8C6DXVU5MW58Z/31620/index.m3u8
 #EXTINF:0 group-title="Федеральные",04 НТВ
 http://31.131.141.195:8000/play/1040/index.m3u8
+#EXTINF:0 group-title="Федеральные" tvg-id="tro",БелРос
+https://bl.rutube.ru/livestream/46c03b7f1a7255326900f4a60a9b44e0/index.m3u8?s=OuduzD2weaBHOqlMItI9XQ&e=2081939581&scheme=https
 #EXTINF:0 tvg-rec="0" group-title="Федеральные",Домашний +2
 #EXTGRP:Общие
 http://rumis.akadatel.com/iptv/DW7LVT93YXVUAB/6016/index.m3u8
@@ -64,6 +60,8 @@ http://rumis.akadatel.com/iptv/DW7LVT93YXVUAB/15347/index.m3u8
 #EXTINF:0 tvg-rec="0" group-title="Федеральные",Пятый канал +4
 #EXTGRP:Общие
 http://rumis.akadatel.com/iptv/DW7LVT93YXVUAB/6025/index.m3u8
+#EXTINF:-1 tvg-logo="https://epg.iptvx.one/picons/rossia1-pl9.png" tvg-id="rossia1-pl9" group-title="Федеральные",Россия-1 +9
+https://stream.smotrim.ru/hls2/russia1_plus9/playlist_5.m3u8
 #EXTINF:0 tvg-rec="0" group-title="Федеральные",СПАС +7 (Владивосток)
 #EXTGRP:другие
 http://ultxov4g.streamoras.top/iptv/V5LQDM4CPUCC2C/15344/index.m3u8
@@ -99,6 +97,8 @@ http://190.93.224.42/TV-PERU-NOTICIAS/index.m3u8
 https://s7host1.localnow.api.cms.amdvids.com/v1/master/c189661feba961c19bc5fb60b57879ee9b84548a/config6/playlist.m3u8?ads.cdnhost=s7host1.localnow.api.cms.amdvids.com&ads.playbackid=CD6FBCE3-AAE2-4602-8CBD-7C26B897243C&ads.n1=rule_id&ads.v1=3DD25AFA-F895-4BAA-9D6D-089AAD5E7187-1781621125&ads.n3=qp_content_id&ads.v3=CD6FBCE3-AAE2-4602-8CBD-7C26B897243C&ads.n4=content_name&ads.v4=WFXT%20Boston%20Fox%2025&ads.n21=channel_ext_id&ads.v21=6227bf92b3d0ea4b995d47b2&ads.n22=channel_id&ads.v22=CD6FBCE3-AAE2-4602-8CBD-7C26B897243C&ads.n23=content_custom_3_param&ads.v23=channel&ads.n24=dnt&ads.v24=&ads.n25=channel_corp&ads.v25=Cox%20Broadcasting&ads.n26=pos&ads.v26=midroll&ads.n27=network_name&ads.v27=wfxt&ads.n28=content_custom_2_param&ads.v28=AMDB012155&ads.n29=ifa_type&ads.v29=&ads.n30=channel_rating&ads.v30=TV-PG&ads.n31=channel_genre&ads.v31=News&ads.n32=app_store_url&ads.v32=&ads.n33=device_model&ads.v33=&ads.n34=device_type&ads.v34=&ads.n35=content_producer_name&ads.v35=Cox%20Broadcasting&ads.n36=h&ads.v36=1080&ads.n37=w&ads.v37=1920&ads.n38=us_privacy&ads.v38=1NYY&ads.n39=did&ads.v39=&ads.n40=app_bundle&ads.v40=&ads.n41=device_make&ads.v41=&ads.n42=channel_company_id&ads.v42=AMDP500165&ads.n43=channel_name&ads.v43=WFXT%20Boston%20Fox%2025&ads.n44=channel_brand_id&ads.v44=AMDB012155&ads.n45=content_livestream&ads.v45=1&ads.n46=content_provider&ads.v46=wfxt&ads.n47=app_name&ads.v47=&ads.n48=ip&ads.v48=187.14.239.54&ads.n49=url&ads.v49=https%25253A%25252F%25252Flocalnow.com%25252Fchannels%25252Fcbs-news-chicago-hyperlocal&ads.n50=content_custom_1_param&ads.v50=CD6FBCE3-AAE2-4602-8CBD-7C26B897243C&ads.n51=app_version&ads.v51=0.0.0&ads.n52=ua&ads.v52=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F122.0.0.0%20Safari%2F537.36&ads.n53=cust_devicename&ads.v53=desktop_web&ads.n54=channel_title&ads.v54=WFXT%20Boston%20Fox%2025&ads.n55=gpp&ads.v55=&ads.n56=gpp_sid&ads.v56=&ads.n57=channel_language&ads.v57=en&ads.n58=content_type&ads.v58=channel
 #EXTINF:0 group-title="Новости" tvg-id="LN_3DB8EFF1-8650-4624-98AD-5FC04754EA03" tvg-logo="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/3DB8EFF1-8650-4624-98AD-5FC04754EA03/3-1x1.png",WTIC FOX 61 News Hartford CT
 https://s10host3.localnow.api.cms.amdvids.com/v1/master/c189661feba961c19bc5fb60b57879ee9b84548a/config12/wtic/24x7/index.m3u8?vendor=LocalNow&height=1080&ip_addr=187.14.239.54&page_url=https%25253A%25252F%25252Flocalnow.com%25252Fchannels%25252Fcbs-news-chicago-hyperlocal&ua=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F122.0.0.0%20Safari%2F537.36&width=1920&app_version=0.0.0&ccpa_us_privacy=1YNY&device_devicetype=desktop_web&ads.cdnhost=s10host3.localnow.api.cms.amdvids.com&ads.playbackid=3DB8EFF1-8650-4624-98AD-5FC04754EA03&ads.n1=rule_id&ads.v1=3DD25AFA-F895-4BAA-9D6D-089AAD5E7187-1781621125&ads.n3=qp_content_id&ads.v3=3DB8EFF1-8650-4624-98AD-5FC04754EA03&ads.n4=content_name&ads.v4=WTIC%20WCCI%20Hartford%20CT&ads.n21=url&ads.v21=https%25253A%25252F%25252Flocalnow.com%25252Fchannels%25252Fcbs-news-chicago-hyperlocal&ads.n22=channel_company_id&ads.v22=AMDP500555&ads.n23=channel_name&ads.v23=WTIC%20WCCI%20Hartford%20CT&ads.n24=pos&ads.v24=midroll&ads.n25=content_custom_3_param&ads.v25=channel&ads.n26=us_privacy&ads.v26=1NYY&ads.n27=app_version&ads.v27=0.0.0&ads.n28=channel_genre&ads.v28=News&ads.n29=channel_ext_id&ads.v29=&ads.n30=channel_rating&ads.v30=TV-PG&ads.n31=network_name&ads.v31=wtic-hartford&ads.n32=app_store_url&ads.v32=&ads.n33=device_model&ads.v33=&ads.n34=channel_corp&ads.v34=Tegna%20INC&ads.n35=w&ads.v35=1920&ads.n36=h&ads.v36=1080&ads.n37=ua&ads.v37=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F122.0.0.0%20Safari%2F537.36&ads.n38=ip&ads.v38=187.14.239.54&ads.n39=gpp&ads.v39=&ads.n40=cust_devicename&ads.v40=desktop_web&ads.n41=channel_language&ads.v41=en&ads.n42=channel_id&ads.v42=3DB8EFF1-8650-4624-98AD-5FC04754EA03&ads.n43=dnt&ads.v43=&ads.n44=app_bundle&ads.v44=&ads.n45=content_custom_1_param&ads.v45=3DB8EFF1-8650-4624-98AD-5FC04754EA03&ads.n46=channel_brand_id&ads.v46=AMDB013607&ads.n47=content_type&ads.v47=channel&ads.n48=gpp_sid&ads.v48=&ads.n49=content_livestream&ads.v49=1&ads.n50=ifa_type&ads.v50=&ads.n51=device_make&ads.v51=&ads.n52=device_type&ads.v52=&ads.n53=channel_title&ads.v53=WTIC%20WCCI%20Hartford%20CT&ads.n54=app_name&ads.v54=&ads.n55=content_producer_name&ads.v55=Tegna%20INC&ads.n56=did&ads.v56=&ads.n57=content_provider&ads.v57=wtic-hartford&ads.n58=content_custom_2_param&ads.v58=AMDB013607
+#EXTINF:0 group-title="Новости",Апостроф
+http://s2.00x00.es/10660/index.m3u8?token=541452D7C056
 #EXTINF:0 group-title="Новости",КИЇВ 24 News
 http://s2.00x00.es/10620/index.m3u8?token=541452D7C056
 #EXTINF:0 group-title="Новости" tvg-id="solovjinypomiot" tvg-logo="http://bezbe.my1.ru/poster/0/nsia.jpg",Новороссия
@@ -171,8 +171,6 @@ http://88.218.242.237:8001/DetectiveJam_HD
 http://bde.online24.pm/play/2064/855C055F42798FB/video.m3u8
 #EXTINF:0 group-title="Кино и сериалы",Doom [США/2005]
 http://dmi3y-tv.online/hls/film/DOOM.m3u8
-#EXTINF:0 group-title="Кино и сериалы",Enter-фильм HD
-http://s2.00x00.es/10611/index.m3u8?token=541452D7C056
 #EXTINF:0 group-title="Кино и сериалы" tvg-logo="https://ip-tv.dev/epg/icon/espreso.png",Eспресо TV
 http://bde.online24.pm/play/408/855C055F42798FB/video.m3u8
 #EXTINF:0 group-title="Кино и сериалы" tvg-id="IPTVPLAYUZHASTIK.tv" tvg-logo="https://light.tvp.pp.ru/picons/41b389b25e6a29309d30124b61876231007a64eddcc5b12ce37eeac0bed3833d.png",IPTVPLAY УЖАСТИК HD
@@ -259,6 +257,8 @@ http://s2.00x00.es/10329/index.m3u8?token=541452D7C056
 http://s2.00x00.es/10327/index.m3u8?token=541452D7C056
 #EXTINF:0 group-title="Кино и сериалы",VeleS Страшное
 http://s2.00x00.es/10326/index.m3u8?token=541452D7C056
+#EXTINF:0 group-title="Кино и сериалы",Venera.TV Очень странные делишки
+http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/30176/index.m3u8
 #EXTINF:0 group-title="Кино и сериалы",VHS-ка Русское кино HD
 http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/31925/index.m3u8
 #EXTINF:0 group-title="Кино и сериалы",VHS-ка Сериал HD
@@ -311,6 +311,8 @@ http://dmi3y-tv.online/hls/film/ATAKA_YURSKOGO_PERIODA.m3u8
 http://dmi3y-tv.online/hls/film/AFERISTY_DIK_I_DZHEYN.m3u8
 #EXTINF:0 group-title="Кино и сериалы",Бабушка лёгкого поведения [РОССИЯ/2017]
 http://dmi3y-tv.online/hls/film/BABUSHKA_LEGKOGO_POVEDENIYA.m3u8
+#EXTINF:0 group-title="Кино и сериалы",Бабушкин нубук
+https://edge-b-05.ctc.ru/vod/hls/fta/vfDlAqOxA-HB3sW0USsU4w/d90d15d3b66135f658cf88263590a8ec-,hd10,hd20,hd30,hd40,.mp4.urlset/index-f1-v1-a1.m3u8
 #EXTINF:0 group-title="Кино и сериалы",Бамблби [США/2018]
 http://dmi3y-tv.online/hls/film/BAMBLBI.m3u8
 #EXTINF:0 group-title="Кино и сериалы",Банда Келли [США/2003]
@@ -319,6 +321,8 @@ http://dmi3y-tv.online/hls/film/BANDA_KELLI.m3u8
 http://dmi3y-tv.online/hls/film/BATAREYKI_NE_PRILAGAYUTSYA.m3u8
 #EXTINF:0 group-title="Кино и сериалы",Бегущий по лезвию 2049 [США/2017]
 http://dmi3y-tv.online/hls/film/BEGUSHIY_PO_LEZVIYU_2049.m3u8
+#EXTINF:0 group-title="Кино и сериалы" tvg-logo="https://iptvx.one/picons/vf-uralskie-pelmeni.png",Без вины виноватые
+https://edge-b-05.ctc.ru/vod/hls/fta/2bWKU4w9zz_qVd97KnHpNA/0217eac2bf9e74d058ae1726e49f716b-,hd10,hd20,hd30,hd40,.mp4.urlset/index-f1-v1-a1.m3u8
 #EXTINF:0 group-title="Кино и сериалы",Белоснежка и охотник [США/2012]
 http://dmi3y-tv.online/hls/film/BELOSNEZHKA_I_OHOTNIK.m3u8
 #EXTINF:0 group-title="Кино и сериалы",Бесконечность [США/2021]
@@ -546,6 +550,8 @@ http://185.57.68.33:8091/237/playlist.m3u8
 https://bl.rutube.ru/livestream/09e51eefa939595a4ac67182c6fb3e4e/index.m3u8?s=ixfXTwVX2rvEZZP6uoPnlg&e=2083580095&scheme=https
 #EXTINF:0 group-title="Кино и сериалы",Кино и сериалы
 http://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-01.smil/tracks-v5a1/mono.m3u8
+#EXTINF:-1 group-title="Кино и сериалы",Кино ТВ
+http://185.46.16.239:8000/Kino_TV
 #EXTINF:0 group-title="Кино и сериалы" tvg-id="no_epg_cinema" tvg-logo="https://i123.fastpic.org/big/2024/0707/2f/6dafba57550b8f780842e575d927542f.png?md5=8LTGgUKGd-CnqxF1OSU2cw&expires=1730887200",КиноАзия SD
 http://cityeden.catcast.tv/content/34393/index.m3u8
 #EXTINF:0 group-title="Кино и сериалы" tvg-logo="http://i.imgur.com/67CWCtz.png",КиноАрт
@@ -3705,9 +3711,6 @@ https://video2.tizam.cc/files/2105115/damskoe_bele.mp4
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://pic.rtbcdn.ru/video/2026-05-24/ed/3c/ed3ca9ec3e61a7b8ed81784f9f7a5b5e.jpg",Дамы вперед (2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15
 https://river-4-421.rtbcdn.ru/hls-vod/8tcFvv3eWmr0P5Ua2iNMWA/1797109510/2209/0x5000c5007446cce6/1dec6c363ad1412398af319d91b663ec.mp4.m3u8?i=1920x1080_1917&streams=v1a1
-#EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://pic.rtbcdn.ru/video/2026-05-25/26/3b/263b632f35f51cc354ccf2a05fddca2b.jpg",Дамы вперёд (2026)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15
-https://river-4-427.rtbcdn.ru/hls-vod/0sjZ419U7vMf7sPF1DooSg/1797109514/3482/0x5000c500faed1a3c/620bd7191fe040c49e427fefdb9adc39.mp4.m3u8?i=1920x1080_1917&streams=v1a1
 #EXTINF:0 group-title="Фильмы (VOD)",Датские Школьницы 1 / Danish Schoolgirls 1
 https://video2.tizam.cc/files/1511475/datskie_shkolnitsy__18_let___5__1970__dvdrip.mp4
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-id="simpleTVFakeEpgId" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/5/53/%D0%94%D0%B0%D1%87%D0%BD%D0%B0%D1%8F_%D0%BF%D0%BE%D0%B5%D0%B7%D0%B4%D0%BA%D0%B0_%D1%86%D1%8B%D0%B1%D1%83%D0%BB%D0%B8.jpg",Дачная поездка сержанта Цыбули (1979)
@@ -4160,8 +4163,6 @@ https://river-4-424.rtbcdn.ru/hls-vod/x7lLsBaFE4NvfOL-d_D_6A/1797109558/2516/0x5
 https://s5.mvzd.ru/content/bx/kj/Eshhyo_odna_iz_roda_Boleyn_2008_BDRip_1080p_HEVC_10bit_by_Spartanec_1080p.m3u8
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-id="no_epg" tvg-logo="https://i.oneme.ru/i?r=BUFxtygYfQ8hp8NJRyp5v4T3BETEMryXrGR8SxN1_PhIjoN5Z7OJPNCp2T4FjvoZWV_ZERglfk28EMHJ5iHH4Lkh&fn=w_1440",Ещё больше листов
 https://v.mover.uz/1LGh1Tef_h.mp4
-#EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/thumb/8/85/The_other_Boleyn_girl_poster.jpg/640px-The_other_Boleyn_girl_poster.jpg",Ещё одна из рода Болейн (2008)
-https://o2.anwap.be/ohls/7V1xmSm6IvTNMTIqc4lFUw/1751345933/Ewe_odna_iz_roda_Bolejn-2459_(anwap.org).m3u8
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://pic.rtbcdn.ru/video/2026-03-23/be/f1/bef100932c6b5ecdfca800ebae1bea0a.jpg",Жан Вальжан (2025)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15
 https://river-4-484.rtbcdn.ru/hls-vod/fVIEsC2C4m7uyjN59MMmQQ/1797109570/2205/0x5000c500e74e8953/73a8ded6700c488a925b8e5340dbd92a.mp4.m3u8?i=1920x800_1907&streams=v1a1
@@ -4178,9 +4179,6 @@ https://video1.tizam.cc/films/Booty-Lust-3.mp4
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://pic.rtbcdn.ru/video/2026-06-01/0d/53/0d53b12528134751f046db4c58f038b0.jpg",Железное легкое (2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:136.0) Gecko/20100101 Firefox/136.0
 https://river-ntv-ihome-d487.rtbcdn.ru/hls-vod/brjrD4WNYRpuEWdxK7vVpg/1797109509/3488/0x5000c500faed1fc3/01a6468cf67e4226b93dc8befbb0428d.mp4.m3u8?i=1920x1080_1443&streams=v1a1
-#EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://pic.rtbcdn.ru/video/2026-06-05/fd/46/fd46999c89d7a2752a52290cef862e32.jpg",Железное лёгкое (2026)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15
-https://river-4-473.rtbcdn.ru/hls-vod/ftWaAxq_Dk9t8aOBwdj5qw/1797108912/3478/0x5000c500fae0adda/9135719a0614496aa9146126e07020a4.mp4.m3u8?i=3840x2160_20916&streams=v1a1
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://pic.rtbcdn.ru/video/3f/18/3f185850e7b3656bc9f11487e30aac36.jpg",Железный человек 1 (2008)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15
 https://river-ntv-ihome-d485.rtbcdn.ru/hls-vod/mFrUBGyEnMUwL5euL1pTzw/1797108796/2678/0x5000039ce839a35d/53a7a311acac4cb399e0aec47212f1c9.mp4.m3u8?i=3840x2160_13869&streams=v1a1
@@ -5398,9 +5396,6 @@ https://river-ntv-ihome-d485.rtbcdn.ru/hls-vod/ub2swDi3ozky0rVifwIMRw/1797109346
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://pic.rtbcdn.ru/video/2026-10-23/0e/d7/0ed7ab6306ec2e771b5960f9be1431c9.jpg",Любыми средствами (2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 OPR/129.0.0.0
 https://river-4-422.rtbcdn.ru/hls-vod/hIspLQ8CuMqTpGc4lazWTQ/1797109339/3556/0x5000c500faed74a7/2e6502e671bb454287572ef6895f4556.mp4.m3u8?i=1920x800_3059&streams=v1a1
-#EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://pic.rtbcdn.ru/video/2025-07-08/5f/20/5f20960747723ded9f42cf665c2953e1.jpg",Люди в чёрном (1997)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
-https://river-ntv-ihome-d485.rtbcdn.ru/hls-vod/2YdAOFVkxHg62ke0ncPhNQ/1797108855/2686/0x5000039ce83058bd/8f2fb3d832594c4381e654ad7affe962.mp4.m3u8?i=3840x2072_13053&streams=v1a1
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://pic.rtbcdn.ru/video/2025-07-08/09/59/0959b7ccec8a888028d878d9bef07408.jpg",Люди в чёрном 2 (2002)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:136.0) Gecko/20100101 Firefox/136.0
 https://river-ntv-ihome-d487.rtbcdn.ru/hls-vod/IG15Pgs4dF-2rJ5wWLDO9Q/1797108857/2628/0x5000039ce83b9e31/4715b48b81764ad5a24c7299baa34e5b.mp4.m3u8?i=3840x2160_10783&streams=v1a1
@@ -6028,9 +6023,6 @@ https://video2.tizam.cc/files/1635526/napoleon___s_perevodom.mp4
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://pic.rtbcdn.ru/video/2026-04-22/8a/2d/8a2d7642ce6335868d80e49ba0176509.jpg",Напоминание о нем (2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36 Edg/136.0.0.0
 https://river-4-451.rtbcdn.ru/hls-vod/8r3tDeSnjWx58WcNOtV3nA/1797109534/3308/0x5000c50074475c17/7377b8b0be7c41ccbaf79b88d85c0ee0.mp4.m3u8?i=1920x800_2409&streams=v1a1
-#EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://pic.rtbcdn.ru/video/2026-10-13/bd/b2/bdb212a00cd71bd4ec3d3a917e777480.jpg",Напоминание о нём (2026)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36 Edg/136.0.0.0
-https://river-ntv-ihome-d487.rtbcdn.ru/hls-vod/SiTn_GotPMStKYZoTTt3Bg/1797109525/2506/0x5000039ce8337921/e1949ec0f2d046599fdd9a1fc030eeac.mp4.m3u8?i=1920x800_2409&streams=v1a1
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/8/85/%D0%9D%D0%B0%D1%80%D0%BA%D0%BE%D0%BA%D1%83%D1%80%D1%8C%D0%B5%D1%80.jpg",Наркокурьер (2018)
 https://o3.anwap.be/ohls/nvDIi5cn9itA-cZGG_griA/1745648975/Narkokurqer-21321_(anwap.org).m3u8
 #EXTINF:0 group-title="Фильмы (VOD)",Наркота
@@ -6678,9 +6670,6 @@ https://o6.anwap.be/ohls/VKH2WT2BFn6Jkf_kQT4W_A/1748615575/Ohotnica_iz_Osvencima
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://pic.rtbcdn.ru/video/2026-11-18/46/0f/460fb474d1e637f488763db3f7e2055d.jpg",Охрана звезд (2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:136.0) Gecko/20100101 Firefox/136.0
 https://river-ntv-ihome-d486.rtbcdn.ru/hls-vod/TbAbptiMUW3Fd_grpUVynA/1797109324/3354/0x5000c500e9cdd31e/f5576adea0ec4bb080af4086f8d71328.mp4.m3u8?i=1920x1080_3477&streams=v1a1
-#EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://pic.rtbcdn.ru/video/2026-11-18/14/d9/14d9be6bdef29e2339d8e3da06cf29c6.jpg",Охрана звёзд (2026)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 OPR/138.0.0.0
-https://river-ntv-ihome-d487.rtbcdn.ru/hls-vod/2RglG4wcsbKMKCweUs4FOQ/1797108702/3476/0x5000c500fad675f5/00b33ee3f3264a5a98ec7608028bb915.mp4.m3u8?i=3840x2160_9556&streams=v1a1
 #EXTINF:0 group-title="Фильмы (VOD)",Охрана тела и денег
 https://tvccdn4.cdnvideo.ru/_cdn_auth/mp4_cdnvideo/high-wide/231/887.mp4
 #EXTINF:0 group-title="Фильмы (VOD)",Очень готовая тетя
@@ -6996,9 +6985,6 @@ https://o3.anwap.be/ohls/Bh5jchZPVfDuEEjehLpGDg/1745228516/Pozyvnoj_laquoBandera
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://pic.rtbcdn.ru/video/2026-11-08/4c/fa/4cfaa18c543d22b46a99b529732c423e.jpg",Пойдем со мной (2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36 Edg/136.0.0.0
 https://river-ntv-ihome-d487.rtbcdn.ru/hls-vod/3EVgST-ZJhEyxyUkHRUeEQ/1797108704/3588/0x5000c500fad9ae67/1c8c3b6882ff4429b15715f7c13ad71d.mp4.m3u8?i=3840x1600_14222&streams=v1a1
-#EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://pic.rtbcdn.ru/video/2026-09-08/c2/26/c226b8cdfbb5b4c68083f26d6a5407a4.jpg",Пойдём со мной (2026)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 OPR/129.0.0.0
-https://river-4-427.rtbcdn.ru/hls-vod/FcvdLn3qnFNJHXYzwTtHKw/1797109394/1889/0x5000c500e700e42e/9442185aa4094c85a09ef5aea12488d7.mp4.m3u8?i=1920x800_1559&streams=v1a1
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://pic.rtbcdn.ru/video/2025-10-02/5a/47/5a47d018aa469c5197005ba58255e74b.jpg",Пойман с поличным (2025)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
 https://river-4-436.rtbcdn.ru/hls-vod/s7Bsy--zaz4hJa4dFjZFHw/1797109025/3352/0x5000c500e9ec2a0c/2406f5d2d01c40748af9e54777fb83ed.mp4.m3u8?i=3840x2072_6546&streams=v1a1
@@ -8470,8 +8456,6 @@ https://s1.mvzd.ru/content/te/rm/Terminator_1984_1080p_1__1080p.m3u8
 https://s1.mvzd.ru/content/te/rm/Terminator_2_1991_Open_Matte_Hybrid_1__1080p.m3u8
 #EXTINF:0 group-title="Фильмы (VOD)",Терминатор 3: Восстание машин (2003)
 https://s1.mvzd.ru/content/te/rm/Terminator-3_Rise_of_the_Machines_1080p_2003_D_BDRip_1080p.m3u8
-#EXTINF:0 group-title="Фильмы (VOD)",Терминатор: Да придёт спаситель (2009)
-https://s1.mvzd.ru/content/te/rm/Terminator_Salvation_Director_s_cut_2009_BDRip_1080p_5xRus_Ukr_Eng_Sub_1080p.m3u8
 #EXTINF:0 group-title="Фильмы (VOD)",Терминатор: Тёмные судьбы (2019)
 https://s1.mvzd.ru/content/6t/er/6_Terminator_Temnye_sudby_2019g_1080p.m3u8
 #EXTINF:0 group-title="Фильмы (VOD)",Теряя Контроль (2024) | Losing Control
@@ -8871,8 +8855,6 @@ https://s4.mvzd.ru/content/un/ea/une-approche-de-claude-levi-strauss-1974-sml_10
 https://o8.anwap.be/ohls/hs9htmVySCxvOkHLfXQHSQ/1751323629/Tochka_kipeniya-41704_(anwap.org).m3u8
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/3/31/Trance_poster.jpg",Транс (2013)
 https://o1.anwap.be/ohls/OIIT2YD5hIOFSbITzuIX_Q/1745723834/Trans-8180_(anwap.org).m3u8
-#EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://1rus.ru/content/2s/if/7453_JPG_720x406.webp",Трансформеры 3: Тёмная сторона Луны (2011)
-https://s6.mvzd.ru/content/a3/oq/Transformery_3_Temnaja_storona_Luny_2011_XviD_BDRip_Kinozal_TV_1080p.m3u8
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://1rus.ru/content/l8/n5/96521145_JPG_720x406.webp",Трансформеры: Восхождение Звероботов (2023)
 https://s6.mvzd.ru/content/7k/u6/Transformery_Voshozhdenie_Zverobotov_Transformers_Rise_of_the_Beasts_2_1080p.m3u8
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://1rus.ru/content/29/w4/745_JPG_720x406.webp",Трансформеры: Месть падших (2009)
@@ -9015,8 +8997,6 @@ https://video1.tizam.cc/films/InterracialIcon10.mp4
 https://river-ntv-ihome-d487.rtbcdn.ru/hls-vod/vHOIaeHpI8kfdsBrtRVL4A/1797109382/2564/0x5000039ce8401df5/748416c059ef48089dc161f926557c82.mp4.m3u8?i=1920x800_6970&streams=v1a1
 #EXTINF:0 group-title="Фильмы (VOD)",Тёмная сторона 3
 https://video2.tizam.cc/files/2405047/seks_fantastika.mp4
-#EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://1rus.ru/content/el/ub/62586248_JPG_720x406.webp",Тёмные времена (2017)
-https://s5.mvzd.ru/content/fo/q2/Darkest_Hour_2017_Lic_BDRip_1080p_ExKinoRay_1080p.m3u8
 #EXTINF:0 group-title="Фильмы (VOD)",Тётина гостеприимность История Райли Рейес
 https://video1.tizam.cc/films/aunts-hospitality-riley-reyes-story.mp4
 #EXTINF:0 group-title="Фильмы (VOD)",Тётя Пег
@@ -13357,6 +13337,10 @@ http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/30181/index.m3u8
 http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/30197/index.m3u8
 #EXTINF:0 group-title="Познавательные и природа",Venera.TV Охотники за привидениями
 http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/30175/index.m3u8
+#EXTINF:0 group-title="Познавательные и природа",Venera.TV Подводная одиссея
+http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/30196/index.m3u8
+#EXTINF:0 group-title="Познавательные и природа",VHS-ка Научпоп HD
+http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/31924/index.m3u8
 #EXTINF:0 group-title="Познавательные и природа" tvg-id="Viasat6.hu" tvg-logo="https://i.imgur.com/kypSbFX.png",Viasat 6
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 http://88.212.7.14/live/viasat6/index.m3u8
@@ -13388,14 +13372,17 @@ http://s2.00x00.es/20953/index.m3u8?token=0C0BB8C458E3
 http://88.212.7.14/live/viasat2/index.m3u8
 #EXTINF:0 group-title="Познавательные и природа" tvg-id="Viasat3.hu" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/ad/Viasat3_%281%29.png?utm_source=hu.wikipedia.org&utm_campaign=index&utm_content=original",Viasat3.
 http://141.94.193.53:80/VIASAT3_HD/index.m3u8
+#EXTINF:0 group-title="Познавательные и природа" tvg-id="zoopark",Zooпарк
+https://tinyurl.com/TvZaTak05/1417/tracks-v1a1/mono.m3u8
 #EXTINF:0 group-title="Познавательные и природа",АвтоГид SD
 https://autopilot.catcast.tv/content/47515/index.m3u8?password=
 #EXTINF:0 group-title="Познавательные и природа",АвтоРадио (GE)
 https://tv.cdn.xsg.ge/cld9-0386/avtoradio/index.m3u8
 #EXTINF:0 group-title="Познавательные и природа",Аква ТВ
 http://stitch.teletarget.ru/vintera/aquatv/index.m3u8
-#EXTINF:0 group-title="Познавательные и природа" tvg-id="bobior",Бобер
-http://flussonic.mkpnet.ru/tv-319cadb3fff5fb3e/video.m3u8
+#EXTINF:0 tvg-rec="0" group-title="Познавательные и природа",Большой Эфир HD
+#EXTGRP:Развлекательные
+http://66a7f85a.amazzin.pw/iptv/RSZ4CMSH483GSAY2FW9QY54E/14012/index.m3u8
 #EXTINF:0 group-title="Познавательные и природа",БСТ24 (Братск) HD
 https://bl.rutube.ru/livestream/2804b7fd1507420dda2e2c81b2b72c8e/index.m3u8?s=hvmtyHfG9QInYImxSk8lbA&e=2066519803&scheme=https
 #EXTINF:0 group-title="Познавательные и природа",Веселая хроника опасного путешествия
@@ -13508,6 +13495,9 @@ http://88.212.7.14/live/test_cartoon_network_tizen/playlist.m3u8
 http://dtfcw0dz.vexiumis.top/iptv/QL63XCPSAXD83XW54XEES2PB/31298/index.m3u8
 #EXTINF:0 group-title="Детские и мультфильмы" tvg-id="CartoonNetworkWesternEurope.uk" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",Cartoon Network Western Europe
 https://vavoorender-vuzs.onrender.com/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/2672740913728a31b548ec
+#EXTINF:-1 tvg-name="Cartoonito" group-title="Детские и мультфильмы",Cartoonito
+#EXTGRP:Детские
+http://s2.00x00.es/11033/index.m3u8?token=541452D7C056
 #EXTINF:0 group-title="Детские и мультфильмы" tvg-id="DiscoveryKidsLatinAmerica.us" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Discovery_Kids_2021_2D_sin_wordmark.svg/960px-Discovery_Kids_2021_2D_sin_wordmark.svg.png",Discovery Kids Latin America
 http://181.224.200.5:2277/play/a00o/index.m3u8
 #EXTINF:0 group-title="Детские и мультфильмы" tvg-id="DisneyChannel.pl" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg",Disney Channel
@@ -13563,6 +13553,9 @@ http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/15092/index.m3u8
 http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/19304/index.m3u8
 #EXTINF:0 group-title="Детские и мультфильмы",Magic Disney HD
 http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/18064/index.m3u8
+#EXTINF:-1 tvg-name="Nick Jr" group-title="Детские и мультфильмы",Nick Jr
+#EXTGRP:Детские
+http://s2.00x00.es/11007/index.m3u8?token=541452D7C056
 #EXTINF:0 group-title="Детские и мультфильмы" tvg-id="NickelodeonArabia.ae" tvg-logo="https://i.imgur.com/E84jnP8.png",Nickelodeon Arabia
 http://85.237.89.159:3342/ar-s/Nickelodeon/index.m3u8
 #EXTINF:0 group-title="Детские и мультфильмы" tvg-id="3646" tvg-logo="http://epg.one/img2/3646.png",Nickelodeon CA
@@ -13587,18 +13580,82 @@ http://184585.ipturk.eu:80/alvin1/021121a1/301
 http://6blz5c3f.virelloso.top/iptv/BL23R8K282QAY4D2U49CYBDW/18073/index.m3u8
 #EXTINF:0 group-title="Детские и мультфильмы",Tviksel Детское кино International
 http://l7yc3pim.alfalt.fun/iptv/N8XCZUBS8ZU8C6DXVU5MW58Z/18074/index.m3u8
+#EXTINF:0 group-title="Детские и мультфильмы",Venera.TV 101 далматинец
+http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/30198/index.m3u8
+#EXTINF:0 group-title="Детские и мультфильмы",Venera.TV Аладдин
+http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/30194/index.m3u8
+#EXTINF:0 group-title="Детские и мультфильмы",Venera.TV Барбоскины
+http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/30195/index.m3u8
+#EXTINF:0 group-title="Детские и мультфильмы",Venera.TV Вспыш и чудо-машинки
+http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/30155/index.m3u8
+#EXTINF:0 group-title="Детские и мультфильмы",Venera.TV Вуди Вудпекер
+http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/30154/index.m3u8
+#EXTINF:0 group-title="Детские и мультфильмы",Venera.TV Губка Боб
+http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/30186/index.m3u8
+#EXTINF:0 group-title="Детские и мультфильмы",Venera.TV Енотки. Первые слова
+http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/30189/index.m3u8
+#EXTINF:0 group-title="Детские и мультфильмы",Venera.TV Еноты
+http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/30188/index.m3u8
+#EXTINF:0 group-title="Детские и мультфильмы",Venera.TV Корги по имени Моко
+http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/30184/index.m3u8
+#EXTINF:0 group-title="Детские и мультфильмы",Venera.TV Крепыш и команда
+http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/30183/index.m3u8
+#EXTINF:0 group-title="Детские и мультфильмы",Venera.TV Леди Баг и Супер-Кот
+http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/30182/index.m3u8
+#EXTINF:0 group-title="Детские и мультфильмы",Venera.TV Маша и Медведь
+http://6blz5c3f.virelloso.top/iptv/BL23R8K282QAY4D2U49CYBDW/30180/index.m3u8
+#EXTINF:0 group-title="Детские и мультфильмы",Venera.TV Микки Маус
+http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/30179/index.m3u8
+#EXTINF:0 group-title="Детские и мультфильмы",Venera.TV Мини-мишки
+http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/30178/index.m3u8
+#EXTINF:0 group-title="Детские и мультфильмы",Venera.TV Мишки Гамми
+http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/30177/index.m3u8
+#EXTINF:0 group-title="Детские и мультфильмы",Venera.TV Ну, погоди!
+http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/30161/index.m3u8
+#EXTINF:0 group-title="Детские и мультфильмы",Venera.TV Панда и Антилопа
+http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/30174/index.m3u8
+#EXTINF:0 group-title="Детские и мультфильмы",Venera.TV Простоквашино
+http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/30160/index.m3u8
+#EXTINF:0 group-title="Детские и мультфильмы",Venera.TV Пчёлка Майя
+http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/30173/index.m3u8
+#EXTINF:0 group-title="Детские и мультфильмы",Venera.TV Рапунцель
+http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/30172/index.m3u8
+#EXTINF:0 group-title="Детские и мультфильмы",Venera.TV Розовая пантера
+http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/30170/index.m3u8
+#EXTINF:0 group-title="Детские и мультфильмы",Venera.TV Свинка Пеппа
+http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/30158/index.m3u8
 #EXTINF:0 group-title="Детские и мультфильмы",Venera.TV Смешарики
 http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/30168/index.m3u8
+#EXTINF:0 group-title="Детские и мультфильмы",Venera.TV Смурфики
+http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/30166/index.m3u8
+#EXTINF:0 group-title="Детские и мультфильмы",Venera.TV Суперкрошки
+http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/30165/index.m3u8
+#EXTINF:0 group-title="Детские и мультфильмы",Venera.TV Тимон и Пумба
+http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/30164/index.m3u8
+#EXTINF:0 group-title="Детские и мультфильмы",Venera.TV Три кота
+http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/30157/index.m3u8
+#EXTINF:0 group-title="Детские и мультфильмы",Venera.TV Утиные истории
+http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/30156/index.m3u8
 #EXTINF:0 group-title="Детские и мультфильмы",Venera.TV Фиксики
 http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/30153/index.m3u8
+#EXTINF:0 group-title="Детские и мультфильмы",Venera.TV Чип и Дейл
+http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/30191/index.m3u8
+#EXTINF:0 group-title="Детские и мультфильмы",Venera.TV Чудеса на виражах
+http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/30192/index.m3u8
+#EXTINF:0 group-title="Детские и мультфильмы",Venera.TV Щенячий патруль
+http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/30167/index.m3u8
+#EXTINF:0 group-title="Детские и мультфильмы" tvg-logo="https://pic.rtbcdn.ru/user/3c/0b/3c0babf7d93dab49051fd17c08b634b1.jpg?size=s",Анимач
+https://bl.rutube.ru/livestream/b3019a8983105f5e33f038246f860c32/index.m3u8?s=jXdYsBZsvuYTEB_LH1zrYA&e=2090766555&scheme=https
 #EXTINF:0 group-title="Детские и мультфильмы",Астерикс и тайное зелье [МУЛЬТ/ФРАНЦИЯ/2018]
 http://dmi3y-tv.online/hls/multfilm/ASTERIKS_I_TAYNOE_ZELE.m3u8
+#EXTINF:0 group-title="Детские и мультфильмы",Балапан ТВ
+https://balapantv-stream.qazcdn.com/balapantv/balapantv/playlist.m3u8
+#EXTINF:0 group-title="Детские и мультфильмы",Бегемоты
+http://live.idnes.cz/slow/hrosi/playlist.m3u8
 #EXTINF:0 group-title="Детские и мультфильмы",Босс-молокосос 2 [МУЛЬТ/США/2021]
 http://dmi3y-tv.online/hls/multfilm/BOSS_MOLOKOSOS2.m3u8
 #EXTINF:0 group-title="Детские и мультфильмы",ВЕСЕЛАЯ КАРУСЕЛЬ HD
 http://prokazov.ottolok.net/iptv/R3A7B6MZZFDCUL/11057/index.m3u8
-#EXTINF:0 group-title="Детские и мультфильмы",Весёлая Карусель HD
-http://r9jgzc02.russtv.net/iptv/RDXD2KKG257QK5/11057/index.m3u8
 #EXTINF:0 group-title="Детские и мультфильмы",Весёлые малыши HD
 http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/31918/index.m3u8
 #EXTINF:0 group-title="Детские и мультфильмы",Волки и овцы: Ход свиньей [МУЛЬТ/РОССИЯ/2018]
@@ -13731,8 +13788,30 @@ http://s2.00x00.es/10865/index.m3u8?token=541452D7C056
 https://autopilot.catcast.tv/content/40722/index.m3u8
 #EXTINF:0 group-title="Развлекательные и юмор",Tviksel Балет Опера HD
 http://6blz5c3f.virelloso.top/iptv/BL23R8K282QAY4D2U49CYBDW/18083/index.m3u8
+#EXTINF:0 group-title="Развлекательные и юмор",UZ 6 Кадров HD
+http://prokazov.ottolok.net/iptv/R3A7B6MZZFDCUL/14231/index.m3u8
+#EXTINF:0 group-title="Развлекательные и юмор",UZ Однажды в России HD
+http://prokazov.ottolok.net/iptv/R3A7B6MZZFDCUL/14223/index.m3u8
 #EXTINF:0 group-title="Развлекательные и юмор",UZ Юмор ТВ HD
 http://prokazov.ottolok.net/iptv/R3A7B6MZZFDCUL/14222/index.m3u8
+#EXTINF:0 group-title="Развлекательные и юмор",Venera.TV Бивис и Батт-Хед
+http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/30193/index.m3u8
+#EXTINF:0 group-title="Развлекательные и юмор",Venera.TV Гриффины
+http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/30187/index.m3u8
+#EXTINF:0 group-title="Развлекательные и юмор",Venera.TV Рик и Морти
+http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/30171/index.m3u8
+#EXTINF:0 group-title="Развлекательные и юмор",Venera.TV Симпсоны
+http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/30169/index.m3u8
+#EXTINF:0 group-title="Развлекательные и юмор",Venera.TV Экстрасенсы
+http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/30190/index.m3u8
+#EXTINF:0 group-title="Развлекательные и юмор",Аппетитный HD
+http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/9067/index.m3u8
+#EXTINF:0 group-title="Развлекательные и юмор",Бабло
+https://marionetka.com/get/bablo?original
+#EXTINF:0 group-title="Развлекательные и юмор" tvg-id="no_epg_music" tvg-logo="https://www.cityeden.info/logotv/logotip_birma_plej.png",Бирма Play HD
+https://autopilot.catcast.tv/content/34364/index.m3u8?password=
+#EXTINF:0 group-title="Развлекательные и юмор",БирмаПлей
+https://autopilot.catcast.tv/content/34364/index.m3u8?password=loganet
 #EXTINF:0 group-title="Развлекательные и юмор",Доку HD
 http://prokazov.ottolok.net/iptv/R3A7B6MZZFDCUL/16047/index.m3u8
 #EXTINF:0 group-title="Развлекательные и юмор",ЕРАЛАШ HD
@@ -13781,6 +13860,9 @@ http://s2.00x00.es/10714/index.m3u8?token=541452D7C056
 http://6blz5c3f.virelloso.top/iptv/BL23R8K282QAY4D2U49CYBDW/10038/index.m3u8
 #EXTINF:0 group-title="Музыка",Bridge Этно HD
 http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/31922/index.m3u8
+#EXTINF:-1 tvg-name="Europa Plus TV" group-title="Музыка",Europa Plus TV
+#EXTGRP:Музыкальные
+http://s2.00x00.es/10704/index.m3u8?token=541452D7C056
 #EXTINF:-1 tvg-id="FirstMusicChannelRussia.by" tvg-chno="927" tvg-name="First Music Channel Russia" tvg-logo="https://i.imgur.com/rEo7nR1.png" tvg-country="BY" tvg-language="rus" group-title="Музыка" nexus-score="100",First Music Channel Russia (1080p)
 http://rtmp.one.by:2300
 #EXTINF:0 group-title="Музыка",Groom bridge
@@ -13789,6 +13871,8 @@ http://maybach.railcam.co.uk/Groombridge_20182/tracks-v1/mono.m3u8
 https://watcher.uz:443/97/video.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjb250cmFjdF9pZCI6MTg1MTUwLCJsb2dpbiI6InR2LTE4NTE1MCIsInRlbXBvcmFyeSI6ZmFsc2UsImlzX29hdXRoIjpmYWxzZSwiY3JlYXRlZF90aW1lIjoxNzgwNjk3NTc4fQ.bXNxmt2iOlX4qQ8TitFHFzmB2Kxh7DkhMjEQXb-aEgc%3A8
 #EXTINF:0 group-title="Музыка",MCM (Иркутск) SD
 http://tv.streams.baikal-telecom.net/MCM/index.m3u8
+#EXTINF:-1 group-title="Музыка" audio-track="rus", Mezzo HD
+http://live-3.otcnet.ru/Mezzo/index.m3u8
 #EXTINF:0 group-title="Музыка",MTV Россия HD
 http://prokazov.ottolok.net/iptv/R3A7B6MZZFDCUL/2130/index.m3u8
 #EXTINF:0 group-title="Музыка" tvg-id="Record.br" tvg-logo="https://i.imgur.com/sz9gTTr.png",Record
@@ -13839,6 +13923,8 @@ http://6blz5c3f.virelloso.top/iptv/BL23R8K282QAY4D2U49CYBDW/18078/index.m3u8
 http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/18079/index.m3u8
 #EXTINF:0 group-title="Музыка",Tviksel Музыка 2 International
 http://l7yc3pim.alfalt.fun/iptv/N8XCZUBS8ZU8C6DXVU5MW58Z/18080/index.m3u8
+#EXTINF:0 group-title="Музыка",VeleS Магнитофон
+http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/31645/index.m3u8
 #EXTINF:0 group-title="Музыка",VIVA Russia
 https://bl.rutube.ru/livestream/f712ae5ff3db23ec09b3674133d44daa/index.m3u8?s=bUUZUJpo6ZBcAz2E1aF1Iw&e=2071228731&scheme=http
 #EXTINF:0 group-title="Музыка",Z! Musiс HD
@@ -13977,21 +14063,43 @@ http://rtmp.tvpro-online.ru/hls/ch1.m3u8
 http://cdn-01.bonus-tv.ru/tvm_edge/playlist.m3u8
 #EXTINF:-1 group-title="Региональные РФ",UGRA Travel (Сургут)
 http://dmi3y-tv.online/hls/zabava/region/SUR/CH_UGRATRAVEL.m3u8
+#EXTINF:0 group-title="Региональные РФ",UNIVER (Казань)
+http://dmi3y-tv.online/hls/region/CH_UNIVER_KZN.m3u8
+#EXTINF:-1 group-title="Региональные РФ",Ural 1 HD (Челябинск)
+http://dmi3y-tv.online/hls/zabava/region/CHEL/CH_URAL1HD.m3u8
+#EXTINF:0 group-title="Региональные РФ",UTV (Уфа) HD
+https://bl.rutube.ru/livestream/673b559e08f8b99d65a4e8fbbceb911b/index.m3u8?s=NL77LksP20OAiN-MivIibg&e=2066519790&scheme=https
 #EXTINF:0 group-title="Региональные РФ",Абакан 24
 https://bl.rutube.ru/livestream/7c5ae60686a94e04691f6917e1dec066/index.m3u8?s=Z1pmg2EDJRG5_fJnrEA3Vg&e=2068506947&scheme=https
+#EXTINF:0 group-title="Региональные РФ",Аверс ТВ
+http://portal.ott.pink/C5UK_AversUA/index.m3u8?token=927E03BF1A83DF5DE6628CAF78BA2C13
+#EXTINF:0 group-title="Региональные РФ",Алмазный Край (Мирный) SD
+http://stream.almaz-media.tv:8081/hls/720.m3u8
+#EXTINF:0 group-title="Региональные РФ",Ариг Ус 24 HD
+https://bl.rutube.ru/livestream/5d9273a93631b87a3bbdc883bb3a58cb/index.m3u8?s=K3Oh8js_83WRn0n3udjPQQ&e=2066519800&scheme=https
+#EXTINF:0 group-title="Региональные РФ",Арис 24
+http://serv25.vintera.tv:8081/test/aris/playlist.m3u8
+#EXTINF:0 group-title="Региональные РФ",АСТВ
+https://bl.rutube.ru/livestream/df0faa92ca3f1d7df057c202fd4b21c4/index.m3u8?s=H1VM3hW99oNCN_rFg5715A&e=2081939609&scheme=https
 #EXTINF:0 group-title="Региональные РФ",АТВ (Ставрополь)
 http://6blz5c3f.virelloso.top/iptv/BL23R8K282QAY4D2U49CYBDW/15354/index.m3u8
 #EXTINF:0 tvg-rec="0" group-title="Региональные РФ",АТВ Ставрополь
 #EXTGRP:другие
 http://ultxov4g.streamoras.top/iptv/V5LQDM4CPUCC2C/15354/index.m3u8
+#EXTINF:0 group-title="Региональные РФ",Ател ТВ (Рыбинск)
+https://iptv.atel.me/live/123/atel.m3u8
 #EXTINF:0 group-title="Региональные РФ",Барнаул 3
 https://live.katun24.ru:8082/stroteley_soch/index.m3u8
 #EXTINF:0 group-title="Региональные РФ",Барнаул 4
 https://live.katun24.ru:8082/port_ptz/index.m3u8
 #EXTINF:0 group-title="Региональные РФ",Барнаул 5
 https://live.katun24.ru:8082/belokyr_cerkovka/tracks-v1/mono.m3u8
+#EXTINF:0 group-title="Региональные РФ",Барс
+https://bl.rutube.ru/livestream/f79ff24ad16cf5f5eb52994647596d13/index.m3u8?s=zy6GEno6ZEOvnJ6RwiCscg&e=2069285057&scheme=https
 #EXTINF:0 group-title="Региональные РФ" tvg-id="5831" tvg-logo="http://epg.one/img2/5831.png",Белгород 24
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9MSM7C9DAAU53WUVEM8CLGCG/15430/index.m3u8
+#EXTINF:0 group-title="Региональные РФ" tvg-logo="https://static.wikia.nocookie.net/tvpedia/images/6/6c/%D0%91%D0%B5%D0%B6%D0%B5%D1%86%D0%BA%D0%BE%D0%B5_%D0%BD%D0%B5%D0%B7%D0%B0%D0%B2%D0%B8%D1%81%D0%B8%D0%BC%D0%BE%D0%B5_%D1%82%D0%B5%D0%BB%D0%B5%D0%B2%D0%B8%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5_%28%D0%A2%D0%B2%D0%B5%D1%80%D1%81%D0%BA%D0%B0%D1%8F_%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D1%8C%29.png/revision/latest?cb=20240330043410&format=original&path-prefix=ru",БНТВ (Бежецк) SD
+https://tv.bezhintercomp.ru/hls/bntv/0_1/index.m3u8
 #EXTINF:0 group-title="Региональные РФ",Брянская Губерния HD
 http://l7yc3pim.alfalt.fun/iptv/N8XCZUBS8ZU8C6DXVU5MW58Z/20132/index.m3u8
 #EXTINF:0 group-title="Региональные РФ" tvg-logo="https://iptvx.one/picons/bst-bratsk.png",БСТ Братск
@@ -14125,6 +14233,8 @@ https://bl.rutube.ru/livestream/e07fffc5eb21f98a5ade09e825d7095a/index.m3u8?s=5K
 http://176.123.192.37/playlist.m3u8
 #EXTINF:0 group-title="Региональные РФ",Свое ТВ (Ставрополь)
 http://svoetv.mediacdn.ru/cdn/svoetv/tracks-v2a1/mono.ts.m3u8
+#EXTINF:-1 group-title="Региональные РФ",Своё ТВ Ставрополь
+https://svoetv.mediacdn.ru/cdn/svoetv/tracks-v1a1/mono.m3u8
 #EXTINF:0 group-title="Региональные РФ",Север (Нарьян-Мар) HD
 https://2vko9pchwon.a.trbcdn.net/livemaster/8ilgc_cw63ucn03p.smil/playlist.m3u8
 #EXTINF:0 group-title="Региональные РФ" tvg-id="seym-kursk" tvg-logo="https://iptvx.one/picons/seym-kursk.png",Сейм (Курск)
@@ -14247,6 +14357,14 @@ https://bl.webcaster.pro/media/playlist/free_eb0182bd41004b93570aa08119ad9151/4_
 https://bl.rutube.ru/livestream/c0de1d61969a7fbdf6c68ca0b8a67769/index.m3u8?s=K7T_EANSMWzi8ynQcGKLcg&e=2068506959&scheme=https
 #EXTINF:0 group-title="Региональные РФ",ЯПервый HD (Ярославль)
 http://l7yc3pim.alfalt.fun/iptv/N8XCZUBS8ZU8C6DXVU5MW58Z/19220/index.m3u8
+#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)",1+1 Міжнародний
+http://s2.00x00.es/10604/index.m3u8?token=0C0BB8C458E3
+#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)",6 Соток UA
+http://ub2vjlzp.virelloso.top/iptv/AMGSMZ4AXBSEPM/31790/index.m3u8
+#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Armenia TV (Армения)
+http://ott.watch/stream/6HAPZWKKG3/175.m3u8
+#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)",ATV (Армения)
+http://ott.watch/stream/6HAPZWKKG3/36.m3u8
 #EXTINF:-1 tvg-id="Belarus1.by" tvg-chno="919" tvg-name="Belarus-1" tvg-logo="https://i.imgur.com/sUD9t5j.png" tvg-country="BY" tvg-language="rus;bel" group-title="СНГ (Беларусь, Казахстан, Украина и др.)" nexus-score="100",Belarus-1 (1080p)
 https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus1.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="Belarus2.by" tvg-chno="920" tvg-name="Belarus-2" tvg-logo="https://i.imgur.com/BpEHpPS.png" tvg-country="BY" tvg-language="rus;bel" group-title="СНГ (Беларусь, Казахстан, Украина и др.)" nexus-score="100",Belarus-2 (1080p)
@@ -14257,92 +14375,50 @@ https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus24.smil/playlist.m3u8
 https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus3.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="Belarus4.by" tvg-chno="923" tvg-name="Belarus-4" tvg-logo="https://i.imgur.com/XNkQrMr.png" tvg-country="BY" tvg-language="rus" group-title="СНГ (Беларусь, Казахстан, Украина и др.)" nexus-score="100",Belarus-4 (1080p)
 https://live.dc.beltelecom.by/trkgomel/trkgomel.stream/playlist.m3u8
-#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)",UA:Тернопіль
-http://r9jgzc02.russtv.net/iptv/RDXD2KKG257QK5/5041/index.m3u8
-#EXTINF:-1 tvg-id="QazaqstanInternational.kz" tvg-chno="5216" tvg-name="Qazaqstan International" tvg-logo="https://cdn.qazaqstan.tv/qazaqstan.png?w=420&h=196&format=png&resize=aspectfill&g=centeralt=" tvg-country="KZ" tvg-language="eng;rus;kaz" group-title="СНГ (Беларусь, Казахстан, Украина и др.)" nexus-score="100",Qazaqstan International (1080p)
-https://stream8.cinerama.uz/1431/tracks-v1a1/mono.m3u8
-#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="2100" tvg-logo="http://epg.one/img2/2100.png",К1 HD UA
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9MSM7C9DAAU53WUVEM8CLGCG/15125/index.m3u8
+#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)",DZIDZIO: Контрабас
+https://o2.anwap.be/ohls/yZxngN3-OLm0cc0VSl8atw/1710492852/DZIDZIO_Kontrabas-18588_(anwap.org).m3u8
 #EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="2102" tvg-logo="http://epg.one/img2/5611.png",Enter-фільм HD UA
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9MSM7C9DAAU53WUVEM8CLGCG/15273/index.m3u8
-#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="2107" tvg-logo="http://epg.one/img2/2107.png",Пiксель TV HD UA
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9MSM7C9DAAU53WUVEM8CLGCG/15127/index.m3u8
-#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="belarus4-brest" tvg-logo="https://i.imgur.com/XNkQrMr.png",БЕЛАРУСЬ 4 (Витебск) SD
-https://ngtrk.dc.beltelecom.by/vtv/_definst_/bt4.stream/playlist.m3u8
-#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="espreso-tv" tvg-logo="http://1lot.tv/ch/0154.png",Еспресо
-https://dash3.antik.sk/live/test_espresso/playlist.m3u8
-#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="suspilne-chernivtsi",Суспільне Чернівці
-http://138.201.201.47//playlist.php?id=suspilne-chernivtsi
-#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="suspilne-dnipro",Суспільне Дніпро
-http://138.201.201.47//playlist.php?id=suspilne-dnipro
-#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="suspilne-luck",Суспільне Луцьк
-http://138.201.201.47//playlist.php?id=suspilne-luck
-#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="suspilne-odesa",Суспільне Одеса
-http://138.201.201.47//playlist.php?id=suspilne-odesa
-#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="suspilne-sumi",Суспільне Суми
-http://138.201.201.47//playlist.php?id=suspilne-sumi
-#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="suspilne-ternopil",Суспільне Тернопіль
-http://138.201.201.47//playlist.php?id=suspilne-ternopil
-#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="suspilne-zhitomir",Суспільне Житомир
-http://138.201.201.47//playlist.php?id=suspilne-zhitomir
-#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-logo="http://epg.propg.net/img/channel_icons/54629.png",Суспiльне Одеса
-http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/54629/hlsx/pl.m3u8
-#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-logo="https://avatars.mds.yandex.net/i?id=0c6148fd35f61df9267454a3963c08d5_l-5244383-images-thumbs&n=13",Мамонтёнок ТВ
-https://venera.movify.tv/MamontRu/tracks-v1a1/mono.ts.m3u8
-#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSn9yp0Yv5oSmtpgZtF9ubnCU95yJYGh2UU2Sv3_v97&s",Ош Тв KG
-https://kgtv.online/live/osh_tv/0.m3u8
-#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-logo="https://iptvx.one/picons/6tv.png",ЛюксТВ Тутаев (8.00-20.00)
-https://www.lux-tv.ru/tvstream/hls/mystream.m3u8
 #EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-logo="https://iptvx.one/picons/jurnaltv.png",Jurnal TV (Молдова)
 http://ott.watch/stream/6HAPZWKKG3/277.m3u8
 #EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-logo="https://iptvx.one/picons/kentron-tv.png",Kentron (Армения)
 http://ott.watch/stream/6HAPZWKKG3/39.m3u8
-#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-logo="https://res.cloudinary.com/drtfotkc8/image/upload/f_auto,q_auto/v1783089596/itu0anr8pvqkzxcv6xgi.png",Любимый KG
-https://kgtv.online/live/lyubimyy/playlist.m3u8
-#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-logo="https://res.cloudinary.com/drtfotkc8/image/upload/f_auto,q_auto/v1788277107/z39ptmnm2bh1szg8lpql.jpg",Международный KG
-http://77.235.31.197:8082/0.m3u8
-#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-logo="https://res.cloudinary.com/drtfotkc8/image/upload/f_auto,q_auto/v1790270058/zxnmyoruldbitdzo3kip.jpg",ЮТС KG
-https://kgtv.online/live/yutc/index.m3u8
-#EXTINF:-1 tvg-id="belarus1" group-title="СНГ (Беларусь, Казахстан, Украина и др.)", Беларусь 1 HD
-https://edge50.dc.beltelecom.by/ngtrk/smil:belarus1.smil/chunklist_b5160000_sleng.m3u8
-#EXTINF:-1 tvg-id="belarus5" group-title="СНГ (Беларусь, Казахстан, Украина и др.)", Беларусь 5 HD
-https://ngtrk.dc.beltelecom.by/ngtrk/_definst_/smil:belarus5/playlist.m3u8
-#EXTINF:-1 group-title="СНГ (Беларусь, Казахстан, Украина и др.)", СТВ | Беларусь
-http://86.57.147.236/HLS/ctvby/playlist.m3u8
-#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)",1+1 Міжнародний
-http://s2.00x00.es/10604/index.m3u8?token=0C0BB8C458E3
-#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)",6 Соток UA
-http://ub2vjlzp.virelloso.top/iptv/AMGSMZ4AXBSEPM/31790/index.m3u8
-#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Armenia TV (Армения)
-http://ott.watch/stream/6HAPZWKKG3/175.m3u8
-#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)",ATV (Армения)
-http://ott.watch/stream/6HAPZWKKG3/36.m3u8
-#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)",DZIDZIO: Контрабас
-https://o2.anwap.be/ohls/yZxngN3-OLm0cc0VSl8atw/1710492852/DZIDZIO_Kontrabas-18588_(anwap.org).m3u8
 #EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Prime1 (Молдова)
 http://ott.watch/stream/6HAPZWKKG3/335.m3u8
+#EXTINF:-1 tvg-id="QazaqstanInternational.kz" tvg-chno="5216" tvg-name="Qazaqstan International" tvg-logo="https://cdn.qazaqstan.tv/qazaqstan.png?w=420&h=196&format=png&resize=aspectfill&g=centeralt=" tvg-country="KZ" tvg-language="eng;rus;kaz" group-title="СНГ (Беларусь, Казахстан, Украина и др.)" nexus-score="100",Qazaqstan International (1080p)
+https://stream8.cinerama.uz/1431/tracks-v1a1/mono.m3u8
 #EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)",UA:Перший HD
 http://r9jgzc02.russtv.net/iptv/RDXD2KKG257QK5/6376/index.m3u8
+#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)",UA:Тернопіль
+http://r9jgzc02.russtv.net/iptv/RDXD2KKG257QK5/5041/index.m3u8
 #EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Аверс UA
 http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/31770/index.m3u8
 #EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Айгак KZ
 http://665fsd.akadatel.com/iptv/Y7SY2SWMEX28SXT9CYF8NVHZ/15002/index.m3u8
+#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Армія TB
+http://portal.ott.pink/C5UK_ArmyTVHD/index.m3u8?token=927E03BF1A83DF5DE6628CAF78BA2C13
 #EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Армія TV HD UA
 http://665fsd.akadatel.com/iptv/Y7SY2SWMEX28SXT9CYF8NVHZ/31771/index.m3u8
+#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Армія ТВ
+http://s2.00x00.es/20939/index.m3u8?token=0C0BB8C458E3
 #EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Ассамблея ТВ KZ
 http://665fsd.akadatel.com/iptv/Y7SY2SWMEX28SXT9CYF8NVHZ/15004/index.m3u8
 #EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Афонтово (Красноярск)
 http://dtfcw0dz.vexiumis.top/iptv/QL63XCPSAXD83XW54XEES2PB/15423/index.m3u8
-#EXTINF:-1 tvg-id="belarus2" group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Беларусь 2 HD
-https://edge50.dc.beltelecom.by/ngtrk/smil:belarus2.smil/chunklist_b5160000_sleng.m3u8
-#EXTINF:-1 group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Беларусь 3 HD
+#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-logo="http://rafail1982.uz/logo/Бiгудi.png",Бiгудi
+http://ott.watch/stream/6HAPZWKKG3/340.m3u8
+#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Бел 3 HD
 https://edge50.dc.beltelecom.by/ngtrk/smil:belarus3.smil/chunklist_b5160000_sleng.m3u8
+#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="belarus4-brest" tvg-logo="https://i.imgur.com/XNkQrMr.png",БЕЛАРУСЬ 4 (Витебск) SD
+https://ngtrk.dc.beltelecom.by/vtv/_definst_/bt4.stream/playlist.m3u8
 #EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Беларусь 4 HD (Брест) BY
 http://f31d0b76.edemist.com/iptv/F5GDYXTUM2QBV3/32165/index.m3u8
 #EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Беларусь 4 Брест
 http://1f14fe4b.rossteleccom.net/iptv/96FNZHEUB9GK66/32165/index.m3u8
 #EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Беларусь 5 Интернет
 https://edge52.dc.beltelecom.by/ngtrk/_definst_/smil:belarus5.smil/chunklist_w1485261529_b2660000_sleng.m3u8
+#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Белсат HD
+http://dtfcw0dz.vexiumis.top/iptv/QL63XCPSAXD83XW54XEES2PB/10036/index.m3u8
 #EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Болт HD UA
 http://r9jgzc02.russtv.net/iptv/RDXD2KKG257QK5/6322/index.m3u8
 #EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Бігуді
@@ -14351,14 +14427,14 @@ http://s2.00x00.es/10628/index.m3u8?token=0C0BB8C458E3
 http://ub2vjlzp.virelloso.top/iptv/AMGSMZ4AXBSEPM/32253/index.m3u8
 #EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Галичина HD UA
 http://nyg4lclh.streamoras.top/iptv/SVK2PE6MURA73QNGWYWQN7N3/31772/index.m3u8
-#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Дім UA
-http://10cac6b4.akadatel.com/iptv/E6RPBPN5RLBP5Z/31776/index.m3u8
 #EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)",ЕКО–ТВ UA
 http://r9jgzc02.russtv.net/iptv/RDXD2KKG257QK5/15275/index.m3u8
-#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Интер UA
-http://r9jgzc02.russtv.net/iptv/RDXD2KKG257QK5/6305/index.m3u8
+#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="espreso-tv" tvg-logo="http://1lot.tv/ch/0154.png",Еспресо
+https://dash3.antik.sk/live/test_espresso/playlist.m3u8
 #EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)",К1 HD
 http://s2.00x00.es/10623/index.m3u8?token=0C0BB8C458E3
+#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="2100" tvg-logo="http://epg.one/img2/2100.png",К1 HD UA
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9MSM7C9DAAU53WUVEM8CLGCG/15125/index.m3u8
 #EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)",К2 HD
 http://s2.00x00.es/10624/index.m3u8?token=0C0BB8C458E3
 #EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Казахстан 24
@@ -14369,16 +14445,22 @@ https://qazaqstantv-stream.qazcdn.com/qazaqstantv/qazaqstantv/tracks-v4a1/mono.t
 http://89.218.30.37/ktklive/live.hd/playlist.m3u8
 #EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Кус-Кус HD UA
 http://a0f4c6f2.cbilant.com/iptv/DM6BHC5K7BAGZQ/32122/index.m3u8
+#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-logo="https://res.cloudinary.com/drtfotkc8/image/upload/f_auto,q_auto/v1783089596/itu0anr8pvqkzxcv6xgi.png",Любимый KG
+https://kgtv.online/live/lyubimyy/playlist.m3u8
+#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-logo="https://iptvx.one/picons/6tv.png",ЛюксТВ Тутаев (8.00-20.00)
+https://www.lux-tv.ru/tvstream/hls/mystream.m3u8
 #EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Мамонт ТВ
 http://live-saha.cdnvideo.ru/saha2/mamont_live.smil/tracks-v2a1/mono.m3u8
+#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-logo="https://avatars.mds.yandex.net/i?id=0c6148fd35f61df9267454a3963c08d5_l-5244383-images-thumbs&n=13",Мамонтёнок ТВ
+https://venera.movify.tv/MamontRu/tracks-v1a1/mono.ts.m3u8
+#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-logo="https://res.cloudinary.com/drtfotkc8/image/upload/f_auto,q_auto/v1788277107/z39ptmnm2bh1szg8lpql.jpg",Международный KG
+http://77.235.31.197:8082/0.m3u8
 #EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Ми - Україна
 http://s2.00x00.es/10658/index.m3u8?token=541452D7C056
 #EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Ми Україна UA
 http://ub2vjlzp.virelloso.top/iptv/AMGSMZ4AXBSEPM/31731/index.m3u8
 #EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Мир Kz
 https://tvcdn01.oktv.kz/tv/mir/index.m3u8
-#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Мир Белогорья (Белгород)
-http://dmi3y-tv.online/hls/region/CH_MIR_BLGRYAHD_BELG.m3u8
 #EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)",МИР Казахстан
 http://tvcdn01.esilnet.kz/tv/mir/index.m3u8
 #EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Молдова 1
@@ -14393,6 +14475,10 @@ http://r9jgzc02.russtv.net/iptv/RDXD2KKG257QK5/19371/index.m3u8
 http://l7yc3pim.alfalt.fun/iptv/N8XCZUBS8ZU8C6DXVU5MW58Z/19371/index.m3u8
 #EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)",ОНТ HD
 http://prokazov.ottolok.net/iptv/R3A7B6MZZFDCUL/2182/index.m3u8
+#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSn9yp0Yv5oSmtpgZtF9ubnCU95yJYGh2UU2Sv3_v97&s",Ош Тв KG
+https://kgtv.online/live/osh_tv/0.m3u8
+#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="2107" tvg-logo="http://epg.one/img2/2107.png",Пiксель TV HD UA
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9MSM7C9DAAU53WUVEM8CLGCG/15127/index.m3u8
 #EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Первый информационный (Беларусь)
 http://dmi3y-tv.online/hls/blrus/CH_1INFORMATSYONNYHD.m3u8
 #EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Первый информационный HD BY
@@ -14419,10 +14505,18 @@ http://141.95.55.143/CH7609/index.m3u8
 http://cdn1.live-tv.od.ua:8081/sk1zt/sk1zt-abr/playlist.m3u8
 #EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)",СТБ HD
 http://s2.00x00.es/10612/index.m3u8?token=541452D7C056
+#EXTINF:-1 group-title="СНГ (Беларусь, Казахстан, Украина и др.)", СТВ | Беларусь
+http://86.57.147.236/HLS/ctvby/playlist.m3u8
+#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-logo="http://epg.propg.net/img/channel_icons/54629.png",Суспiльне Одеса
+http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/54629/hlsx/pl.m3u8
 #EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Суспільне Вінниця
 http://s2.00x00.es/21003/index.m3u8?token=541452D7C056
+#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="suspilne-dnipro",Суспільне Дніпро
+http://138.201.201.47//playlist.php?id=suspilne-dnipro
 #EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Суспільне Донбас
 http://s2.00x00.es/21018/index.m3u8?token=541452D7C056
+#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="suspilne-zhitomir",Суспільне Житомир
+http://138.201.201.47//playlist.php?id=suspilne-zhitomir
 #EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Суспільне Запоріжжя
 http://s2.00x00.es/21008/index.m3u8?token=541452D7C056
 #EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Суспільне Київ HD
@@ -14439,16 +14533,24 @@ http://s2.00x00.es/21007/index.m3u8?token=541452D7C056
 http://s2.00x00.es/20937/index.m3u8?token=541452D7C056
 #EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Суспільне Культура HD UA
 http://f31d0b76.edemist.com/iptv/F5GDYXTUM2QBV3/31747/index.m3u8
+#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="suspilne-luck",Суспільне Луцьк
+http://138.201.201.47//playlist.php?id=suspilne-luck
 #EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Суспільне Львів
 http://s2.00x00.es/21011/index.m3u8?token=541452D7C056
 #EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Суспільне Миколаїв
 http://s2.00x00.es/21010/index.m3u8?token=541452D7C056
+#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="suspilne-odesa",Суспільне Одеса
+http://138.201.201.47//playlist.php?id=suspilne-odesa
 #EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Суспільне Перший (T2) (UA)
 http://portal.ott.pink/C5UK_SyspilnePershiyT2/index.m3u8?token=B0B73593320445A22451378DF37B3E76
 #EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Суспільне Полтава
 http://s2.00x00.es/21012/index.m3u8?token=541452D7C056
 #EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Суспільне Рівне
 http://s2.00x00.es/21015/index.m3u8?token=541452D7C056
+#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="suspilne-sumi",Суспільне Суми
+http://138.201.201.47//playlist.php?id=suspilne-sumi
+#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="suspilne-ternopil",Суспільне Тернопіль
+http://138.201.201.47//playlist.php?id=suspilne-ternopil
 #EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Суспільне Ужгород
 http://s2.00x00.es/21024/index.m3u8?token=541452D7C056
 #EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Суспільне Херсон
@@ -14457,6 +14559,8 @@ http://s2.00x00.es/21020/index.m3u8?token=541452D7C056
 http://s2.00x00.es/21017/index.m3u8?token=541452D7C056
 #EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Суспільне Черкаси
 http://s2.00x00.es/21022/index.m3u8?token=541452D7C056
+#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="suspilne-chernivtsi",Суспільне Чернівці
+http://138.201.201.47//playlist.php?id=suspilne-chernivtsi
 #EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Суспільне Чернігів
 http://s2.00x00.es/21021/index.m3u8?token=541452D7C056
 #EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Суспільне Івано-Франківськ
@@ -14487,6 +14591,8 @@ http://665fsd.akadatel.com/iptv/Y7SY2SWMEX28SXT9CYF8NVHZ/31727/index.m3u8
 http://s2.00x00.es/20938/index.m3u8?token=541452D7C056
 #EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Эспресо ТВ HD UA
 http://r9jgzc02.russtv.net/iptv/RDXD2KKG257QK5/6321/index.m3u8
+#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-logo="https://res.cloudinary.com/drtfotkc8/image/upload/f_auto,q_auto/v1790270058/zxnmyoruldbitdzo3kip.jpg",ЮТС KG
+https://kgtv.online/live/yutc/index.m3u8
 #EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Яснае HD BY
 http://dtfcw0dz.vexiumis.top/iptv/QL63XCPSAXD83XW54XEES2PB/10035/index.m3u8
 #EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Інтер+ HD
@@ -14543,6 +14649,8 @@ https://cdn-3-go.toya.net.pl/kamery/lodz_lublinek1.m3u8
 http://stream-5gw.1000eyes.de/cupertino/dusfcae.stream/playlist.m3u8
 #EXTINF:0 group-title="Веб-камеры",Аэропорт Дюссельдорфа 4
 http://stream-5gw.1000eyes.de/cupertino/dus1ba9.stream/playlist.m3u8
+#EXTINF:0 group-title="Веб-камеры",Бад-Брамштедт Панорама
+https://kirche.crapwa.re/hls/outside.m3u8
 #EXTINF:0 group-title="Веб-камеры",Балашиха 1
 https://webcams.glavstroy.ru/100lichny-2/stream.m3u8
 #EXTINF:0 group-title="Веб-камеры",Балашиха 2
@@ -14557,6 +14665,8 @@ https://webcams.glavstroy.ru/100lichny-10/stream.m3u8
 https://webcams.glavstroy.ru/100lichny-6/stream.m3u8
 #EXTINF:0 group-title="Веб-камеры",Балашиха 9
 https://webcams.glavstroy.ru/100lichny-9/stream.m3u8
+#EXTINF:0 group-title="Веб-камеры",Берлин Александерплац
+https://cdn.livespotting.com/vpu/ehlpzb4g/nkw9elfh_hub.m3u8
 #EXTINF:0 group-title="Веб-камеры",Болгария 4
 https://cdn1.webcams.bg:8080/hls/hotel_rodopi.m3u8
 #EXTINF:0 group-title="Веб-камеры",Великие Луки - Вид на Ловать
@@ -15724,8 +15834,13 @@ https://video1.tizam.cc/films/cic-iwtbap2.mp4
 https://d2qh3gh0k5vp3v.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-n6pess5lwbghr/2M_ES.m3u8
 #EXTINF:-1 tvg-id="ANT1Cyprus.cy" tvg-chno="1719" tvg-name="ANT1 Cyprus" tvg-logo="https://i.imgur.com/2KAObBt.png" tvg-country="CY" tvg-language="ell" group-title="Другие русские" nexus-score="100",ANT1 Cyprus (1080p)
 http://l2.cloudskep.com/ant1cm2/abr/playlist.m3u8
+#EXTINF:-1 tvg-name="Armenia 1" group-title="Другие русские",Armenia 1
+#EXTGRP:Армянские
+http://s2.00x00.es/20691/index.m3u8?token=541452D7C056
 #EXTINF:0 group-title="Другие русские" tvg-id="BlueSkyTV.gr" tvg-logo="https://i.imgur.com/C9CormG.png",Blue Sky TV
 https://cdn5.smart-tv-data.com/bluesky/bluesky-live/playlist.m3u8
+#EXTINF:-1 tvg-name="Bolt UA" group-title="Другие русские",Bolt UA
+http://s2.00x00.es/20960/index.m3u8?token=0C0BB8C458E3
 #EXTINF:0 group-title="Другие русские",BRД°Г‡ VE SANTRAГ‡ TV
 http://139.162.182.79/live/test/index.m3u8
 #EXTINF:0 group-title="Другие русские" tvg-logo="https://iptvx.one/picons/btv.png",BTV (Литва)
@@ -15736,6 +15851,17 @@ https://edge11.vedge.infomaniak.com/livecast/ik:event/playlist.m3u8
 https://cloudvideo.servers10.com:8081/8030/index.m3u8
 #EXTINF:-1 tvg-id="DaabaaruTV.bj" tvg-chno="10831" tvg-name="Daabaaru TV" tvg-logo="https://i.imgur.com/G4niWUp.png" tvg-country="BJ" tvg-language="fra" group-title="Другие русские" nexus-score="100",Daabaaru TV (720p)
 https://tv.daabaaru.bj/hls/live.m3u8
+#EXTINF:-1 group-title="Другие русские",Extreme Sports
+https://flussonic.mkpnet.ru/tv-1a9441fd32d63873/video.m3u8
+#EXTINF:-1 group-title="Другие русские",fashion
+http://85.117.61.84/fashion/index.m3u8
+#EXTINF:-1 tvg-name="Fast & FunBox" group-title="Другие русские",Fast & FunBox
+#EXTGRP:Познавательные
+http://s2.00x00.es/10821/index.m3u8?token=541452D7C056
+#EXTINF:-1 tvg-name="Fint Ga 1" group-title="Другие русские",Fint Ga 1
+http://s2.00x00.es/10530/index.m3u8?token=0C0BB8C458E3
+#EXTINF:-1 tvg-name="FlixSnip" group-title="Другие русские",FlixSnip
+http://s2.00x00.es/10129/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-id="FrusnaVagar.se" tvg-chno="7457" tvg-name="Frusna Vagar" tvg-logo="https://images.pluto.tv/channels/61c19099bf8c520007a93cff/colorLogoPNG.png" tvg-country="SE" tvg-language="eng;swe" group-title="Другие русские" nexus-score="100",Frusna Vagar
 https://jmp2.uk/plu-61c19099bf8c520007a93cff.m3u8
 #EXTINF:-1 group-title="Другие русские", Galaxy
@@ -15744,12 +15870,20 @@ https://livestream.galaxytv.ug/jikonkone/index.m3u8
 https://tv.hiruhost.com:1936/8012/8012/playlist.m3u8
 #EXTINF:-1 tvg-id="HuachoPeruTV.pe" tvg-chno="6069" tvg-name="Huacho Peru TV" tvg-logo="https://i.imgur.com/PevmfqK.png" tvg-country="PE" tvg-language="spa" group-title="Другие русские" nexus-score="100",Huacho Peru TV
 https://tv.huachotv.com/stream.m3u8
+#EXTINF:-1 tvg-name="iConcerts HD" group-title="Другие русские",iConcerts HD
+#EXTGRP:Музыкальные
+http://s2.00x00.es/10734/index.m3u8?token=541452D7C056
+#EXTINF:-1 tvg-name="JimJam" group-title="Другие русские",JimJam
+#EXTGRP:Детские
+http://s2.00x00.es/11008/index.m3u8?token=541452D7C056
 #EXTINF:0 group-title="Другие русские",Kanal Hovedstaden Дания
 http://khkbh.dk:8080/hls/livestream/index.m3u8
 #EXTINF:0 group-title="Другие русские",LNK (Литва)
 http://ott.watch/stream/6HAPZWKKG3/30.m3u8
 #EXTINF:0 group-title="Другие русские",LTV1 (Латвия)
 http://ott.watch/stream/6HAPZWKKG3/34.m3u8
+#EXTINF:-1 tvg-logo="https://iptvx.one/picons/luxury-hd.png" group-title="Другие русские",Luxury HD
+http://s1.tv-nano.com/Luxury_rec/tracks-v1a1/mono.ts.m3u8
 #EXTINF:0 group-title="Другие русские",MA LIVE Нидерланды
 https://live.salto.nl/hls/malive_high.m3u8?hls_ctx=llm8ye86
 #EXTINF:-1 tvg-id="MERUTV.ke" tvg-chno="5046" tvg-name="MERU TV" tvg-logo="https://i.imgur.com/EPmWNfz.jpg" tvg-country="KE" tvg-language="eng" group-title="Другие русские" nexus-score="99",MERU TV (720p)
@@ -15758,6 +15892,9 @@ https://goliveafrica.media:9998/live/628e5c1991061/index.m3u8
 https://cdn4.skygo.mn/live/disk1/MNB2/HLSv3-FTA/MNB2.m3u8
 #EXTINF:-1 tvg-id="NacionalTvPeru.pe" tvg-chno="6100" tvg-name="Nacional Tv Peru" tvg-logo="https://i.imgur.com/ad0GNqa.png" tvg-country="PE" tvg-language="spa" group-title="Другие русские" nexus-score="100",Nacional Tv Peru (720p)
 https://play.agenciastreaming.com:8081/nacionaltv/index.m3u8
+#EXTINF:-1 tvg-name="NANO HD" group-title="Другие русские",NANO HD
+#EXTGRP:Познавательные
+http://s2.00x00.es/10828/index.m3u8?token=541452D7C056
 #EXTINF:0 group-title="Другие русские",Notele TV Бельгия
 https://streaming01.divercom.be/notele_live/_definst_/direct.stream/playlist.m3u8
 #EXTINF:0 group-title="Другие русские",RTL TV (Люксембург)
@@ -15772,8 +15909,15 @@ http://nue01-edge01.itdc.ge/rustavi2hqnew/mpegts
 https://assimilator.tv/uploads/scripach.m3u8
 #EXTINF:-1 tvg-id="SenalPeruTV.pe" tvg-chno="6135" tvg-name="Senal Peru TV" tvg-logo="https://i.imgur.com/1q0R6R9.png" tvg-country="PE" tvg-language="spa" group-title="Другие русские" nexus-score="100",Senal Peru TV (404p)
 https://livestream.perucast.com/hls/stream.m3u8
+#EXTINF:-1 tvg-name="Shant HD" group-title="Другие русские",Shant HD
+#EXTGRP:Армянские
+http://s2.00x00.es/20706/index.m3u8?token=541452D7C056
+#EXTINF:-1 tvg-logo="http://rafail1982.uz/logo/Spirit TV.png" group-title="Другие русские",Spirit TV
+http://cdnlive.myspirit.tv/LS-ATL-43240-2/index.m3u8
 #EXTINF:0 group-title="Другие русские",Tele Bielingue Швейцария
 http://edge14.vedge.infomaniak.com/livecast/ik:telebielinguech/chunklist.m3u8
+#EXTINF:-1 tvg-name="Trash HD" group-title="Другие русские",Trash HD
+http://s2.00x00.es/10206/index.m3u8?token=0C0BB8C458E3
 #EXTINF:0 group-title="Другие русские",TV 1 OberГ¶sterreich
 http://streaming10.huberwebmedia.at/LiveApp/streams/238985177034727564068269.m3u8
 #EXTINF:-1 tvg-id="TVManaRusskiy.pt" tvg-chno="6555" tvg-name="TV Mana Russkiy" tvg-logo="https://i.imgur.com/fACHqmY.png" tvg-country="PT" tvg-language="rus" group-title="Другие русские" nexus-score="100",TV Mana Russkiy (1080p)
@@ -15782,210 +15926,69 @@ https://w1.manasat.com/tvmana-leste/smil:tvmana-leste.smil/playlist.m3u8
 http://181.224.200.5:2277/play/a0dx/index.m3u8
 #EXTINF:0 group-title="Другие русские",TV Reduta Словения
 https://cdnsk003.panaccess.com/local/TV_SNV_REDUTA/tracks-v1a1/mono.m3u8
-#EXTINF:0 group-title="Другие русские",UNIVER (Казань)
-http://dmi3y-tv.online/hls/region/CH_UNIVER_KZN.m3u8
-#EXTINF:-1 group-title="Другие русские",Ural 1 HD (Челябинск)
-http://dmi3y-tv.online/hls/zabava/region/CHEL/CH_URAL1HD.m3u8
-#EXTINF:0 group-title="Другие русские",UTV (Уфа) HD
-https://bl.rutube.ru/livestream/673b559e08f8b99d65a4e8fbbceb911b/index.m3u8?s=NL77LksP20OAiN-MivIibg&e=2066519790&scheme=https
-#EXTINF:0 group-title="Другие русские",UZ 6 Кадров HD
-http://prokazov.ottolok.net/iptv/R3A7B6MZZFDCUL/14231/index.m3u8
-#EXTINF:0 group-title="Другие русские",UZ Однажды в России HD
-http://prokazov.ottolok.net/iptv/R3A7B6MZZFDCUL/14223/index.m3u8
-#EXTINF:0 group-title="Другие русские",VeleS Магнитофон
-http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/31645/index.m3u8
-#EXTINF:0 group-title="Другие русские",Venera.TV 101 далматинец
-http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/30198/index.m3u8
-#EXTINF:0 group-title="Другие русские",Venera.TV Аладдин
-http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/30194/index.m3u8
-#EXTINF:0 group-title="Другие русские",Venera.TV Барбоскины
-http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/30195/index.m3u8
-#EXTINF:0 group-title="Другие русские",Venera.TV Бивис и Батт-Хед
-http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/30193/index.m3u8
+#EXTINF:-1 group-title="Другие русские",TV XXI
+http://tv.ttk.mx:9067
+#EXTINF:-1 tvg-name="TV3 HD" group-title="Другие русские",TV3 HD
+#EXTGRP:Литовские
+http://s2.00x00.es/11729/index.m3u8?token=541452D7C056
+#EXTINF:-1 tvg-name="TV8" group-title="Другие русские",TV8
+#EXTGRP:Литовские
+http://s2.00x00.es/11734/index.m3u8?token=541452D7C056
 #EXTINF:0 group-title="Другие русские",Venera.TV Воскресное утро 90х
 http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/30152/index.m3u8
-#EXTINF:0 group-title="Другие русские",Venera.TV Вспыш и чудо-машинки
-http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/30155/index.m3u8
-#EXTINF:0 group-title="Другие русские",Venera.TV Вуди Вудпекер
-http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/30154/index.m3u8
-#EXTINF:0 group-title="Другие русские",Venera.TV Гриффины
-http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/30187/index.m3u8
-#EXTINF:0 group-title="Другие русские",Venera.TV Губка Боб
-http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/30186/index.m3u8
-#EXTINF:0 group-title="Другие русские",Venera.TV Енотки. Первые слова
-http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/30189/index.m3u8
-#EXTINF:0 group-title="Другие русские",Venera.TV Еноты
-http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/30188/index.m3u8
-#EXTINF:0 group-title="Другие русские",Venera.TV Корги по имени Моко
-http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/30184/index.m3u8
-#EXTINF:0 group-title="Другие русские",Venera.TV Крепыш и команда
-http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/30183/index.m3u8
-#EXTINF:0 group-title="Другие русские",Venera.TV Леди Баг и Супер-Кот
-http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/30182/index.m3u8
-#EXTINF:0 group-title="Другие русские",Venera.TV Маша и Медведь
-http://6blz5c3f.virelloso.top/iptv/BL23R8K282QAY4D2U49CYBDW/30180/index.m3u8
-#EXTINF:0 group-title="Другие русские",Venera.TV Микки Маус
-http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/30179/index.m3u8
-#EXTINF:0 group-title="Другие русские",Venera.TV Мини-мишки
-http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/30178/index.m3u8
-#EXTINF:0 group-title="Другие русские",Venera.TV Мишки Гамми
-http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/30177/index.m3u8
-#EXTINF:0 group-title="Другие русские",Venera.TV Ну, погоди!
-http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/30161/index.m3u8
-#EXTINF:0 group-title="Другие русские",Venera.TV Очень странные делишки
-http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/30176/index.m3u8
-#EXTINF:0 group-title="Другие русские",Venera.TV Панда и Антилопа
-http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/30174/index.m3u8
-#EXTINF:0 group-title="Другие русские",Venera.TV Подводная одиссея
-http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/30196/index.m3u8
-#EXTINF:0 group-title="Другие русские",Venera.TV Простоквашино
-http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/30160/index.m3u8
-#EXTINF:0 group-title="Другие русские",Venera.TV Пчёлка Майя
-http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/30173/index.m3u8
-#EXTINF:0 group-title="Другие русские",Venera.TV Рапунцель
-http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/30172/index.m3u8
-#EXTINF:0 group-title="Другие русские",Venera.TV Рик и Морти
-http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/30171/index.m3u8
-#EXTINF:0 group-title="Другие русские",Venera.TV Розовая пантера
-http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/30170/index.m3u8
-#EXTINF:0 group-title="Другие русские",Venera.TV Свинка Пеппа
-http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/30158/index.m3u8
-#EXTINF:0 group-title="Другие русские",Venera.TV Симпсоны
-http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/30169/index.m3u8
-#EXTINF:0 group-title="Другие русские",Venera.TV Смурфики
-http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/30166/index.m3u8
-#EXTINF:0 group-title="Другие русские",Venera.TV Суперкрошки
-http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/30165/index.m3u8
-#EXTINF:0 group-title="Другие русские",Venera.TV Тимон и Пумба
-http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/30164/index.m3u8
-#EXTINF:0 group-title="Другие русские",Venera.TV Три кота
-http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/30157/index.m3u8
-#EXTINF:0 group-title="Другие русские",Venera.TV Утиные истории
-http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/30156/index.m3u8
-#EXTINF:0 group-title="Другие русские",Venera.TV Чип и Дейл
-http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/30191/index.m3u8
-#EXTINF:0 group-title="Другие русские",Venera.TV Чудеса на виражах
-http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/30192/index.m3u8
-#EXTINF:0 group-title="Другие русские",Venera.TV Щенячий патруль
-http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/30167/index.m3u8
-#EXTINF:0 group-title="Другие русские",Venera.TV Экстрасенсы
-http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/30190/index.m3u8
 #EXTINF:0 group-title="Другие русские",Veseljak TV Словения
 http://radio.serv.si/VeseljakGolicaTV/tracks-v1a1/mono.m3u8
-#EXTINF:0 group-title="Другие русские",VHS-ка Научпоп HD
-http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/31924/index.m3u8
+#EXTINF:-1 tvg-name="ViP Sport 1" group-title="Другие русские",ViP Sport 1
+http://s2.00x00.es/10540/index.m3u8?token=0C0BB8C458E3
+#EXTINF:-1 tvg-name="ViP Sport 10" group-title="Другие русские",ViP Sport 10
+#EXTGRP:Спортивные
+http://s2.00x00.es/10549/index.m3u8?token=541452D7C056
+#EXTINF:-1 tvg-name="ViP Sport 12" group-title="Другие русские",ViP Sport 12
+http://s2.00x00.es/10551/index.m3u8?token=0C0BB8C458E3
+#EXTINF:-1 tvg-name="ViP Sport 3" group-title="Другие русские",ViP Sport 3
+#EXTGRP:Спортивные
+http://s2.00x00.es/10542/index.m3u8?token=541452D7C056
+#EXTINF:-1 tvg-name="ViP Sport 4" group-title="Другие русские",ViP Sport 4
+http://s2.00x00.es/10543/index.m3u8?token=0C0BB8C458E3
+#EXTINF:-1 tvg-name="ViP Sport 5" group-title="Другие русские",ViP Sport 5
+#EXTGRP:Спортивные
+http://s2.00x00.es/10544/index.m3u8?token=541452D7C056
 #EXTINF:0 group-title="Другие русские",Vistel TV (Македония)
 https://live.vtv.mk/live/vtv/playlist.m3u8
 #EXTINF:0 group-title="Другие русские",VГЅchodoДЌeskГЎ TV
 http://stream.polar.cz:1935/vctv/vctvlive-1/playlist.m3u8
-#EXTINF:0 group-title="Другие русские" tvg-id="zoopark",Zooпарк
-https://tinyurl.com/TvZaTak05/1417/tracks-v1a1/mono.m3u8
-#EXTINF:0 group-title="Другие русские",Аверс ТВ
-http://portal.ott.pink/C5UK_AversUA/index.m3u8?token=927E03BF1A83DF5DE6628CAF78BA2C13
+#EXTINF:-1 tvg-logo="https://iptvx.one/picons/world-fashion-channel-en.png" group-title="Другие русские",World Fashion Channel HD ru
+http://live-3.otcnet.ru/wfcrus/index.m3u8
 #EXTINF:0 group-title="Другие русские",Австрия 4
 http://stream1.panocloud.com/KlagenfurtNeuerPlatz/KlagenfurtNeuerPlatz.stream/playlist.m3u8
-#EXTINF:0 group-title="Другие русские",Алмазный Край (Мирный) SD
-http://stream.almaz-media.tv:8081/hls/720.m3u8
-#EXTINF:0 group-title="Другие русские" tvg-logo="https://pic.rtbcdn.ru/user/3c/0b/3c0babf7d93dab49051fd17c08b634b1.jpg?size=s",Анимач
-https://bl.rutube.ru/livestream/b3019a8983105f5e33f038246f860c32/index.m3u8?s=jXdYsBZsvuYTEB_LH1zrYA&e=2090766555&scheme=https
-#EXTINF:0 group-title="Другие русские",Апостроф
-http://s2.00x00.es/10660/index.m3u8?token=541452D7C056
-#EXTINF:0 group-title="Другие русские",Аппетитный HD
-http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/9067/index.m3u8
-#EXTINF:0 group-title="Другие русские",Ариг Ус 24 HD
-https://bl.rutube.ru/livestream/5d9273a93631b87a3bbdc883bb3a58cb/index.m3u8?s=K3Oh8js_83WRn0n3udjPQQ&e=2066519800&scheme=https
-#EXTINF:0 group-title="Другие русские",Арис 24
-http://serv25.vintera.tv:8081/test/aris/playlist.m3u8
-#EXTINF:0 group-title="Другие русские",Армія TB
-http://portal.ott.pink/C5UK_ArmyTVHD/index.m3u8?token=927E03BF1A83DF5DE6628CAF78BA2C13
-#EXTINF:0 group-title="Другие русские",Армія ТВ
-http://s2.00x00.es/20939/index.m3u8?token=0C0BB8C458E3
 #EXTINF:0 group-title="Другие русские" tvg-id="art-tv",Арт
 http://185.23.80.23:8080/ART/index.m3u8
-#EXTINF:0 group-title="Другие русские",АСТВ
-https://bl.rutube.ru/livestream/df0faa92ca3f1d7df057c202fd4b21c4/index.m3u8?s=H1VM3hW99oNCN_rFg5715A&e=2081939609&scheme=https
-#EXTINF:0 group-title="Другие русские",Ател ТВ (Рыбинск)
-https://iptv.atel.me/live/123/atel.m3u8
 #EXTINF:0 group-title="Другие русские",Ашхабад
 https://alpha.tv.online.tm/legacyhls/ch006_720/index.m3u8
-#EXTINF:0 group-title="Другие русские" tvg-logo="http://rafail1982.uz/logo/Бiгудi.png",Бiгудi
-http://ott.watch/stream/6HAPZWKKG3/340.m3u8
-#EXTINF:0 group-title="Другие русские",Бабло
-https://marionetka.com/get/bablo?original
-#EXTINF:0 group-title="Другие русские",Бабушкин нубук
-https://edge-b-05.ctc.ru/vod/hls/fta/vfDlAqOxA-HB3sW0USsU4w/d90d15d3b66135f658cf88263590a8ec-,hd10,hd20,hd30,hd40,.mp4.urlset/index-f1-v1-a1.m3u8
-#EXTINF:0 group-title="Другие русские",Бад-Брамштедт Панорама
-https://kirche.crapwa.re/hls/outside.m3u8
-#EXTINF:0 group-title="Другие русские",Балапан ТВ
-https://balapantv-stream.qazcdn.com/balapantv/balapantv/playlist.m3u8
-#EXTINF:0 group-title="Другие русские",Барс
-https://bl.rutube.ru/livestream/f79ff24ad16cf5f5eb52994647596d13/index.m3u8?s=zy6GEno6ZEOvnJ6RwiCscg&e=2069285057&scheme=https
 #EXTINF:0 group-title="Другие русские",Бахористон
 http://s2.00x00.es/21069/index.m3u8?token=541452D7C056
-#EXTINF:0 group-title="Другие русские",Бегемоты
-http://live.idnes.cz/slow/hrosi/playlist.m3u8
-#EXTINF:0 group-title="Другие русские" tvg-logo="https://iptvx.one/picons/vf-uralskie-pelmeni.png",Без вины виноватые
-https://edge-b-05.ctc.ru/vod/hls/fta/2bWKU4w9zz_qVd97KnHpNA/0217eac2bf9e74d058ae1726e49f716b-,hd10,hd20,hd30,hd40,.mp4.urlset/index-f1-v1-a1.m3u8
-#EXTINF:0 group-title="Другие русские",Бел 3 HD
-https://edge50.dc.beltelecom.by/ngtrk/smil:belarus3.smil/chunklist_b5160000_sleng.m3u8
-#EXTINF:0 group-title="Другие русские" tvg-id="tro",БелРос
-https://bl.rutube.ru/livestream/46c03b7f1a7255326900f4a60a9b44e0/index.m3u8?s=OuduzD2weaBHOqlMItI9XQ&e=2081939581&scheme=https
-#EXTINF:0 group-title="Другие русские",Белсат HD
-http://dtfcw0dz.vexiumis.top/iptv/QL63XCPSAXD83XW54XEES2PB/10036/index.m3u8
-#EXTINF:0 group-title="Другие русские",Берлин Александерплац
-https://cdn.livespotting.com/vpu/ehlpzb4g/nkw9elfh_hub.m3u8
-#EXTINF:0 group-title="Другие русские" tvg-id="no_epg_music" tvg-logo="https://www.cityeden.info/logotv/logotip_birma_plej.png",Бирма Play HD
-https://autopilot.catcast.tv/content/34364/index.m3u8?password=
-#EXTINF:0 group-title="Другие русские",БирмаПлей
-https://autopilot.catcast.tv/content/34364/index.m3u8?password=loganet
 #EXTINF:0 group-title="Другие русские",БНТ 1 BG
 http://whtndhgv.zyntras.top/iptv/AU383KY57S4EVF/32301/index.m3u8
 #EXTINF:0 group-title="Другие русские",БНТ 2 BG
 http://dtfcw0dz.vexiumis.top/iptv/QL63XCPSAXD83XW54XEES2PB/32302/index.m3u8
-#EXTINF:0 group-title="Другие русские" tvg-logo="https://static.wikia.nocookie.net/tvpedia/images/6/6c/%D0%91%D0%B5%D0%B6%D0%B5%D1%86%D0%BA%D0%BE%D0%B5_%D0%BD%D0%B5%D0%B7%D0%B0%D0%B2%D0%B8%D1%81%D0%B8%D0%BC%D0%BE%D0%B5_%D1%82%D0%B5%D0%BB%D0%B5%D0%B2%D0%B8%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5_%28%D0%A2%D0%B2%D0%B5%D1%80%D1%81%D0%BA%D0%B0%D1%8F_%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D1%8C%29.png/revision/latest?cb=20240330043410&format=original&path-prefix=ru",БНТВ (Бежецк) SD
-https://tv.bezhintercomp.ru/hls/bntv/0_1/index.m3u8
 #EXTINF:0 group-title="Другие русские",Болгария
 http://old.rn-tv.com/live/stream.m3u8
-#EXTINF:0 group-title="Другие русские",Большой Эфир HD
-http://6blz5c3f.virelloso.top/iptv/BL23R8K282QAY4D2U49CYBDW/14012/index.m3u8
 #EXTINF:0 group-title="Другие русские",Брэила Кольцевая развязка
 https://digilive.rcs-rds.ro/digilivedge/braila_desktop.stream/index.m3u8
 #EXTINF:0 group-title="Другие русские",БТВ HD
 https://bl.rutube.ru/livestream/671239d68ada3000a154a68efa0c7813/index.m3u8?s=6C4PT8m7dx1Hscxg6iJObQ&e=2066519832&scheme=https
 #EXTINF:0 group-title="Другие русские",БТК HD (Белорецк)
 http://6blz5c3f.virelloso.top/iptv/BL23R8K282QAY4D2U49CYBDW/15371/index.m3u8
-#EXTINF:0 group-title="Другие русские" tvg-logo="https://iptvx.one/picons/vf-uralskie-pelmeni.png",Бубновый тюз
-https://edge-b-01.ctc.ru/vod/hls/fta/gPz98lSMcou9J7R4CUdJ1A/d67e7f8b13532e905f76bf31007aa627-,hd10,hd20,hd30,hd40,.mp4.urlset/index-f1-v1-a1.m3u8
 #EXTINF:0 group-title="Другие русские",Буряад ТВ
 https://bl.rutube.ru/livestream/55fec7f2c11f4decc66568fca39f26b2/index.m3u8?s=h5zkLeMVq151kWzkP0d8Ag&e=2090146987&scheme=https
-#EXTINF:0 group-title="Другие русские",Бікіні
-http://s2.00x00.es/20946/index.m3u8?token=541452D7C056
-#EXTINF:0 group-title="Другие русские" tvg-logo="https://iptvx.one/picons/vf-uralskie-pelmeni.png",В большой семье
-https://edge-b-02.ctc.ru/vod/hls/fta/OIu5jg7E-BJALyVn0sPJpg/64b4ce665a17c97088712dcce8dfe2b3-,hd10,hd20,hd30,hd40,.mp4.urlset/index-f1-v1-a1.m3u8
 #EXTINF:0 group-title="Другие русские",Вася Свидание на Бали
 https://o4.anwap.be/ohls/TnqZB2_ZK1Pfa2p1bi5nCw/1738988742/Gulyaj_Vasya_Svidanie_na_Bali-29346_(anwap.org).m3u8
-#EXTINF:0 group-title="Другие русские",Вашингтон Капитолий
-https://www-senate-gov-media-srs.akamaized.net/hls/live/2036784/capcam/capcam/master.m3u8
 #EXTINF:0 group-title="Другие русские",Великие Луки - Вечный огонь
 https://video.iluki.ru/VLK-MAT-1-PUB-4/index.m3u8
-#EXTINF:0 group-title="Другие русские",Великие Луки - Вечный огонь 2
-https://video.iluki.ru/VLK-MAT-1-PUB-1/index.m3u8
-#EXTINF:0 group-title="Другие русские",Великие Луки - Невель 1
-http://video.iluki.ru:8080/NVL-KOM-13-OUT-1/index.m3u8
-#EXTINF:0 group-title="Другие русские",Великие Луки - Невель 2
-http://video.iluki.ru:8080/NVL-KOM-17-OUT-1/index.m3u8
 #EXTINF:0 group-title="Другие русские",Великие Луки - Стройка 1
 https://video.iluki.ru/VLK-DYK-9-OUT-1/index.m3u8
 #EXTINF:0 group-title="Другие русские",Великие Луки - ул.Вокзальная
 https://video.iluki.ru/VLK-VOK-26_26-PUB-1/index.m3u8
-#EXTINF:0 group-title="Другие русские",Великие Луки - ул.Рабочая
-https://video.iluki.ru/VLK-RAB-1K1-PUB-1/index.m3u8
-#EXTINF:0 group-title="Другие русские",Великий уравнитель
-https://kinoleha.net/player/velikij-uravnitelq.mp4?original
-#EXTINF:0 group-title="Другие русские",Великий уравнитель 2
-https://kinoleha.net/player/velikij-uravnitelq-2.mp4?original
-#EXTINF:0 group-title="Другие русские",Венгрия 6
-https://mms.iptv.unideb.hu/ipcam/ipcam.sport.stream/chunklist.m3u8
 #EXTINF:0 group-title="Другие русские",Верхняя Пышма
 http://31.131.80.2:8080/c6375ebf-9804-47e6-983a-97711a213ced/mono.m3u8
 #EXTINF:0 group-title="Другие русские",Верхняя Салда 2
@@ -16010,6 +16013,8 @@ https://live-11cinema.cdnvideo.ru/11cinema/11cinema/playlist.m3u8
 http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/31921/index.m3u8
 #EXTINF:0 group-title="Другие русские" tvg-id="movi",Властелин колец
 https://bl.rutube.ru/livestream/6f99d2a36810a41acc8f66af25441ae3/index.m3u8?s=Jk8ag4TttC8bMy1ll8DOQg&e=2092824603&scheme=https
+#EXTINF:-1 tvg-id="volgograd-24" tvg-logo="https://iptvx.one/picons/volgograd-24.png" group-title="Другие русские",Волгоград 24
+http://88.87.79.40:8888/Volgograd24
 #EXTINF:0 group-title="Другие русские" tvg-logo="https://movify.tv/storage/db-tvchannels/ott-logos/sXqgJNbJfzxHRmBvya9tEtlsS0ZWTQ-metaNTQ0YmZmYzgtOThiYy00MzQ3LTg3NDItYzNjMjg3NGU0ZWJhLnBuZw==-.png",Волк и Заяц
 https://sirius.movify.tv/VilksUnZakis_Mpeg4/video.m3u8
 #EXTINF:0 group-title="Другие русские",Восток 24
@@ -16200,8 +16205,6 @@ http://cdn10.live-tv.od.ua:8081/izod/izod/playlist.m3u8?|User-Agent=http-user-ag
 https://cdn.cast-tv.com/23595/Live_Kotel1_ABR/23595/Live_Kotel1_4K_1080p/playlist.m3u8
 #EXTINF:0 group-title="Другие русские",Илм ва Табиат
 http://s2.00x00.es/21075/index.m3u8?token=541452D7C056
-#EXTINF:0 group-title="Другие русские",Интер+
-http://prokazov.ottolok.net/iptv/R3A7B6MZZFDCUL/1047/index.m3u8
 #EXTINF:0 group-title="Другие русские",Инфоголик
 https://o1.anwap.be/ohls/NSEOPCYwx58NQZ9TUvEUWw/1710486737/Infogolik-17081_(anwap.org).m3u8
 #EXTINF:0 group-title="Другие русские",Ирония судьбы или С лёгким паром!
@@ -16220,6 +16223,8 @@ https://streaming18.huberwebmedia.at/LiveApp/streams/livestream.m3u8
 http://serv25.vintera.tv:8081/test/k16/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9Ny82LzIwMjUgMTo0OToyMyBQTSZoYXNoX3ZhbHVlPTVDZkpPbWo5L3dvM2tqNnQ5dDQvK3c9PSZ2YWxpZG1pbnV0ZXM9NDgw
 #EXTINF:0 group-title="Другие русские",Каббала
 http://edge2.uk.kab.tv/rtplive/kabtv-rus-medium.stream/playlist.m3u8
+#EXTINF:-1 group-title="Другие русские",Кавказ 24
+https://live-gtrk.smotrim.ru/vgtrk/stavropol/kavkaz24-hd/track_102_93b61749/chunklist.m3u8
 #EXTINF:0 group-title="Другие русские" tvg-id="kadr-arthaus" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-arthaus/picon.png",КАДР Артхаус
 https://cdn.rostelekom-cdn.sbs/live/UeRhPdXlAB7OM36F.m3u8
 #EXTINF:0 group-title="Другие русские" tvg-id="kadr-bollivud" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-bollivud/picon.png",КАДР Болливуд
@@ -16388,6 +16393,9 @@ http://prokazov.ottolok.net/iptv/R3A7B6MZZFDCUL/11067/index.m3u8
 https://streamer.clickadia.ps/nz_grotto/tracks-v3a1/mono.m3u8
 #EXTINF:0 group-title="Другие русские",Назарово 4
 http://91.211.56.203:8081/sibmf/sport/chunks.m3u8
+#EXTINF:-1 group-title="Другие русские", Наталі
+#EXTVLCOPT:http-user-agent=UA
+https://ext.cdn.nashnet.tv/228.0.0.140/index.m3u8
 #EXTINF:0 group-title="Другие русские",Научпоп HD
 http://dtfcw0dz.vexiumis.top/iptv/QL63XCPSAXD83XW54XEES2PB/31924/index.m3u8
 #EXTINF:0 group-title="Другие русские" tvg-logo="https://i.imgur.com/EOLrXvB.png",Наша ТВ
@@ -16576,8 +16584,6 @@ https://o8.anwap.be/ohls/5gUyGpOuFXgabybcQVp0Vw/1706742335/Pchelovod-40556_(anwa
 http://31.131.141.195:8000/play/2060/index.m3u8
 #EXTINF:0 group-title="Другие русские",Пять лет и один день
 https://o1.anwap.be/ohls/tvB2OSSeYmYfR-qyfyCj6A/1710494870/Pyatq_let_i_odin_denq-6955_(anwap.org).m3u8
-#EXTINF:0 group-title="Другие русские",Піксель
-http://s2.00x00.es/10640/index.m3u8?token=541452D7C056
 #EXTINF:0 group-title="Другие русские" tvg-id="rivne1" tvg-logo="http://1lot.tv/ch/8155.png",Рiвне 1 SD
 https://cdn1.live-tv.cloud/rivne1/rivne1-abr/playlist.m3u8
 #EXTINF:0 group-title="Другие русские",Рада
@@ -16752,8 +16758,6 @@ http://s2.00x00.es/20909/index.m3u8?token=541452D7C056
 http://rumis.akadatel.com/iptv/DW7LVT93YXVUAB/15420/index.m3u8
 #EXTINF:0 group-title="Другие русские",Твое ТВ HD
 http://84.38.180.145:8080/tvoetv/video.m3u8
-#EXTINF:0 group-title="Другие русские" tvg-logo="https://iptvx.one/picons/tvoyo-tv-hd.png",ТВОЁ ТВ
-http://84.38.180.145:8080/tvoetv/index.m3u8
 #EXTINF:0 group-title="Другие русские",ТВОЁ ТВ 1
 http://tvoetv.space:8080/tvoetv/playlist.m3u8
 #EXTINF:0 group-title="Другие русские",ТВОЁ ТВ 3
@@ -16789,8 +16793,6 @@ https://stream.trafjam.ru/tvcom/studio/tracks-v1a1/rewind-43200.m3u8
 http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/14007/index.m3u8
 #EXTINF:-1 group-title="Другие русские", ТКР (2) | Рязань
 http://live.tkr.cdnvideo.ru/tkr/tkr.sdp/playlist.m3u8
-#EXTINF:0 group-title="Другие русские",ТМК HD
-https://bl.rutube.ru/livestream/740503607d216b5d467694a1e8fb39a8/index.m3u8?s=HXdOb9tCHfkHfjFLxpmTJg&e=2066519810&scheme=https
 #EXTINF:0 tvg-rec="0" group-title="Другие русские",ТНР 24 HD (Нижневартовск)
 #EXTGRP:другие
 http://tdoqnbsk.virelloso.top/iptv/B2K5AN96BTGKWZEXVA5A65DU/16028/index.m3u8
@@ -16830,8 +16832,6 @@ http://tv.t-tk.ru/lenina_2/index.m3u8
 http://tv.t-tk.ru/lenina_128/index.m3u8
 #EXTINF:0 group-title="Другие русские",Тулун 5
 http://tv.t-tk.ru/1413/index.m3u8
-#EXTINF:0 group-title="Другие русские" tvg-logo="http://epg.propg.net/img/channel_icons/54782.png",Униан ТВ
-http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/54782/hlsx/pl.m3u8
 #EXTINF:0 group-title="Другие русские",Усинск 3
 http://dvr.usinsknet.ru:8081/hls/716/eb2c2d5b05e93ba125ef/playlist.m3u8
 #EXTINF:0 group-title="Другие русские" tvg-logo="https://iptvx.one/picons/vf-uralskie-pelmeni.png",Утомленные солярием

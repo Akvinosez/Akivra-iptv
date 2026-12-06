@@ -3,56 +3,17 @@
 https://s68149.cdn.ngenix.net/s68149-media-origin/lvs/tvgub/tracks-v1a1/mono.m3u8
 #EXTINF:0 group-title="4K / UHD" tvg-id="4756" tvg-rec="7" catchup-days="7" tvg-logo="http://epg.one/img2/4756.png",BCU Kids 4K
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9MSM7C9DAAU53WUVEM8CLGCG/11035/index.m3u8
-#EXTINF:0 group-title="4K / UHD" tvg-id="5561" tvg-rec="7" catchup-days="7" tvg-logo="http://epg.one/img2/5561.png",BCU Premiere Ultra 4K
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PN72TRC6UNHLF9/15023/index.m3u8
 #EXTINF:0 group-title="4K / UHD" tvg-id="eurosport-hd-orig" tvg-rec="7" catchup-days="7" tvg-logo="https://af-play.com/storage/images/channel_logos/eurosport-hd-orig.png",Eurosport 1 UHD
 http://64806bcb.ottrast.com/iptv/E4U2DGXEHR9YCA/228/index.m3u8
 #EXTINF:0 group-title="4K / UHD" tvg-id="eurosport2" tvg-rec="7" catchup-days="7" tvg-logo="https://af-play.com/storage/images/channel_logos/evrosport-2.png",Eurosport 2 UHD
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/E4U2DGXEHR9YCA/7203/index.m3u8
-#EXTINF:0 group-title="4K / UHD" tvg-id="7941" tvg-rec="7" catchup-days="7" tvg-logo="http://epg.one/img2/7941.png",Liberty XX Век 4K
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PN72TRC6UNHLF9/20173/index.m3u8
-#EXTINF:0 group-title="4K / UHD" tvg-id="6205" tvg-rec="7" catchup-days="7" tvg-logo="http://epg.one/img2/6205.png",Liberty Кино ENG 4K
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PN72TRC6UNHLF9/17060/index.m3u8
-#EXTINF:0 group-title="4K / UHD" tvg-id="5589" tvg-rec="7" catchup-days="7" tvg-logo="http://epg.one/img2/5589.png",Liberty Кино Микс 4K
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PN72TRC6UNHLF9/15110/index.m3u8
-#EXTINF:0 group-title="4K / UHD" tvg-id="6341" tvg-rec="7" catchup-days="7" tvg-logo="http://epg.one/img2/6341.png",Liberty Куб 4K
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PN72TRC6UNHLF9/18161/index.m3u8
-#EXTINF:0 group-title="4K / UHD" tvg-id="6731" tvg-rec="7" catchup-days="7" tvg-logo="http://epg.one/img2/6731.png",Liberty Легенда 4K
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PN72TRC6UNHLF9/19308/index.m3u8
-#EXTINF:0 group-title="4K / UHD" tvg-id="6855" tvg-rec="7" catchup-days="7" tvg-logo="http://epg.one/img2/6855.png",Liberty Нетфликс 4K
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PN72TRC6UNHLF9/19402/index.m3u8
-#EXTINF:0 group-title="4K / UHD" tvg-id="6231" tvg-rec="7" catchup-days="7" tvg-logo="http://epg.one/img2/6231.png",Liberty РусФильм 4K
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PN72TRC6UNHLF9/18046/index.m3u8
-#EXTINF:0 group-title="4K / UHD" tvg-id="6394" tvg-rec="7" catchup-days="7" tvg-logo="http://epg.one/img2/6394.png",Liberty Семейный 4K
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PN72TRC6UNHLF9/18178/index.m3u8
-#EXTINF:0 group-title="4K / UHD" tvg-id="6058" tvg-rec="7" catchup-days="7" tvg-logo="http://epg.one/img2/6058.png",Liberty Сериалы 4K
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PN72TRC6UNHLF9/16055/index.m3u8
-#EXTINF:0 group-title="4K / UHD" tvg-id="6730" tvg-rec="7" catchup-days="7" tvg-logo="http://epg.one/img2/6730.png",Liberty Союз 4K
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PN72TRC6UNHLF9/19307/index.m3u8
-#EXTINF:0 group-title="4K / UHD" tvg-id="5518" tvg-rec="7" catchup-days="7" tvg-logo="http://epg.one/img2/5518.png",Liberty Триллеры 4K
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PN72TRC6UNHLF9/15089/index.m3u8
-#EXTINF:0 group-title="4K / UHD" tvg-id="6727" tvg-rec="7" catchup-days="7" tvg-logo="http://epg.one/img2/6727.png",Liberty Турк Фильм 4K
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PN72TRC6UNHLF9/19303/index.m3u8
-#EXTINF:0 group-title="4K / UHD" tvg-id="5517" tvg-rec="7" catchup-days="7" tvg-logo="http://epg.one/img2/5517.png",Liberty Ужасы 4K
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PN72TRC6UNHLF9/15088/index.m3u8
-#EXTINF:0 group-title="4K / UHD" tvg-rec="3" catchup-days="3",Love Nature 4K
-http://l7yc3pim.alfalt.fun/iptv/N8XCZUBS8ZU8C6DXVU5MW58Z/5001/index.m3u8
-#EXTINF:0 group-title="4K / UHD" tvg-id="4804" tvg-rec="7" catchup-days="7" tvg-logo="http://epg.one/img2/4804.png",VF Кино 4K
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PN72TRC6UNHLF9/11114/index.m3u8
-#EXTINF:0 group-title="4K / UHD" tvg-id="4805" tvg-rec="7" catchup-days="7" tvg-logo="http://epg.one/img2/4805.png",VF Сериал 4K
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PN72TRC6UNHLF9/11115/index.m3u8
-#EXTINF:0 group-title="4K / UHD" tvg-id="6138" tvg-rec="7" catchup-days="7" tvg-logo="http://epg.one/img2/6138.png",Yosso TV 4K
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PN72TRC6UNHLF9/16153/index.m3u8
-#EXTINF:0 group-title="4K / UHD" tvg-id="7158" tvg-rec="7" catchup-days="7" tvg-logo="http://epg.one/img2/7158.png",Yosso TV Советские Фильмы 4K
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PN72TRC6UNHLF9/19435/index.m3u8
 #EXTINF:0 group-title="4K / UHD" tvg-rec="3" catchup-days="3",Глазами Туриста 4K
 http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/2104/index.m3u8
-#EXTINF:0 group-title="4K / UHD" tvg-rec="3" catchup-days="3",Инсайт ТВ UHD
-http://l7yc3pim.alfalt.fun/iptv/N8XCZUBS8ZU8C6DXVU5MW58Z/5000/index.m3u8
 #EXTINF:0 group-title="4K / UHD" tvg-rec="7" catchup-days="7",НТВ UHD
 http://6blz5c3f.virelloso.top/iptv/BL23R8K282QAY4D2U49CYBDW/213/index.m3u8
-#EXTINF:0 group-title="4K / UHD" tvg-rec="3" catchup-days="3",Окко Футбол UHD
-http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/6554/index.m3u8
+#EXTINF:0 tvg-rec="3" group-title="4K / UHD",Окко Футбол HD
+#EXTGRP:Спорт
+http://66a7f85a.amazzin.pw/iptv/RSZ4CMSH483GSAY2FW9QY54E/6554/index.m3u8
 #EXTINF:0 group-title="4K / UHD" tvg-rec="7" catchup-days="7",РЕН ТВ UHD
 http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/2024/index.m3u8
 #EXTINF:0 group-title="4K / UHD" tvg-rec="3" catchup-days="3",Россия 1 UHD
@@ -189,6 +150,12 @@ http://6blz5c3f.virelloso.top/iptv/BL23R8K282QAY4D2U49CYBDW/9339/index.m3u8
 http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/11052/hlsx/pl.m3u8
 #EXTINF:0 group-title="Кино и сериалы" tvg-id="2138" tvg-rec="3" catchup-days="3" tvg-logo="http://epg.one/img2/2138.png",Bolt Россия HD
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9MSM7C9DAAU53WUVEM8CLGCG/6322/index.m3u8
+#EXTINF:-1 tvg-id="BOX Ghost HD" group-title="Кино и сериалы"  tvg-logo="https://icon.uspeh.my/icon/BOX%20Ghost%20HD.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8428/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="1", BOX Ghost HD
+https://live.uspeh.my/8428/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
+#EXTINF:-1 tvg-id="BOX Mayday HD" group-title="Кино и сериалы"  tvg-logo="https://icon.uspeh.my/icon/BOX%20Mayday%20HD.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8434/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="1", BOX Mayday HD
+https://live.uspeh.my/8434/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
+#EXTINF:-1 tvg-id="BOX Western HD" group-title="Кино и сериалы"  tvg-logo="https://icon.uspeh.my/icon/BOX%20Western%20HD.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8417/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="1", BOX Western HD
+https://live.uspeh.my/8417/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
 #EXTINF:-1 tvg-rec="3" catchup-days="3" group-title="Кино и сериалы" tvg-id="20" tvg-logo="http://epg.propg.net/img/channel_icons/20.png" ,Cinema
 http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/20/hlsx/pl.m3u8
 #EXTINF:-1 tvg-rec="3" catchup-days="3" group-title="Кино и сериалы" tvg-id="44864" tvg-logo="http://epg.propg.net/img/channel_icons/44864.png" ,EPIC Drama HD
@@ -551,8 +518,6 @@ http://l7yc3pim.alfalt.fun/iptv/N8XCZUBS8ZU8C6DXVU5MW58Z/11008/index.m3u8
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PN72TRC6UNHLF9/16063/index.m3u8
 #EXTINF:0 group-title="Кинозалы и марафоны" tvg-rec="3" catchup-days="3" tvg-logo="http://epg.propg.net/img/channel_icons/28488.png",CineMan Пес Лихач
 http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/28488/hlsx/pl.m3u8
-#EXTINF:0 group-title="Кинозалы и марафоны" tvg-id="CineMan ПёС + ЛИХАЧ HD" tvg-rec="1" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8824/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" tvg-logo="https://icon.uspeh.my/icon/cineman-pes.png",CineMan ПёС + ЛИХАЧ HD
-https://live.uspeh.my/8824/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
 #EXTINF:0 group-title="Кинозалы и марафоны" tvg-rec="7" catchup-days="7",CineMan РуКино
 http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/11013/index.m3u8
 #EXTINF:0 group-title="Кинозалы и марафоны" tvg-id="CineMan Сваты HD" tvg-rec="1" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8825/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" tvg-logo="https://icon.uspeh.my/icon/cineman-svaty.png",CineMan Сваты HD
@@ -1423,17 +1388,61 @@ http://l7yc3pim.alfalt.fun/iptv/N8XCZUBS8ZU8C6DXVU5MW58Z/2140/index.m3u8
 http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/9172/index.m3u8
 #EXTINF:-1 tvg-rec="3" group-title="СНГ (Беларусь, Казахстан, Украина и др.)",1+1 Україна FHD UA
 http://sgebmqzq.lunexas.top/iptv/9GB8GBVRVC2TSZ/987/index.m3u8
+#EXTINF:-1 tvg-rec="3" catchup-days="3" group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="53229" tvg-logo="http://epg.propg.net/img/channel_icons/53229.png" ,1+1 Україна HD
+http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/53229/hlsx/pl.m3u8
+#EXTINF:-1 tvg-rec="3" catchup-days="3" group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="27654" tvg-logo="http://epg.propg.net/img/channel_icons/27654.png" ,2+2 HD
+http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/27654/hlsx/pl.m3u8
 #EXTINF:-1 tvg-id="2+2 HD UA" group-title="СНГ (Беларусь, Казахстан, Украина и др.)"  tvg-logo="https://icon.uspeh.my/icon/2+2%20HD%20UA.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8117/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="7", 2+2 HD UA
 https://live.uspeh.my/8117/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
+#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-rec="3" catchup-days="3",31 арна KZ
+http://a1925d27.akadatel.com/iptv/YXSRFLNPU5H57N/2217/index.m3u8
 #EXTINF:-1 tvg-rec="3" group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Eco TV HD UA
 http://sgebmqzq.lunexas.top/iptv/9GB8GBVRVC2TSZ/1006/index.m3u8
+#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="61885" tvg-rec="3" catchup-days="3" tvg-logo="http://epg.propg.net/img/channel_icons/61885.png",Enter-фільм HD
+http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/61885/hlsx/pl.m3u8
+#EXTINF:-1 tvg-rec="3" catchup-days="3" group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="39038" tvg-logo="http://epg.propg.net/img/channel_icons/39038.png" ,FilmUA Drama HD
+http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/39038/hlsx/pl.m3u8
 #EXTINF:-1 tvg-rec="3" group-title="СНГ (Беларусь, Казахстан, Украина и др.)",ICTV HD UA
 http://sgebmqzq.lunexas.top/iptv/9GB8GBVRVC2TSZ/6302/index.m3u8
+#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="54742" tvg-rec="3" catchup-days="3" tvg-logo="http://epg.propg.net/img/channel_icons/54742.png",Iнтер+ HD
+http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/54742/hlsx/pl.m3u8
+#EXTINF:0 tvg-rec="3" group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Qazaqstan KZ
+#EXTGRP:Казахстан | Қазақстан
+http://magnum.amazzin.pw/iptv/5BX4BGWT6LV8LN/2210/index.m3u8
+#EXTINF:-1 tvg-rec="1" catchup-days="1" group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="42848" tvg-logo="http://epg.propg.net/img/channel_icons/42848.png" ,Zoom HD
+http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/42848/hlsx/pl.m3u8
 #EXTINF:-1 tvg-rec="3" group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Zoom UA
 http://sgebmqzq.lunexas.top/iptv/9GB8GBVRVC2TSZ/1000/index.m3u8
+#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-rec="3" catchup-days="3",Алау ТВ KZ
+http://6e4d1ed1.edmonst.net/iptv/ZLRHFYSV5TCUS5FYPSPUR29F/2219/index.m3u8
 #EXTINF:0 tvg-rec="3" group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Апостроф TV HD UA
 #EXTGRP:другие
 http://ultxov4g.streamoras.top/iptv/V5LQDM4CPUCC2C/6373/index.m3u8
+#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="2584" tvg-rec="3" catchup-days="3" tvg-logo="http://epg.one/img2/2584.png",Баҳористон TJ
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9MSM7C9DAAU53WUVEM8CLGCG/2234/index.m3u8
+#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="2538" tvg-rec="3" catchup-days="3" tvg-logo="http://epg.one/img2/2538.png",БЕЛАРУСЬ 1
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9MSM7C9DAAU53WUVEM8CLGCG/2178/index.m3u8
+#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-rec="3" catchup-days="3",Беларусь 1 HD BY
+http://whtndhgv.zyntras.top/iptv/AU383KY57S4EVF/2178/index.m3u8
+#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="2539" tvg-rec="3" catchup-days="3" tvg-logo="http://epg.one/img2/2539.png",БЕЛАРУСЬ 2
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9MSM7C9DAAU53WUVEM8CLGCG/2179/index.m3u8
+#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-rec="3" catchup-days="3",Беларусь 2 HD BY
+http://ub2vjlzp.virelloso.top/iptv/AMGSMZ4AXBSEPM/2179/index.m3u8
+#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="2170" tvg-rec="3" catchup-days="3" tvg-logo="http://epg.one/img2/2170.png",БЕЛАРУСЬ 24
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9MSM7C9DAAU53WUVEM8CLGCG/1061/index.m3u8
+#EXTINF:0 tvg-rec="3" group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Беларусь 24 BY
+#EXTGRP:Беларусь | Беларускія
+http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/1061/index.m3u8
+#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="2540" tvg-rec="3" catchup-days="3" tvg-logo="http://epg.one/img2/2540.png",Беларусь 3 HD
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9MSM7C9DAAU53WUVEM8CLGCG/2180/index.m3u8
+#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-rec="3" catchup-days="3",Беларусь 3 HD BY
+http://a0f4c6f2.cbilant.com/iptv/DM6BHC5K7BAGZQ/2180/index.m3u8
+#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="belarus5" tvg-rec="7" catchup-days="7",БЕЛАРУСЬ 5
+http://ott.watch/stream/M2OKG1JWDY/33.m3u8
+#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="2541" tvg-rec="3" catchup-days="3" tvg-logo="http://epg.one/img2/2541.png",Беларусь 5 HD BY
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9MSM7C9DAAU53WUVEM8CLGCG/2177/index.m3u8
+#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="2294" tvg-rec="3" catchup-days="3" tvg-logo="http://epg.one/img2/2294.png",БелРос BY
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9MSM7C9DAAU53WUVEM8CLGCG/5062/index.m3u8
 #EXTINF:-1 tvg-rec="3" group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Бігуді UA
 http://sgebmqzq.lunexas.top/iptv/9GB8GBVRVC2TSZ/6330/index.m3u8
 #EXTINF:-1 tvg-id="ДІМ HD UA" group-title="СНГ (Беларусь, Казахстан, Украина и др.)"  tvg-logo="https://icon.uspeh.my/icon/%D0%94%D1%96%D0%BC%20HD.png" catchup="default" catchup-days="3" catchup-source="https://live.uspeh.my/8211/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="3", ДІМ HD UA
@@ -1442,294 +1451,89 @@ https://live.uspeh.my/8211/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
 http://sgebmqzq.lunexas.top/iptv/9GB8GBVRVC2TSZ/6321/index.m3u8
 #EXTINF:-1 tvg-rec="3" group-title="СНГ (Беларусь, Казахстан, Украина и др.)",К2 UA
 http://sgebmqzq.lunexas.top/iptv/9GB8GBVRVC2TSZ/930/index.m3u8
-#EXTINF:-1 tvg-id="1+1 Україна HD UA" group-title="СНГ (Беларусь, Казахстан, Украина и др.)"  tvg-logo="https://icon.uspeh.my/icon/1+1%20%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D0%B0%20HD.png" catchup="default" catchup-days="3" catchup-source="https://live.uspeh.my/8482/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="3", 1+1 Україна HD UA
-https://live.uspeh.my/8482/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
-#EXTINF:-1 tvg-id="2+2 HD UA" group-title="СНГ (Беларусь, Казахстан, Украина и др.)"  tvg-logo="https://icon.uspeh.my/icon/2+2%20HD%20UA.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8117/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="7", 2+2 HD UA
-https://live.uspeh.my/8117/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
-#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="1+1 Україна HD UA" tvg-rec="3" catchup="default" catchup-days="3" catchup-source="https://live.uspeh.my/8482/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" tvg-logo="https://icon.uspeh.my/icon/1+1%20%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D0%B0%20HD.png",1+1 Україна HD UA
-https://live.uspeh.my/8482/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
-#EXTINF:-1 tvg-rec="1" catchup-days="1" group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="18015" tvg-logo="http://epg.propg.net/img/channel_icons/18015.png" ,Прямий HD
-http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/18015/hlsx/pl.m3u8
-#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="18015" tvg-rec="1" catchup-days="1" tvg-logo="http://epg.propg.net/img/channel_icons/18015.png",Прямий HD
-http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/18015/hlsx/pl.m3u8
-#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="2096" tvg-rec="3" catchup-days="3" tvg-logo="http://epg.one/img2/2096.png",Еспресо FHD UA
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9MSM7C9DAAU53WUVEM8CLGCG/9073/index.m3u8
-#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="2098" tvg-rec="3" catchup-days="3" tvg-logo="http://epg.one/img2/2098.png",Мега HD UA
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9MSM7C9DAAU53WUVEM8CLGCG/929/index.m3u8
-#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="2099" tvg-logo="http://epg.one/img2/2099.png" tvg-rec="3",К2 UA
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/E4U2DGXEHR9YCA/930/index.m3u8
-#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="2099" tvg-rec="3" catchup-days="3" tvg-logo="http://epg.one/img2/2099.png",К2 HD UA
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9MSM7C9DAAU53WUVEM8CLGCG/930/index.m3u8
-#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="2105" tvg-logo="http://epg.one/img2/2105.png" tvg-rec="3",НТН UA
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/E4U2DGXEHR9YCA/936/index.m3u8
-#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="2105" tvg-rec="3" catchup-days="3" tvg-logo="http://epg.one/img2/2105.png",НТН HD UA
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9MSM7C9DAAU53WUVEM8CLGCG/936/index.m3u8
-#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="2106" tvg-logo="http://epg.one/img2/2106.png" tvg-rec="3",Інтер HD UA
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/E4U2DGXEHR9YCA/1047/index.m3u8
-#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="2106" tvg-rec="3" catchup-days="3" tvg-logo="http://epg.one/img2/2106.png",Інтер HD UA
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9MSM7C9DAAU53WUVEM8CLGCG/1047/index.m3u8
-#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="2123" tvg-rec="3" catchup-days="3" tvg-logo="http://epg.one/img2/2123.png",СК1 UA
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9MSM7C9DAAU53WUVEM8CLGCG/982/index.m3u8
-#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="2147" tvg-rec="3" catchup-days="3" tvg-logo="http://epg.one/img2/2147.png",Перший HD UA
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9MSM7C9DAAU53WUVEM8CLGCG/6376/index.m3u8
-#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="2170" tvg-rec="3" catchup-days="3" tvg-logo="http://epg.one/img2/2170.png",БЕЛАРУСЬ 24
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9MSM7C9DAAU53WUVEM8CLGCG/1061/index.m3u8
-#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="2171" tvg-logo="http://epg.one/img2/2171.png" tvg-rec="3",ТЕТ HD UA
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/E4U2DGXEHR9YCA/6377/index.m3u8
-#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="2171" tvg-rec="3" catchup-days="3" tvg-logo="http://epg.one/img2/2171.png",ТЕТ HD UA
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9MSM7C9DAAU53WUVEM8CLGCG/6377/index.m3u8
-#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="2197" tvg-logo="http://epg.one/img2/2197.png" tvg-rec="3",Бігуді UA
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/E4U2DGXEHR9YCA/6330/index.m3u8
-#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="2197" tvg-rec="3" catchup-days="3" tvg-logo="http://epg.one/img2/2197.png",Бігуді HD UA
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9MSM7C9DAAU53WUVEM8CLGCG/6330/index.m3u8
-#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="2199" tvg-rec="3" catchup-days="3" tvg-logo="http://epg.one/img2/2199.png",ТВА HD (Чернівці) UA
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9MSM7C9DAAU53WUVEM8CLGCG/998/index.m3u8
-#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="2202" tvg-rec="3" catchup-days="3" tvg-logo="http://epg.one/img2/2202.png",ПлюсПлюс HD UA
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9MSM7C9DAAU53WUVEM8CLGCG/6379/index.m3u8
-#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="2210" tvg-rec="3" catchup-days="3" tvg-logo="http://epg.one/img2/2210.png",Сонце UA
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9MSM7C9DAAU53WUVEM8CLGCG/1013/index.m3u8
-#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="2212" tvg-rec="3" catchup-days="3" tvg-logo="http://epg.one/img2/2212.png",Прямий HD UA
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9MSM7C9DAAU53WUVEM8CLGCG/1015/index.m3u8
-#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="2217" tvg-rec="3" catchup-days="3" tvg-logo="http://epg.one/img2/2217.png",Уніaн Серіал HD UA
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9MSM7C9DAAU53WUVEM8CLGCG/1023/index.m3u8
 #EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="2227" tvg-rec="3" catchup-days="3" tvg-logo="http://epg.one/img2/2227.png",Київ HD UA
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9MSM7C9DAAU53WUVEM8CLGCG/1045/index.m3u8
-#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="2294" tvg-rec="3" catchup-days="3" tvg-logo="http://epg.one/img2/2294.png",БелРос BY
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9MSM7C9DAAU53WUVEM8CLGCG/5062/index.m3u8
-#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="2355" tvg-rec="3" catchup-days="3" tvg-logo="http://epg.one/img2/2355.png",Тернопіль 1 HD UA
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9MSM7C9DAAU53WUVEM8CLGCG/975/index.m3u8
-#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="2538" tvg-rec="3" catchup-days="3" tvg-logo="http://epg.one/img2/2538.png",БЕЛАРУСЬ 1
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9MSM7C9DAAU53WUVEM8CLGCG/2178/index.m3u8
-#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="2539" tvg-rec="3" catchup-days="3" tvg-logo="http://epg.one/img2/2539.png",БЕЛАРУСЬ 2
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9MSM7C9DAAU53WUVEM8CLGCG/2179/index.m3u8
-#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="2540" tvg-rec="3" catchup-days="3" tvg-logo="http://epg.one/img2/2540.png",Беларусь 3 HD
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9MSM7C9DAAU53WUVEM8CLGCG/2180/index.m3u8
-#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="2541" tvg-rec="3" catchup-days="3" tvg-logo="http://epg.one/img2/2541.png",Беларусь 5 HD BY
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9MSM7C9DAAU53WUVEM8CLGCG/2177/index.m3u8
-#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="2543" tvg-rec="3" catchup-days="3" tvg-logo="http://epg.one/img2/2543.png",СТВ HD BY
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9MSM7C9DAAU53WUVEM8CLGCG/2184/index.m3u8
-#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="2545" tvg-rec="3" catchup-days="3" tvg-logo="http://epg.one/img2/2545.png",ОНТ FHD BY
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9MSM7C9DAAU53WUVEM8CLGCG/2171/index.m3u8
 #EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="2570" tvg-rec="3" catchup-days="3" tvg-logo="http://epg.one/img2/2570.png",КТК KZ
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9MSM7C9DAAU53WUVEM8CLGCG/2211/index.m3u8
-#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="2576" tvg-rec="3" catchup-days="3" tvg-logo="http://epg.one/img2/2576.png",Хабар HD KZ
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9MSM7C9DAAU53WUVEM8CLGCG/2223/index.m3u8
-#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="2581" tvg-rec="3" catchup-days="3" tvg-logo="http://epg.one/img2/2581.png",ТВ Синамо TJ
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9MSM7C9DAAU53WUVEM8CLGCG/2231/index.m3u8
-#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="2582" tvg-rec="3" catchup-days="3" tvg-logo="http://epg.one/img2/2582.png",Тоҷикистон HD TJ
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9MSM7C9DAAU53WUVEM8CLGCG/2232/index.m3u8
-#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="2583" tvg-rec="3" catchup-days="3" tvg-logo="http://epg.one/img2/2583.png",Сафина HD TJ
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9MSM7C9DAAU53WUVEM8CLGCG/2233/index.m3u8
-#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="2584" tvg-rec="3" catchup-days="3" tvg-logo="http://epg.one/img2/2584.png",Баҳористон TJ
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9MSM7C9DAAU53WUVEM8CLGCG/2234/index.m3u8
-#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="2585" tvg-rec="3" catchup-days="3" tvg-logo="http://epg.one/img2/2585.png",Чахоннамо TJ
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9MSM7C9DAAU53WUVEM8CLGCG/2235/index.m3u8
+#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="2098" tvg-rec="3" catchup-days="3" tvg-logo="http://epg.one/img2/2098.png",Мега HD UA
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9MSM7C9DAAU53WUVEM8CLGCG/929/index.m3u8
 #EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="2640" tvg-rec="3" catchup-days="3" tvg-logo="http://epg.one/img2/2640.png",НТК KZ
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9MSM7C9DAAU53WUVEM8CLGCG/2218/index.m3u8
-#EXTINF:-1 tvg-rec="3" catchup-days="3" group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="27654" tvg-logo="http://epg.propg.net/img/channel_icons/27654.png" ,2+2 HD
-http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/27654/hlsx/pl.m3u8
-#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="28449" tvg-rec="3" catchup-days="3" tvg-logo="http://epg.propg.net/img/channel_icons/28449.png",Оце
-http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/28449/hlsx/pl.m3u8
-#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="2950" tvg-logo="http://epg.one/img2/2950.png" tvg-rec="3",Рибалка FHD UA
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/E4U2DGXEHR9YCA/1058/index.m3u8
-#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="2950" tvg-rec="3" catchup-days="3" tvg-logo="http://epg.one/img2/2950.png",Рибалка FHD UA
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9MSM7C9DAAU53WUVEM8CLGCG/1058/index.m3u8
-#EXTINF:-1 tvg-rec="3" catchup-days="3" group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="29764" tvg-logo="http://epg.propg.net/img/channel_icons/29764.png" ,ТЕТ HD
-http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/29764/hlsx/pl.m3u8
-#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="29764" tvg-rec="3" catchup-days="3" tvg-logo="http://epg.propg.net/img/channel_icons/29764.png",ТЕТ HD
-http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/29764/hlsx/pl.m3u8
-#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="32881" tvg-rec="3" catchup-days="3" tvg-logo="http://epg.propg.net/img/channel_icons/32881.png",Мега HD
-http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/32881/hlsx/pl.m3u8
 #EXTINF:-1 tvg-rec="3" catchup-days="3" group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="32938" tvg-logo="http://epg.propg.net/img/channel_icons/32938.png" ,НТН HD
 http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/32938/hlsx/pl.m3u8
-#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="32938" tvg-rec="3" catchup-days="3" tvg-logo="http://epg.propg.net/img/channel_icons/32938.png",НТН HD
-http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/32938/hlsx/pl.m3u8
-#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="3309" tvg-rec="3" catchup-days="3" tvg-logo="http://epg.one/img2/3309.png",СТБ HD UA
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9MSM7C9DAAU53WUVEM8CLGCG/6304/index.m3u8
+#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="2105" tvg-logo="http://epg.one/img2/2105.png" tvg-rec="3",НТН UA
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/E4U2DGXEHR9YCA/936/index.m3u8
+#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="2545" tvg-rec="3" catchup-days="3" tvg-logo="http://epg.one/img2/2545.png",ОНТ FHD BY
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9MSM7C9DAAU53WUVEM8CLGCG/2171/index.m3u8
+#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="28449" tvg-rec="3" catchup-days="3" tvg-logo="http://epg.propg.net/img/channel_icons/28449.png",Оце
+http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/28449/hlsx/pl.m3u8
 #EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="3351" tvg-logo="http://epg.one/img2/3351.png" tvg-rec="3",Оце HD UA
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/E4U2DGXEHR9YCA/6375/index.m3u8
-#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="3351" tvg-rec="3" catchup-days="3" tvg-logo="http://epg.one/img2/3351.png",Оце HD UA
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9MSM7C9DAAU53WUVEM8CLGCG/6375/index.m3u8
-#EXTINF:-1 tvg-rec="3" catchup-days="3" group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="39038" tvg-logo="http://epg.propg.net/img/channel_icons/39038.png" ,FilmUA Drama HD
-http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/39038/hlsx/pl.m3u8
-#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="4103" tvg-logo="http://epg.one/img2/4103.png" tvg-rec="3",Трофей UA
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/E4U2DGXEHR9YCA/9076/index.m3u8
-#EXTINF:-1 tvg-rec="1" catchup-days="1" group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="42848" tvg-logo="http://epg.propg.net/img/channel_icons/42848.png" ,Zoom HD
-http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/42848/hlsx/pl.m3u8
-#EXTINF:-1 tvg-rec="1" catchup-days="1" group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="46296" tvg-logo="http://epg.propg.net/img/channel_icons/46296.png" ,Перший
-http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/46296/hlsx/pl.m3u8
-#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="46296" tvg-rec="1" catchup-days="1" tvg-logo="http://epg.propg.net/img/channel_icons/46296.png",Перший HD
-http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/46296/hlsx/pl.m3u8
-#EXTINF:-1 tvg-rec="3" catchup-days="3" group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="53229" tvg-logo="http://epg.propg.net/img/channel_icons/53229.png" ,1+1 Україна HD
-http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/53229/hlsx/pl.m3u8
-#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="53229" tvg-rec="3" catchup-days="3" tvg-logo="http://epg.propg.net/img/channel_icons/53229.png",1+1 Україна
-http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/53229/hlsx/pl.m3u8
-#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="54742" tvg-rec="3" catchup-days="3" tvg-logo="http://epg.propg.net/img/channel_icons/54742.png",Iнтер+ HD
-http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/54742/hlsx/pl.m3u8
-#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="61885" tvg-rec="3" catchup-days="3" tvg-logo="http://epg.propg.net/img/channel_icons/61885.png",Enter-фільм HD
-http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/61885/hlsx/pl.m3u8
-#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="8860" tvg-rec="3" catchup-days="3" tvg-logo="http://epg.one/img2/8860.png",Перший Міський HD (Одеса) UA
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9MSM7C9DAAU53WUVEM8CLGCG/981/index.m3u8
-#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="belarus5" tvg-rec="7" catchup-days="7",БЕЛАРУСЬ 5
-http://ott.watch/stream/M2OKG1JWDY/33.m3u8
-#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="xabar" tvg-rec="3" catchup-days="3",Хабар HD
-http://o1nbiadn.megatv.fun/iptv/PDS2THE2VHU8NZ/2223/index.m3u8
-#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-rec="3" catchup-days="3",31 арна KZ
-http://a1925d27.akadatel.com/iptv/YXSRFLNPU5H57N/2217/index.m3u8
-#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-rec="3" catchup-days="3",Алау ТВ KZ
-http://6e4d1ed1.edmonst.net/iptv/ZLRHFYSV5TCUS5FYPSPUR29F/2219/index.m3u8
-#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-rec="3" catchup-days="3",Апостроф TV HD UA
-http://dtfcw0dz.vexiumis.top/iptv/QL63XCPSAXD83XW54XEES2PB/6373/index.m3u8
-#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-rec="3" catchup-days="3",Беларусь 1 HD BY
-http://whtndhgv.zyntras.top/iptv/AU383KY57S4EVF/2178/index.m3u8
-#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-rec="3" catchup-days="3",Беларусь 2 HD BY
-http://ub2vjlzp.virelloso.top/iptv/AMGSMZ4AXBSEPM/2179/index.m3u8
-#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-rec="3" catchup-days="3",Беларусь 24 HD BY
-http://whtndhgv.zyntras.top/iptv/AU383KY57S4EVF/1061/index.m3u8
-#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-rec="3" catchup-days="3",Беларусь 3 HD BY
-http://a0f4c6f2.cbilant.com/iptv/DM6BHC5K7BAGZQ/2180/index.m3u8
-#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-rec="3" catchup-days="3",Первый Карагандинский KZ
-http://ub2vjlzp.virelloso.top/iptv/AMGSMZ4AXBSEPM/2215/index.m3u8
-#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-rec="3" catchup-days="3",ТСВ MD
-http://410f4158.amazzin.pw/iptv/68AS4FKV876R8BCWX6BWAU3E/2466/index.m3u8
-#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-rec="3" catchup-days="3",Туран ТВ KZ
-http://whtndhgv.zyntras.top/iptv/AU383KY57S4EVF/2220/index.m3u8
-#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-rec="7" catchup-days="7",Трофей UA
-http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/9076/index.m3u8
-#EXTINF:0 tvg-rec="3" group-title="СНГ (Беларусь, Казахстан, Украина и др.)",1+1 Україна HD UA
-#EXTGRP:Украина | Українські
-http://21e90456.ucomist.net/iptv/3FTNSL8YDGR472/987/index.m3u8
-#EXTINF:0 tvg-rec="3" group-title="СНГ (Беларусь, Казахстан, Украина и др.)",31 арна KZ
-#EXTGRP:Казахстан | Қазақстан
-http://66a7f85a.amazzin.pw/iptv/RSZ4CMSH483GSAY2FW9QY54E/2217/index.m3u8
-#EXTINF:-1 tvg-rec="3" group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Eco TV HD UA
-http://sgebmqzq.lunexas.top/iptv/9GB8GBVRVC2TSZ/1006/index.m3u8
-#EXTINF:-1 tvg-rec="3" group-title="СНГ (Беларусь, Казахстан, Украина и др.)",ICTV HD UA
-http://sgebmqzq.lunexas.top/iptv/9GB8GBVRVC2TSZ/6302/index.m3u8
-#EXTINF:0 tvg-rec="3" group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Qazaqstan KZ
-#EXTGRP:Казахстан | Қазақстан
-http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/2210/index.m3u8
-#EXTINF:-1 tvg-rec="3" group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Zoom UA
-http://sgebmqzq.lunexas.top/iptv/9GB8GBVRVC2TSZ/1000/index.m3u8
-#EXTINF:0 tvg-rec="3" group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Алау ТВ KZ
-#EXTGRP:Казахстан | Қазақстан
-http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/2219/index.m3u8
-#EXTINF:-1 tvg-rec="3" group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Апостроф TV HD UA
-http://sgebmqzq.lunexas.top/iptv/9GB8GBVRVC2TSZ/6373/index.m3u8
-#EXTINF:0 tvg-rec="3" group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Баҳористон TJ
-#EXTGRP:Таджикистан | Точик
-http://66a7f85a.amazzin.pw/iptv/RSZ4CMSH483GSAY2FW9QY54E/2234/index.m3u8
-#EXTINF:0 tvg-rec="3" group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Беларусь 24 BY
-#EXTGRP:Беларусь | Беларускія
-http://66a7f85a.amazzin.pw/iptv/RSZ4CMSH483GSAY2FW9QY54E/1061/index.m3u8
-#EXTINF:0 tvg-rec="3" group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Еспресо UA
-#EXTGRP:Украина | Українські
-http://21e90456.ucomist.net/iptv/3FTNSL8YDGR472/6311/index.m3u8
-#EXTINF:0 tvg-rec="3" group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Київ UA
-#EXTGRP:Украина | Українські
-http://21e90456.ucomist.net/iptv/3FTNSL8YDGR472/1045/index.m3u8
-#EXTINF:0 tvg-rec="3" group-title="СНГ (Беларусь, Казахстан, Украина и др.)",КТК HD KZ
-#EXTGRP:Казахстан | Қазақстан
-http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/2211/index.m3u8
-#EXTINF:0 tvg-rec="3" group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Мега UA
-#EXTGRP:Украина | Українські
-http://21e90456.ucomist.net/iptv/3FTNSL8YDGR472/929/index.m3u8
-#EXTINF:0 tvg-rec="3" group-title="СНГ (Беларусь, Казахстан, Украина и др.)",НТК KZ
-#EXTGRP:Казахстан | Қазақстан
-http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/2218/index.m3u8
 #EXTINF:0 tvg-rec="3" group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Первый Карагандинский KZ
 #EXTGRP:Казахстан | Қазақстан
-http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/2215/index.m3u8
-#EXTINF:0 tvg-rec="3" group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Перший HD UA
-#EXTGRP:Украина | Українські
-http://21e90456.ucomist.net/iptv/3FTNSL8YDGR472/6376/index.m3u8
-#EXTINF:0 tvg-rec="3" group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Перший Міський HD (Одеса) UA
-#EXTGRP:Украина | Українські
-http://21e90456.ucomist.net/iptv/3FTNSL8YDGR472/981/index.m3u8
-#EXTINF:0 tvg-rec="3" group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Прямий HD UA
-#EXTGRP:Украина | Українські
-http://7ebf9762.ucomist.net/iptv/YEXEMMGCRW877K/1015/index.m3u8
-#EXTINF:0 tvg-rec="3" group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Сафина HD TJ
-#EXTGRP:Таджикистан | Точик
-http://66a7f85a.amazzin.pw/iptv/RSZ4CMSH483GSAY2FW9QY54E/2233/index.m3u8
-#EXTINF:0 tvg-rec="3" group-title="СНГ (Беларусь, Казахстан, Украина и др.)",СК1 UA
-#EXTGRP:Украина | Українські
-http://21e90456.ucomist.net/iptv/3FTNSL8YDGR472/982/index.m3u8
-#EXTINF:0 tvg-rec="3" group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Сонце UA
-#EXTGRP:Украина | Українські
-http://7ebf9762.ucomist.net/iptv/YEXEMMGCRW877K/1013/index.m3u8
-#EXTINF:0 tvg-rec="3" group-title="СНГ (Беларусь, Казахстан, Украина и др.)",СТБ UA
-#EXTGRP:Украина | Українські
-http://21e90456.ucomist.net/iptv/3FTNSL8YDGR472/6304/index.m3u8
-#EXTINF:0 tvg-rec="3" group-title="СНГ (Беларусь, Казахстан, Украина и др.)",ТВ Синамо TJ
-#EXTGRP:Таджикистан | Точик
-http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/2231/index.m3u8
-#EXTINF:0 tvg-rec="3" group-title="СНГ (Беларусь, Казахстан, Украина и др.)",ТВА HD (Чернівці) UA
-#EXTGRP:Украина | Українські
-http://21e90456.ucomist.net/iptv/3FTNSL8YDGR472/998/index.m3u8
-#EXTINF:-1 tvg-rec="3" group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Тернопіль 1 HD UA
-http://sgebmqzq.lunexas.top/iptv/9GB8GBVRVC2TSZ/975/index.m3u8
-#EXTINF:0 tvg-rec="3" group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Тоҷикистон HD TJ
-#EXTGRP:Таджикистан | Точик
-http://66a7f85a.amazzin.pw/iptv/RSZ4CMSH483GSAY2FW9QY54E/2232/index.m3u8
-#EXTINF:0 tvg-rec="3" group-title="СНГ (Беларусь, Казахстан, Украина и др.)",ТСВ MD
-#EXTGRP:Молдавия | Moldovenească
-http://66a7f85a.amazzin.pw/iptv/RSZ4CMSH483GSAY2FW9QY54E/2466/index.m3u8
+http://66a7f85a.amazzin.pw/iptv/RSZ4CMSH483GSAY2FW9QY54E/2215/index.m3u8
+#EXTINF:-1 tvg-rec="1" catchup-days="1" group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="46296" tvg-logo="http://epg.propg.net/img/channel_icons/46296.png" ,Перший
+http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/46296/hlsx/pl.m3u8
+#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="2147" tvg-rec="3" catchup-days="3" tvg-logo="http://epg.one/img2/2147.png",Перший HD UA
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9MSM7C9DAAU53WUVEM8CLGCG/6376/index.m3u8
+#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="8860" tvg-rec="3" catchup-days="3" tvg-logo="http://epg.one/img2/8860.png",Перший Міський HD (Одеса) UA
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9MSM7C9DAAU53WUVEM8CLGCG/981/index.m3u8
+#EXTINF:-1 tvg-rec="1" catchup-days="1" group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="18015" tvg-logo="http://epg.propg.net/img/channel_icons/18015.png" ,Прямий HD
+http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/18015/hlsx/pl.m3u8
+#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="2212" tvg-rec="3" catchup-days="3" tvg-logo="http://epg.one/img2/2212.png",Прямий HD UA
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9MSM7C9DAAU53WUVEM8CLGCG/1015/index.m3u8
+#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="2950" tvg-logo="http://epg.one/img2/2950.png" tvg-rec="3",Рибалка FHD UA
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/E4U2DGXEHR9YCA/1058/index.m3u8
+#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="2583" tvg-rec="3" catchup-days="3" tvg-logo="http://epg.one/img2/2583.png",Сафина HD TJ
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9MSM7C9DAAU53WUVEM8CLGCG/2233/index.m3u8
+#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="2123" tvg-rec="3" catchup-days="3" tvg-logo="http://epg.one/img2/2123.png",СК1 UA
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9MSM7C9DAAU53WUVEM8CLGCG/982/index.m3u8
+#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="2210" tvg-rec="3" catchup-days="3" tvg-logo="http://epg.one/img2/2210.png",Сонце UA
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9MSM7C9DAAU53WUVEM8CLGCG/1013/index.m3u8
+#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="3309" tvg-rec="3" catchup-days="3" tvg-logo="http://epg.one/img2/3309.png",СТБ HD UA
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9MSM7C9DAAU53WUVEM8CLGCG/6304/index.m3u8
+#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="2543" tvg-rec="3" catchup-days="3" tvg-logo="http://epg.one/img2/2543.png",СТВ HD BY
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9MSM7C9DAAU53WUVEM8CLGCG/2184/index.m3u8
+#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="2581" tvg-rec="3" catchup-days="3" tvg-logo="http://epg.one/img2/2581.png",ТВ Синамо TJ
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9MSM7C9DAAU53WUVEM8CLGCG/2231/index.m3u8
+#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="2199" tvg-rec="3" catchup-days="3" tvg-logo="http://epg.one/img2/2199.png",ТВА HD (Чернівці) UA
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9MSM7C9DAAU53WUVEM8CLGCG/998/index.m3u8
+#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="2355" tvg-rec="3" catchup-days="3" tvg-logo="http://epg.one/img2/2355.png",Тернопіль 1 HD UA
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9MSM7C9DAAU53WUVEM8CLGCG/975/index.m3u8
+#EXTINF:-1 tvg-rec="3" catchup-days="3" group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="29764" tvg-logo="http://epg.propg.net/img/channel_icons/29764.png" ,ТЕТ HD
+http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/29764/hlsx/pl.m3u8
+#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="2171" tvg-logo="http://epg.one/img2/2171.png" tvg-rec="3",ТЕТ HD UA
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/E4U2DGXEHR9YCA/6377/index.m3u8
+#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="2582" tvg-rec="3" catchup-days="3" tvg-logo="http://epg.one/img2/2582.png",Тоҷикистон HD TJ
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9MSM7C9DAAU53WUVEM8CLGCG/2232/index.m3u8
+#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="4103" tvg-logo="http://epg.one/img2/4103.png" tvg-rec="3",Трофей UA
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/E4U2DGXEHR9YCA/9076/index.m3u8
+#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-rec="3" catchup-days="3",ТСВ MD
+http://410f4158.amazzin.pw/iptv/68AS4FKV876R8BCWX6BWAU3E/2466/index.m3u8
 #EXTINF:0 tvg-rec="3" group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Туран ТВ KZ
 #EXTGRP:Казахстан | Қазақстан
-http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/2220/index.m3u8
-#EXTINF:0 tvg-rec="3" group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Уніaн Серіал HD UA
-#EXTGRP:Украина | Українські
-http://21e90456.ucomist.net/iptv/3FTNSL8YDGR472/1023/index.m3u8
-#EXTINF:0 tvg-rec="3" group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Хабар HD KZ
-#EXTGRP:Казахстан | Қазақстан
-http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/2223/index.m3u8
-#EXTINF:0 tvg-rec="3" group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Чахоннамо TJ
-#EXTGRP:Таджикистан | Точик
-http://66a7f85a.amazzin.pw/iptv/RSZ4CMSH483GSAY2FW9QY54E/2235/index.m3u8
-#EXTINF:-1 tvg-rec="3" group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Київ UA
-http://sgebmqzq.lunexas.top/iptv/9GB8GBVRVC2TSZ/1045/index.m3u8
-#EXTINF:-1 tvg-rec="3" group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Мега UA
-http://sgebmqzq.lunexas.top/iptv/9GB8GBVRVC2TSZ/929/index.m3u8
-#EXTINF:-1 tvg-rec="3" group-title="СНГ (Беларусь, Казахстан, Украина и др.)",НТН UA
-http://sgebmqzq.lunexas.top/iptv/9GB8GBVRVC2TSZ/936/index.m3u8
-#EXTINF:-1 tvg-rec="3" group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Оце HD UA
-http://sgebmqzq.lunexas.top/iptv/9GB8GBVRVC2TSZ/6375/index.m3u8
-#EXTINF:-1 tvg-rec="3" group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Перший HD UA
-http://sgebmqzq.lunexas.top/iptv/9GB8GBVRVC2TSZ/6376/index.m3u8
-#EXTINF:-1 tvg-rec="3" group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Перший Міський HD (Одеса) UA
-http://sgebmqzq.lunexas.top/iptv/9GB8GBVRVC2TSZ/981/index.m3u8
-#EXTINF:-1 tvg-id="Прямий HD UA" group-title="СНГ (Беларусь, Казахстан, Украина и др.)"  tvg-logo="https://icon.uspeh.my/icon/%D0%9F%D1%80%D1%8F%D0%BC%D0%B8%D0%B9%20HD.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8284/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="7", Прямий HD UA
-https://live.uspeh.my/8284/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
-#EXTINF:-1 tvg-rec="3" group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Рибалка FHD UA
-http://sgebmqzq.lunexas.top/iptv/9GB8GBVRVC2TSZ/1058/index.m3u8
-#EXTINF:-1 tvg-rec="3" group-title="СНГ (Беларусь, Казахстан, Украина и др.)",СК1 UA
-http://sgebmqzq.lunexas.top/iptv/9GB8GBVRVC2TSZ/982/index.m3u8
-#EXTINF:-1 tvg-rec="3" group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Сонце UA
-http://sgebmqzq.lunexas.top/iptv/9GB8GBVRVC2TSZ/1013/index.m3u8
-#EXTINF:-1 tvg-rec="3" group-title="СНГ (Беларусь, Казахстан, Украина и др.)",СТБ UA
-http://sgebmqzq.lunexas.top/iptv/9GB8GBVRVC2TSZ/6304/index.m3u8
-#EXTINF:-1 tvg-rec="3" group-title="СНГ (Беларусь, Казахстан, Украина и др.)",ТВА HD (Чернівці) UA
-http://sgebmqzq.lunexas.top/iptv/9GB8GBVRVC2TSZ/998/index.m3u8
-#EXTINF:-1 tvg-rec="3" group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Тернопіль 1 HD UA
-http://sgebmqzq.lunexas.top/iptv/9GB8GBVRVC2TSZ/975/index.m3u8
-#EXTINF:-1 tvg-rec="3" group-title="СНГ (Беларусь, Казахстан, Украина и др.)",ТЕТ HD UA
-http://sgebmqzq.lunexas.top/iptv/9GB8GBVRVC2TSZ/6377/index.m3u8
-#EXTINF:0 tvg-rec="3" group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Трофей UA
-#EXTGRP:Познавательные
-http://rumis.akadatel.com/iptv/DW7LVT93YXVUAB/9076/index.m3u8
-#EXTINF:-1 tvg-rec="3" group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Уніaн Серіал HD UA
-http://sgebmqzq.lunexas.top/iptv/9GB8GBVRVC2TSZ/1023/index.m3u8
-#EXTINF:-1 tvg-rec="3" group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Інтер HD UA
-http://sgebmqzq.lunexas.top/iptv/9GB8GBVRVC2TSZ/1047/index.m3u8
+http://66a7f85a.amazzin.pw/iptv/RSZ4CMSH483GSAY2FW9QY54E/2220/index.m3u8
+#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="2217" tvg-rec="3" catchup-days="3" tvg-logo="http://epg.one/img2/2217.png",Уніaн Серіал HD UA
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9MSM7C9DAAU53WUVEM8CLGCG/1023/index.m3u8
+#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="xabar" tvg-rec="3" catchup-days="3",Хабар HD
+http://o1nbiadn.megatv.fun/iptv/PDS2THE2VHU8NZ/2223/index.m3u8
+#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="2576" tvg-rec="3" catchup-days="3" tvg-logo="http://epg.one/img2/2576.png",Хабар HD KZ
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9MSM7C9DAAU53WUVEM8CLGCG/2223/index.m3u8
+#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="2585" tvg-rec="3" catchup-days="3" tvg-logo="http://epg.one/img2/2585.png",Чахоннамо TJ
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9MSM7C9DAAU53WUVEM8CLGCG/2235/index.m3u8
+#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="2106" tvg-logo="http://epg.one/img2/2106.png" tvg-rec="3",Інтер HD UA
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/E4U2DGXEHR9YCA/1047/index.m3u8
 #EXTINF:0 group-title="Религиозные" tvg-rec="3" catchup-days="3",МузСоюз
 http://6blz5c3f.virelloso.top/iptv/BL23R8K282QAY4D2U49CYBDW/2137/index.m3u8
-#EXTINF:0 group-title="Религиозные" tvg-rec="3" catchup-days="3",Надежда SD
-http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/2153/index.m3u8
-#EXTINF:0 group-title="Религиозные" tvg-rec="7" catchup-days="7",Союз
-http://6blz5c3f.virelloso.top/iptv/BL23R8K282QAY4D2U49CYBDW/2016/index.m3u8
-#EXTINF:0 group-title="Религиозные" tvg-rec="3" catchup-days="3",Союзный
-http://whtndhgv.zyntras.top/iptv/AU383KY57S4EVF/5062/index.m3u8
+#EXTINF:0 tvg-rec="3" group-title="Религиозные",Надежда
+#EXTGRP:Общие
+http://66a7f85a.amazzin.pw/iptv/RSZ4CMSH483GSAY2FW9QY54E/2116/index.m3u8
+#EXTINF:0 tvg-rec="7" group-title="Религиозные",Союз
+#EXTGRP:Общие
+http://66a7f85a.amazzin.pw/iptv/RSZ4CMSH483GSAY2FW9QY54E/2016/index.m3u8
+#EXTINF:0 tvg-rec="3" group-title="Религиозные",Союзный
+#EXTGRP:Беларусь | Беларускія
+http://66a7f85a.amazzin.pw/iptv/RSZ4CMSH483GSAY2FW9QY54E/5062/index.m3u8
 #EXTINF:0 group-title="Религиозные" tvg-id="61548" tvg-rec="3" catchup-days="3" tvg-logo="http://epg.propg.net/img/channel_icons/61548.png",ТБ HD
 http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/61548/hlsx/pl.m3u8
 #EXTINF:0 group-title="Религиозные" tvg-rec="3" catchup-days="3",ХУЗУР ТВ
@@ -1770,6 +1574,8 @@ http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/5010/index.m3u8
 http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/5013/index.m3u8
 #EXTINF:0 group-title="18+" tvg-rec="3" catchup-days="3",Playboy TV
 http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/527/index.m3u8
+#EXTINF:-1 tvg-rec="3" group-title="18+",Private TV
+http://sgebmqzq.lunexas.top/iptv/9GB8GBVRVC2TSZ/243/index.m3u8
 #EXTINF:0 group-title="18+" tvg-rec="3" catchup-days="3",Redlight HD
 http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/242/index.m3u8
 #EXTINF:0 group-title="18+" tvg-rec="7" catchup-days="7",StrahTV Extasy HD
