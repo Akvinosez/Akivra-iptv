@@ -9,6 +9,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: akivra-iptv-git-push
+  cancel-in-progress: false
+
 jobs:
   heal-and-update:
     runs-on: ubuntu-latest
@@ -21,10 +25,12 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: Self-heal playlists by ranking ALL backup mirrors
+      - name: Smart self-heal (stub detector + quarantine + resurrection + README status)
         run: |
-          python3 - << 'EOF'
+          python3 -u - << 'EOF'
           import gzip
+          import hashlib
+          import json
           import os
           import re
           import ssl
@@ -34,7 +40,8 @@ jobs:
           import urllib.request
           from collections import defaultdict
           from concurrent.futures import ThreadPoolExecutor, as_completed
-          from urllib.parse import urljoin, urlparse
+          from datetime import datetime, timedelta, timezone
+          from urllib.parse import parse_qs, urljoin, urlparse
 
           TARGET_FILES = [
               "tv_archive_ottplay.m3u",
@@ -47,6 +54,11 @@ jobs:
               "russian_iptv_archive_only.m3u",
           ]
           LINKS_FILE = "links.txt"
+          STRIKES_FILE = ".dead_strikes.json"
+          REMOVED_FILE = ".removed_channels.json"
+          README_FILE = "README.md"
+          REPO_SLUG = os.environ.get("GITHUB_REPOSITORY", "Akvinosez/Akivra-iptv")
+
           FALLBACK_MIRROR_URLS = [
               "https://raw.githubusercontent.com/CrocoUser/zabava-project/refs/heads/main/zabava-full.m3u",
               "https://raw.githubusercontent.com/CrocoUser/zabava-project/refs/heads/main/zabava-reg.m3u",
@@ -60,14 +72,156 @@ jobs:
           DOWNLOAD_TIMEOUT = 8.0
           WORKERS = 100
           DEAD_DOMAIN_FAIL_LIMIT = 25
+          STUB_MIN_CHANNELS = 3       # Одинаковый видео-хэш на 3+ разных каналах одного токена = заглушка
+          MAX_DEAD_STRIKES = 2        # Удаляем только после 2 подряд неудачных проверок (12 часов)
+
           HEADERS_DEFAULT = {"User-Agent": "Mozilla/5.0 (SMART-TV; Linux; Tizen 5.0) AppleWebKit/537.36"}
           HEADERS_WINK = {"User-Agent": "WINK"}
           STRICT_SSL = ssl.create_default_context()
           BAD_CODECS = ("av01", "vp09", "vp9", "hev1", "hvc1")
+          BAD_DOMAINS = ("af-stream.com", "af-play.com", "antifriz")
+          STUB_WORDS = ("expired", "zaglushka", "nosignal", "no_signal", "subscription", "/stub", "stub.", "/ban.", "blocked.")
 
           dom_lock = threading.Lock()
           dom_fails = defaultdict(int)
           dom_ok = defaultdict(int)
+
+          stub_lock = threading.Lock()
+          stub_sources = set()   # (host, token) помеченные как заглушка
+          stub_hashes = set()    # SHA-256 хэши подтверждённых видео-заглушек
+          stub_report = []       # Для отчёта в README.md
+
+          CAT_ORDER = [
+              "Самара",
+              "Федеральные",
+              "4K / UHD",
+              "Новости",
+              "Кино и сериалы",
+              "Кинозалы и марафоны",
+              "Фильмы (VOD)",
+              "Сериалы (VOD)",
+              "Спорт",
+              "Познавательные и природа",
+              "Детские и мультфильмы",
+              "Развлекательные и юмор",
+              "Музыка",
+              "Региональные РФ",
+              "СНГ (Беларусь, Казахстан, Украина и др.)",
+              "Религиозные",
+              "Веб-камеры",
+              "18+",
+              "Другие русские",
+          ]
+          FEDERAL_KEYS = {
+              "первый", "первыйканал", "россия1", "матч", "нтв", "пятый", "пятыйканал",
+              "россияк", "культура", "россия24", "карусель", "отр", "твцентр", "твц",
+              "рен", "спас", "стс", "домашний", "тв3", "пятница", "звезда", "мир",
+              "тнт", "муз", "че", "ю", "солнце", "суббота", "тнт4", "стсlove",
+          }
+          ADULT_KW = (
+              "18+", "взросл", "xxx", "erotic", "эротик", "brazzers", "playboy", "redlight",
+              "penthouse", "hustler", "dorcel", "vivid", "erox", "extasy", "nuart", "o-la-la",
+              "русская ночь", "шалун", "клубнич", "порно", "хардкор", "анал", "секс", "sex",
+              "публичн", "голая", "голые", "bare", "boobs", "разврат", "попки", "сиськ",
+              "оргия", "нимфоман", "стриптиз", "минет", "лесби", "milf", "bdsm", "бдсм",
+              "фетиш", "эротич", "интим", "ох-ах", "порочн", "блуд", "искушен", "соблазн",
+          )
+          REGIONS_RF_KW = (
+              "архыз", "бст", "волга", "калмык", "крым", "сочи", "приморь", "владивосток",
+              "тульск", "забайкал", "рязан", "татарстан", "тнв", "башкортостан", "кубан",
+              "дон 24", "ростов", "сибирь", "новосибирск", "екатеринбург", "свердлов", "урал",
+              "челябинск", "перм", "тюмен", "сургут", "югра", "ямал", "омск", "томск", "красноярск",
+              "иркутск", "хабаровск", "камчатк", "сахалин", "магадан", "якут", "бурят", "алтай",
+              "барнаул", "кемеров", "кузбасс", "воронеж", "липецк", "белгород", "курск", "орел",
+              "брянск", "смоленск", "калуг", "тверь", "тверск", "ярослав", "костром", "иваново",
+              "владимир", "нижний новгород", "пенз", "саратов", "ульяновск", "оренбург",
+              "астрахан", "волгоград", "ставропол", "кавказ", "чечн", "дагестан", "осети",
+              "ингуш", "карел", "мурманск", "архангельск", "вологд", "псков", "новгород",
+              "калининград", "петербург", "спб", "лентв", "подмосков", "москва", "удмурт",
+              "ижевск", "чуваш", "чебоксар", "марий", "мордов", "киров", "коми", "сыктывкар",
+              "курган", "хакас", "абакан", "чита", "благовещенск", "биробиджан", "элист",
+              "отв ", "ткр ", "ртк ", "нтк ", "гтрк", "губерния", "первый областной",
+          )
+          CIS_KW = (
+              " ua", " by", " kz", " tj", " uz", " az", " am", " md", " kg",
+              "беларусь", "онт", "ств ", "ртр-беларусь", "нтв-беларусь", "украин", "україн",
+              "1+1", "2+2", "ictv", "стб", "новий канал", "новый канал", "інтер", "нтн",
+              "мега ", "оце ", "прямий", "еспресо", "перший", "суспільне", "тет ", "уніан",
+              "казахстан", "хабар", "ктк", "алау", "астана", "qazaq", "qazsport", "сафина",
+          )
+          HALLS_PREFIXES = (
+              "vf ", "strahtv ", "[sc]", "top ", "gl ", "mm ", "bcu ", "cineman", "yosso",
+              "kli ", "kinowalk", "kinopro", "зал ", "кинозал", "триколор", "sky ", "viju",
+              "tv1000", "tv 1000", "filmbox", "hbo", "amedia", "fox ", "sony ",
+          )
+          WEBCAM_KW = (
+              "камера", "веб-камера", "webcam", "площадь", "набережная", "перекресток",
+              "перекрёсток", "проспект", "улица ", "бульвар", "пляж", "порт ", "аэропорт",
+              "котельники ", "озерск ", "озёрск ", "трасса ", "вид на ",
+          )
+
+          def recategorize(name: str, old_cat: str, url: str) -> str:
+              nl, ul = name.lower().strip(), url.lower()
+              if old_cat == "Самара" or any(k in nl for k in ("самара", "тольятти", "сызрань")) or "rt-vlg-samara" in ul:
+                  return "Самара"
+              if old_cat == "18+" or any(k in nl for k in ADULT_KW):
+                  return "18+"
+              if re.search(r"\b(\d+\s*сезон|\d+\s*серия|серия\s*\d+|криминальная россия|следствие вели)\b", nl):
+                  return "Сериалы (VOD)"
+              if re.search(r"\((?:19\d\d|20[0-2]\d)\)", nl) or re.search(r"\b(?:19\d\d|20[0-2]\d)\s*$", nl) or ul.endswith((".mp4", ".mkv", ".avi")):
+                  return "Фильмы (VOD)"
+              if any(k in nl for k in WEBCAM_KW) or ("cam" in ul and any(x in ul for x in ("webcam", "/cam", "camera"))):
+                  return "Веб-камеры"
+              if old_cat == "4K / UHD" or re.search(r"\b(4k|uhd|2160p)\b", nl):
+                  return "4K / UHD"
+              if old_cat == "Федеральные" or canon_key(name).replace("_p1", "") in FEDERAL_KEYS:
+                  return "Федеральные"
+              if old_cat == "Религиозные" or any(k in nl for k in ("религи", "союз", "три ангела", "тбн", "вера", "благовест", "надежда", "cnl", "хузур")):
+                  return "Религиозные"
+              if nl.startswith(HALLS_PREFIXES) or any(k in nl for k in ("(триколор)", "зал ", "strahtv", "[sc]", "кинозал", "марафон")):
+                  return "Кинозалы и марафоны"
+              if old_cat == "Новости" or any(k in nl for k in ("новост", "news", "рбк", "известия", "москва 24", "мир 24", "rt doc", "360", "euronews", "24 канал")):
+                  return "Новости"
+              if old_cat == "Спорт" or any(k in nl for k in ("спорт", "sport", "матч", "кхл", "футбол", "хоккей", "бокс", "боец", "ufc", "удар", "волейбол", "eurosport", "setanta", "старт", "экстрим", "киберспорт", "мяч", "арена", "теннис", "гольф", "mma", "мма")):
+                  return "Спорт"
+              if old_cat in ("Детские", "Детские и мультфильмы") or any(k in nl for k in ("детск", "мульт", "тижи", "tiji", "gulli", "рыжий", "стс kids", "малыш", "супергерои", "nickelodeon", "cartoon", "disney", "аниме", "anime", "смайл", "карусель", "kids", "junior")) or nl in ("о!", "о! hd"):
+                  return "Детские и мультфильмы"
+              if old_cat == "Кино и сериалы" or any(k in nl for k in ("кино", "фильм", "сериал", "cinema", "movie", "душевное", "комедийн", "любимое", "наше ", "про любовь", "индия", "камеди", "комедия", "боевик", "ужас", "фантастик", "детектив", "драма", "мелодрам", "триллер", "ностальги", "ретро", "bolt", "феникс", "иллюзион", "премьер", "голливуд", "hollywood", "paramount", "дом кино", "мосфильм", "победа")):
+                  return "Кино и сериалы"
+              if old_cat in ("Познавательные", "Познавательные и природа") or any(k in nl for k in ("познават", "наука", "история", "моя планета", "живая планета", "discovery", "national geographic", "nat geo", "animal planet", "viasat", "охот", "рыболов", "здоровое", "доктор", "бобёр", "бобер", "загородная", "еда", "кухня", "авто", "драйв", "оружие", "путешеств", "приключен", "космос", "дикий", "зоо ", "лапки", "живи", "т24", "природа", "nature", "планета", "ратник", "арсенал", "усадьб", "365 дней")):
+                  return "Познавательные и природа"
+              if old_cat == "Музыка" or any(k in nl for k in ("музык", "music", "mtv", "ru.tv", "ру.тв", "жара", "бридж", "bridge", "шансон", "европа плюс", "тнт music", "1hd", "record", "rock", "viva", "ля-минор", "ретро фм", "хит фм", "диско", "джаз", "mezzo", "vh1")):
+                  return "Музыка"
+              if old_cat in ("Развлекательные", "Развлекательные и юмор") or any(k in nl for k in ("развлеч", "юмор", "квн", "сарафан", "анекдот", "2x2", "2х2", "релакс", "камин", "аквариум", "шоу", "стендап", "уральские", "квартал")):
+                  return "Развлекательные и юмор"
+              if any(k in nl for k in CIS_KW):
+                  return "СНГ (Беларусь, Казахстан, Украина и др.)"
+              if any(k in nl for k in REGIONS_RF_KW):
+                  return "Региональные РФ"
+              return "Другие русские"
+
+          KNOWN_CATEGORIES = set()
+          if os.path.exists("categories.json"):
+              try:
+                  with open("categories.json", "r", encoding="utf-8") as _cf:
+                      _cd = json.load(_cf)
+                      if isinstance(_cd, dict):
+                          KNOWN_CATEGORIES = {k for k in _cd.keys() if k != "Другие русские"}
+              except Exception:
+                  KNOWN_CATEGORIES = set()
+
+          def apply_category(ext: str, url: str):
+              old_cat = _attr(ext, "group-title")
+              name = get_name(ext)
+              if old_cat and old_cat in KNOWN_CATEGORIES:
+                  new_cat = old_cat
+              else:
+                  new_cat = recategorize(name, old_cat, url)
+              if re.search(r'group-title="[^"]*"', ext, re.I):
+                  new_ext = re.sub(r'group-title="[^"]*"', f'group-title="{new_cat}"', ext, count=1, flags=re.I)
+              else:
+                  new_ext = re.sub(r"^(#EXTINF:[^\s,]+)", rf'\1 group-title="{new_cat}"', ext, count=1)
+              return new_cat, name.lower(), new_ext
 
           def _attr(text: str, key: str) -> str:
               m = re.search(rf'\b{re.escape(key)}="([^"]*)"', text, re.I)
@@ -94,11 +248,29 @@ jobs:
               n = aliases.get(n, n)
               return f"{n}_p1" if (n and has_plus1) else n
 
+          def source_key(url: str) -> tuple:
+              """Выделяет связку (домен, токен), чтобы блокировать только просроченный токен, а не весь домен."""
+              u = urlparse(url)
+              host = u.netloc.lower()
+              path = u.path
+              for pat in (r"/iptv/([^/]+)/", r"/s/([^/]+)/", r"/~([^/]+)/", r"/stream/([^/]+)/", r"/play/\d+/([^/]+)/"):
+                  m = re.search(pat, path, re.I)
+                  if m:
+                      return (host, m.group(1))
+              qs = parse_qs(u.query)
+              for k in ("token", "key", "auth", "wmsAuthSign"):
+                  if k in qs and qs[k]:
+                      return (host, qs[k][0][:32])
+              return (host, "")
+
+          def is_token_url(url: str) -> bool:
+              return bool(source_key(url)[1]) or any(t in url.lower() for t in ("token=", "hash=", "/~", "/iptv/"))
+
           def is_tizen_ok(url: str) -> bool:
               u = url.lower()
               if not u.startswith(("http://", "https://")):
                   return False
-              if "jmp2.uk" in u or ".mpd" in u:
+              if "jmp2.uk" in u or ".mpd" in u or any(b in u for b in BAD_DOMAINS):
                   return False
               return True
 
@@ -169,13 +341,22 @@ jobs:
                   max_bw = max(max_bw, int(m.group(1)))
               return max_h, max_bw
 
-          def deep_check_and_score(url: str, is_arch: bool, prefer_archive: bool, allow_403: bool = True):
-              """Проверяет видео-сегмент и возвращает (ok, score) для сравнения зеркал между собой."""
+          def probe_stream(url: str, is_arch: bool, prefer_archive: bool, allow_403: bool = True):
+              """Возвращает (status, score, seg_hash), где status in {'ok', 'stub', 'dead'}."""
+              u_low = url.lower()
+              if any(b in u_low for b in BAD_DOMAINS) or any(w in u_low for w in STUB_WORDS):
+                  return "stub", 0.0, ""
+
+              skey = source_key(url)
+              with stub_lock:
+                  if skey in stub_sources:
+                      return "stub", 0.0, ""
+
               dom = urlparse(url).netloc.lower()
               if not allow_403:
                   with dom_lock:
                       if dom_ok[dom] == 0 and dom_fails[dom] >= DEAD_DOMAIN_FAIL_LIMIT:
-                          return False, 0.0
+                          return "dead", 0.0, ""
 
               t0 = time.monotonic()
               height, bw = 576, 0
@@ -183,9 +364,11 @@ jobs:
                   data, cur_url, ctype = fetch(url, 12288)
                   if not data or b"<html" in data[:200].lower() or "text/html" in ctype:
                       raise ValueError("html")
+                  if any(w in cur_url.lower() for w in STUB_WORDS):
+                      return "stub", 0.0, ""
 
                   t_seg0 = time.monotonic()
-                  seg_bytes = len(data)
+                  seg_data = data
 
                   if data.lstrip().startswith(b"#EXTM3U"):
                       txt = data.decode("utf-8", errors="ignore")
@@ -199,7 +382,10 @@ jobs:
                       if not refs:
                           raise ValueError("empty")
                       if ".m3u8" in refs[0].lower() or "#EXT-X-STREAM-INF" in txt:
-                          d2, u2, _ = fetch(urljoin(cur_url, refs[0]), 12288)
+                          v_url = urljoin(cur_url, refs[0])
+                          if any(w in v_url.lower() for w in STUB_WORDS):
+                              return "stub", 0.0, ""
+                          d2, u2, _ = fetch(v_url, 12288)
                           if not d2 or not d2.lstrip().startswith(b"#EXTM3U"):
                               raise ValueError("bad variant")
                           t2 = d2.decode("utf-8", errors="ignore")
@@ -214,40 +400,58 @@ jobs:
                           base_u = cur_url
                       if not seg_refs:
                           raise ValueError("no seg")
+                      seg_url = urljoin(base_u, seg_refs[0])
+                      if any(w in seg_url.lower() for w in STUB_WORDS):
+                          return "stub", 0.0, ""
                       t_seg0 = time.monotonic()
-                      seg_data, _, seg_ct = fetch(urljoin(base_u, seg_refs[0]), 24576)
+                      seg_data, _, seg_ct = fetch(seg_url, 24576)
                       if not seg_data or "text/html" in seg_ct or not looks_like_video(seg_data):
                           raise ValueError("bad seg")
-                      seg_bytes = len(seg_data)
                   else:
-                      if not looks_like_video(data):
+                      if not looks_like_video(seg_data):
                           raise ValueError("not ts")
+
+                  seg_hash = hashlib.sha256(seg_data[:16384]).hexdigest()[:24]
+                  with stub_lock:
+                      if seg_hash in stub_hashes:
+                          return "stub", 0.0, seg_hash
 
                   with dom_lock:
                       dom_ok[dom] += 1
 
                   elapsed = time.monotonic() - t0
                   seg_dt = max(0.03, time.monotonic() - t_seg0)
-                  kbps = (seg_bytes / 1024.0) / seg_dt
-                  u_low = url.lower()
+                  kbps = (len(seg_data) / 1024.0) / seg_dt
 
                   quality_score = height * 1.5 + (bw / 10000.0)
                   speed_score = min(kbps, 2000.0) * 0.25 + max(0.0, (TIMEOUT - elapsed)) * 200.0
-                  clean_bonus = 250.0 if (".m3u8" in u_low and not any(t in u_low for t in ("token=", "hash=", "~"))) else 0.0
+                  open_cdn_bonus = 400.0 if (".m3u8" in u_low and not is_token_url(url)) else 0.0
                   arch_bonus = (2000.0 if prefer_archive else 180.0) if (is_arch or "ngenix.net" in u_low) else 0.0
-                  return True, quality_score + speed_score + clean_bonus + arch_bonus
+                  return "ok", quality_score + speed_score + open_cdn_bonus + arch_bonus, seg_hash
               except urllib.error.HTTPError as e:
                   if allow_403 and e.code == 403:
-                      return True, 1.0
+                      return "ok", 1.0, ""
                   with dom_lock:
                       dom_fails[dom] += 1
-                  return False, 0.0
+                  return "dead", 0.0, ""
               except Exception:
                   with dom_lock:
                       dom_fails[dom] += 1
-                  return False, 0.0
+                  return "dead", 0.0, ""
 
-          # 1. Собираем пул запасных зеркал из russian_iptv_ready.m3u (все дубликаты) + links.txt
+          def load_json(path: str) -> dict:
+              if not os.path.exists(path):
+                  return {}
+              try:
+                  with open(path, "r", encoding="utf-8") as f:
+                      return json.load(f)
+              except Exception:
+                  return {}
+
+          strikes = load_json(STRIKES_FILE)
+          removed = load_json(REMOVED_FILE)
+
+          # 1. Собираем резервный пул из russian_iptv_ready.m3u + links.txt
           reserve_pool = defaultdict(list)
           seen_pair = set()
 
@@ -263,6 +467,32 @@ jobs:
                   reserve_pool[ck].append((has_archive(ext, u), u))
                   cnt += 1
               return cnt
+
+          if os.path.exists("reserve_pool.json"):
+              try:
+                  with open("reserve_pool.json", "r", encoding="utf-8") as _rf:
+                      _rp = json.load(_rf)
+                  _rp_added = 0
+                  if isinstance(_rp, dict):
+                      for _k, _items in _rp.items():
+                          if not isinstance(_items, list):
+                              continue
+                          for _m in _items:
+                              if not isinstance(_m, dict):
+                                  continue
+                              _u = str(_m.get("url") or "").strip()
+                              _n = str(_m.get("name") or "").strip()
+                              if not _u or not is_tizen_ok(_u):
+                                  continue
+                              _ck = canon_key(_n) if _n else _k
+                              if not _ck or (_ck, _u) in seen_pair:
+                                  continue
+                              seen_pair.add((_ck, _u))
+                              reserve_pool[_ck].append((bool(_m.get("has_archive", False)), _u))
+                              _rp_added += 1
+                  print(f"Резерв из reserve_pool.json: +{_rp_added} проверенных зеркал.")
+              except Exception as ex:
+                  print(f"[Ошибка чтения] reserve_pool.json: {ex}")
 
           for rfile in RESERVE_FILES:
               if not os.path.exists(rfile):
@@ -288,7 +518,6 @@ jobs:
               print(f"Загружено {len(mirror_urls)} самообновляемых ссылок из {LINKS_FILE}.")
           else:
               mirror_urls = list(FALLBACK_MIRROR_URLS)
-              print(f"{LINKS_FILE} не найден — использую {len(mirror_urls)} базовых ссылок.")
 
           def download_source(murl: str):
               try:
@@ -298,8 +527,8 @@ jobs:
               except Exception:
                   return murl, []
 
+          ok_sources = 0
           if mirror_urls:
-              ok_sources = 0
               total_from_links = 0
               with ThreadPoolExecutor(max_workers=25) as ex:
                   for _, entries in ex.map(download_source, mirror_urls):
@@ -308,33 +537,12 @@ jobs:
                           total_from_links += add_to_pool(entries)
               print(f"Из links.txt ответило {ok_sources}/{len(mirror_urls)} источников: +{total_from_links} новых зеркал.")
 
-          print(f"Итого в резервном пуле: {len(reserve_pool)} уникальных каналов.")
+          print(f"Итого в резервном пуле: {len(reserve_pool)} уникальных каналов.\n")
 
-          # 2. Проверяем каждый канал; если упал — проверяем ВСЕ запасные зеркала без лимита и берём ЛУЧШЕЕ
-          def check_or_heal(idx, ext, extras, url, prefer_archive: bool):
-              ok, _ = deep_check_and_score(url, has_archive(ext, url), prefer_archive, allow_403=True)
-              if ok:
-                  return (idx, "ok", ext, extras, url)
-
-              ck = canon_key(get_name(ext))
-              alts = reserve_pool.get(ck, [])
-
-              best_url = None
-              best_score = -1.0
-              for is_arch, alt_url in alts:
-                  if alt_url == url:
-                      continue
-                  a_ok, a_score = deep_check_and_score(alt_url, is_arch, prefer_archive, allow_403=False)
-                  if a_ok and a_score > best_score:
-                      best_score = a_score
-                      best_url = alt_url
-
-              if best_url:
-                  new_extras = [x for x in extras if not x.startswith("#EXTVLCOPT:http-user-agent=")]
-                  if "ngenix.net" in best_url.lower():
-                      new_extras.append("#EXTVLCOPT:http-user-agent=WINK")
-                  return (idx, "healed", ext, new_extras, best_url)
-              return (idx, "dead", ext, extras, url)
+          # 2. Обрабатываем целевые плейлисты: проверка -> заглушки -> лечение -> воскрешение
+          new_strikes = {}
+          global_active_cks = set()
+          readme_rows = []
 
           for fn in TARGET_FILES:
               if not os.path.exists(fn):
@@ -349,40 +557,247 @@ jobs:
               header = first_line if first_line.startswith("#EXTM3U") else "#EXTM3U"
               parsed = parse_m3u_entries(raw_text)
               entries = [(i, ext, extras, url) for i, (ext, extras, url) in enumerate(parsed)]
+              print(f"--- Проверяю {fn} ({len(entries)} каналов) ---")
 
-              kept, healed_cnt, dead_cnt = [], 0, 0
+              # Проход 1: проверка текущих ссылок + сбор хэшей сегментов
+              pass1 = {}
+              hash_map = defaultdict(set)
+
+              def check_one(item):
+                  idx, ext, extras, url = item
+                  st, sc, h = probe_stream(url, has_archive(ext, url), prefer_archive, allow_403=True)
+                  return idx, st, sc, h
+
               with ThreadPoolExecutor(max_workers=WORKERS) as ex:
-                  futs = [ex.submit(check_or_heal, idx, e, exs, u, prefer_archive) for idx, e, exs, u in entries]
+                  futs = [ex.submit(check_one, item) for item in entries]
+                  done = 0
                   for f in as_completed(futs):
-                      idx, status, e, exs, u = f.result()
-                      if status == "ok":
-                          kept.append((idx, e, exs, u))
-                      elif status == "healed":
-                          kept.append((idx, e, exs, u))
-                          healed_cnt += 1
-                      else:
-                          dead_cnt += 1
+                      done += 1
+                      idx, st, sc, h = f.result()
+                      pass1[idx] = (st, sc, h)
+                      if st == "ok" and h:
+                          _, ext, _, url = entries[idx]
+                          ck = canon_key(get_name(ext))
+                          if ck:
+                              hash_map[(source_key(url), h)].add(ck)
+                      if done % 1000 == 0 or done == len(entries):
+                          print(f"  [Проход 1] Проверено {done}/{len(entries)}")
+
+              for (skey, h), cks in hash_map.items():
+                  if len(cks) >= STUB_MIN_CHANNELS:
+                      with stub_lock:
+                          stub_sources.add(skey)
+                          stub_hashes.add(h)
+                      tok_label = f"токен `{skey[1][:8]}...`" if skey[1] else "без токена"
+                      msg = f"`{skey[0]}` ({tok_label}) — заглушка на {len(cks)} каналах"
+                      if msg not in stub_report:
+                          stub_report.append(msg)
+                      print(f"  [ЗАГЛУШКА] {msg}")
+
+              need_heal = []
+              kept = []
+              kept_cks = set()
+              for idx, ext, extras, url in entries:
+                  st, sc, h = pass1[idx]
+                  skey = source_key(url)
+                  if st == "ok" and (skey in stub_sources or (h and h in stub_hashes)):
+                      st = "stub"
+                  if st == "ok":
+                      kept.append((idx, ext, extras, url))
+                      ck = canon_key(get_name(ext))
+                      if ck:
+                          kept_cks.add(ck)
+                          global_active_cks.add(ck)
+                  else:
+                      need_heal.append((idx, ext, extras, url, st))
+
+              print(f"  [Проход 2] Требуют замены: {len(need_heal)} (из них заглушек: {sum(1 for x in need_heal if x[4] == 'stub')})")
+
+              healed_cnt = 0
+              quarantined_cnt = 0
+              dead_cnt = 0
+
+              def heal_one(item):
+                  idx, ext, extras, url, reason = item
+                  ck = canon_key(get_name(ext))
+                  alts = reserve_pool.get(ck, [])
+                  best_url = None
+                  best_score = -1.0
+
+                  for is_arch, alt_url in alts:
+                      if alt_url == url:
+                          continue
+                      a_st, a_sc, _ = probe_stream(alt_url, is_arch, prefer_archive, allow_403=False)
+                      if a_st == "ok" and a_sc > best_score:
+                          best_score = a_sc
+                          best_url = alt_url
+
+                  if best_url:
+                      new_extras = [x for x in extras if not x.startswith("#EXTVLCOPT:http-user-agent=")]
+                      if "ngenix.net" in best_url.lower():
+                          new_extras.append("#EXTVLCOPT:http-user-agent=WINK")
+                      return (idx, "healed", ext, new_extras, best_url, reason)
+                  return (idx, "unhealed", ext, extras, url, reason)
+
+              if need_heal:
+                  with ThreadPoolExecutor(max_workers=WORKERS) as ex:
+                      futs = [ex.submit(heal_one, item) for item in need_heal]
+                      done = 0
+                      for f in as_completed(futs):
+                          done += 1
+                          idx, res_st, ext, extras, url, reason = f.result()
+                          ck = canon_key(get_name(ext))
+                          if res_st == "healed":
+                              kept.append((idx, ext, extras, url))
+                              healed_cnt += 1
+                              if ck:
+                                  kept_cks.add(ck)
+                                  global_active_cks.add(ck)
+                                  removed.pop(f"{fn}::{ck}", None)
+                          else:
+                              if reason == "stub":
+                                  dead_cnt += 1
+                                  if ck:
+                                      rkey = f"{fn}::{ck}"
+                                      prev_dead = removed.get(rkey, {}).get("dead_urls", [])
+                                      if url not in prev_dead:
+                                          prev_dead.append(url)
+                                      removed[rkey] = {"fn": fn, "ck": ck, "ext": ext, "extras": extras, "dead_urls": prev_dead[-15:]}
+                              else:
+                                  prev = int(strikes.get(url, 0)) + 1
+                                  if prev < MAX_DEAD_STRIKES:
+                                      new_strikes[url] = prev
+                                      kept.append((idx, ext, extras, url))
+                                      quarantined_cnt += 1
+                                      if ck:
+                                          kept_cks.add(ck)
+                                          global_active_cks.add(ck)
+                                  else:
+                                      dead_cnt += 1
+                                      if ck:
+                                          rkey = f"{fn}::{ck}"
+                                          prev_dead = removed.get(rkey, {}).get("dead_urls", [])
+                                          if url not in prev_dead:
+                                              prev_dead.append(url)
+                                          removed[rkey] = {"fn": fn, "ck": ck, "ext": ext, "extras": extras, "dead_urls": prev_dead[-15:]}
+                          if done % 200 == 0 or done == len(need_heal):
+                              print(f"  [Лечение] Обработано {done}/{len(need_heal)} | вылечено: {healed_cnt}")
+
+              # Проход 3: умное воскрешение ранее удалённых каналов (проверяем только НОВЫЕ зеркала)
+              revive_candidates = [
+                  (rkey, rec) for rkey, rec in list(removed.items())
+                  if rec.get("fn") == fn and rec.get("ck") not in kept_cks and rec.get("ck") not in global_active_cks
+              ]
+              revived_cnt = 0
+
+              def try_revive(pair):
+                  rkey, rec = pair
+                  ck = rec["ck"]
+                  dead_set = set(rec.get("dead_urls", []))
+                  alts = [
+                      (is_arch, u) for is_arch, u in reserve_pool.get(ck, [])
+                      if u not in dead_set and (not prefer_archive or is_arch)
+                  ]
+                  if not alts:
+                      return None
+                  best_url, best_score = None, -1.0
+                  for is_arch, alt_url in alts:
+                      a_st, a_sc, _ = probe_stream(alt_url, is_arch, prefer_archive, allow_403=False)
+                      if a_st == "ok" and a_sc > best_score:
+                          best_score = a_sc
+                          best_url = alt_url
+                  if best_url:
+                      new_extras = [x for x in rec.get("extras", []) if not x.startswith("#EXTVLCOPT:http-user-agent=")]
+                      if "ngenix.net" in best_url.lower():
+                          new_extras.append("#EXTVLCOPT:http-user-agent=WINK")
+                      return (rkey, ck, rec["ext"], new_extras, best_url)
+                  return None
+
+              if revive_candidates:
+                  next_idx = len(entries) + 1
+                  with ThreadPoolExecutor(max_workers=WORKERS) as ex:
+                      for res in ex.map(try_revive, revive_candidates):
+                          if res:
+                              rkey, ck, ext, new_extras, best_url = res
+                              kept.append((next_idx, ext, new_extras, best_url))
+                              next_idx += 1
+                              kept_cks.add(ck)
+                              global_active_cks.add(ck)
+                              removed.pop(rkey, None)
+                              revived_cnt += 1
+                  if revived_cnt:
+                      print(f"  [Воскрешение] Вернулось в строй каналов: {revived_cnt}")
 
               if len(entries) > 0 and len(kept) == 0:
                   print(f"[Защита] {fn}: 0 ответов — пропуск перезаписи.")
                   continue
 
-              kept.sort(key=lambda x: x[0])
+              # Умная автосортировка по 19 категориям (внутри каждой категории — по алфавиту)
+              cat_rank = {c: i for i, c in enumerate(CAT_ORDER)}
+              sorted_kept = []
+              for _, e, exs, u in kept:
+                  cat, low_name, new_e = apply_category(e, u)
+                  sorted_kept.append((cat_rank.get(cat, 999), low_name, new_e, exs, u))
+              sorted_kept.sort(key=lambda x: (x[0], x[1]))
+
               with open(fn, "w", encoding="utf-8") as f:
                   f.write(header + "\n")
-                  for _, e, exs, u in kept:
+                  for _, _, e, exs, u in sorted_kept:
                       f.write(e + "\n")
                       for x in exs:
                           f.write(x + "\n")
                       f.write(u + "\n")
 
-              print(f"[OK] {fn}: было {len(entries)} | осталось {len(kept)} | заменено на лучшее зеркало: {healed_cnt} | удалено: {dead_cnt}")
+              print(f"[OK] {fn}: было {len(entries)} | осталось {len(kept)} | вылечено: {healed_cnt} | воскрешено: {revived_cnt} | карантин: {quarantined_cnt} | удалено: {dead_cnt}\n")
+              readme_rows.append((fn, len(kept), healed_cnt, revived_cnt, quarantined_cnt, dead_cnt))
+
+          with open(STRIKES_FILE, "w", encoding="utf-8") as f:
+              json.dump(new_strikes, f, ensure_ascii=False, indent=2)
+          with open(REMOVED_FILE, "w", encoding="utf-8") as f:
+              json.dump(removed, f, ensure_ascii=False, indent=2)
+
+          # 3. Обновляем сводку в README.md по самарскому времени (UTC+4)
+          samara_now = datetime.now(timezone(timedelta(hours=4))).strftime("%d.%m.%Y %H:%M (Самара, UTC+4)")
+          md = [
+              f"# {REPO_SLUG.split('/')[-1]}",
+              "",
+              f"**Последняя автопроверка:** {samara_now}  ",
+              f"**Резервный пул зеркал:** {len(reserve_pool)} уникальных каналов (источников `links.txt`: {ok_sources}/{len(mirror_urls)})",
+              "",
+              "## Актуальные плейлисты для OTT-Play FOSS",
+              "",
+              "| Плейлист | Каналов | Вылечено | Воскрешено | Карантин | Удалено | Прямая ссылка |",
+              "|---|---:|---:|---:|---:|---:|---|",
+          ]
+          for fn, cnt, h_cnt, r_cnt, q_cnt, d_cnt in readme_rows:
+              raw_url = f"https://raw.githubusercontent.com/{REPO_SLUG}/main/{fn}"
+              md.append(f"| `{fn}` | {cnt} | {h_cnt} | {r_cnt} | {q_cnt} | {d_cnt} | [Raw]({raw_url}) |")
+
+          if os.path.exists("vod_movies_tizen_ok.m3u"):
+              vod_url = f"https://raw.githubusercontent.com/{REPO_SLUG}/main/vod_movies_tizen_ok.m3u"
+              md.append(f"| `vod_movies_tizen_ok.m3u` | VOD | — | — | — | — | [Raw]({vod_url}) |")
+
+          if stub_report:
+              md.append("")
+              md.append("## Обнаруженные и заменённые заглушки")
+              md.append("")
+              for line in stub_report[:20]:
+                  md.append(f"- {line}")
+
+          with open(README_FILE, "w", encoding="utf-8") as f:
+              f.write("\n".join(md) + "\n")
+          print(f"Сводка обновлена в {README_FILE}.")
           EOF
 
-      - name: Commit healed playlists
+      - name: Commit healed playlists and status
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add tv_archive_ottplay.m3u tv_live_only_ottplay.m3u samara_region_archive_ottplay.m3u 2>/dev/null || true
-          git diff --staged --quiet || git commit -m "Auto-heal OTT-Play FOSS playlists"
-          git push
+          git add tv_archive_ottplay.m3u tv_live_only_ottplay.m3u samara_region_archive_ottplay.m3u .dead_strikes.json .removed_channels.json README.md 2>/dev/null || true
+          if ! git diff --staged --quiet; then
+            git commit -m "Auto-heal OTT-Play FOSS playlists"
+            git pull --rebase --autostash origin main
+            git push
+          else
+            echo "Изменений нет."
+          fi
