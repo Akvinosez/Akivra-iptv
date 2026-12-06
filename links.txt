@@ -1,3 +1,4 @@
+https://raw.githubusercontent.com/ngrch/iptv/main/ru.m3u
 https://raw.githubusercontent.com/MaximKiselev/iptv/main/playlist.m3u
 https://raw.githubusercontent.com/dvm1975/IPTV/main/Playlist.m3u
 https://gist.githubusercontent.com/endfilma/844dbf7b98d43f6400c21854f4c87517/raw
@@ -756,8 +757,6 @@ https://raw.githubusercontent.com/CrocoUser/zabava-project/refs/heads/main/zabav
 https://raw.githubusercontent.com/IPTVRU2026/IPTVMIR/main/IPTV_MEGA_PLAYLIST.m3u
 https://raw.githubusercontent.com/Nexterr-origin/simpleTV-Playlists/main/regions
 https://iptv-org.github.io/iptv/subdivisions/ru-sam.m3u
-
-# === ДОБАВЛЕНО ИЗ TELEGRAM ===
 http://185485.dns11.eu:80/get.php?username=mustafa89755145&password=mustafa970134&type=m3u_plus
 http://184585.ipturk.eu:80/get.php?username=alvin1&password=021121a1&type=m3u_plus
 http://184585.ipturk.eu:80/get.php?username=joshr&password=fUoNWg3oaM&type=m3u_plus
@@ -860,3 +859,4 @@ http://pl.ru-tv.site/99ec4336/a5d8054f/vod.m3u
 https://www.dropbox.com/scl/fi/ow2ss0cbb4cr7rv5yze2f/kinomix.m3u8?rlkey=6t7o3fynv5kw9cyg54672fxk5&st=jtanmrin&dl=1
 http://pl.ru-tv.site/7c18299e/762248b2/vod.m3u
 http://pl.ru-tv.site/7c18299e/762248b2/tv.m3u
+http://www.base-net.ru/iptv/tv-base.m3u

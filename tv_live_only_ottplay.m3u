@@ -1,4 +1,4 @@
-#EXTM3U url-tvg="https://iptvx.one/EPG,http://epg.one/epg.xml.gz,https://dearbulut.github.io/iptv/epg/ru.xml.gz"
+#EXTM3U
 #EXTINF:0 group-title="Самара",450 (Самара)
 http://6blz5c3f.virelloso.top/iptv/BL23R8K282QAY4D2U49CYBDW/19347/index.m3u8
 #EXTINF:0 group-title="Самара",Самара 24
@@ -50,8 +50,6 @@ http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/30151/index.m3u8
 http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/30162/index.m3u8
 #EXTINF:0 group-title="4K / UHD",Yosso TV 4K HDR
 http://l7yc3pim.alfalt.fun/iptv/N8XCZUBS8ZU8C6DXVU5MW58Z/31620/index.m3u8
-#EXTINF:0 group-title="4K / UHD",Русский Экстрим UHD 4K
-http://prokazov.ottolok.net/iptv/R3A7B6MZZFDCUL/5003/index.m3u8
 #EXTINF:0 group-title="Новости" tvg-logo="https://cdn.teleon.tv/logo/100-news-ua.jpg",100% News (Одесса)
 http://85.238.112.40:8810/hls_sec/239.33.16.32-.m3u8
 #EXTINF:0 group-title="Новости",360 (Иркутск)
@@ -82,8 +80,6 @@ http://osnmedia.servicecdn.ru/streams/17603_88089/1080n/index.m3u8
 http://osnmedia.servicecdn.ru/streams/17603_88089/playlist.m3u8
 #EXTINF:0 group-title="Новости",Радио Свобода HD
 https://rferl-ingest.akamaized.net/hls/live/2121773/tvmc08-radio/playlist_1080.m3u8
-#EXTINF:0 group-title="Новости" tvg-id="743" tvg-logo="http://epg.one/img2/743.png",РБК HD 50
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9MSM7C9DAAU53WUVEM8CLGCG/10029/index.m3u8
 #EXTINF:0 group-title="Новости",Хабар 24
 http://o1nbiadn.megatv.fun/iptv/PDS2THE2VHU8NZ/2225/index.m3u8
 #EXTINF:0 group-title="Кино и сериалы" tvg-id="movi",-Ужасы-
@@ -342,8 +338,6 @@ http://dmi3y-tv.online/hls/film/VOSTOCHNY_VETER3.m3u8
 http://dmi3y-tv.online/hls/film/VOSTOCHNY_VETER4.m3u8
 #EXTINF:0 group-title="Кино и сериалы",Восточный ветер [ГЕРМАНИЯ/2013]
 http://dmi3y-tv.online/hls/film/VOSTOCHNY_VETER.m3u8
-#EXTINF:0 group-title="Кино и сериалы",Время [США/2021]
-http://dmi3y-tv.online/hls/film/VREMYA.m3u8
 #EXTINF:0 group-title="Кино и сериалы",Время первых [РОССИЯ/2017]
 http://dmi3y-tv.online/hls/film/VREMYA_PERVYH.m3u8
 #EXTINF:0 group-title="Кино и сериалы",Все ждут Рождество 2: Люси и магический кристалл [США/2020]
@@ -620,8 +614,6 @@ http://dmi3y-tv.online/hls/film/LUCHSHIY_STRELOK.m3u8
 http://dmi3y-tv.online/hls/film/LYUDI_V_CHERNOM.m3u8
 #EXTINF:0 group-title="Кино и сериалы",Люди в черном. Интернэшнл [США/2019]
 http://dmi3y-tv.online/hls/film/LYUDI_V_CHERNOM_INT.m3u8
-#EXTINF:0 group-title="Кино и сериалы",мама! [США/2017]
-http://dmi3y-tv.online/hls/film/MAMA.m3u8
 #EXTINF:0 group-title="Кино и сериалы",Мара. Пожиратель снов [США/2018]
 http://dmi3y-tv.online/hls/film/MARA_POZHIRATEL_SNOV.m3u8
 #EXTINF:0 group-title="Кино и сериалы",Матрица [США/1999]
@@ -1152,8 +1144,6 @@ http://s2.00x00.es/12002/index.m3u8?token=541452D7C056
 http://s2.00x00.es/12134/index.m3u8?token=541452D7C056
 #EXTINF:0 group-title="Кинозалы и марафоны",[Sc] Карпов
 http://s2.00x00.es/12039/index.m3u8?token=541452D7C056
-#EXTINF:0 group-title="Кинозалы и марафоны",[Sc] Кинг Конг
-http://s2.00x00.es/12071/index.m3u8?token=541452D7C056
 #EXTINF:0 group-title="Кинозалы и марафоны",[Sc] Короче
 http://s2.00x00.es/12034/index.m3u8?token=541452D7C056
 #EXTINF:0 group-title="Кинозалы и марафоны",[Sc] Кошмар на улице Вязов
@@ -1170,16 +1160,12 @@ http://s2.00x00.es/12133/index.m3u8?token=541452D7C056
 http://s2.00x00.es/12027/index.m3u8?token=541452D7C056
 #EXTINF:0 group-title="Кинозалы и марафоны",[Sc] Лунтик и его друзья
 http://s2.00x00.es/12116/index.m3u8?token=541452D7C056
-#EXTINF:0 group-title="Кинозалы и марафоны",[Sc] Люди в черном
-http://s2.00x00.es/20958/index.m3u8?token=541452D7C056
 #EXTINF:0 group-title="Кинозалы и марафоны",[Sc] Люди Икс
 http://s2.00x00.es/11982/index.m3u8?token=541452D7C056
 #EXTINF:0 group-title="Кинозалы и марафоны",[Sc] Мажор
 http://s2.00x00.es/12015/index.m3u8?token=541452D7C056
 #EXTINF:0 group-title="Кинозалы и марафоны",[Sc] Майк Тайсон
 http://s2.00x00.es/12400/index.m3u8?token=541452D7C056
-#EXTINF:0 group-title="Кинозалы и марафоны",[Sc] Матрица
-http://s2.00x00.es/20959/index.m3u8?token=541452D7C056
 #EXTINF:0 group-title="Кинозалы и марафоны",[Sc] Маша и медведь
 http://s2.00x00.es/12105/index.m3u8?token=541452D7C056
 #EXTINF:0 group-title="Кинозалы и марафоны",[Sc] Мегачелюсти
@@ -1192,8 +1178,6 @@ http://s2.00x00.es/12103/index.m3u8?token=541452D7C056
 http://s2.00x00.es/12200/index.m3u8?token=541452D7C056
 #EXTINF:0 group-title="Кинозалы и марафоны",[Sc] Мир! Дружба! Жвачка!
 http://s2.00x00.es/12016/index.m3u8?token=541452D7C056
-#EXTINF:0 group-title="Кинозалы и марафоны",[Sc] Миссия не выполнима
-http://s2.00x00.es/11996/index.m3u8?token=541452D7C056
 #EXTINF:0 group-title="Кинозалы и марафоны",[Sc] Морские дьяволы
 http://s2.00x00.es/12036/index.m3u8?token=541452D7C056
 #EXTINF:0 group-title="Кинозалы и марафоны",[Sc] Невский
@@ -1202,8 +1186,6 @@ http://s2.00x00.es/12032/index.m3u8?token=541452D7C056
 http://s2.00x00.es/12107/index.m3u8?token=541452D7C056
 #EXTINF:0 group-title="Кинозалы и марафоны",[Sc] Обитель зла
 http://s2.00x00.es/20991/index.m3u8?token=541452D7C056
-#EXTINF:0 group-title="Кинозалы и марафоны",[Sc] Парк Юрского периода
-http://s2.00x00.es/11995/index.m3u8?token=541452D7C056
 #EXTINF:0 group-title="Кинозалы и марафоны",[Sc] Первый отдел
 http://s2.00x00.es/12031/index.m3u8?token=541452D7C056
 #EXTINF:0 group-title="Кинозалы и марафоны",[Sc] Пила
@@ -1266,8 +1248,6 @@ http://s2.00x00.es/12028/index.m3u8?token=541452D7C056
 http://s2.00x00.es/11973/index.m3u8?token=541452D7C056
 #EXTINF:0 group-title="Кинозалы и марафоны",[Sc] Симпсоны
 http://s2.00x00.es/12123/index.m3u8?token=541452D7C056
-#EXTINF:0 group-title="Кинозалы и марафоны",[Sc] Солдаты
-http://s2.00x00.es/12063/index.m3u8?token=541452D7C056
 #EXTINF:0 group-title="Кинозалы и марафоны",[Sc] Сумерки. Сага.
 http://s2.00x00.es/11985/index.m3u8?token=541452D7C056
 #EXTINF:0 group-title="Кинозалы и марафоны",[Sc] Супермэн
@@ -1300,8 +1280,6 @@ http://s2.00x00.es/12020/index.m3u8?token=541452D7C056
 http://s2.00x00.es/12113/index.m3u8?token=541452D7C056
 #EXTINF:0 group-title="Кинозалы и марафоны",[Sc] ЧОП
 http://s2.00x00.es/12007/index.m3u8?token=541452D7C056
-#EXTINF:0 group-title="Кинозалы и марафоны",[Sc] Шеф
-http://s2.00x00.es/12030/index.m3u8?token=541452D7C056
 #EXTINF:0 group-title="Кинозалы и марафоны",[Sc] Щенячий патруль
 http://s2.00x00.es/12125/index.m3u8?token=541452D7C056
 #EXTINF:0 group-title="Кинозалы и марафоны",[Sc] Экипаж 314
@@ -1338,8 +1316,6 @@ http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9MSM7C9DAAU53WUVEM8CLGCG
 http://6blz5c3f.virelloso.top/iptv/BL23R8K282QAY4D2U49CYBDW/16083/index.m3u8
 #EXTINF:0 group-title="Кинозалы и марафоны" tvg-id="4761" tvg-logo="http://epg.one/img2/4761.png",BCU Romantic OLD
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9MSM7C9DAAU53WUVEM8CLGCG/18052/index.m3u8
-#EXTINF:0 group-title="Кинозалы и марафоны",BCU Russia 90s HD
-http://l7yc3pim.alfalt.fun/iptv/N8XCZUBS8ZU8C6DXVU5MW58Z/31658/index.m3u8
 #EXTINF:0 group-title="Кинозалы и марафоны",BCU Survival OLD
 http://l7yc3pim.alfalt.fun/iptv/N8XCZUBS8ZU8C6DXVU5MW58Z/17020/index.m3u8
 #EXTINF:0 group-title="Кинозалы и марафоны",BCU Кинозал Premiere 1 HD
@@ -1356,8 +1332,6 @@ http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/20089/index.m3u8
 http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/20090/index.m3u8
 #EXTINF:0 group-title="Кинозалы и марафоны" tvg-logo="https://ip-tv.dev/images/ico/cineman-melodrama.png",CineMan Melodrama
 http://bde.online24.pm/play/13007/855C055F42798FB/video.m3u8
-#EXTINF:0 group-title="Кинозалы и марафоны" tvg-logo="http://epg.propg.net/img/channel_icons/63729.png",Cineman Дубляж СССР
-http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/63729/hlsx/pl.m3u8
 #EXTINF:0 group-title="Кинозалы и марафоны",CineMan Фитнес
 http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/31629/index.m3u8
 #EXTINF:0 group-title="Кинозалы и марафоны",Filmbox Arthouse
@@ -1380,8 +1354,6 @@ http://88.212.15.50/live/test_filmbox_extra_hd_hun_atk_1200/playlist.m3u8
 #EXTINF:0 group-title="Кинозалы и марафоны" tvg-id="FILMBOXPlusEmotion.pl@Czechia" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bemotion.png",FILMBOX+ Emotion Czechia
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
 http://88.212.15.50/live/test_film_boxextra_hd_hevc/playlist.m3u8
-#EXTINF:0 group-title="Кинозалы и марафоны",FILMBOX+ Festival
-http://6blz5c3f.virelloso.top/iptv/BL23R8K282QAY4D2U49CYBDW/32111/index.m3u8
 #EXTINF:0 group-title="Кинозалы и марафоны",FilmBox+ Festival UA
 http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/31807/index.m3u8
 #EXTINF:0 group-title="Кинозалы и марафоны" tvg-id="FILMBOXPlusHits.pl" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bhits.png",FILMBOX+ Hits
@@ -1697,38 +1669,22 @@ http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/19133/index.m3u8
 http://r9jgzc02.russtv.net/iptv/RDXD2KKG257QK5/9308/index.m3u8
 #EXTINF:0 group-title="Кинозалы и марафоны",Sky Sport Tennis HD DE
 http://yv6ghakp.lunexas.top/iptv/NEKDSS7S3VY6D2/32013/index.m3u8
-#EXTINF:0 group-title="Кинозалы и марафоны",Sky Sports Action HD UK
-http://dtfcw0dz.vexiumis.top/iptv/QL63XCPSAXD83XW54XEES2PB/7340/index.m3u8
 #EXTINF:0 group-title="Кинозалы и марафоны",SKY SPORTS CRICKET
 https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=t2h4sRICXQG7iZ2MXV5wfA&e=2090147041&scheme=https
-#EXTINF:0 group-title="Кинозалы и марафоны",Sky Sports Cricket HD UK
-http://dtfcw0dz.vexiumis.top/iptv/QL63XCPSAXD83XW54XEES2PB/7343/index.m3u8
 #EXTINF:0 group-title="Кинозалы и марафоны",Sky Sports F1
 http://s2.00x00.es/10415/index.m3u8?token=541452D7C056
-#EXTINF:0 group-title="Кинозалы и марафоны",Sky Sports F1 HD UK
-http://dtfcw0dz.vexiumis.top/iptv/QL63XCPSAXD83XW54XEES2PB/7342/index.m3u8
 #EXTINF:0 group-title="Кинозалы и марафоны",Sky Sports football HD
 http://31.43.191.125:8080/restream/restream/1671
-#EXTINF:0 group-title="Кинозалы и марафоны",Sky Sports Football HD UK
-http://dtfcw0dz.vexiumis.top/iptv/QL63XCPSAXD83XW54XEES2PB/7336/index.m3u8
 #EXTINF:0 group-title="Кинозалы и марафоны",Sky Sports Golf
 https://bl.rutube.ru/livestream/a7a17d6b994f02a80aebd69435266b58/index.m3u8?s=QlDGGSeRpIgNBOWtmyO8mg&e=2081939624&scheme=https
-#EXTINF:0 group-title="Кинозалы и марафоны",Sky Sports Golf HD UK
-http://dtfcw0dz.vexiumis.top/iptv/QL63XCPSAXD83XW54XEES2PB/7344/index.m3u8
 #EXTINF:0 group-title="Кинозалы и марафоны",Sky Sports mix
 http://31.43.191.125:8080/restream/restream/1670
-#EXTINF:0 group-title="Кинозалы и марафоны",Sky Sports Mix HD UK
-http://dtfcw0dz.vexiumis.top/iptv/QL63XCPSAXD83XW54XEES2PB/7339/index.m3u8
 #EXTINF:0 group-title="Кинозалы и марафоны",SKY SPORTS NFL UK
 http://prokazov.ottolok.net/iptv/R3A7B6MZZFDCUL/7340/index.m3u8
 #EXTINF:0 group-title="Кинозалы и марафоны" tvg-id="sky-sports-apl",Sky Sports Premier League
 https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=VTRUkOoboAjxI9jvDh0T6w&e=2083580154&scheme=https
-#EXTINF:0 group-title="Кинозалы и марафоны",Sky Sports Premier League HD UK
-http://dtfcw0dz.vexiumis.top/iptv/QL63XCPSAXD83XW54XEES2PB/7335/index.m3u8
 #EXTINF:0 group-title="Кинозалы и марафоны",Sky Sports Racing
 https://bl.rutube.ru/livestream/362d68a2d5d5b48dbf23522573e64d57/index.m3u8?s=zoN0G-w-ZaJOC6z8nTt1sw&e=2090147042&scheme=https
-#EXTINF:0 group-title="Кинозалы и марафоны",Sky Sports Racing HD UK
-http://dtfcw0dz.vexiumis.top/iptv/QL63XCPSAXD83XW54XEES2PB/7341/index.m3u8
 #EXTINF:0 group-title="Кинозалы и марафоны",Sky Sports Tennis
 https://bl.rutube.ru/livestream/5f5dc9d64b43dfc740e92f2bdf2b0d38/index.m3u8?s=ydYOoj-r8m58g-gEwCxJRg&e=2069285080&scheme=https
 #EXTINF:0 group-title="Кинозалы и марафоны",Sky Sports Tennis HD 50 UK
@@ -2133,10 +2089,6 @@ https://river-ntv-ihome-d485.rtbcdn.ru/hls-vod/gXf8uSHPC1MKCa-Scfictw/1797109006
 https://s4.mvzd.ru/content/4b/nu/28_Weeks_Later_2007_1080p_BluRay_2xRus_Ukr_Eng_HDCLUB-SbR_1080p.m3u8
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://1rus.ru/content/p2/q8/1200x675_720x406.webp",300 спартанцев (1962)
 https://s5.mvzd.ru/content/fx/wx/Trista_spartantsev_1962_DivX_DVDRip_Kinozal_TV_1080p.m3u8
-#EXTINF:0 group-title="Фильмы (VOD)",Сладкие Волосатые Киски 2 / Hairy Pies 2 - 2017, 3rd Degree
-https://video1.tizam.cc/files/2501373/hairy_pies_2.mp4
-#EXTINF:0 group-title="Фильмы (VOD)",My First Black Gang Bang / Моя Первая Черная Групповушка (2016, 3rd Degree)
-https://video1.tizam.cc/films/My-First-Black-Gang-Bang.mp4
 #EXTINF:0 group-title="Фильмы (VOD)",4 Мужчины Bо Mне
 https://video1.tizam.cc/films/4_muzhchiny_bo_mne1.mp4
 #EXTINF:0 group-title="Фильмы (VOD)",5 Оттенков от Private
@@ -2160,14 +2112,8 @@ https://o1.anwap.be/ohls/CYbyWEJKKwdIdvam_kUL6Q/1745204953/9_aprelya-14098_(anwa
 https://o7.anwap.be/ohls/_TrbUmOD92edULHHmNOJvA/1745361430/97_minut-38543_(anwap.org).m3u8
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://1rus.ru/content/hl/4s/896563_JPG_720x406.webp",Air: Большой прыжок (2023)
 https://s5.mvzd.ru/content/c1/ze/AIR_2023_BDRip_1080p_1080p.m3u8
-#EXTINF:0 group-title="Фильмы (VOD)",У Меня Есть То, Что Нужно / I Have What It Takes - 2017, ArchAngel
-https://video1.tizam.cc/vk/cic-ihwitake.mp4
 #EXTINF:0 group-title="Фильмы (VOD)",Cali Carter Is The ArchAngel / Архангел Кали Картер (2017, Archangel)
 https://video1.tizam.cc/films/CaliCarterIsTheArchAngel.mp4
-#EXTINF:0 group-title="Фильмы (VOD)",Первый Принц 3 / 1st Prince 3 (2016, Archangel)
-https://video1.tizam.cc/films/1stPrince3.mp4
-#EXTINF:0 group-title="Фильмы (VOD)",Мамочки Мандинго 2 / Mandingo`s MILFS 2 - Anal, Big Ass
-https://video1.tizam.cc/files/2500969/mandingos_milfs_2.mp4
 #EXTINF:0 group-title="Фильмы (VOD)",CarnaTed / (2018) Карнавал Теда
 https://video1.tizam.cc/films/karnaval_teda.mp4
 #EXTINF:0 group-title="Фильмы (VOD)",Cougar Orgy 2 / (2019) Групповуха с пумами 02. Third Degree Films
@@ -2189,8 +2135,6 @@ https://video1.tizam.cc/films/appetitnye_chiksy_4.mp4
 https://river-ntv-ihome-d485.rtbcdn.ru/hls-vod/MKPdqjD46YluRuxAyY1Yqw/1797108958/2684/0x5000039ce869588d/0483e98e0662423c9e0cf8e84e53de21.mp4.m3u8?i=3840x1608_11862&streams=v1a1
 #EXTINF:0 group-title="Фильмы (VOD)",Gonzilla Vol.2 / Гонзилла 2 (2018)
 https://video1.tizam.cc/films/Gonzilla2.mp4
-#EXTINF:0 group-title="Фильмы (VOD)",Горячие Рассказы Жены 2 / Hot Wife Stories 2, Cuckolds, Hotwife
-https://video1.tizam.cc/old_films/Hot-Wife-Stories%202.mp4
 #EXTINF:0 group-title="Фильмы (VOD)",Indias Safadas / (2019) Бегство Индианки
 https://video1.tizam.cc/films/begstvo_indianki.mp4
 #EXTINF:0 group-title="Фильмы (VOD)",Interracial 2 / (2018) Межрасовый 2
@@ -2218,6 +2162,8 @@ https://river-6-606.rtbcdn.ru/hls-vod/V7ePij107-wsVUn5rGRlpw/1797109118/2582/0x5
 https://video1.tizam.cc/films/My-1st-Black-Cock.mp4
 #EXTINF:0 group-title="Фильмы (VOD)",My Ass To My Mouth / (2019) Моя рабочая задница и мой рот.
 https://video1.tizam.cc/films/moya_rabochaya_zadnica_i_moj_rot1.mp4
+#EXTINF:0 group-title="Фильмы (VOD)",My First Black Gang Bang / Моя Первая Черная Групповушка (2016, 3rd Degree)
+https://video1.tizam.cc/films/My-First-Black-Gang-Bang.mp4
 #EXTINF:0 group-title="Фильмы (VOD)",My First Gangbang 6 / Моя Первая Групповуха 6. Third Degree Films
 https://video1.tizam.cc/files/2544260/dzheyd_nayl_probuet_gruppovuhu.mp4
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://pic.rtbcdn.ru/video/2026-11-03/17/27/1727ee6906519446a8da7b81714f6439.jpg",Nirvana: Live At The Paramount (1991)
@@ -2253,8 +2199,6 @@ https://video2.tizam.cc/files/2105087/bestseremonnye_krasotki.mp4
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://pic.rtbcdn.ru/video/2025-06-27/43/a0/43a0171bb988b184258100dd5c532052.jpg",The Rolling Stones - Bridges to Bremen (2019)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1
 https://river-4-457.rtbcdn.ru/hls-vod/p791lOsonRtxMk3GyHLbbQ/1797086826/2604/0x5000039ce861bca1/3cef96d7a16a43118eadd4c6b47456f6.mp4.m3u8?i=1920x1080_4494&streams=v1a1
-#EXTINF:0 group-title="Фильмы (VOD)",Мамочка Моего Соседа / My Neighbors Mom - 2018, Third Degree Films
-https://video1.tizam.cc/new_films/My-Neighbors-Mom.mp4
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-id="simpleTVFakeEpgId" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcK-egbYMh8zvFx31MXjVK5B6qz3gmddpP0w&s",VНУК (2022)
 https://o6.anwap.be/ohls/aVlXXYhBs3Gq-JS6k1t4Bg/1745205513/VNUK-34491_(anwap.org).m3u8
 #EXTINF:0 group-title="Фильмы (VOD)",Wire / Провод
@@ -2268,9 +2212,6 @@ https://tvccdn4.cdnvideo.ru/_cdn_auth/mp4_cdnvideo/high-wide/092/412.mp4
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://pic.rtbcdn.ru/video/2026-10-15/b4/54/b454f1b2501e2e1b2049ddffbcece728.jpg",А там посмотрим (2025)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
 https://river-4-457.rtbcdn.ru/hls-vod/-q-ZnBTDJaCAhQQqVmD2pA/1797109442/3558/0x5000c500fadecbdc/2be8051c087943b08d07a8833e1509b1.mp4.m3u8?i=848x352_503&streams=v1a1
-#EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://pic.rtbcdn.ru/video/0e/0d/0e0d78254adde2c491be7d92159186c6.jpg",Аватар (2009)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
-https://river-ntv-ihome-d486.rtbcdn.ru/hls-vod/dBMuiBjgx-e5TGgfD3tXTg/1797108948/2466/0x5000c500e883d556/f604defd92b9415e90f7677c0bf4987d.mp4.m3u8?i=3840x2160_22960&streams=v1a1
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://pic.rtbcdn.ru/video/2026-11-05/9a/1d/9a1dc5b77320cf8cca3958002f436bb5.jpg",Аватар Аанг: Последний маг воздуха (2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
 https://river-ntv-ihome-d487.rtbcdn.ru/hls-vod/v6nn6vDsCTplElaITmwK8A/1797108717/3544/0x5000c500fae07160/bb4331a076f5498daedca429ca2163da.mp4.m3u8?i=3840x1600_15684&streams=v1a1
@@ -2389,9 +2330,6 @@ https://o6.anwap.be/ohls/s5FFWWcAVBPD5DKNLUAbgQ/1745648926/Alleya_koshmarov-3268
 https://o2.anwap.be/ohls/2nsZwwDE1iPJm2SoMgF7tQ/1748590037/Aloha-13718_(anwap.org).m3u8
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-id="simpleTVFakeEpgId" tvg-logo="https://upload.wikimedia.org/wikipedia/uk/2/2a/AlbinoAlligatorPoster.jpg",Альбино Аллигатор (1996)
 https://o1.anwap.be/ohls/5G4UWW7Te2HGf8h40S_Rbg/1748595143/Alqbino_Alligator-14903_(anwap.org).m3u8
-#EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://pic.rtbcdn.ru/video/2026-10-11/8b/21/8b21670e4903254aede028e3d372f039.jpg",Альфа (2026)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:136.0) Gecko/20100101 Firefox/136.0
-https://river-ntv-ihome-d485.rtbcdn.ru/hls-vod/1-k2PD45sKo6AM6KQlO73A/1797109401/3588/0x5000c500faeca559/b58db7449a2844b5a4ee8c9f2cc78335.mp4.m3u8?i=1920x800_6181&streams=v1a1
 #EXTINF:0 group-title="Фильмы (VOD)",Амберелла Агент испытатель / Amberella Agent of Lust (1986)
 https://video2.tizam.cc/files/2252994/amberella___agent_of_lust__1986.mp4
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://1rus.ru/content/45/62/4562596_JPG_720x406.webp",Амели (2001)
@@ -2537,8 +2475,6 @@ https://river-4-403.rtbcdn.ru/hls-vod/QDaiXI2FsY3CoMosYlzHJA/1797109134/2183/0x5
 https://river-4-452.rtbcdn.ru/hls-vod/TMbmaRq5N5D8GAwDfjVPgA/1797109444/3310/0x5000c500e9cf2ef2/c0231451fd81407cb246249c3d008058.mp4.m3u8?i=1920x1080_1031&streams=v1a1
 #EXTINF:0 group-title="Фильмы (VOD)",бам - благодарю мадам
 https://video2.tizam.cc/files/1811167/slam_bam_thank_you_ma_am__1997.mp4
-#EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://1rus.ru/content/81/63/7777777777777777777741521_JPG_720x406.webp",Бамблби (2018)
-https://s6.mvzd.ru/content/ik/pq/Bamblbi_Bumblebee_2018__1080p.m3u8
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://pic.rtbcdn.ru/video/2026-08-28/ab/d0/abd0b63c41b4b134be7764da90a31707.jpg",Банда амазонок (2025)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
 https://river-4-479.rtbcdn.ru/hls-vod/3PdwkznqGcZrY5dH4kC4hQ/1797109413/2229/0x5000c500e75264ac/9783b2ba342d4a529a767b8d5b86b858.mp4.m3u8?i=848x476_985&streams=v1a1
@@ -2685,8 +2621,6 @@ https://s5.mvzd.ru/content/zd/3w/Bitva_titanov_1981_BDRip_Dub_Most_Video_ORT_TV3
 https://river-4-403.rtbcdn.ru/hls-vod/OfAfk28JiNv9Wesnvy5RBA/1797109568/2702/0x5000039ce8400af5/54efacfe33cb4c18a72dfe306ace063b.mp4.m3u8?i=1920x1080_2036&streams=v1a1
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-id="simpleTVFakeEpgId" tvg-logo="https://suzukantv.at.ua/LOGO/mediateka.png",Благословите женщину
 https://tvccdn4.cdnvideo.ru/_cdn_auth/mp4_cdnvideo/high/065/026.mp4
-#EXTINF:0 group-title="Фильмы (VOD)" tvg-id="simpleTVFakeEpgId" tvg-logo="http://kinozal.tv/i/poster/9/5/1761695.jpg",Бладшот (2020)
-https://o4.anwap.be/ohls/jqU63U-NYgJhvrDadDMGpg/1745715115/Bladshot-25151_(anwap.org).m3u8
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://pic.rtbcdn.ru/video/2026-02-26/f6/cd/f6cd3a6f1cdf1bb095a123347316262a.jpg",Блеф (2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
 https://river-ntv-ihome-d485.rtbcdn.ru/hls-vod/HsZUME0b1gC_Wxi1RaAl2A/1797109616/2213/0x5000c5007446bbab/f373ceae7de6442483673c862f405165.mp4.m3u8?i=1920x800_2779&streams=v1a1
@@ -2794,8 +2728,6 @@ https://o3.anwap.be/ohls/9I8e7l2rwuW43XGAHf5V_Q/1751345837/Brekzit-21474_(anwap.
 https://video1.tizam.cc/old_films/Burnt-Fury.mp4
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLD9Kv-5IHDRkythOACGfLblg50vuEEe91RQ&s",Брешь (2020)
 https://o4.anwap.be/ohls/Cm5yr9hELqeufHwV8it0Tg/1745156223/Breshq-28465_(anwap.org).m3u8
-#EXTINF:0 group-title="Фильмы (VOD)" tvg-id="simpleTVFakeEpgId" tvg-logo="https://suzukantv.at.ua/LOGO/mediateka.png",Бригада
-https://tvccdn4.cdnvideo.ru/_cdn_auth/mp4_cdnvideo/high-wide/087/236.mp4
 #EXTINF:0 group-title="Фильмы (VOD)",Бригада девушек по вызову
 https://video1.tizam.cc/old_films/Brigadecallgirls1977.mp4
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-id="simpleTVFakeEpgId" tvg-logo="https://suzukantv.at.ua/LOGO/mediateka.png",Бриллиантовая рука
@@ -2958,8 +2890,6 @@ https://calypso.tortuga.tw/content/stream/films/guess_who_2005_webdl_1080p_10004
 https://o1.anwap.be/ohls/TQuZ5-ySZGWcYMfMx3Li_Q/1751323859/Vdaleke_ot_lyudej-13994_(anwap.org).m3u8
 #EXTINF:0 group-title="Фильмы (VOD)",Вдова Анисса Кейт
 https://video2.tizam.cc/files/2284150/anissa_kate__the_widow.mp4
-#EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://1rus.ru/content/2s/cq/256321456_JPG_720x406.webp",Хамнет: История, вдохновившая «Гамлета» (2025)
-https://s5.mvzd.ru/content/ll/x1/Hamnet_2025_1080p_WEB-DL_DDP5_1_H_264_1080p.m3u8
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://pic.rtbcdn.ru/video/2026-04-30/04/8a/048a265ec3562889ea70719398cbbaad.jpg",Вдохновитель (2025)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:136.0) Gecko/20100101 Firefox/136.0
 https://river-4-436.rtbcdn.ru/hls-vod/N-ShNwmJheiTc05STmlp_A/1797109530/2203/0x5000c5007446bd6c/545c63e3d6524a6fb71ef7904accc56e.mp4.m3u8?i=1280x720_740&streams=v1a1
@@ -3050,8 +2980,6 @@ https://river-4-419.rtbcdn.ru/hls-vod/pTOLBWxIfh3ivPBGoZZrsw/1797109443/2516/0x5
 https://s6.mvzd.ru/content/bl/fo/Kinds_of_Kindness_2024_1080p_ot_New-Team_1080p.m3u8
 #EXTINF:0 group-title="Фильмы (VOD)",Визажист Келли Николс
 https://video1.tizam.cc/files/2450721/kelly_nichols_the_make_up_artist.mp4
-#EXTINF:0 group-title="Фильмы (VOD)" tvg-id="simpleTVFakeEpgId" tvg-logo="https://suzukantv.at.ua/LOGO/mediateka.png",Вий
-https://tvccdn4.cdnvideo.ru/_cdn_auth/mp4_cdnvideo/high-wide/097/918.mp4
 #EXTINF:0 group-title="Фильмы (VOD)",Виктор Черномырдин
 https://tvccdn4.cdnvideo.ru/_cdn_auth/mp4_cdnvideo/high-wide/153/631.mp4
 #EXTINF:0 group-title="Фильмы (VOD)",Вилла любви
@@ -3171,9 +3099,6 @@ https://s4.mvzd.ru/content/vo/in/Voin_2011_XviD_BDRip_IRONCLUB_1080p.m3u8
 https://o2.anwap.be/ohls/A1jAilqUbHHrplrM25xXQw/1749156455/Vojna-1655_(anwap.org).m3u8
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaPiKkkTRQ5908YOkSBNiFAj5TaiAqYSfhwQ&s",Война и музыка (2025)
 https://o9.anwap.be/ohls/flFfBfh6iFkunShiPnfwgA/1745218380/Vojna_i_muzyka-44841_(anwap.org).m3u8
-#EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://pic.rtbcdn.ru/video/2026-10-13/f3/f7/f3f74d97f30eecefdf44d9c9862ad83b.jpg",Война миров (2025)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:136.0) Gecko/20100101 Firefox/136.0
-https://river-4-419.rtbcdn.ru/hls-vod/bOtkpZRJ_8jX-FDcvJFfJg/1797109566/3312/0x5000c500e9ebfbd5/890e1c06d065421da24c2801ad516135.mp4.m3u8?i=1920x1080_3266&streams=v1a1
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/thumb/a/a3/%D0%92%D0%BE%D0%B9%D0%BD%D0%B0_%D0%A2%D0%BE%D0%BA%D0%BE%D0%B2_%D0%BF%D0%BE%D1%81%D1%82%D0%B5%D1%80.jpg/640px-%D0%92%D0%BE%D0%B9%D0%BD%D0%B0_%D0%A2%D0%BE%D0%BA%D0%BE%D0%B2_%D0%BF%D0%BE%D1%81%D1%82%D0%B5%D1%80.jpg",Война токов (2019)
 https://o3.anwap.be/ohls/aI2_KxIF_Hc1sQZdT6MtaQ/1751345826/Vojna_tokov-23279_(anwap.org).m3u8
 #EXTINF:0 group-title="Фильмы (VOD)",Война Тюльпанов
@@ -3325,6 +3250,8 @@ https://video5.tizam.cc/films/thr3e-5-porn.mp4
 https://river-ntv-ihome-d485.rtbcdn.ru/hls-vod/MagEVDYtrdghwWrhthnFmQ/1797108974/3476/0x5000c500fae0ac08/e8c8769e46594d929604ed3c10d22c64.mp4.m3u8?i=3840x2160_2849&streams=v1a1
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://1rus.ru/content/tg/gr/81e56c6ce7f64f26a6f459e86fbd_720x406.webp",Вы умрёте или мы вернём вам деньги (2017)
 https://s5.mvzd.ru/content/qi/9p/DeadinaWeekOrYourMoneyBackBDRip1080p_1080p.m3u8
+#EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://1rus.ru/content/44/44/4444444521456325_JPG_720x406.webp",Вы уходите, я останусь! (2015)
+https://s4.mvzd.ru/content/33/vi/33-vi-idite-ja-necu-33-2015-sml_1080p.m3u8
 #EXTINF:0 group-title="Фильмы (VOD)",Выбери Меня я Идеальна | Pick Me Im Perfect
 https://video5.tizam.cc/films/pick-me-im-perfect1.mp4
 #EXTINF:0 group-title="Фильмы (VOD)",Выбор
@@ -3333,8 +3260,6 @@ https://video1.tizam.cc/old_films/La-Scelta.mp4
 https://s5.mvzd.ru/content/9i/w2/Vibor_kopolya_2016_HDRip_MVO_1080p.m3u8
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-id="simpleTVFakeEpgId" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/thumb/6/69/Survive_the_Game_%28film%2C_2021%29.jpg/1200px-Survive_the_Game_%28film%2C_2021%29.jpg",Выжить в игре (2021)
 https://o6.anwap.be/ohls/H6LTRHDe3sU1kWZzVlfsLg/1745156017/Vyzhitq_v_igre-33891_(anwap.org).m3u8
-#EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/3/38/Tinker%2C_Tailor%2C_Soldier%2C_Spy_Poster.jpg",Шпион, выйди вон! (2011)
-https://o2.anwap.be/ohls/hyt0mSQoVgl5GNDo3x8EFA/1751334917/SHpion_vyjdi_von-4155_(anwap.org).m3u8
 #EXTINF:0 group-title="Фильмы (VOD)",Выкуп Евы / La Rancon D`Eva
 https://video2.tizam.cc/files/1570646/vykup_evy___la_rancon_d_eva__1985.mp4
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://1rus.ru/content/8c/eu/55559595965_JPG_720x406.webp",Выпускник (1967)
@@ -3405,8 +3330,6 @@ https://tvccdn4.cdnvideo.ru/_cdn_auth/mp4_cdnvideo/high-wide/106/664.mp4
 https://o3.anwap.be/ohls/vAsp48hHzSLnJIywqdS8YA/1748620937/Gde_soprikasayutsya_ruki-21357_(anwap.org).m3u8
 #EXTINF:0 group-title="Фильмы (VOD)",Где то на диком западе
 https://video2.tizam.cc/files/1620727/gde_to_na_dikom_zapade.mp4
-#EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://1rus.ru/content/56/25/56256256_JPG_720x406.webp",Там, где цветет лимон (2006)
-https://s4.mvzd.ru/content/gd/ec/Gde_cveta_limun_zut_2006__1080p.m3u8
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://pic.rtbcdn.ru/video/2026-02-25/4c/e9/4ce95e3095928d0638b36b657c229503.jpg",Гедда (2025)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
 https://river-ntv-ihome-d487.rtbcdn.ru/hls-vod/dGQTubAO4JasgRlIFDrVOw/1797109623/3584/0x5000c500faed34ec/69ab504119b14bc79b0caccf5cae7f77.mp4.m3u8?i=1920x800_2491&streams=v1a1
@@ -3477,8 +3400,6 @@ https://o2.anwap.be/ohls/f9HzuHa9AoeiXVeSRjDdPA/1751327499/Gnev-5954_(anwap.org)
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://pic.rtbcdn.ru/video/04/44/0444da920482acaedf7fb5508f4f04b3.jpg",Гнев Титанов (2012)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 OPR/138.0.0.0
 https://river-ntv-ihome-d485.rtbcdn.ru/hls-vod/27LxSjQnYBR7MIZnVtow8Q/1797108727/3554/0x5000c500faed34f2/2ee52259559141e79eba086cd4169eed.mp4.m3u8?i=3840x2080_21599&streams=v1a1
-#EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://1rus.ru/content/1t/x1/852478_JPG_720x406.webp",Годзилла (1998)
-https://s5.mvzd.ru/content/15/kh/Godzilla_1998_x264_BDRip_AVC_-NovaLan_1080p.m3u8
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-id="simpleTVFakeEpgId" tvg-logo="https://images2.imgbox.com/ce/dd/hGd5lvAB_o.jpg",Гойо: Молодой генерал (2018)
 https://o3.anwap.be/ohls/tZbGZlvdhByO9nsDFiwrcw/1745222938/Gojo_Molodoj_general-21599_(anwap.org).m3u8
 #EXTINF:0 group-title="Фильмы (VOD)",Гойя и Обнаженная Маха
@@ -3564,6 +3485,8 @@ https://video2.tizam.cc/files/1702141/goryachenkie_medsyostry.mp4
 https://video1.tizam.cc/films/Hot-Tomatoes.mp4
 #EXTINF:0 group-title="Фильмы (VOD)",Горячие Рассказы Жены / Hot Wife Stories
 https://video1.tizam.cc/files/2466097/hot_wife_stories.mp4
+#EXTINF:0 group-title="Фильмы (VOD)",Горячие Рассказы Жены 2 / Hot Wife Stories 2, Cuckolds, Hotwife
+https://video1.tizam.cc/old_films/Hot-Wife-Stories%202.mp4
 #EXTINF:0 group-title="Фильмы (VOD)",Горячие Секретарши 3
 https://video2.tizam.cc/files/1406962/goryachie_sekretarshi_3.mp4
 #EXTINF:0 group-title="Фильмы (VOD)",Горячие юные Вдовы (1978)
@@ -3868,8 +3791,6 @@ https://o2.anwap.be/ohls/l8jNAqaDIFNdrivuc0E8Sw/1745649683/Dzhoj-14687_(anwap.or
 https://s4.mvzd.ru/content/jo/hn/John_Wick_2014_BDRip_1080p_1080p.m3u8
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://1rus.ru/content/75/21/752145620_JPG_720x406.webp",Джон Уик 2 (2017)
 https://s4.mvzd.ru/content/jo/hn/John_Wick_Chapter_2_2017_Lic_BDRip_1080p_ExKinoRay_1080p.m3u8
-#EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://1rus.ru/content/45/25/45256326_JPG_720x406.webp",Джон Уик 3 (2019)
-https://s4.mvzd.ru/content/jo/hn/John_Wick_Chapter_3_2019_D_MVO_BDRip_1080p_seleZen_1080p.m3u8
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://1rus.ru/content/36/21/36215621_JPG_720x406.webp",Джон Уик 4 (2023)
 https://s4.mvzd.ru/content/jo/hn/John_Wick_Chapter_4_2023_D_BDRip_1080p_seleZen_1080p.m3u8
 #EXTINF:0 group-title="Фильмы (VOD)",Джон Холмс 6: Молодые и ухоженные
@@ -3910,9 +3831,6 @@ https://river-4-440.rtbcdn.ru/hls-vod/nrsfTyVaWZcbNf750op5yg/1797109457/2512/0x5
 https://video1.tizam.cc/old_films/Headmaster3.mp4
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9_bf12KA3k95q8_FjayvU0JbbNFqQ8_6iDw&s",Дитя во времени (2017)
 https://o1.anwap.be/ohls/rh2CvYB2nqs44Ze0Sjk55g/1751345899/Ditya_vo_vremeni-18037_(anwap.org).m3u8
-#EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://pic.rtbcdn.ru/video/2025-06-27/e1/9e/e19ed427ca39604b50fcd34a9924a7fb.jpg",Дитя человеческое (2006)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
-https://river-4-483.rtbcdn.ru/hls-vod/jjvk37amU4W7yoEir5v0lQ/1797109013/2706/0x5000039ce8636421/8d25ecb32d3b4e4ebfae65e4f145acac.mp4.m3u8?i=3840x2080_11979&streams=v1a1
 #EXTINF:0 group-title="Фильмы (VOD)",Для Молодых и Вспыльчивых
 https://video4.tizam.cc/films/pensionat-heizblutiger-teens.mp4
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-id="simpleTVFakeEpgId" tvg-logo="https://suzukantv.at.ua/LOGO/mediateka.png",Дмитрий Певцов. Я стал другим...
@@ -4048,8 +3966,6 @@ https://river-4-439.rtbcdn.ru/hls-vod/1iszziz-zxyfZNhy3h67xw/1797109539/2652/0x5
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://pic.rtbcdn.ru/video/2026-10-31/13/b1/13b1de72b6f3d2b6ca8bd3945d0dbb68.jpg",Драйв - Притворщики (2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15
 https://river-ntv-ihome-d486.rtbcdn.ru/hls-vod/RWdJqCUgUckpfmL_mPw3jA/1797109333/3584/0x5000c500fad6b1e1/cb11aaf4ff424959b878e1b7c7f4d54c.mp4.m3u8?i=1920x960_2499&streams=v1a1
-#EXTINF:0 group-title="Фильмы (VOD)",Дракула
-https://video1.tizam.cc/films/drakula.mp4
 #EXTINF:0 group-title="Фильмы (VOD)",Дракула: Девочки проголодались
 https://video1.tizam.cc/old_films/FetishMachine26Draculya.mp4
 #EXTINF:0 group-title="Фильмы (VOD)",Древние секреты камасутры
@@ -4061,8 +3977,6 @@ https://s4.mvzd.ru/content/im/pb/Drevo_zhizni_2011_BDRip_720p_by_msltel_1080p.m3
 https://river-4-403.rtbcdn.ru/hls-vod/dc8lc5WlR3g-BUhMqWDypQ/1797109516/2506/0x5000039ce8396d7d/2b638aa6701f4f4aa96385076b1fcb3b.mp4.m3u8?i=1920x960_1953&streams=v1a1
 #EXTINF:0 group-title="Фильмы (VOD)",Другая Сторона Джулии
 https://video1.tizam.cc/films/TheOtherSideofJuli.mp4
-#EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://1rus.ru/content/mv/5b/MV5BMmU4MzVlYmUtNDAyYy00ZTI1LWIyNDgtODhmODQ3ZWU4Mjc3XkEyXkFqcGc_V1__720x406.webp",Другие (2001)
-https://s4.mvzd.ru/content/dr/ug/Drugie_2001_BDRip_1080p_Rus_Eng_1080p.m3u8
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://pic.rtbcdn.ru/video/2025-06-19/f0/6b/f06b96a95d7386d8c1ceab3c35f75e17.jpg",Друзья по отпуску (2021)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15
 https://river-ntv-ihome-d485.rtbcdn.ru/hls-vod/D3H4gVrZg_AWESGY7cYfyw/1797109008/2201/0x5000c500e829a322/d83acf1b3f8d4ac2a33f12451a0d83f9.mp4.m3u8?i=3840x2160_8638&streams=v1a1
@@ -4125,8 +4039,6 @@ https://video1.tizam.cc/old_films/EuroAngels9.mp4
 https://video1.tizam.cc/vk/EuroMILFsBritishMILFs.mp4
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-id="simpleTVFakeEpgId" tvg-logo="https://kinozal.tv/i/poster/1/2/1774612.jpg",Евротур (2004)
 https://kinoleha.net/load/evrotur?original
-#EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/thumb/d/dc/%D0%95%D0%B3%D0%BE_%D1%81%D0%BE%D0%B1%D0%B0%D1%87%D1%8C%D0%B5_%D0%B4%D0%B5%D0%BB%D0%BE_2017.jpg/250px-%D0%95%D0%B3%D0%BE_%D1%81%D0%BE%D0%B1%D0%B0%D1%87%D1%8C%D0%B5_%D0%B4%D0%B5%D0%BB%D0%BE_2017.jpg",Его собачье дело (2017)
-https://o2.anwap.be/ohls/bwZrj9wJYCuw-pwx_pIG1g/1745156382/Ego_sobachqe_delo-17403_(anwap.org).m3u8
 #EXTINF:0 group-title="Фильмы (VOD)",Ее Звали Лиза
 https://video1.tizam.cc/films/Her-Name-Was-Lisa.mp4
 #EXTINF:0 group-title="Фильмы (VOD)",Ее Последний Бросок / (1977)
@@ -4171,8 +4083,6 @@ https://river-ntv-ihome-d487.rtbcdn.ru/hls-vod/brjrD4WNYRpuEWdxK7vVpg/1797109509
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://pic.rtbcdn.ru/video/2026-06-05/fd/46/fd46999c89d7a2752a52290cef862e32.jpg",Железное лёгкое (2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15
 https://river-4-473.rtbcdn.ru/hls-vod/ftWaAxq_Dk9t8aOBwdj5qw/1797108912/3478/0x5000c500fae0adda/9135719a0614496aa9146126e07020a4.mp4.m3u8?i=3840x2160_20916&streams=v1a1
-#EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://1rus.ru/content/20/17/2017-11-01_14-39-18_713c559c-bf12-11e7-84f0-9f6ed89c5f47_720x406.webp",Железный человек (2008)
-https://s4.mvzd.ru/content/zh/el/Zheleznij_Chelovek_2008_x264_BDRip_1080p__1080p.m3u8
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://pic.rtbcdn.ru/video/3f/18/3f185850e7b3656bc9f11487e30aac36.jpg",Железный человек 1 (2008)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15
 https://river-ntv-ihome-d485.rtbcdn.ru/hls-vod/mFrUBGyEnMUwL5euL1pTzw/1797108796/2678/0x5000039ce839a35d/53a7a311acac4cb399e0aec47212f1c9.mp4.m3u8?i=3840x2160_13869&streams=v1a1
@@ -4629,18 +4539,12 @@ https://video2.tizam.cc/files/2371405/initiation_of_cynthia__1985.mp4
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://pic.rtbcdn.ru/video/2026-10-22/c2/39/c239cc2011e1b07806f485dce61f16e4.jpg",Инкуб Новое начало (2025)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
 https://river-4-457.rtbcdn.ru/hls-vod/5kUVIFX2d1btIQ3xYgexSg/1797109480/3480/0x5000c500fae00600/450f0f65b365482689ec8cd001a01876.mp4.m3u8?i=1920x984_2241&streams=v1a1
-#EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://pic.rtbcdn.ru/video/2025-06-06/19/0f/190f100c9db198252d06d40dc7c4e5e6.jpg",Инопланетянин (1982)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:136.0) Gecko/20100101 Firefox/136.0
-https://river-ntv-ihome-d487.rtbcdn.ru/hls-vod/qF3m9dyC9iHaQE_Mexc_0Q/1797109039/2211/0x5000c500e7525d9d/f4428a5012ea4e2c99eff70d5f07237f.mp4.m3u8?i=3840x2160_4984&streams=v1a1
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-id="simpleTVFakeEpgId" tvg-logo="https://ex-fs.net/thumbs.php?src=http://ex-fs.net/uploads/posts/2013-06/1372100070_poster-8151.jpg&w=152&h=220&zc=1",Интервью с вампиром (1994)
 https://o2.anwap.be/ohls/Eej3CgxCt3DnpNLe5pfW9g/1745569235/Intervqyu_s_vampirom-1829_(anwap.org).m3u8
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://suzukantv.at.ua/LOGO/mediateka.png",Интердевочка
 https://tvccdn4.cdnvideo.ru/_cdn_auth/mp4_cdnvideo/high-wide/115/769.mp4
 #EXTINF:0 group-title="Фильмы (VOD)",Интернатские девочки
 https://video2.tizam.cc/files/1588498/internatskie_devchonki.mp4
-#EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://pic.rtbcdn.ru/video/74/a4/74a4ed2b725bb8fc28cf55cebf8af54e.jpg",Интерстеллар (2014)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15
-https://river-ntv-ihome-d485.rtbcdn.ru/hls-vod/N3YRZhyKoz6YmUx7YDlDqQ/1797108936/2708/0x5000039ce8380259/fd4be4188e404e3f851d09c3add6101b.mp4.m3u8?i=3840x2160_10302&streams=v1a1
 #EXTINF:0 group-title="Фильмы (VOD)",Интрига
 https://video2.tizam.cc/files/2192320/intrigo.mp4
 #EXTINF:0 group-title="Фильмы (VOD)",Интрига и Удовольствие
@@ -4697,8 +4601,6 @@ https://river-4-479.rtbcdn.ru/hls-vod/XtmM3vD4rI-jJgWtkhqgCA/1797108860/3580/0x5
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://pic.rtbcdn.ru/video/2026-10-13/73/d6/73d6197b0ef5df7afb37377763488c28.jpg",Исчезновение Йозефа Менгеле (2025)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 OPR/129.0.0.0
 https://river-4-440.rtbcdn.ru/hls-vod/ipKuE2uNUT0A67-BCdqGtw/1797109612/2690/0x5000039ce8400a45/98d1c03e0ce74ed0a49a24d897e78324.mp4.m3u8?i=1920x800_2295&streams=v1a1
-#EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://1rus.ru/content/89/65/896525_JPG_720x406.webp",Исчезнувшая (2014)
-https://s4.mvzd.ru/content/go/ne/Gone_Girl_2014_x264_BDRip_1080p_ExKinoRay_1080p.m3u8
 #EXTINF:0 group-title="Фильмы (VOD)",Итальянские обжоры
 https://video1.tizam.cc/old_films/Les_Vuraces_Italiennes_1993.mp4
 #EXTINF:0 group-title="Фильмы (VOD)",Итальянский жеребец 1970 / Italian Stallion
@@ -4846,8 +4748,6 @@ https://video2.tizam.cc/files/2280986/the_ribald_tales_of_canterbury__1985.mp4
 https://o1.anwap.be/ohls/SMK3ZgBMNEHeLooy_Stcqg/1745228540/Kiborgi-18896_(anwap.org).m3u8
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://suzukantv.at.ua/LOGO/mediateka.png",Кин-дза-дза
 https://tvccdn4.cdnvideo.ru/_cdn_auth/mp4_cdnvideo/high/060/115.mp4
-#EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://1rus.ru/content/aj/nu/MV5BNzlmOGNiZjgtOWZhNy00M2NhLWExMWQtMmJhZGZkMmUxZTY4XkEyXkFqcGc_V1__720x406.webp",Кинг Конг (1933)
-https://s6.mvzd.ru/content/o4/xq/King_Kong_1933_BDRip_1080p_1__1080p.m3u8
 #EXTINF:0 group-title="Фильмы (VOD)",Киноманка
 https://video1.tizam.cc/films/kinomanka.mp4
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://pic.rtbcdn.ru/video/2024-12-12/e0/c4/e0c4c7607913568b93d44eed13301896.jpg",Кирпич (2005)
@@ -4895,8 +4795,6 @@ https://video1.tizam.cc/old_films/Club-Paradise2009.mp4
 https://video2.tizam.cc/files/2362122/klub_umnikov.mp4
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTaZ2RMGbvOd6znSTma4abulKOuMf6krNxgpg&s",Клятва Ирены (2023)
 https://o9.anwap.be/ohls/jZTktMOZwM84bTZZveE1qA/1751094725/Klyatva_Ireny-42064_(anwap.org).m3u8
-#EXTINF:0 group-title="Фильмы (VOD)" tvg-id="simpleTVFakeEpgId" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/7/73/%D0%9F%D0%BE%D1%81%D1%82%D0%B5%D1%80_%D1%84%D0%B8%D0%BB%D1%8C%D0%BC%D0%B0_%D0%9A%D0%BD%D0%B8%D0%B3%D0%B0_%D0%98%D0%BB%D0%B0%D1%8F.jpg",Книга Илая (2010)
-https://o1.anwap.be/ohls/a7s9KekqWVsBrJIe_ZBhKA/1751334940/Kniga_Ilaya-2286_(anwap.org).m3u8
 #EXTINF:0 group-title="Фильмы (VOD)",Кнут и роза
 https://video3.tizam.cc/films/la-rose-et-le-fouet.mp4
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://1rus.ru/content/25/25/25258625_JPG_720x406.webp",Княжество Сербия (2008)
@@ -4911,8 +4809,6 @@ https://video1.tizam.cc/films/Western-Nights.mp4
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://pic.rtbcdn.ru/video/2024-12-13/76/87/7687af97d2af791cf7b2d0b0fd1a19d8.jpg",Когда Гарри встретил Салли (1989)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15
 https://river-ntv-ihome-d487.rtbcdn.ru/hls-vod/OgxXKNH8gmkl5rISte0AQw/1797108988/2205/0x5000c500e6ad0d03/2f246c8d5bde4b2a8ff017eadfd38f74.mp4.m3u8?i=3840x2160_9814&streams=v1a1
-#EXTINF:0 group-title="Фильмы (VOD)",Скользкий, когда Мокрая 5 (2024) | Slippery When Wet 5
-https://video5.tizam.cc/films/slippery-when-wet-5.mp4
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://pic.rtbcdn.ru/video/2026-10-20/05/6b/056b8db06051d4f033868862b1b016a2.jpg",Когда не ожидаешь (2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
 https://river-6-606.rtbcdn.ru/hls-vod/QuMlOAFNRcXHPw-sU92iPw/1797109464/2460/0x5000c500e8774f78/bc9818c3b5074565b83f9334a9df6ab7.mp4.m3u8?i=1920x1080_2849&streams=v1a1
@@ -5075,8 +4971,6 @@ https://video1.tizam.cc/vk/The-Beauty-Pageant.mp4
 https://video2.tizam.cc/files/1113391/cream_crime__rus.mp4
 #EXTINF:0 group-title="Фильмы (VOD)",Крепкая принцесса
 https://video2.tizam.cc/files/2358847/krepkaya_printsessa___lusty_princess.mp4
-#EXTINF:0 group-title="Фильмы (VOD)",Крепкий орешек (1988)
-https://s1.mvzd.ru/content/kr/ep/Krepkii_oreshek_1_1988_1080p_BD_Remux_1__1080p.m3u8
 #EXTINF:0 group-title="Фильмы (VOD)",Крепкий орешек 2 (1990)
 https://s1.mvzd.ru/content/kr/ep/Krepkii_oreshek_2_1990_1080p_BD_Remux_1__1080p.m3u8
 #EXTINF:0 group-title="Фильмы (VOD)",Крепкий орешек 3: Возмездие (1995)
@@ -5148,6 +5042,8 @@ https://video1.tizam.cc/films/PrivateGold07KrugerPark.mp4
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://pic.rtbcdn.ru/video/2026-07-03/92/7a/927ac29959318c5148377342e5515033.jpg",Крюк (2025)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15
 https://river-6-604.rtbcdn.ru/hls-vod/dY3gegC4Z-3IlGIMOxWlAQ/1797109477/2580/0x5000039ce839a1d9/d868dc85640a43219400006fe9ac7f48.mp4.m3u8?i=1920x856_2521&streams=v1a1
+#EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://ru-images.kinorium.com/movie/300/589967.jpg?1674479719",Кто наш папа, чувак? (2017)
+https://o1.anwap.be/ohls/gWQgKqjuox5nk2WUuE5FsQ/1751341462/Kto_nash_papa_chuvak-18586_(anwap.org).m3u8
 #EXTINF:0 group-title="Фильмы (VOD)",кто приезжает в эти выходные
 https://video2.tizam.cc/files/1505401/ugadayte__kto_priezzhaet_v_eti_vyhodnye.mp4
 #EXTINF:0 group-title="Фильмы (VOD)",кто удовлетворял Альфу Блу
@@ -5322,8 +5218,6 @@ https://video1.tizam.cc/old_films/104ThePrivateLifeofLeadeMae.mp4
 https://video1.tizam.cc/films/PrivateLifeofMercedes.mp4
 #EXTINF:0 group-title="Фильмы (VOD)",Личный контакт 4:Это для вас
 https://video2.tizam.cc/files/2125428/personal_touch_4_this_one_s_for_you_1989.mp4
-#EXTINF:0 group-title="Фильмы (VOD)",Ловец снов (2003)
-https://s1.mvzd.ru/content/lo/ve/Lovec_snov_2003_WEB-DLRip_Open_Matte__1080p.m3u8
 #EXTINF:0 group-title="Фильмы (VOD)",Ловушка для одинокой женщины / Piege pour une femme seule - 1982
 https://video1.tizam.cc/vk/Erotic-Dreams.mp4
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://pic.rtbcdn.ru/video/2026-06-12/ec/4b/ec4bb6f95051c2bb5df407d016692241.jpg",Логово (2026)
@@ -5359,8 +5253,6 @@ https://video2.tizam.cc/files/1648639/um_1930_einmalig_die_ersten_pornos.mp4
 https://video1.tizam.cc/films/AGirlsBestFriend.mp4
 #EXTINF:0 group-title="Фильмы (VOD)",Лучший Друг Навсегда
 https://video1.tizam.cc/old_films/BFFS.mp4
-#EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://1rus.ru/content/78/52/7852145632_JPG_720x406.webp",Лучший стрелок (1986)
-https://s4.mvzd.ru/content/to/pg/Top_Gan_1080p.m3u8
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-id="simpleTVFakeEpgId" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/5/52/Pacifier_poster.jpg",Лысый нянька: Спецзадание (2005)
 https://o5.anwap.be/ohls/uUfW6BJmFUogrSy3-25jWQ/1745715033/Lysyj_nyanqka_Speczadanie-2462_(anwap.org).m3u8
 #EXTINF:0 group-title="Фильмы (VOD)",Львы для ягнят (2007)
@@ -5500,6 +5392,10 @@ https://river-4-480.rtbcdn.ru/hls-vod/2726OA9d9HSv5KRH5q_cUg/1797109345/3482/0x5
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://pic.rtbcdn.ru/video/2026-03-11/59/b2/59b20b1ba6edcc0c6231f24319011e21.jpg",Мамин ребёнок (2025)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
 https://river-4-427.rtbcdn.ru/hls-vod/S9VtIjC4Ncnq9CqasVDhrg/1797109600/2652/0x5000039ce868f2c1/d12a7298a96d49f598de8971474c5156.mp4.m3u8?i=1920x800_2325&streams=v1a1
+#EXTINF:0 group-title="Фильмы (VOD)",Мамочка Моего Соседа / My Neighbors Mom - 2018, Third Degree Films
+https://video1.tizam.cc/new_films/My-Neighbors-Mom.mp4
+#EXTINF:0 group-title="Фильмы (VOD)",Мамочки Мандинго 2 / Mandingo`s MILFS 2 - Anal, Big Ass
+https://video1.tizam.cc/files/2500969/mandingos_milfs_2.mp4
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://pic.rtbcdn.ru/video/2025-12-03/2a/7f/2a7f59770bc6a3e98840674d5035d51e.jpg",Манго (2025)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15
 https://river-4-418.rtbcdn.ru/hls-vod/NnmnWgk2kq72iKXl5XpCyw/1797109141/3290/0x5000c500fa6e42d8/5c602324e09743198f9b288c97c6749d.mp4.m3u8?i=3840x2160_5084&streams=v1a1
@@ -5551,14 +5447,8 @@ https://river-4-411.rtbcdn.ru/hls-vod/mxApjo9qzBB_4F0dT6PeJw/1797109488/3552/0x5
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://pic.rtbcdn.ru/video/2026-09-14/66/49/6649138240a9bd0240762b69b92197f3.jpg",Материя времени (2025)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15
 https://river-ntv-ihome-d487.rtbcdn.ru/hls-vod/EmanV84dEqXy0v5FbstNZA/1797109377/3488/0x5000c500fae90eea/099c927967cb474d8561597d56da1902.mp4.m3u8?i=1920x800_2557&streams=v1a1
-#EXTINF:0 group-title="Фильмы (VOD)",Матрица (1999)
-https://s1.mvzd.ru/content/ma/tr/Matrica_1999_WEB-DL_2160p_1__1080p.m3u8
 #EXTINF:0 group-title="Фильмы (VOD)",Матрица: Воскрешение (2021)
 https://s1.mvzd.ru/content/ma/tr/Matrica_Voskreshenie_-_The_Matrix_Resurrections_2021_BDRemux_1080p_1080p.m3u8
-#EXTINF:0 group-title="Фильмы (VOD)",Матрица: Перезагрузка (2003)
-https://s1.mvzd.ru/content/ma/tr/Matrica_Perezagruzka_2003_WEB-DL_2160p_1__1080p.m3u8
-#EXTINF:0 group-title="Фильмы (VOD)",Матрица: Революция (2003)
-https://s1.mvzd.ru/content/ma/tr/Matrica_Revolyuciya_-_The_Matrix_Revolutions_2003_Open_Matte_-_LORDKIL_1080p.m3u8
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://pic.rtbcdn.ru/video/ff/08/ff089756c632c6544b1e9385d1583c02.jpg",Мать (2023)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 OPR/138.0.0.0
 https://river-ntv-ihome-d487.rtbcdn.ru/hls-vod/_y6TtOt6tG7gAdbeNRnj8w/1797108696/3488/0x5000c500faed3400/34f21549eeec4f8081e81b7b3f1152ac.mp4.m3u8?i=3840x2160_13004&streams=v1a1
@@ -5717,27 +5607,15 @@ https://river-4-422.rtbcdn.ru/hls-vod/VHxNoOcZMXTKeN4Fbi2-aw/1797109440/3546/0x5
 https://river-ntv-ihome-d487.rtbcdn.ru/hls-vod/_hho_zg87dA57RaImmio_g/1797108904/2702/0x5000039ce840075d/b9203152e8b34c22b1f612dbcff9fd9d.mp4.m3u8?i=3840x2160_4889&streams=v1a1
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-id="simpleTVFakeEpgId" tvg-logo="https://io.gidonline.fun/imgs/61/63176.jpg",Миссия ассасина (2023)
 https://o7.anwap.be/ohls/6tzRo2zEXQu_Ay8-tSg6hw/1745113004/Missiya_assasina-38016_(anwap.org).m3u8
-#EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPYOsu9P65R-LPUhgcU959HUrx8gPKGXzn6A&s",Миссия невыполнима (1996)
-https://o1.anwap.be/ohls/TrKIYj9mOFZZwBZOixo_ag/1689306873/Missiya_Nevypolnima-1926_(anwap.org).m3u8
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/thumb/4/48/Mission_Impossible_II.jpg/200px-Mission_Impossible_II.jpg",Миссия невыполнима 2 (2000
 https://o1.anwap.be/ohls/Z2TEImKslLpMkOA-UwNv_Q/1689306937/Missiya_Nevypolnima_2-1925_(anwap.org).m3u8
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-id="simpleTVFakeEpgId" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/thumb/3/3d/Mission_Impossible_%E2%80%94_Rogue_Nation.jpg/250px-Mission_Impossible_%E2%80%94_Rogue_Nation.jpg",Миссия невыполнима-5: Племя изгоев (2015)
 https://o1.anwap.be/ohls/yKThQTIm4KEnyDRzEPjFJA/1745367542/Missiya_nevypolnima_Plemya_izgoev-13935_(anwap.org).m3u8
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-id="simpleTVFakeEpgId" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/9/96/Постер_фильма_«Миссия_невыполнима_Последствия».jpg",Миссия невыполнима-6: Последствия (2018)
 https://o3.anwap.be/ohls/1sK8xw5-Qifl0OYmcIRR6A/1745366879/Missiya_nevypolnima_Posledstviya-20048_(anwap.org).m3u8
-#EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://ru-images.kinorium.com/movie/300/661585.jpg?1678923972",Миссия невыполнима: Племя изгоев (2015)
-https://o1.anwap.be/ohls/4xinnv_TTivGNMUBuaGBVQ/1751341492/Missiya_nevypolnima_Plemya_izgoev-13935_(anwap.org).m3u8
-#EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://ru-images.kinorium.com/movie/1080/1448955.jpg?1678874058",Миссия невыполнима: Последствия (2018)
-https://o3.anwap.be/ohls/cTJmPwcXR3lAMk5k0Ax5rg/1751341445/Missiya_nevypolnima_Posledstviya-20048_(anwap.org).m3u8
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://pic.rtbcdn.ru/video/2025-05-20/71/ea/71eac18bfa2442989b711b883c83f55f.jpg",Миссия невыполнима: Финальная расплата (2025)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1
 https://river-ntv-ihome-d487.rtbcdn.ru/hls-vod/VHP2j8-gw8lvFozKknqT0A/1797109134/3486/0x5000c500fadea544/53d1b54b1394461791ef511b87c97dbb.mp4.m3u8?i=3840x2080_11411&streams=v1a1
-#EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://pic.rtbcdn.ru/video/2025-05-09/dd/2d/dd2d7e58e3ad8652a0a2c23b35e9c87e.jpg",Миссия Серенити (2005)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1
-https://river-ntv-ihome-d486.rtbcdn.ru/hls-vod/EMvUMbCt0ORSgFmL6dHF0Q/1797109024/3558/0x5000c500faed2324/aee90f844d6449aba2a550402e4d8171.mp4.m3u8?i=3840x2160_6991&streams=v1a1
-#EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://pic.rtbcdn.ru/video/2025-02-12/04/eb/04eb321259a4b333f8b0150178d4a85e.jpg",Миссия: невыполнима 3 (2006)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36 Edg/136.0.0.0
-https://river-ntv-ihome-d485.rtbcdn.ru/hls-vod/yFpQXm_WYr31l3I4sEggwg/1797108976/2590/0x5000039ce86865e5/e76767708cec44f5af35bcabbc5bc1da.mp4.m3u8?i=3840x2160_8070&streams=v1a1
 #EXTINF:0 group-title="Фильмы (VOD)",Мистер Баччан 2024 Индия
 https://marionetka.com/player/mister-bachchan.mp4
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-id="simpleTVFakeEpgId" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/d/d2/Mr_and_mrs_smith_box_s.jpg",Мистер и миссис Смит (2005)
@@ -5936,9 +5814,6 @@ https://river-4-427.rtbcdn.ru/hls-vod/Kp5yEERbyPUEmMGCFhkdcw/1797108753/3490/0x5
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://pic.rtbcdn.ru/video/2026-10-11/02/9e/029e2aaf0abd0a3f7d0610bc192d34db.jpg",Музыканты (2025)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36 Edg/136.0.0.0
 https://river-4-424.rtbcdn.ru/hls-vod/GkDhOqRycim75WOvT4DxQQ/1797109419/3582/0x5000c500fae0b395/bdb5b07966e549aa87c4f1e8412a2778.mp4.m3u8?i=848x354_384&streams=v1a1
-#EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://pic.rtbcdn.ru/video/2026-04-30/57/90/5790756f1cf55854a6f3df7a94814d85.jpg",Мумия (2026)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36 Edg/136.0.0.0
-https://river-ntv-ihome-d487.rtbcdn.ru/hls-vod/bIAFnHwqlq4uY71RXeXArQ/1797109520/3490/0x5000c500faeec16c/1065f6c52f584952965109ad737a7f26.mp4.m3u8?i=1920x800_1717&streams=v1a1
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://pic.rtbcdn.ru/video/2026-04-10/42/8d/428db0afb7155951d7afb6aea268fe2e.jpg",Мусорщик (2025)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15
 https://river-4-411.rtbcdn.ru/hls-vod/433CWY-tPzo9A_JAynqsWw/1797109544/3316/0x5000c500e97693bb/885cd5b67af840fca6494a74b553fe58.mp4.m3u8?i=1920x1080_3791&streams=v1a1
@@ -5955,9 +5830,6 @@ https://river-4-411.rtbcdn.ru/hls-vod/7kfANpz2IuoQkcYK11sfIg/1797109512/3488/0x5
 https://o1.anwap.be/ohls/PLXF_NEmQJ7sT2uJMXMHrQ/1751086527/Mysliteli_Domohozyain-7259_(anwap.org).m3u8
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://1rus.ru/content/5p/37/7415_JPG_720x406.webp",Мыслить как преступник: Эволюция (2022)
 https://s6.mvzd.ru/content/by/xt/Criminal_Minds_S17E01_Gold_Star_REPACK_1080p_AMZN_WEB-DL_DDP5_1_Atmos__1080p.m3u8
-#EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://pic.rtbcdn.ru/video/2025-05-22/ef/81/ef8158414b9f696eda63f2741fe1ed4d.jpg",Мышиная охота (1997)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36 Edg/136.0.0.0
-https://river-ntv-ihome-d485.rtbcdn.ru/hls-vod/QVwijlAyICh3K7eoQeSG2A/1797109149/2648/0x5000039ce861e005/72103dc6044f4ac8b1a2719d5f960e24.mp4.m3u8?i=3840x2080_12410&streams=v1a1
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://1rus.ru/content/j6/8c/26263232_JPG_720x406.webp",Мышь (2021)
 https://s5.mvzd.ru/content/ld/16/Mysh_1_seriya_1080p.m3u8
 #EXTINF:0 group-title="Фильмы (VOD)",Мэверик (1994)
@@ -5967,8 +5839,6 @@ https://kinoleha.net/player/myeg-2.mp4?original
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://pic.rtbcdn.ru/video/2026-11-20/7f/2c/7f2c72d9879da19c3f797d23b1c7996b.jpg",Мэдден (2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36 Edg/136.0.0.0
 https://river-ntv-ihome-d487.rtbcdn.ru/hls-vod/hu-R8bgKKfGjvrz5lE3yiA/1797108714/2199/0x5000c500e65a8118/3b8a40e6032f4836913807cba0b4bf3c.mp4.m3u8?i=3840x1600_8829&streams=v1a1
-#EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://ru-images.kinorium.com/movie/300/451333.jpg?1624610185",Отправь их в ад, Мэлоун! (2009)
-https://o1.anwap.be/ohls/M9eGufNxbmW-0ov3Jl3Lhg/1751341675/Otpravq_ih_v_ad_Myeloun-7237_(anwap.org).m3u8
 #EXTINF:0 group-title="Фильмы (VOD)",Мэри Джейн / Mary Jane - 1972
 https://video1.tizam.cc/vk/MaryJane.mp4
 #EXTINF:0 group-title="Фильмы (VOD)",Мэри! Мэри! / Mary! Mary! - 1977
@@ -6159,9 +6029,6 @@ https://video2.tizam.cc/files/1616779/nevernyy.mp4
 https://tvccdn4.cdnvideo.ru/_cdn_auth/mp4_cdnvideo/high-wide/093/953.mp4
 #EXTINF:0 group-title="Фильмы (VOD)",Невероятный мир глазами Энцо (2019)
 https://s2.mvzd.ru/content/th/ea/The_Art_of_Racing_in_the_Rain_2019_BDRip_1080p_seleZen_1080p.m3u8
-#EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://pic.rtbcdn.ru/video/2025-09-20/f3/69/f369f6da420add69bfd0ff9162a9d00d.jpg",Невероятный Халк (2008)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36 Edg/136.0.0.0
-https://river-ntv-ihome-d485.rtbcdn.ru/hls-vod/0OXlZ9DWLhVbKAMWaPDQvQ/1797108824/2612/0x5000039ce84038c5/52251bd7222243c0990f4a11b1a5de87.mp4.m3u8?i=3840x1632_5947&streams=v1a1
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://pic.rtbcdn.ru/video/2026-04-07/ff/44/ff4402107867b7343956fe46e56b480c.jpg",Невеста (2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:136.0) Gecko/20100101 Firefox/136.0
 https://river-4-425.rtbcdn.ru/hls-vod/z6hxKpv_kLLnj02UJxaoyw/1797109550/2562/0x5000039ce8705901/d96efc62c6e34c498b9a1060df89a504.mp4.m3u8?i=1920x1080_1433&streams=v1a1
@@ -6288,8 +6155,6 @@ https://video1.tizam.cc/files/2450780/never_sleep_alone__1984.mp4
 https://tvccdn4.cdnvideo.ru/_cdn_auth/mp4_cdnvideo/hd1440/237/505.mp4
 #EXTINF:0 group-title="Фильмы (VOD)",Николай Караченцов
 https://tvccdn4.cdnvideo.ru/_cdn_auth/mp4_cdnvideo/high-wide/194/128.mp4
-#EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://1rus.ru/content/ni/kt/Nikto-_720x406.webp",Никто (2021)
-https://s4.mvzd.ru/content/ni/kt/Nikto_1080p.m3u8
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://pic.rtbcdn.ru/video/2025-09-02/4a/8e/4a8e1451c293a7e23a50d6b8022e4d73.jpg",Никто 2 (2025)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
 https://river-ntv-ihome-d485.rtbcdn.ru/hls-vod/5dXxgg-UR3P2TTobD6sPgA/1797109020/3378/0x5000c500fa775005/0e48779736414c22ad45b50da56f312e.mp4.m3u8?i=3840x1600_6106&streams=v1a1
@@ -6316,9 +6181,6 @@ https://s5.mvzd.ru/content/ky/eb/The_New_Pope_Part_01_1080p_WEB-DL_Rus_Eng_TeamH
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://pic.rtbcdn.ru/video/f3/6a/f36af3ea31dd06dd32d96de913dd28cf.png",Новый Человек-паук (2012)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1
 https://river-ntv-ihome-d485.rtbcdn.ru/hls-vod/9W4k3RXIGRVszALIKV8CJg/1797108821/3590/0x5000c500faed1820/7463b29db1c2470bb6f0d88891a22a25.mp4.m3u8?i=3840x2160_4432&streams=v1a1
-#EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://pic.rtbcdn.ru/video/92/e1/92e18c12dfb4e4ffb7222d6024970a51.png",Новый Человек-паук: Высокое напряжение (2014)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36 Edg/136.0.0.0
-https://river-ntv-ihome-d487.rtbcdn.ru/hls-vod/gXjGTqbGgCBrmXPwRFSDSg/1797108821/3588/0x5000c500faeca559/4f3e0dcfb4ad40089cfca52325bedea9.mp4.m3u8?i=3840x2160_13344&streams=v1a1
 #EXTINF:0 group-title="Фильмы (VOD)",Ножницы
 https://video1.tizam.cc/old_films/BraPantiesScissors.mp4
 #EXTINF:0 group-title="Фильмы (VOD)",Нокаут
@@ -6383,8 +6245,6 @@ https://s5.mvzd.ru/content/ly/uq/Hes_Just_Not_That_Into_You_2009_BD_Remux_1080p_
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://pic.rtbcdn.ru/video/2025-08-28/9b/2b/9b2b63ab778d44f3ebb55d04db689cd8.jpg",Обитель (2025)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
 https://river-ntv-ihome-d487.rtbcdn.ru/hls-vod/0uFyWI7PZh5uq3xlAQzjOg/1797109588/2227/0x5000c5007446b931/d15eb5fbc88a4fcfb939cf863407777c.mp4.m3u8?i=1920x800_1190&streams=v1a1
-#EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://1rus.ru/content/cq/5k/962_JPG_720x406.webp",Обитель зла (2002)
-https://s5.mvzd.ru/content/u4/fu/Resident_Evil_1_1080p.m3u8
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://1rus.ru/content/fm/p2/85412_JPG_720x406.webp",Обитель зла 2: Апокалипсис (2004)
 https://s5.mvzd.ru/content/h1/ti/Resident_Evil_Apocalypse_1080p.m3u8
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://1rus.ru/content/j5/8r/c9fee6f5298f48539b03e6a788c4_720x406.webp",Обитель зла 3 (2007)
@@ -6592,8 +6452,6 @@ https://o2.anwap.be/ohls/68okuzMpIMFhhM7QZW0ZRA/1751094914/Orudie_vojny-18418_(a
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://pic.rtbcdn.ru/video/2025-09-10/26/49/264965ddbc958091070c64671644b6a8.jpg",Орудия (2025)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
 https://river-ntv-ihome-d487.rtbcdn.ru/hls-vod/P7wASqBiZN8yJwJUF74NWA/1797109135/2094/0x5000c500f1e5b402/3cbeff9a60f7430198c5fae96fc418a7.mp4.m3u8?i=3840x1600_5185&streams=v1a1
-#EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://1rus.ru/content/ba/ro/Baron_720x406.webp",Оружейный барон (2005)
-https://s4.mvzd.ru/content/lo/rd/Lord_of_War_1080p.m3u8
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://pic.rtbcdn.ru/video/2024-10-29/65/c2/65c2d46bb695816eb12916cf9a02ebee.jpg",Оса (2024)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1
 https://river-4-423.rtbcdn.ru/hls-vod/wsy58JUtT128BIuGBgM-HQ/1797108697/2614/0x5000039ce868a089/fb52a9af1771410ba6db9d8ed11d9cfa.mp4.m3u8?i=3840x1600_2939&streams=v1a1
@@ -6666,6 +6524,8 @@ https://river-ntv-ihome-d487.rtbcdn.ru/hls-vod/cuJVIBwlznsaJlnkQvkcnA/1797109539
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://pic.rtbcdn.ru/video/2025-06-24/59/3f/593f22024e382d1b9015e50b0094e68c.jpg",Отмеченный смертью (1990)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
 https://river-ntv-ihome-d487.rtbcdn.ru/hls-vod/E1SXBEv446t30rtNooU8yQ/1797109010/3556/0x5000c500fae02f2d/444cc32252084d6ebdb9784aaedf8654.mp4.m3u8?i=3840x2160_7636&streams=v1a1
+#EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://ru-images.kinorium.com/movie/300/451333.jpg?1624610185",Отправь их в ад, Мэлоун! (2009)
+https://o1.anwap.be/ohls/M9eGufNxbmW-0ov3Jl3Lhg/1751341675/Otpravq_ih_v_ad_Myeloun-7237_(anwap.org).m3u8
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-id="simpleTVFakeEpgId" tvg-logo="https://suzukantv.at.ua/LOGO/mediateka.png",Отпуск за свой счёт
 https://tvccdn4.cdnvideo.ru/_cdn_auth/mp4_cdnvideo/high/052/024.mp4
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://en-images.kinorium.com/movie/90/91864.jpg?1629380365",Отражающая кожа (1990)
@@ -6692,8 +6552,6 @@ https://video1.tizam.cc/vk/Enjoy-2.mp4
 https://video2.tizam.cc/files/1985146/vom_vater_beim_ficken_beobachtet__s_perevodom.mp4
 #EXTINF:0 group-title="Фильмы (VOD)",Отчаянная
 https://video2.tizam.cc/files/1219957/desperate.mp4
-#EXTINF:0 group-title="Фильмы (VOD)",Отчаянный (1995)
-https://s1.mvzd.ru/content/de/sp/Desperado_1995_BluRay_1080p_DTS_x264_1__1080p.m3u8
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSy5ma0wGstiBQSexPKAge6E7Q6Rvdwy5RrIg&s",Отчёт Пилецкого (2023)
 https://o9.anwap.be/ohls/It-DyXszTUbS3-BCbk3jxg/1718271489/Raport_Pileckiego-42344_(anwap.org).m3u8
 #EXTINF:0 group-title="Фильмы (VOD)",Отыметь Всех / Having It All
@@ -6810,17 +6668,11 @@ https://o9.anwap.be/ohls/q-cEIry3i3zPBYkIpXGpng/1751334532/Partenopa-44321_(anwa
 https://o5.anwap.be/ohls/SdxwioUHLC-U2VhTWB8mdg/1745723981/Partizan-14288_(anwap.org).m3u8
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQaQJEgQb20foQ8TlPL16c50XwawFa0hO82sg&s",Парфюмер: История одного убийцы (2006)
 https://o1.anwap.be/ohls/Y68htgKazaZOZhg-Wj6jiA/1751344437/Parfyumer_Istoriya_odnogo_ubijcy-2007_(anwap.org).m3u8
-#EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://pic.rtbcdn.ru/video/2026-07-06/b2/8d/b28d7619a4950e84b5e1e6dd170d9d18.jpg",Пассажир (2026)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
-https://river-ntv-ihome-d485.rtbcdn.ru/hls-vod/q2Y69y0yV4vb2agL_QdOGg/1797109477/3544/0x5000c500fad66828/02e8b47a706944b3be8753ca1571b133.mp4.m3u8?i=1920x800_1989&streams=v1a1
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmodEQrzYj0dZYtVzgfew7z2CogW9sEde-cg&s",Пастырь: Битва за души (2008)
 https://o1.anwap.be/ohls/eoK6mQpmt7vIExfJ0_07vQ/1745649400/Pastyrq_Bitva_za_dushi-9308_(anwap.org).m3u8
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://pic.rtbcdn.ru/video/2026-08-01/bf/33/bf33bd6349ba96a53379822075928e29.jpg",Пасть дьявола (2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
 https://river-ntv-ihome-d487.rtbcdn.ru/hls-vod/ob6g-8Pu8J6ifZsTPw76Fg/1797109438/3490/0x5000c500fade7020/f0f48a7e33194d58b26776c268945d89.mp4.m3u8?i=1920x800_1788&streams=v1a1
-#EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://pic.rtbcdn.ru/video/2026-10-22/1b/f6/1bf64c6f468c488e0489dfacc4c6905c.jpg",Патриот (2026)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
-https://river-4-436.rtbcdn.ru/hls-vod/Q5LkL3Jfcx47xmq0MKj3qw/1797109489/3490/0x5000c500faed337d/44317280f46b4011b5b5be9c7e751204.mp4.m3u8?i=1920x1080_3230&streams=v1a1
 #EXTINF:0 group-title="Фильмы (VOD)",Патруль Белой Девушки с Большой Шикарной Задницей 5
 https://video5.tizam.cc/films/pawg-patrol-5.mp4
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://pic.rtbcdn.ru/video/2026-07-13/60/86/6086744230e60c55bc5468f9d0c98ecc.jpg",Педди (2026)
@@ -6852,6 +6704,8 @@ https://river-ntv-ihome-d487.rtbcdn.ru/hls-vod/7nBQ31SRHP_IM0YazxwsaQ/1797108800
 https://river-ntv-ihome-d487.rtbcdn.ru/hls-vod/5h-BgEoO-HdMMZC8rY-arA/1797108800/2217/0x5000c500e74e839f/31698bd1a1f945239fecb91177628132.mp4.m3u8?i=3840x2160_21431&streams=v1a1
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-id="simpleTVFakeEpgId" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/d/d8/%D0%9F%D0%B5%D1%80%D0%B2%D1%8B%D0%B9_%D0%9E%D1%81%D0%BA%D0%B0%D1%80_%28%D1%84%D0%B8%D0%BB%D1%8C%D0%BC%2C_2022%29.jpg",Первый Оскар (2022)
 https://o6.anwap.be/ohls/vBq8HQm2BCNUOwDPzZzwrg/1748615642/Pervyj_Oskar-34301_(anwap.org).m3u8
+#EXTINF:0 group-title="Фильмы (VOD)",Первый Принц 3 / 1st Prince 3 (2016, Archangel)
+https://video1.tizam.cc/films/1stPrince3.mp4
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://pic.rtbcdn.ru/video/2026-10-15/04/bb/04bbb5bc686a38c2b13b136d259f063b.jpg",Перевод Тримуртулу (2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
 https://river-4-419.rtbcdn.ru/hls-vod/G-CR2s0H3iCnl9xYD5B2UQ/1797109453/3542/0x5000c500fae413a2/b0c67931e9384351b54aeb4210c02368.mp4.m3u8?i=1920x800_3150&streams=v1a1
@@ -6909,8 +6763,6 @@ https://s5.mvzd.ru/content/gq/6j/Pisjma_s_Ivodzimy_2006_x264_BDRip_1080p_1080p.m
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://pic.rtbcdn.ru/video/2026-10-11/69/b9/69b9ca469834be7c2a040024b5522602.jpg",Пицца Фильм (2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
 https://river-4-422.rtbcdn.ru/hls-vod/py7lC6-RrAAYNpuu89NyFw/1797108858/3492/0x5000c500fae06fa4/88c5cba603c047f8be8bef4089b3f202.mp4.m3u8?i=3840x2160_5852&streams=v1a1
-#EXTINF:0 group-title="Фильмы (VOD)",Планета обезьян
-https://video1.tizam.cc/films/Planet-of-the-Babes.mp4
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-id="simpleTVFakeEpgId" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/7/77/Dawn_of_the_Planet_of_the_Apes.jpg",Планета обезьян: Революция (2014)
 https://o1.anwap.be/ohls/8xfZw-Ye7vzAEtWA4Vu5jw/1751334979/Planeta_obezqyan_Revolyuciya-11198_(anwap.org).m3u8
 #EXTINF:0 group-title="Фильмы (VOD)",Платос Фильм / Platos The Movie - 1980
@@ -7211,9 +7063,6 @@ https://video1.tizam.cc/new_films/pregrada_dlya_lyubvi.mp4
 https://video1.tizam.cc/films/La-Mamma-Tradita.mp4
 #EXTINF:0 group-title="Фильмы (VOD)",Представляем Барби / Introducing Barbii - 1978
 https://video1.tizam.cc/files/2523172/introducing_barbii__1978.mp4
-#EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://pic.rtbcdn.ru/video/2024-12-20/50/93/50937ef21f07d79abbcfd1dd5228da19.jpg",Представь себе (2008)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1
-https://river-4-473.rtbcdn.ru/hls-vod/yYbztXnWtQEkbCzHAaoQgg/1797108991/3410/0x5000c500dbb1d1b2/70dc5eafbea643458fe7fcb839aa24ab.mp4.m3u8?i=3840x1640_5871&streams=v1a1
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-id="simpleTVFakeEpgId" tvg-logo="https://static.hdrezka.ac/i/2023/2/12/ad00723f6c35dqr67k93p.png",Прежде чем ты узнаешь (2019)
 https://o3.anwap.be/ohls/0M8EEKYJH7TiF5ZKXDOCQQ/1745365915/Prezhde_chem_ty_uznaeshq-24151_(anwap.org).m3u8
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://pic.rtbcdn.ru/video/2026-10-20/b5/d1/b5d1ada74decee5ba4f37914bda0c5cb.jpg",Президент Торрент (2026)
@@ -7250,8 +7099,6 @@ https://video2.tizam.cc/files/2105061/privatnye_komnaty.mp4
 https://video2.tizam.cc/files/1694931/woodman_casting_x_63.mp4
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-id="simpleTVFakeEpgId" tvg-logo="https://io.gidonline.fun/imgs/59/58657.jpg",Привезите его труп (2022)
 https://o6.anwap.be/ohls/__wNi3w13_jhDbMojAaqZg/1750766958/Privezite_ego_trup-34865_(anwap.org).m3u8
-#EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://1rus.ru/content/md/re/MV5BNmIyZTg0ODEtNzZmYS00Nzg4LWIwMmUtNjk3OTIxOTU5YjhjXkEyXkFqcGc_V1__720x406.webp",Привидение (1990)
-https://s5.mvzd.ru/content/at/hg/Prividenie_1990_BDRip_1080p_DB_PM_1080p.m3u8
 #EXTINF:0 group-title="Фильмы (VOD)",Привлекательная Женщина
 https://video1.tizam.cc/films/PrettyWomanAXXXParody.mp4
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://pic.rtbcdn.ru/video/2026-06-08/3f/a5/3fa5c9394f162283ff3820cbf091bb80.jpg",Привязанность (2025)
@@ -7280,8 +7127,6 @@ https://o1.anwap.be/ohls/fLwJ93et0u9er6bqSE3BPg/1751089650/Priezzhie-12620_(anwa
 https://river-ntv-ihome-d487.rtbcdn.ru/hls-vod/OjFIN1TN_ZRvW4jrc6irAQ/1797109348/3558/0x5000c500fadee29f/30990c16263a42cbadf3ea41b0520bf3.mp4.m3u8?i=1920x1080_1895&streams=v1a1
 #EXTINF:0 group-title="Фильмы (VOD)",Прижмите И Дайте Мне Насладиться (2014)
 https://video1.tizam.cc/films/SpingiEFammiGodere.mp4
-#EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://1rus.ru/content/0l/75/cb949434885bafc66fd3dffaa182644f_720x406.webp",Призрак в доспехах (1995)
-https://s6.mvzd.ru/content/bj/i2/Prizrak_v_dospehah_1995_K_kaku_Kid_tai_Ghost_in_the_Shell_1080p.m3u8
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://pic.rtbcdn.ru/video/2026-10-11/e7/ef/e7ef106a79ae2526fa1914c267579d3b.jpg",Призрак в клетке (2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 OPR/129.0.0.0
 https://river-ntv-ihome-d487.rtbcdn.ru/hls-vod/UyVv5ScF06VeuKc90bG0YQ/1797109407/3486/0x5000c500faed3210/3559c2a77ef743c09d120b4bff57ea82.mp4.m3u8?i=1920x800_2379&streams=v1a1
@@ -7448,6 +7293,8 @@ https://river-4-477.rtbcdn.ru/hls-vod/maKjmmy7DqkdvpXiDD9gOA/1797108862/2476/0x5
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://pic.rtbcdn.ru/video/2026-11-27/0d/59/0d596542c4e3f1989b2beed05a4daeed.jpg",Путь юного воина (2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36 Edg/136.0.0.0
 https://river-ntv-ihome-d485.rtbcdn.ru/hls-vod/1N7oytXBLXiGf_e8Hy5dtQ/1797108687/3556/0x5000c500fae4143d/6e84fa0361b74f888cd829483c5d9632.mp4.m3u8?i=3840x1608_4953&streams=v1a1
+#EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/f/f4/%D0%9F%D1%83%D1%88%D0%BA%D0%B8%2C_%D1%82%D1%91%D0%BB%D0%BA%D0%B8_%D0%B8_%D0%B0%D0%B7%D0%B0%D1%80%D1%82.jpg",Пушки, тёлки и азарт (2011)
+https://o1.anwap.be/ohls/XbJsoMfe9HvRZIlHeg-OrQ/1751335004/Pushki_telki_i_azart-6786_(anwap.org).m3u8
 #EXTINF:0 group-title="Фильмы (VOD)",Пушная Интрижка / The Fur Affair - 1970г
 https://video1.tizam.cc/vk/TheFurAffair1970.mp4
 #EXTINF:0 group-title="Фильмы (VOD)",Пчелиный укус в любовном гнездышке (1975)
@@ -7602,8 +7449,6 @@ https://river-ntv-ihome-d487.rtbcdn.ru/hls-vod/XeqmtmrwCOkSlxzIjma2yQ/1797108917
 https://o4.anwap.be/ohls/Hyo9yYjjV0P2lfRneqHuzA/1745700497/Defining_Moments-31387_(anwap.org).m3u8
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-id="simpleTVFakeEpgId" tvg-logo="https://m.media-amazon.com/images/M/MV5BMTUxNDMwMzg1OV5BMl5BanBnXkFtZTgwMDEwNjU5OTE@._V1_.jpg",Ривер 9 (2015)
 https://o1.anwap.be/ohls/8RFDGjLYsuBnWiIdxOq4tA/1748598634/Rivers_9-14776_(anwap.org).m3u8
-#EXTINF:0 group-title="Фильмы (VOD)" tvg-id="simpleTVFakeEpgId" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/thumb/6/69/Riddick_poster.jpg/210px-Riddick_poster.jpg",Риддик (2013)
-https://vs36.vcdn.biz/a135fa94716a875f85abb8a5a9b485a5_megogo/vod/hls/b/450_900_1350_1500_2000/u_sid/0/o/5068491/u_uid/0/u_vod/3/u_device/cms_html5/a/7/type.amlst/chunklist-sid2008983206-b2000000.m3u8
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-id="simpleTVFakeEpgId" tvg-logo="https://m.media-amazon.com/images/M/MV5BZWZlOGJjMjctYTc0MC00Mzc1LTliMWUtYzExNjQwZDE2NDQ5XkEyXkFqcGc@._V1_.jpg",Риддл (2013)
 https://o1.anwap.be/ohls/K6LwcEsM8IttuncvKhhIOQ/1751086491/Riddl-7920_(anwap.org).m3u8
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://1rus.ru/content/e1/9t/797911545948_720x406.webp",Рик и Морти (2013)
@@ -7614,6 +7459,8 @@ https://tvccdn4.cdnvideo.ru/_cdn_auth/mp4_cdnvideo/high-wide/224/468.mp4
 https://s5.mvzd.ru/content/gn/yw/Roman_Holiday_1080p.m3u8
 #EXTINF:0 group-title="Фильмы (VOD)",Римские письма / Lettere da Rimin
 https://video2.tizam.cc/files/2311838/lettere_da_rimin.mp4
+#EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://kinogo.mn/uploads/mini/shortmob/db/025bc5bf1437d0650af717b0ce0cd6.jpg",Рио, я люблю тебя (2014)
+https://o1.anwap.be/ohls/iM6iDwkrfYloEgyJC8wiZw/1745723735/Rio_ya_lyublyu_tebya-12043_(anwap.org).m3u8
 #EXTINF:0 group-title="Фильмы (VOD)",Ритуал
 https://video1.tizam.cc/old_films/Ritual.mp4
 #EXTINF:0 group-title="Фильмы (VOD)",Ритуальный Клондайк
@@ -7656,8 +7503,6 @@ https://river-6-601.rtbcdn.ru/hls-vod/SYlrKtovzq9iqUh5lN7HfQ/1797109131/2552/0x5
 https://river-4-428.rtbcdn.ru/hls-vod/kInqYD51MashjdqG-qGuMA/1797109370/3476/0x5000c500fad675f5/5e974fdc9a0e4ceb80189f32cb42ce4f.mp4.m3u8?i=1920x1080_1392&streams=v1a1
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://1rus.ru/content/yu/2m/25326_JPG_720x406.webp",Розенкранц и Гильденстерн мертвы (1990)
 https://s6.mvzd.ru/content/9s/30/Rozenkranc_1080p.m3u8
-#EXTINF:0 group-title="Фильмы (VOD)",Рокки (1976)
-https://s1.mvzd.ru/content/ro/ck/Rocky_1976_Full_Screen_DVDRemux_11xRus_1__1080p.m3u8
 #EXTINF:0 group-title="Фильмы (VOD)",Рокки 2 (1979)
 https://s1.mvzd.ru/content/ro/ck/Rocky_II_1979_Full_Screen_DVDRemux_10xRus_1__1080p.m3u8
 #EXTINF:0 group-title="Фильмы (VOD)",Рокки 3 (1982)
@@ -7924,8 +7769,6 @@ https://video2.tizam.cc/files/2406833/silnye_partnery_dlya_kollektivnyh_pronikno
 https://video5.tizam.cc/films/enjoying-dp-fucking-porn.mp4
 #EXTINF:0 group-title="Фильмы (VOD)",Симпатичные персики / Pretty Paeches (1978)
 https://video2.tizam.cc/files/2164962/pretty_peaches.mp4
-#EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://1rus.ru/content/05/fx/MV5BN2U3NmZmMjQtZjg0Yy00Y2JmLWIxNjctNDk4OGY3NjA2YmVkXkEyXkFqcGc_V1__720x406.webp",Симпсоны (1989)
-https://s6.mvzd.ru/content/s8/ur/S1_E1_Simpsons_Roasting_on_an_Open_Fire_1080p.m3u8
 #EXTINF:0 group-title="Фильмы (VOD)",Синева летнего Периода
 https://video1.tizam.cc/old_films/SummertimeBlue1979.mp4
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://pic.rtbcdn.ru/video/94/4c/944cc591812cda9842438b07ac4f28d8.jpg",Синий Жук (2023)
@@ -7962,6 +7805,8 @@ https://river-4-472.rtbcdn.ru/hls-vod/3aHoBOK0IEUiGPWw0qf8xg/1797109366/2602/0x5
 https://s6.mvzd.ru/content/jy/1b/Snowpiercer_1080p.m3u8
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-id="simpleTVFakeEpgId" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVsImGT0Yff3UDIaLq2j5I3v_gbC36JunkEw&s",Сквозь туман (2016)
 https://o2.anwap.be/ohls/5YCRmQn0yecmBx7yMd0PMQ/1748616618/Skvozq_tuman-18056_(anwap.org).m3u8
+#EXTINF:0 group-title="Фильмы (VOD)",Скользкий, когда Мокрая 5 (2024) | Slippery When Wet 5
+https://video5.tizam.cc/films/slippery-when-wet-5.mp4
 #EXTINF:0 group-title="Фильмы (VOD)",Скрытые наваждения
 https://video1.tizam.cc/films/skrytye_navazhdeniya.mp4
 #EXTINF:0 group-title="Фильмы (VOD)",Скрытый удар (2023) Джеки Чан
@@ -7975,6 +7820,8 @@ https://video2.tizam.cc/films/Fame-2008.mp4
 https://s1.mvzd.ru/content/go/od/Goodfellas_1990_x264_BDRip_ac3_Rus_Eng_subs_1080p.m3u8
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://1rus.ru/content/9t/p9/899538_big_a85401b0be_720x406.webp",Сладкая жизнь (1960)
 https://s6.mvzd.ru/content/8a/0p/Sladkaya_zhizn_film_1960__1080p.m3u8
+#EXTINF:0 group-title="Фильмы (VOD)",Сладкие Волосатые Киски 2 / Hairy Pies 2 - 2017, 3rd Degree
+https://video1.tizam.cc/files/2501373/hairy_pies_2.mp4
 #EXTINF:0 group-title="Фильмы (VOD)",Сладкие Молодые Лисицы / Sweet Young Foxes - 1983
 https://video1.tizam.cc/old_films/Sweet.Young.Foxes.BDRip.mp4
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://pic.rtbcdn.ru/video/2026-04-10/8d/11/8d1150c40b5e20fc9f3abe601813b49c.jpg",Сладость (2025)
@@ -8038,8 +7885,6 @@ https://o7.anwap.be/ohls/8oEEeiR94n_aQKqDtqz4Kg/1751089590/Smertq_ej_k_licu-274_
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://pic.rtbcdn.ru/video/2026-07-01/c7/5e/c75e4779d454d38d10794815697328a0.jpg",Смерть Робин Гуда (2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36 Edg/136.0.0.0
 https://river-ntv-ihome-d485.rtbcdn.ru/hls-vod/l2BXU6YLETYAVOBFm0MGYw/1797109485/3258/0x5000c500db3b2ac9/8c936e65f842468d8a3732d2f26aaf6d.mp4.m3u8?i=1920x1040_2279&streams=v1a1
-#EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://image.tmdb.org/t/p/original/8rEVUy2JIrAI9Sxzspg8FZDWK7U.jpg",Смоки и бандит (1977)
-https://o2.anwap.be/ohls/X5XRhazdy-RNLOuaFf2RQw/1745700314/Smoki_i_Bandit-13443_(anwap.org).m3u8
 #EXTINF:0 group-title="Фильмы (VOD)",Смуглая Леди
 https://video2.tizam.cc/files/1507797/the_dark_lady__shpionka.mp4
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-id="simpleTVFakeEpgId" tvg-logo="https://kinozal.tv/i/poster/1/1/1923511.jpg",Снайпер: Миссия Изгой (2022)
@@ -8048,8 +7893,6 @@ https://o6.anwap.be/ohls/0bqN72RHGgWM9DAd4eMSvA/1679762148/Sniper_Rogue_Mission-
 https://video1.tizam.cc/old_films/CumOozingHoles2.mp4
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-id="simpleTVFakeEpgId" tvg-logo="https://static.hdrezka.ac/i/2016/10/13/o47cb08b69d93yl95t85i.jpg",Снег и Пепел (1 серии) (2015)
 https://o2.anwap.be/serials/oshls/SZ9ew0P9kiHFziV7pAm-uA/1745238993/Sneg_i_pepel_-_1_seriya_(anwap.org).m3u8
-#EXTINF:0 group-title="Фильмы (VOD)" tvg-id="simpleTVFakeEpgId" tvg-logo="https://kinogo.net/uploads/posts/2024-11/snegovik-poster.webp",Снеговик (2017)
-https://o2.anwap.be/ohls/pjmANYVR7IcdZZlz03zG0Q/1751086275/Snegovik-18343_(anwap.org).m3u8
 #EXTINF:0 group-title="Фильмы (VOD)",Снежные Парочки
 https://video1.tizam.cc/new_films/Snow-Honeys-aka-Turbo-Sex1983-Impulse%20Pictures.mp4
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://1rus.ru/content/0q/y6/444425626623_3_JPG_720x406.webp",Снежный пирог (2006)
@@ -8427,8 +8270,6 @@ https://video2.tizam.cc/files/2105123/tayny_parizha.mp4
 https://video1.tizam.cc/old_films/Obsessions-cachees-2.mp4
 #EXTINF:0 group-title="Фильмы (VOD)",Тайный Интернат Для Девушек
 https://video2.tizam.cc/files/2155362/pensionnat_de_jeunes_filles___taynyy_internat_dlya_devushek.mp4
-#EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://1rus.ru/content/2b/22/2b22921027f3ec10f102c8f95bb42786_720x406.webp",Такси (1998)
-https://s4.mvzd.ru/content/01/ta/01_Taksi_Taxi_1998_BDRip-HEVC_1080p_1080p.m3u8
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://1rus.ru/content/36/0e/090_720x406.webp",Такси 2 (2000)
 https://s4.mvzd.ru/content/02/ta/02_Taksi_2_Taxi_2_2000_BDRip-HEVC_1080p_1080p.m3u8
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://1rus.ru/content/25/85/258526371192_720x406.webp",Такси 3 (2003)
@@ -8439,6 +8280,8 @@ https://s4.mvzd.ru/content/04/ta/04_Taksi_4_Taxi_4_2007_Theatrical_Cut_BDRip-HEV
 https://s4.mvzd.ru/content/ta/xi/taxi_5_hevc_1080p_1080p.m3u8
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://1rus.ru/content/96/21/9621456_JPG_720x406.webp",Талантливый мистер Рипли (1999)
 https://s4.mvzd.ru/content/ta/la/Talantlivyj_mister_Ripli_1999_RUS_BDRip_XviD_AC3_-HQCLUB_1080p.m3u8
+#EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://1rus.ru/content/56/25/56256256_JPG_720x406.webp",Там, где цветет лимон (2006)
+https://s4.mvzd.ru/content/gd/ec/Gde_cveta_limun_zut_2006__1080p.m3u8
 #EXTINF:0 group-title="Фильмы (VOD)",Танго и Кэш (1989)
 https://s1.mvzd.ru/content/ta/ng/Tango_Cash_1989_BDRip_1080p_1__1080p.m3u8
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://pic.rtbcdn.ru/video/2026-07-05/65/e8/65e82d0c0a5998ada12a46b56e16e606.jpg",Танец лис (2025)
@@ -8529,8 +8372,6 @@ https://s1.mvzd.ru/content/te/rm/Terminator_1984_1080p_1__1080p.m3u8
 https://s1.mvzd.ru/content/te/rm/Terminator_2_1991_Open_Matte_Hybrid_1__1080p.m3u8
 #EXTINF:0 group-title="Фильмы (VOD)",Терминатор 3: Восстание машин (2003)
 https://s1.mvzd.ru/content/te/rm/Terminator-3_Rise_of_the_Machines_1080p_2003_D_BDRip_1080p.m3u8
-#EXTINF:0 group-title="Фильмы (VOD)",Терминатор: Генезис (2015)
-https://s1.mvzd.ru/content/te/rm/Terminator_Genisys_2015_1080p_BluRay_DTS_x264_D-Z0N3_1080p.m3u8
 #EXTINF:0 group-title="Фильмы (VOD)",Терминатор: Да придёт спаситель (2009)
 https://s1.mvzd.ru/content/te/rm/Terminator_Salvation_Director_s_cut_2009_BDRip_1080p_5xRus_Ukr_Eng_Sub_1080p.m3u8
 #EXTINF:0 group-title="Фильмы (VOD)",Терминатор: Тёмные судьбы (2019)
@@ -8556,6 +8397,9 @@ https://river-ntv-ihome-d487.rtbcdn.ru/hls-vod/yKEFpxtVdndDFCDhN6LqiA/1797108701
 https://s1.mvzd.ru/content/re/le/Release_for_RuTracker_1080p.m3u8
 #EXTINF:0 group-title="Фильмы (VOD)",То что внутри 2024
 https://marionetka.com/player/to-chto-vnutri.mp4
+#EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://pic.rtbcdn.ru/video/2026-10-22/5d/c6/5dc6f3d47ea04f77559d3e9ce47808eb.jpg",То, что не было сказано (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 OPR/129.0.0.0
+https://river-6-601.rtbcdn.ru/hls-vod/1uHBZYJUtYDq3XWj6IPsbA/1797109496/2670/0x5000039ce863a585/f45dc2f1f1894f5c9526d49f750203fa.mp4.m3u8?i=1920x1080_1781&streams=v1a1
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://1rus.ru/content/py/ae/3256325_JPG_720x406.webp",Токийская история (1953)
 https://s6.mvzd.ru/content/o2/s7/Tokiyskaya_povest_film_1953__1080p.m3u8
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://pic.rtbcdn.ru/video/2026-08-06/85/89/858983057cd3f58652cac7f555b69fd4.jpg",Токсичная история любви (2026)
@@ -8779,8 +8623,6 @@ https://v.tom-dzherri.net/video/s/48.mp4
 https://v.tom-dzherri.net/video/s/49.mp4
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-id="no_epg_mult" tvg-logo="https://lh3.googleusercontent.com/_sUlY4ieqnzL68wLiaqD2zKGye7NV155QKrMt907LOeumEwSm51n06zXaj0Oak-6lcA",Том и Джерри 5
 https://v.tom-dzherri.net/video/s/5.mp4
-#EXTINF:0 group-title="Фильмы (VOD)" tvg-id="no_epg_mult" tvg-logo="https://lh3.googleusercontent.com/_sUlY4ieqnzL68wLiaqD2zKGye7NV155QKrMt907LOeumEwSm51n06zXaj0Oak-6lcA",Том и Джерри 50
-https://v.tom-dzherri.net/video/s/50.mp4
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-id="no_epg_mult" tvg-logo="https://lh3.googleusercontent.com/_sUlY4ieqnzL68wLiaqD2zKGye7NV155QKrMt907LOeumEwSm51n06zXaj0Oak-6lcA",Том и Джерри 51
 https://v.tom-dzherri.net/video/s/51.mp4
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-id="no_epg_mult" tvg-logo="https://lh3.googleusercontent.com/_sUlY4ieqnzL68wLiaqD2zKGye7NV155QKrMt907LOeumEwSm51n06zXaj0Oak-6lcA",Том и Джерри 52
@@ -8801,8 +8643,6 @@ https://v.tom-dzherri.net/video/s/58.mp4
 https://v.tom-dzherri.net/video/s/59.mp4
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-id="no_epg_mult" tvg-logo="https://lh3.googleusercontent.com/_sUlY4ieqnzL68wLiaqD2zKGye7NV155QKrMt907LOeumEwSm51n06zXaj0Oak-6lcA",Том и Джерри 6
 https://v.tom-dzherri.net/video/s/6.mp4
-#EXTINF:0 group-title="Фильмы (VOD)" tvg-id="no_epg_mult" tvg-logo="https://lh3.googleusercontent.com/_sUlY4ieqnzL68wLiaqD2zKGye7NV155QKrMt907LOeumEwSm51n06zXaj0Oak-6lcA",Том и Джерри 60
-https://v.tom-dzherri.net/video/s/60.mp4
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-id="no_epg_mult" tvg-logo="https://lh3.googleusercontent.com/_sUlY4ieqnzL68wLiaqD2zKGye7NV155QKrMt907LOeumEwSm51n06zXaj0Oak-6lcA",Том и Джерри 61
 https://v.tom-dzherri.net/video/s/61.mp4
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-id="no_epg_mult" tvg-logo="https://lh3.googleusercontent.com/_sUlY4ieqnzL68wLiaqD2zKGye7NV155QKrMt907LOeumEwSm51n06zXaj0Oak-6lcA",Том и Джерри 62
@@ -8933,8 +8773,6 @@ https://s4.mvzd.ru/content/un/ea/une-approche-de-claude-levi-strauss-1974-sml_10
 https://o8.anwap.be/ohls/hs9htmVySCxvOkHLfXQHSQ/1751323629/Tochka_kipeniya-41704_(anwap.org).m3u8
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/3/31/Trance_poster.jpg",Транс (2013)
 https://o1.anwap.be/ohls/OIIT2YD5hIOFSbITzuIX_Q/1745723834/Trans-8180_(anwap.org).m3u8
-#EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://1rus.ru/content/3y/ra/456325_JPG_720x406.webp",Трансформеры (2007)
-https://s6.mvzd.ru/content/12/oy/Transformery_Transformers_2007__1080p.m3u8
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://1rus.ru/content/2s/if/7453_JPG_720x406.webp",Трансформеры 3: Тёмная сторона Луны (2011)
 https://s6.mvzd.ru/content/a3/oq/Transformery_3_Temnaja_storona_Luny_2011_XviD_BDRip_Kinozal_TV_1080p.m3u8
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://1rus.ru/content/l8/n5/96521145_JPG_720x406.webp",Трансформеры: Восхождение Звероботов (2023)
@@ -9024,9 +8862,6 @@ https://s4.mvzd.ru/content/tr/oy/Troy_Directors_2004_BDRip_1080p_Rus_1080p.m3u8
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://pic.rtbcdn.ru/video/2026-08-15/6e/53/6e530a6a5653aeda3fe61fb08cc6d32f.jpg",Трубы прорвало (2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36 Edg/136.0.0.0
 https://river-4-473.rtbcdn.ru/hls-vod/8nJhFmZtQ29W-9gdIbidPQ/1797109428/3586/0x5000c500faded43d/6473d3e06d614ba486eca229ae2aadbf.mp4.m3u8?i=848x458_1222&streams=v1a1
-#EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://pic.rtbcdn.ru/video/2025-06-12/92/3d/923d02ec744710d2fdbd5683f8d7a3c3.jpg",Трудная мишень (1993)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
-https://river-ntv-ihome-d485.rtbcdn.ru/hls-vod/CH5zeZS3hGe-S_J45CY8Ag/1797109150/2696/0x5000039ce83bb73d/b7d3fb062a4444fbb809e0557f7e79b0.mp4.m3u8?i=3840x2160_12572&streams=v1a1
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://1rus.ru/content/81/bt/51452_JPG_720x406.webp",Трудности перевода (2003)
 https://s4.mvzd.ru/content/bb/8e/_Lost_in_Translation_2003_1080p.m3u8
 #EXTINF:0 group-title="Фильмы (VOD)",Трусики Шарлоты/Les culottes de Charlotte
@@ -9075,8 +8910,6 @@ https://video1.tizam.cc/films/Das-Bizarre-Sondercommando.mp4
 https://s4.mvzd.ru/content/ty/az/Tyazhest_cepey_s_sabami_3_1080p.m3u8
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://1rus.ru/content/hr/vt/hrvt_5_720x406.webp",Тяжесть цепей 2 (2014)
 https://s4.mvzd.ru/content/ty/az/Tyazhest_cepey_2_-_The_Weight_of_Chains_2_2014__4_1080p.m3u8
-#EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/f/f4/%D0%9F%D1%83%D1%88%D0%BA%D0%B8%2C_%D1%82%D1%91%D0%BB%D0%BA%D0%B8_%D0%B8_%D0%B0%D0%B7%D0%B0%D1%80%D1%82.jpg",Пушки, тёлки и азарт (2011)
-https://o1.anwap.be/ohls/XbJsoMfe9HvRZIlHeg-OrQ/1751335004/Pushki_telki_i_azart-6786_(anwap.org).m3u8
 #EXTINF:0 group-title="Фильмы (VOD)",Тёмная икона 10
 https://video1.tizam.cc/films/InterracialIcon10.mp4
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://pic.rtbcdn.ru/video/2026-10-10/f0/39/f039d5edd881df5445ead38415b74832.jpg",Тёмная лощина (2026)
@@ -9094,6 +8927,8 @@ https://video1.tizam.cc/files/2445131/aunt_peg.mp4
 https://video1.tizam.cc/films/mothers-in-law-porn-rus.mp4
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-id="simpleTVFakeEpgId" tvg-logo="https://images.kinorium.com/movie/90/537418.jpg?1450053609",У всех есть план (2012)
 https://o1.anwap.be/ohls/E6OE_VaLg4wtYiA35zM5uw/1751323915/U_vseh_estq_plan-7460_(anwap.org).m3u8
+#EXTINF:0 group-title="Фильмы (VOD)",У Меня Есть То, Что Нужно / I Have What It Takes - 2017, ArchAngel
+https://video1.tizam.cc/vk/cic-ihwitake.mp4
 #EXTINF:0 group-title="Фильмы (VOD)",У моей мамы тёмная тайна 4 / (2019) / 3rd Degree
 https://video1.tizam.cc/films/u_moej_mamy_tyomnaya_tajna_4-1.mp4
 #EXTINF:0 group-title="Фильмы (VOD)",У самого синего моря (1935)
@@ -9286,9 +9121,6 @@ https://s4.mvzd.ru/content/lk/nn/F1_The_Movie_2025_1080p_iT_WEB-DL_H_264-EniaHD_
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://pic.rtbcdn.ru/video/4a/f9/4af9c547d5b8f17be3b8707e91c44590.jpg",Форрест Гамп (1994)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
 https://river-ntv-ihome-d487.rtbcdn.ru/hls-vod/stKTPFVPFOXXPLJizat3kg/1797108886/3550/0x5000c500fadef0d6/3b577e6d2f7c40e994a9fa561406d278.mp4.m3u8?i=3840x1608_7719&streams=v1a1
-#EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://pic.rtbcdn.ru/video/2025-07-01/81/b7/81b79c55ab21aecc4cd824bb1b4c2dd9.jpg",Форсаж (2001)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
-https://river-ntv-ihome-d486.rtbcdn.ru/hls-vod/RbhJv596UYLHF2GUH3cmcA/1797108848/2690/0x5000039ce863a709/c36e6c5e5925493d8427cd67a6518739.mp4.m3u8?i=3840x2160_7086&streams=v1a1
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://pic.rtbcdn.ru/video/2025-07-01/9f/c1/9fc10e5e76ed080afea914c167e167de.jpg",Форсаж 4 (2009)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 OPR/138.0.0.0
 https://river-ntv-ihome-d486.rtbcdn.ru/hls-vod/f5uNqkd4_PU48Gs-vZWxIg/1797108850/2646/0x5000039ce83bf3b9/e3e4d9d871fc4847acbd14506a13a39e.mp4.m3u8?i=3840x2160_6626&streams=v1a1
@@ -9304,9 +9136,6 @@ https://river-ntv-ihome-d485.rtbcdn.ru/hls-vod/UqDLFCgirBAvoDE2xoSaCQ/1797108853
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://pic.rtbcdn.ru/video/2025-07-01/aa/72/aa72452e8d94d96bf32134c183ebe73e.jpg",Форсаж 8 (2017)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
 https://river-ntv-ihome-d485.rtbcdn.ru/hls-vod/DpGz9jndpDPQZQJ1_HESTw/1797108854/2472/0x5000c500e883d428/e510f9aa12534ea493c0ecdbf1a16750.mp4.m3u8?i=3840x2160_7470&streams=v1a1
-#EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://pic.rtbcdn.ru/video/2025-07-01/58/b6/58b668ee0b6c2a50b0dec29242f23722.jpg",Форсаж 9 (2021)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 OPR/138.0.0.0
-https://river-ntv-ihome-d485.rtbcdn.ru/hls-vod/AfVxe4bUdh2Q_aQfjznGnA/1797108854/1903/0x5000c500e5398338/7d6c48d0a7d94e09a8b90af54fa3f75e.mp4.m3u8?i=3840x2160_6628&streams=v1a1
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://1rus.ru/content/tu/mb/tumblr_631ee6981388d3a9e4707a4c2bdeaf8c_388d48e7_1280_480x282.webp",Форсаж X (2023)
 https://s1.mvzd.ru/content/fa/st/Fast_X_2023_BDRip_1080p_pk_1__1080p.m3u8
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://1rus.ru/content/32/52/325252525252_JPG_480x282.webp",Форсаж: Хоббс и Шоу (2019)
@@ -9341,12 +9170,11 @@ https://o2.anwap.be/ohls/GXqT7_ITzxLLunf0FH3IOQ/1745471985/Terminator_2_Sudnyj_d
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://pic.rtbcdn.ru/video/2026-11-25/60/57/605744314402e53248c86d11d12bf78b.jpg",Фьорд (2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15
 https://river-ntv-ihome-d485.rtbcdn.ru/hls-vod/xqzv3vRadzmb2EbeAWC2nw/1797109302/2692/0x5000039ce83bf469/442d755b6bc54c58a5c40a59abd340f7.mp4.m3u8?i=1920x800_2719&streams=v1a1
-#EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://pic.rtbcdn.ru/video/2025-09-20/70/dd/70dddc54a5cee998166e1fb51a9336e9.jpg",Халк (2003)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:136.0) Gecko/20100101 Firefox/136.0
-https://river-ntv-ihome-d485.rtbcdn.ru/hls-vod/tBETr0mH-uWm8h1wiTCNIg/1797108824/2191/0x5000c500e5d7ea79/cf7ffa4913d84e6fa3a3f85bb04c6ed3.mp4.m3u8?i=3840x2160_5717&streams=v1a1
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://pic.rtbcdn.ru/video/2026-04-17/19/85/198541c340630564b8dcf9ba9496fa7c.jpg",Халлан (2025)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
 https://river-4-421.rtbcdn.ru/hls-vod/M02kMgdP-6m_08o7DG60zA/1797109540/2706/0x5000039ce869a48d/69c716e934524d5c8930bceedb1a815d.mp4.m3u8?i=1920x1080_1907&streams=v1a1
+#EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://1rus.ru/content/2s/cq/256321456_JPG_720x406.webp",Хамнет: История, вдохновившая «Гамлета» (2025)
+https://s5.mvzd.ru/content/ll/x1/Hamnet_2025_1080p_WEB-DL_DDP5_1_H_264_1080p.m3u8
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://1rus.ru/content/5p/09/563696_JPG_720x406.webp",Хан Соло: Звёздные войны. Истории (2018)
 https://s5.mvzd.ru/content/je/1y/Solo_A_Star_Wars_Story_2018_bdriP_108Op_werecut_PROD_1080p.m3u8
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-id="simpleTVFakeEpgId" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/thumb/0/08/Hunter_Killer.jpg/250px-Hunter_Killer.jpg",Хантер Киллер (2018)
@@ -9423,8 +9251,6 @@ https://video1.tizam.cc/files/2531592/bang_bang_you_got_it.mp4
 https://o4.anwap.be/ohls/uMGKcNrgm3mifeIHwtG1Fw/1751166763/Bunker_of_Blood_Chapter_8_Butcheraposs_Bake_Off_Hellaposs_Kitchen-29821_(anwap.org).m3u8
 #EXTINF:0 group-title="Фильмы (VOD)",Хранилище Чести
 https://video1.tizam.cc/films/StackedWithHonors.mp4
-#EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://1rus.ru/content/45/45/4545212_JPG_720x406.webp",Хранители (2009)
-https://s4.mvzd.ru/content/wa/tc/Watchmen_2009_Ultimate_Cut_BDRip_1080p_HEVC__1080p.m3u8
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/1/1d/%D0%9F%D0%BE%D1%81%D1%82%D0%B5%D1%80_%D1%84%D0%B8%D0%BB%D1%8C%D0%BC%D0%B0_%C2%AB%D0%A5%D1%80%D0%BE%D0%BD%D0%B8%D0%BA%D0%B8_%D0%BB%D0%BE%D0%BC%D0%B1%D0%B0%D1%80%D0%B4%D0%B0%C2%BB.jpg",Хроники ломбарда (2014)
 https://o1.anwap.be/ohls/XW6NetmpiYlRb0kJ7wT_Uw/1745644336/Hroniki_lombarda-8772_(anwap.org).m3u8
 #EXTINF:0 group-title="Фильмы (VOD)",Хроники хищных городов (2018)
@@ -9497,9 +9323,6 @@ https://river-4-484.rtbcdn.ru/hls-vod/kTpct1xp12VODJPqjFtvLw/1797109021/3328/0x5
 https://s4.mvzd.ru/content/ch/el/CHelovek_dozhdya_1080p.m3u8
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-id="simpleTVFakeEpgId" tvg-logo="https://kinozal.tv/i/poster/2/5/1933425.jpg",Человек из Рима (2022)
 https://o7.anwap.be/ohls/_n1CNIXK07gmjmyendlq6A/1685833549/CHelovek_iz_Rima-38458_(anwap.org).m3u8
-#EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://pic.rtbcdn.ru/video/45/ab/45ab832ac6130bca4930c5908c6b6b5c.jpg",Человек из стали (2013)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15
-https://river-ntv-ihome-d485.rtbcdn.ru/hls-vod/ZfQ1S3CmQY_S_eJPPDUnRA/1797108743/3482/0x5000c500fae434be/2dc5e3747c1b428aa7300adc2c16e1be.mp4.m3u8?i=3840x2160_9876&streams=v1a1
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-id="simpleTVFakeEpgId" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/2/2e/Moneyball_Poster.jpg",Человек который изменил всё (2011)
 https://o2.anwap.be/ohls/IO9454Vi0zV9EtcKLoXyiw/1745569727/CHelovek_kotoryj_izmenil_vsyo-7574_(anwap.org).m3u8
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://pic.rtbcdn.ru/video/2026-04-04/8f/19/8f19207feabc6ba9f87c62a364b3de68.jpg",Человек находит кассету (2025)
@@ -9521,18 +9344,12 @@ https://river-ntv-ihome-d487.rtbcdn.ru/hls-vod/IWgsomCV-XV0BPNc2C0Y1Q/1797108812
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://pic.rtbcdn.ru/video/20/25/202550e80bd15c14e3e2191b6bc4eaf9.jpg",Человек-муравей и Оса: Квантомания (2023)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 OPR/138.0.0.0
 https://river-ntv-ihome-d485.rtbcdn.ru/hls-vod/VXYbzKx4EiyIPq_-v43mtA/1797108812/3484/0x5000c500fae07974/d8bb3a8a1cd14428a6ede22b17edb41f.mp4.m3u8?i=3840x2160_6511&streams=v1a1
-#EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://pic.rtbcdn.ru/video/93/43/9343a3cd09d74365e93c69c1063d2c6d.jpg",Человек-Паук (2002)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15
-https://river-ntv-ihome-d487.rtbcdn.ru/hls-vod/nmWE0d-fe-Y7WGhaYjxeHQ/1797108815/2468/0x5000c500e8833b9b/337823353fde4f7ba54c9223b91185ea.mp4.m3u8?i=3840x2160_26512&streams=v1a1
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://pic.rtbcdn.ru/video/58/41/5841b272048111a21c6d4165f37d23c5.jpg",Человек-паук 2 (2004)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 OPR/138.0.0.0
 https://river-ntv-ihome-d487.rtbcdn.ru/hls-vod/5_OJIF9YlpbU0-9204f-wg/1797108815/2602/0x5000039ce83bf561/0decc4cec04d4c87adc76fb8a7a1b586.mp4.m3u8?i=3840x2160_16696&streams=v1a1
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://pic.rtbcdn.ru/video/d8/7b/d87bc15583000e82f80140116f3b491e.jpg",Человек-паук 3: Враг в отражении (2007)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 OPR/138.0.0.0
 https://river-ntv-ihome-d487.rtbcdn.ru/hls-vod/fIbDI8iEnC7bp829IdmWXg/1797108817/2508/0x5000039ce818d2e1/7e68339a8d834612a4a036eb2f74b5e9.mp4.m3u8?i=3840x2160_13347&streams=v1a1
-#EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://pic.rtbcdn.ru/video/5c/c3/5cc36397f751c8a746f6bad18b9a91a3.jpg",Человек-паук: Вдали от дома (2019)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
-https://river-ntv-ihome-d487.rtbcdn.ru/hls-vod/kGhQbRkgWAq09SmA-WpG4g/1797108819/1889/0x5000c500e4dc0adc/cd16f51ea4de4d32b8f91ac5e7ee071f.mp4.m3u8?i=3840x2160_5954&streams=v1a1
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://pic.rtbcdn.ru/video/7e/bd/7ebdd37ef405bfe9980c3e97b9d0e0d3.jpg",Человек-паук: Возвращение домой (2017)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1
 https://river-ntv-ihome-d487.rtbcdn.ru/hls-vod/Ax_vT_HnpJzZtbib74UGaQ/1797108818/2213/0x5000c5007446788a/818dcc688d8e450b834efa3fbc1ef014.mp4.m3u8?i=3840x2160_26142&streams=v1a1
@@ -9550,8 +9367,6 @@ https://river-ntv-ihome-d485.rtbcdn.ru/hls-vod/iwIItCwThmyQ6T6NrSNH8A/1797108822
 https://river-ntv-ihome-d485.rtbcdn.ru/hls-vod/0Fdb5JJzEdntW2AKMKDWyg/1797108818/3324/0x5000c500e9ebd6e3/8fe5fea2c6974512b8ea5243b9c3890b.mp4.m3u8?i=3840x2160_11879&streams=v1a1
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-id="simpleTVFakeEpgId" tvg-logo="https://i115.fastpic.org/big/2021/0720/01/dce6487b0f717f9539c72c9fcb697b01.jpg",Человек‚ который убил Гитлера и затем снежного человека (2018)
 https://kinoleha.net/load/chelovek-kotoryj-ubil-gitlera-i-zatem-snezhnogo-cheloveka?original
-#EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://1rus.ru/content/mv/5b/MV5BMjQ5MjlkMGUtNzYwYy00YWI2LTliNmQtNzcwNDYwOWZkNTRhXkEyXkFqcGc_V1__720x406.webp",Челюсти (1975)
-https://s4.mvzd.ru/content/ja/ws/Jaws_1975_HDRip_scarabey_org__1080p.m3u8
 #EXTINF:0 group-title="Фильмы (VOD)",Челюсти Столкновение (2022)
 https://kinoleha.net/load/chelyusti-stolknovenie?original
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://1rus.ru/content/e0/p8/AQACwio4w1qj2zo2WSgS0HY39d7k7ibLZp9LQgXxl8guxrgy7h3yUHZRW7NuHyJ0gyXZ5u_720x406.webp",Чемпионы (2022)
@@ -9635,9 +9450,6 @@ https://s5.mvzd.ru/content/b4/nw/CHto_glozhet_1__1080p.m3u8
 https://river-4-439.rtbcdn.ru/hls-vod/ZHuT5p1NYuhT6oLkDvT6Pw/1797109389/3496/0x5000c500fa7790af/90fd3b21fa274db5a72dd50e68501da4.mp4.m3u8?i=1920x1080_1977&streams=v1a1
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://1rus.ru/content/1l/i6/9625_JPG_720x406.webp",Что могло быть хуже? (2001)
 https://s5.mvzd.ru/content/h0/go/Chto_moglo_byt_huzhe_2001_BDRip_1080p_MediaClub_1080p.m3u8
-#EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://pic.rtbcdn.ru/video/2026-10-22/5d/c6/5dc6f3d47ea04f77559d3e9ce47808eb.jpg",То, что не было сказано (2026)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 OPR/129.0.0.0
-https://river-6-601.rtbcdn.ru/hls-vod/1uHBZYJUtYDq3XWj6IPsbA/1797109496/2670/0x5000039ce863a585/f45dc2f1f1894f5c9526d49f750203fa.mp4.m3u8?i=1920x1080_1781&streams=v1a1
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://pic.rtbcdn.ru/video/84/65/8465383cebd969821f940befeebbb3c1.jpg",Что скрывает ложь (2000)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 OPR/138.0.0.0
 https://river-ntv-ihome-d487.rtbcdn.ru/hls-vod/1Rv49XtP7aV3p2_Gw_4nxw/1797108702/3586/0x5000c500fae0abe7/402b540e43924a32b3ef98b4455a176b.mp4.m3u8?i=3840x1600_32371&streams=v1a1
@@ -9648,8 +9460,6 @@ https://river-4-428.rtbcdn.ru/hls-vod/AQJFdmmStsCZjgodEZgw5Q/1797109379/3546/0x5
 https://video1.tizam.cc/films/seks_pro_lyudej_chtoby_byt_schastlivymi.mp4
 #EXTINF:0 group-title="Фильмы (VOD)",Чтобы Сказать Нет
 https://video1.tizam.cc/films/too_naughty_to_say_no.mp4
-#EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://ru-images.kinorium.com/movie/300/589967.jpg?1674479719",Кто наш папа, чувак? (2017)
-https://o1.anwap.be/ohls/gWQgKqjuox5nk2WUuE5FsQ/1751341462/Kto_nash_papa_chuvak-18586_(anwap.org).m3u8
 #EXTINF:0 group-title="Фильмы (VOD)",Чувственный Детектив
 https://video1.tizam.cc/files/2445115/the_sensuous_detective.mp4
 #EXTINF:0 group-title="Фильмы (VOD)",Чувственный огонь (1979)
@@ -9820,6 +9630,8 @@ https://river-4-421.rtbcdn.ru/hls-vod/KHPXDWT6_IgG0-5TIDGyxw/1797109578/2518/0x5
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://pic.rtbcdn.ru/video/2026-09-23/71/1f/711fa4af81c8426f9554073eb0016dea.jpg",Шпион который меня любил (1977)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:136.0) Gecko/20100101 Firefox/136.0
 https://river-4-422.rtbcdn.ru/hls-vod/miwUZsDs5I6BadFB2YIX9Q/1797108762/3560/0x5000c500fae0641d/1b86cb0489ed430c94dac03c8afaa691.mp4.m3u8?i=3840x2160_9626&streams=v1a1
+#EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/3/38/Tinker%2C_Tailor%2C_Soldier%2C_Spy_Poster.jpg",Шпион, выйди вон! (2011)
+https://o2.anwap.be/ohls/hyt0mSQoVgl5GNDo3x8EFA/1751334917/SHpion_vyjdi_von-4155_(anwap.org).m3u8
 #EXTINF:0 group-title="Фильмы (VOD)",Шприц похоти для медсестры Инги
 https://video2.tizam.cc/files/2105127/shprits_pohoti_dlya_medsestry_ingi.mp4
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://pic.rtbcdn.ru/video/2025-07-07/e6/17/e617a51854cf5fbd143bc061e2fd132d.jpg",Шрэк (2001)
@@ -9834,8 +9646,6 @@ https://river-ntv-ihome-d485.rtbcdn.ru/hls-vod/kkimulQsmC-edVd3FlGv4A/1797108847
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://pic.rtbcdn.ru/video/2025-07-07/22/e3/22e3cd3199b92eb78ff9b70fa43a1894.jpg",Шрэк Третий (2007)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
 https://river-ntv-ihome-d485.rtbcdn.ru/hls-vod/M0rOy2GYSQuMC77a7c3b2w/1797108847/2177/0x5000c500e71900e1/7de0eb7ab40c4c9cb921a7c4b4032f6e.mp4.m3u8?i=3840x2160_4498&streams=v1a1
-#EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://1rus.ru/content/85/25/852585623_JPG_720x406.webp",Штурм Белого дома (2013)
-https://s4.mvzd.ru/content/be/li/Beliy_Dom_Attak_2013_1080_CMEGRoup_1080p.m3u8
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://pic.rtbcdn.ru/video/2026-11-07/3a/7e/3a7ef89e2de613166c1b22786a9d1df6.jpg",Шумахер 94: Рождение легенды (2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
 https://river-ntv-ihome-d487.rtbcdn.ru/hls-vod/FsfbOcRyrO0Hu7xEHSoVoA/1797108689/1901/0x5000c500e5393892/bdfe275891da4ac5a00feb7c4275be06.mp4.m3u8?i=3840x2160_15024&streams=v1a1
@@ -9892,8 +9702,6 @@ https://river-ntv-ihome-d487.rtbcdn.ru/hls-vod/ZH8Zz7HZGfVzahYc5hi8fQ/1797109475
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://pic.rtbcdn.ru/video/2026-02-20/1a/95/1a95c2909764633604cde9599b653d3a.jpg",Энцо (2025)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 OPR/129.0.0.0
 https://river-4-454.rtbcdn.ru/hls-vod/bK6pBdJ7Pc-62RVjXFY-sA/1797109620/2610/0x5000039ce8382cc9/90984df80e714bacb1c58f75a3aa519c.mp4.m3u8?i=800x480_634&streams=v1a1
-#EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/0/08/Outbreak_movie.JPG",Эпидемия (1995)
-https://o8.anwap.be/ohls/IjpoUDAT289BRhRE9y1Pvw/1704071104/YEpidemiya-39616_(anwap.org).m3u8
 #EXTINF:0 group-title="Фильмы (VOD)",Эпизод 2
 https://video1.tizam.cc/old_films/PornWarsEpisode2.mp4
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://1rus.ru/content/ye/po/YEpoha_nevinnosti_480x282.webp",Эпоха невинности (1993)
@@ -9959,14 +9767,10 @@ https://s6.mvzd.ru/content/hk/7t/YA_idu_iskat_2019_1080p.m3u8
 https://river-ntv-ihome-d487.rtbcdn.ru/hls-vod/wbS70Qan2AuHo9LKv5Td8g/1797109551/2076/0x5000c500f1d3b626/18dd9c13a2c244c283be56e3f59c39c0.mp4.m3u8?i=1920x800_1656&streams=v1a1
 #EXTINF:0 group-title="Фильмы (VOD)",Я люблю Лос-Анджелес / I Love L.A (1986)
 https://video1.tizam.cc/films/ILoveLA1.mp4
-#EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://kinogo.mn/uploads/mini/shortmob/db/025bc5bf1437d0650af717b0ce0cd6.jpg",Рио, я люблю тебя (2014)
-https://o1.anwap.be/ohls/iM6iDwkrfYloEgyJC8wiZw/1745723735/Rio_ya_lyublyu_tebya-12043_(anwap.org).m3u8
 #EXTINF:0 group-title="Фильмы (VOD)",я люблю тебя / Traci I Love you
 https://video2.tizam.cc/files/2167116/treysi__ya_lyublyu_tebya__1987.mp4
 #EXTINF:0 group-title="Фильмы (VOD)",Я Няня Черного Мужчины / I Black Maled The Babysitter - 2018
 https://video1.tizam.cc/files/2505232/i_black_maled_the_babysitter.mp4
-#EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://1rus.ru/content/44/44/4444444521456325_JPG_720x406.webp",Вы уходите, я останусь! (2015)
-https://s4.mvzd.ru/content/33/vi/33-vi-idite-ja-necu-33-2015-sml_1080p.m3u8
 #EXTINF:0 group-title="Фильмы (VOD)",Я очень Хочу / J`ai tres envie
 https://video2.tizam.cc/files/1716918/ya_ochen_hochu.mp4
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://pic.rtbcdn.ru/video/2026-10-13/99/19/9919a49e94e4159565f9be317266353e.jpg",Я ругаюсь (2025)
@@ -12687,10 +12491,6 @@ https://river-4-425.rtbcdn.ru/hls-vod/D_WNBoue0zVc0edMQoELMA/1797108001/2076/0x5
 http://data11-cdn.11cdn.org/fi2lm/c2274b0aaee3d39b57027d58dc249322/7f_Kriminalnaya.Rossiya.006..05.11.1995[DVDrip].v1a1.10.02.23.mp4
 #EXTINF:0 group-title="Сериалы (VOD)" tvg-id="no_epg_cinema" tvg-logo="https://cdn.ruwiki.ru/ruwiki/files/4/45/SVNTV.jpg",6 Серия Следствие вели... с Леонидом Каневским
 http://data04-cdn.11cdn.org/fi2lm/c2274b0aaee3d39b57027d58dc249322/7f_2006.03.03..006..Igor.Talkov..Pulya.dlya.kumira.v1a1.30.05.24.mp4
-#EXTINF:0 group-title="Сериалы (VOD)" tvg-id="no_epg_cinema" tvg-logo="https://cdn.ruwiki.ru/ruwiki/files/thumb/a/ab/Криминальная_Россия.jpg/274px-Криминальная_Россия.jpg",60 Серия Криминальная Россия
-http://data08-cdn.11cdn.org/fi2lm/c2274b0aaee3d39b57027d58dc249322/7f_Kriminalnaya.Rossiya.060.29.10.1999[DVDrip].v1a1.10.02.23.mp4
-#EXTINF:0 group-title="Сериалы (VOD)" tvg-id="no_epg_cinema" tvg-logo="https://cdn.ruwiki.ru/ruwiki/files/4/45/SVNTV.jpg",60 Серия Следствие вели... с Леонидом Каневским
-http://data04-cdn.11cdn.org/fi2lm/c2274b0aaee3d39b57027d58dc249322/7f_2007.11.02..060..Delo.o.pogrome.v1a1.30.05.24.mp4
 #EXTINF:0 group-title="Сериалы (VOD)" tvg-id="no_epg_cinema" tvg-logo="https://cdn.ruwiki.ru/ruwiki/files/4/45/SVNTV.jpg",600 Серия Следствие вели... с Леонидом Каневским
 http://data11-cdn.11cdn.org/fi2lm/c2274b0aaee3d39b57027d58dc249322/7f_Sledstvie.veli....s.Leonidom.Kanevskim.2023.Vypusk.600.Ubiyca.1.22.10.2023.v1a1.31.05.24.mp4
 #EXTINF:0 group-title="Сериалы (VOD)" tvg-id="no_epg_cinema" tvg-logo="https://cdn.ruwiki.ru/ruwiki/files/4/45/SVNTV.jpg",601 Серия Следствие вели... с Леонидом Каневским
@@ -13165,8 +12965,6 @@ http://181.224.255.210:8001/play/a0m5/index.m3u8
 http://88.212.7.14/live/test_esp1_hevc_tizen/playlist.m3u8
 #EXTINF:0 group-title="Спорт",Eurosport 1 FHD DE
 http://dtfcw0dz.vexiumis.top/iptv/QL63XCPSAXD83XW54XEES2PB/15179/index.m3u8
-#EXTINF:0 group-title="Спорт",Eurosport 1 HD 50
-http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/32030/index.m3u8
 #EXTINF:0 group-title="Спорт",Eurosport 1 HD CEE
 http://cdn.balelbrus.com/balancer/bigteisti6/eurosport_1_cee/Z29nYWdvZ2ExNDAwfHxjR1Z3YzJreE1qTkE=/index.m3u8
 #EXTINF:0 group-title="Спорт",Eurosport 1 HD ES
@@ -13308,12 +13106,6 @@ https://stream8.cinerama.uz/1422/tracks-v1a1/mono.m3u8
 https://mhd128.iptv2022.com/p/oIuiUq_ztss4ukRfPJk9Kg,1759352412/streaming/khlhd/324/1/tracks-v5a1/mono.m3u8
 #EXTINF:0 group-title="Спорт",Матч ТВ +0 (Белгород)
 http://l7yc3pim.alfalt.fun/iptv/N8XCZUBS8ZU8C6DXVU5MW58Z/15409/index.m3u8
-#EXTINF:0 group-title="Спорт",Матч ТВ HD 50
-http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/10020/index.m3u8
-#EXTINF:0 group-title="Спорт",Матч! Премьер HD 50
-http://6blz5c3f.virelloso.top/iptv/BL23R8K282QAY4D2U49CYBDW/10021/index.m3u8
-#EXTINF:0 group-title="Спорт",Матч! Футбол 2 HD 50
-http://l7yc3pim.alfalt.fun/iptv/N8XCZUBS8ZU8C6DXVU5MW58Z/10027/index.m3u8
 #EXTINF:0 group-title="Спорт",Мир Баскетбола
 http://s2.00x00.es/10513/index.m3u8?token=541452D7C056
 #EXTINF:0 group-title="Спорт",Мото Драйв
@@ -13670,8 +13462,6 @@ http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/30168/index.m3u8
 http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/30153/index.m3u8
 #EXTINF:0 group-title="Детские и мультфильмы",Астерикс и тайное зелье [МУЛЬТ/ФРАНЦИЯ/2018]
 http://dmi3y-tv.online/hls/multfilm/ASTERIKS_I_TAYNOE_ZELE.m3u8
-#EXTINF:0 group-title="Детские и мультфильмы",Барашек Шон [МУЛЬТ/ВЕЛИКОБРИТАНИЯ/2014]
-http://dmi3y-tv.online/hls/multfilm/BARASHEK_SHON.m3u8
 #EXTINF:0 group-title="Детские и мультфильмы",Босс-молокосос 2 [МУЛЬТ/США/2021]
 http://dmi3y-tv.online/hls/multfilm/BOSS_MOLOKOSOS2.m3u8
 #EXTINF:0 group-title="Детские и мультфильмы",ВЕСЕЛАЯ КАРУСЕЛЬ HD
@@ -13770,8 +13560,6 @@ http://dmi3y-tv.online/hls/multfilm/SNEZHNAYA_KOROLEVA.m3u8
 http://s2.00x00.es/11030/index.m3u8?token=541452D7C056
 #EXTINF:0 group-title="Детские и мультфильмы",Спирит Непокорный [МУЛЬТ/США/2021]
 http://dmi3y-tv.online/hls/multfilm/SPIRIT_NEPOKORNYI.m3u8
-#EXTINF:0 group-title="Детские и мультфильмы",Супергерои [ДОК/ВЕЛИКОБРИТАНИЯ/2018]
-http://dmi3y-tv.online/hls/film/SUPERGEROI.m3u8
 #EXTINF:0 group-title="Детские и мультфильмы",Три богатыря и Морской царь [МУЛЬТ/РОССИЯ/2016]
 http://dmi3y-tv.online/hls/multfilm/TRIBOGATYRYA_I_MORSKOY_CAR.m3u8
 #EXTINF:0 group-title="Детские и мультфильмы",Три богатыря и Наследница престола [МУЛЬТ/РОССИЯ/2018]
@@ -13784,14 +13572,6 @@ http://dmi3y-tv.online/hls/multfilm/TRIBOGATYRYA_I_SHAMAHANSKAYA_CARICA.m3u8
 http://dmi3y-tv.online/hls/multfilm/TRIBOGATYRYA_NA_DALNIH_BEREGAH.m3u8
 #EXTINF:0 group-title="Детские и мультфильмы",Три богатыря. Ход конем [МУЛЬТ/РОССИЯ/2014]
 http://dmi3y-tv.online/hls/multfilm/TRIBOGATYRYA_HOD_KONEM.m3u8
-#EXTINF:0 group-title="Детские и мультфильмы",Человек-паук. Через вселенные [МУЛЬТ/США/2018]
-http://dmi3y-tv.online/hls/multfilm/CHELOVEK_PAUK_CHEREZ_VSELENNYE.m3u8
-#EXTINF:0 group-title="Детские и мультфильмы",Шрэк 2 [МУЛЬТ/США/2004]
-http://dmi3y-tv.online/hls/multfilm/SHREK2.m3u8
-#EXTINF:0 group-title="Детские и мультфильмы",Шрэк [МУЛЬТ/США/2001]
-http://dmi3y-tv.online/hls/multfilm/SHREK.m3u8
-#EXTINF:0 group-title="Детские и мультфильмы",Шрэк третий [МУЛЬТ/США/2007]
-http://dmi3y-tv.online/hls/multfilm/SHREK_TRETIY.m3u8
 #EXTINF:0 group-title="Детские и мультфильмы",Эмоджи фильм [МУЛЬТ/США/2017]
 http://dmi3y-tv.online/hls/multfilm/EMODZHI_FILM.m3u8
 #EXTINF:0 group-title="Детские и мультфильмы",Эрнест и Селестина: Приключения мышки и медведя [МУЛЬТ/ФРАНЦИЯ/2012]
@@ -13840,8 +13620,6 @@ http://185.57.68.33/232/mpegts
 http://85.238.112.40:8810/hls_sec/239.33.116.26-.m3u8
 #EXTINF:0 group-title="Развлекательные и юмор",Синергия ТВ
 http://prokazov.ottolok.net/iptv/R3A7B6MZZFDCUL/2067/index.m3u8
-#EXTINF:0 group-title="Развлекательные и юмор",Совершенно секретно
-http://prokazov.ottolok.net/iptv/R3A7B6MZZFDCUL/121/index.m3u8
 #EXTINF:0 group-title="Развлекательные и юмор" tvg-id="tvoetv-humor" tvg-logo="https://epg.iptvx.one/picons/tvoetv-humor.png",ТВОЁ ТВ Юмор
 http://tvoetv.space:8080/tvoetv_humor/index.m3u8
 #EXTINF:0 group-title="Развлекательные и юмор",ТВОЁ ТВ ЮМОР 2
@@ -14086,8 +13864,6 @@ http://flussonic.multi-net.ru/dorogi-4/tracks-v1/mono.m3u8
 http://flussonic.multi-net.ru/dorogi-3/tracks-v1/mono.m3u8
 #EXTINF:0 group-title="Региональные РФ",Красноярск 15
 http://flussonic.multi-net.ru/dorogi-5/tracks-v1/mono.m3u8
-#EXTINF:0 group-title="Региональные РФ",Крик ТВ (Магадан)
-http://dmi3y-tv.online/hls/region/CH_KRIKTVHD_DV_MGDN.m3u8
 #EXTINF:0 group-title="Региональные РФ" tvg-logo="https://iptvx.one/picons/kuban-24.png",Кубань 24 ХД
 https://river-3-343.rtbcdn.ru/stream/genetta-314.m9.rutube.ru/yOXGhQS2Ty5lyQEEV64haQ/1796687381/cb2f1d99b88c9b4d38df05cd7fa0a6c2/720p_stream.m3u8
 #EXTINF:0 group-title="Региональные РФ",Кузбасс 1 HD
@@ -14299,6 +14075,48 @@ https://bl.webcaster.pro/media/playlist/free_eb0182bd41004b93570aa08119ad9151/4_
 https://bl.rutube.ru/livestream/c0de1d61969a7fbdf6c68ca0b8a67769/index.m3u8?s=K7T_EANSMWzi8ynQcGKLcg&e=2068506959&scheme=https
 #EXTINF:0 group-title="Региональные РФ",ЯПервый HD (Ярославль)
 http://l7yc3pim.alfalt.fun/iptv/N8XCZUBS8ZU8C6DXVU5MW58Z/19220/index.m3u8
+#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="2100" tvg-logo="http://epg.one/img2/2100.png",К1 HD UA
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9MSM7C9DAAU53WUVEM8CLGCG/15125/index.m3u8
+#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="2102" tvg-logo="http://epg.one/img2/5611.png",Enter-фільм HD UA
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9MSM7C9DAAU53WUVEM8CLGCG/15273/index.m3u8
+#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="2107" tvg-logo="http://epg.one/img2/2107.png",Пiксель TV HD UA
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9MSM7C9DAAU53WUVEM8CLGCG/15127/index.m3u8
+#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="belarus4-brest" tvg-logo="https://i.imgur.com/XNkQrMr.png",БЕЛАРУСЬ 4 (Витебск) SD
+https://ngtrk.dc.beltelecom.by/vtv/_definst_/bt4.stream/playlist.m3u8
+#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="espreso-tv" tvg-logo="http://1lot.tv/ch/0154.png",Еспресо
+https://dash3.antik.sk/live/test_espresso/playlist.m3u8
+#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="suspilne-chernivtsi",Суспільне Чернівці
+http://138.201.201.47//playlist.php?id=suspilne-chernivtsi
+#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="suspilne-dnipro",Суспільне Дніпро
+http://138.201.201.47//playlist.php?id=suspilne-dnipro
+#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="suspilne-luck",Суспільне Луцьк
+http://138.201.201.47//playlist.php?id=suspilne-luck
+#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="suspilne-odesa",Суспільне Одеса
+http://138.201.201.47//playlist.php?id=suspilne-odesa
+#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="suspilne-sumi",Суспільне Суми
+http://138.201.201.47//playlist.php?id=suspilne-sumi
+#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="suspilne-ternopil",Суспільне Тернопіль
+http://138.201.201.47//playlist.php?id=suspilne-ternopil
+#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="suspilne-zhitomir",Суспільне Житомир
+http://138.201.201.47//playlist.php?id=suspilne-zhitomir
+#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-logo="http://epg.propg.net/img/channel_icons/54629.png",Суспiльне Одеса
+http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/54629/hlsx/pl.m3u8
+#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-logo="https://avatars.mds.yandex.net/i?id=0c6148fd35f61df9267454a3963c08d5_l-5244383-images-thumbs&n=13",Мамонтёнок ТВ
+https://venera.movify.tv/MamontRu/tracks-v1a1/mono.ts.m3u8
+#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSn9yp0Yv5oSmtpgZtF9ubnCU95yJYGh2UU2Sv3_v97&s",Ош Тв KG
+https://kgtv.online/live/osh_tv/0.m3u8
+#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-logo="https://iptvx.one/picons/6tv.png",ЛюксТВ Тутаев (8.00-20.00)
+https://www.lux-tv.ru/tvstream/hls/mystream.m3u8
+#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-logo="https://iptvx.one/picons/jurnaltv.png",Jurnal TV (Молдова)
+http://ott.watch/stream/6HAPZWKKG3/277.m3u8
+#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-logo="https://iptvx.one/picons/kentron-tv.png",Kentron (Армения)
+http://ott.watch/stream/6HAPZWKKG3/39.m3u8
+#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-logo="https://res.cloudinary.com/drtfotkc8/image/upload/f_auto,q_auto/v1783089596/itu0anr8pvqkzxcv6xgi.png",Любимый KG
+https://kgtv.online/live/lyubimyy/playlist.m3u8
+#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-logo="https://res.cloudinary.com/drtfotkc8/image/upload/f_auto,q_auto/v1788277107/z39ptmnm2bh1szg8lpql.jpg",Международный KG
+http://77.235.31.197:8082/0.m3u8
+#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-logo="https://res.cloudinary.com/drtfotkc8/image/upload/f_auto,q_auto/v1790270058/zxnmyoruldbitdzo3kip.jpg",ЮТС KG
+https://kgtv.online/live/yutc/index.m3u8
 #EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)",1+1 Міжнародний
 http://s2.00x00.es/10604/index.m3u8?token=0C0BB8C458E3
 #EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)",6 Соток UA
@@ -14309,12 +14127,6 @@ http://ott.watch/stream/6HAPZWKKG3/175.m3u8
 http://ott.watch/stream/6HAPZWKKG3/36.m3u8
 #EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)",DZIDZIO: Контрабас
 https://o2.anwap.be/ohls/yZxngN3-OLm0cc0VSl8atw/1710492852/DZIDZIO_Kontrabas-18588_(anwap.org).m3u8
-#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="2102" tvg-logo="http://epg.one/img2/5611.png",Enter-фільм HD UA
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9MSM7C9DAAU53WUVEM8CLGCG/15273/index.m3u8
-#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-logo="https://iptvx.one/picons/jurnaltv.png",Jurnal TV (Молдова)
-http://ott.watch/stream/6HAPZWKKG3/277.m3u8
-#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-logo="https://iptvx.one/picons/kentron-tv.png",Kentron (Армения)
-http://ott.watch/stream/6HAPZWKKG3/39.m3u8
 #EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Prime1 (Молдова)
 http://ott.watch/stream/6HAPZWKKG3/335.m3u8
 #EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)",UA:Перший HD
@@ -14329,8 +14141,6 @@ http://665fsd.akadatel.com/iptv/Y7SY2SWMEX28SXT9CYF8NVHZ/31771/index.m3u8
 http://665fsd.akadatel.com/iptv/Y7SY2SWMEX28SXT9CYF8NVHZ/15004/index.m3u8
 #EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Афонтово (Красноярск)
 http://dtfcw0dz.vexiumis.top/iptv/QL63XCPSAXD83XW54XEES2PB/15423/index.m3u8
-#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="belarus4-brest" tvg-logo="https://i.imgur.com/XNkQrMr.png",БЕЛАРУСЬ 4 (Витебск) SD
-https://ngtrk.dc.beltelecom.by/vtv/_definst_/bt4.stream/playlist.m3u8
 #EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Беларусь 4 HD (Брест) BY
 http://f31d0b76.edemist.com/iptv/F5GDYXTUM2QBV3/32165/index.m3u8
 #EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Беларусь 4 Брест
@@ -14349,14 +14159,10 @@ http://nyg4lclh.streamoras.top/iptv/SVK2PE6MURA73QNGWYWQN7N3/31772/index.m3u8
 http://10cac6b4.akadatel.com/iptv/E6RPBPN5RLBP5Z/31776/index.m3u8
 #EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)",ЕКО–ТВ UA
 http://r9jgzc02.russtv.net/iptv/RDXD2KKG257QK5/15275/index.m3u8
-#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="espreso-tv" tvg-logo="http://1lot.tv/ch/0154.png",Еспресо
-https://dash3.antik.sk/live/test_espresso/playlist.m3u8
 #EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Интер UA
 http://r9jgzc02.russtv.net/iptv/RDXD2KKG257QK5/6305/index.m3u8
 #EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)",К1 HD
 http://s2.00x00.es/10623/index.m3u8?token=0C0BB8C458E3
-#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="2100" tvg-logo="http://epg.one/img2/2100.png",К1 HD UA
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9MSM7C9DAAU53WUVEM8CLGCG/15125/index.m3u8
 #EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)",К2 HD
 http://s2.00x00.es/10624/index.m3u8?token=0C0BB8C458E3
 #EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Казахстан 24
@@ -14367,16 +14173,8 @@ https://qazaqstantv-stream.qazcdn.com/qazaqstantv/qazaqstantv/tracks-v4a1/mono.t
 http://89.218.30.37/ktklive/live.hd/playlist.m3u8
 #EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Кус-Кус HD UA
 http://a0f4c6f2.cbilant.com/iptv/DM6BHC5K7BAGZQ/32122/index.m3u8
-#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-logo="https://res.cloudinary.com/drtfotkc8/image/upload/f_auto,q_auto/v1783089596/itu0anr8pvqkzxcv6xgi.png",Любимый KG
-https://kgtv.online/live/lyubimyy/playlist.m3u8
-#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-logo="https://iptvx.one/picons/6tv.png",ЛюксТВ Тутаев (8.00-20.00)
-https://www.lux-tv.ru/tvstream/hls/mystream.m3u8
 #EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Мамонт ТВ
 http://live-saha.cdnvideo.ru/saha2/mamont_live.smil/tracks-v2a1/mono.m3u8
-#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-logo="https://avatars.mds.yandex.net/i?id=0c6148fd35f61df9267454a3963c08d5_l-5244383-images-thumbs&n=13",Мамонтёнок ТВ
-https://venera.movify.tv/MamontRu/tracks-v1a1/mono.ts.m3u8
-#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-logo="https://res.cloudinary.com/drtfotkc8/image/upload/f_auto,q_auto/v1788277107/z39ptmnm2bh1szg8lpql.jpg",Международный KG
-http://77.235.31.197:8082/0.m3u8
 #EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Ми - Україна
 http://s2.00x00.es/10658/index.m3u8?token=541452D7C056
 #EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Ми Україна UA
@@ -14399,10 +14197,6 @@ http://r9jgzc02.russtv.net/iptv/RDXD2KKG257QK5/19371/index.m3u8
 http://l7yc3pim.alfalt.fun/iptv/N8XCZUBS8ZU8C6DXVU5MW58Z/19371/index.m3u8
 #EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)",ОНТ HD
 http://prokazov.ottolok.net/iptv/R3A7B6MZZFDCUL/2182/index.m3u8
-#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSn9yp0Yv5oSmtpgZtF9ubnCU95yJYGh2UU2Sv3_v97&s",Ош Тв KG
-https://kgtv.online/live/osh_tv/0.m3u8
-#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="2107" tvg-logo="http://epg.one/img2/2107.png",Пiксель TV HD UA
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9MSM7C9DAAU53WUVEM8CLGCG/15127/index.m3u8
 #EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Первый информационный (Беларусь)
 http://dmi3y-tv.online/hls/blrus/CH_1INFORMATSYONNYHD.m3u8
 #EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Первый информационный HD BY
@@ -14429,16 +14223,10 @@ http://141.95.55.143/CH7609/index.m3u8
 http://cdn1.live-tv.od.ua:8081/sk1zt/sk1zt-abr/playlist.m3u8
 #EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)",СТБ HD
 http://s2.00x00.es/10612/index.m3u8?token=541452D7C056
-#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-logo="http://epg.propg.net/img/channel_icons/54629.png",Суспiльне Одеса
-http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/54629/hlsx/pl.m3u8
 #EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Суспільне Вінниця
 http://s2.00x00.es/21003/index.m3u8?token=541452D7C056
-#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="suspilne-dnipro",Суспільне Дніпро
-http://138.201.201.47//playlist.php?id=suspilne-dnipro
 #EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Суспільне Донбас
 http://s2.00x00.es/21018/index.m3u8?token=541452D7C056
-#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="suspilne-zhitomir",Суспільне Житомир
-http://138.201.201.47//playlist.php?id=suspilne-zhitomir
 #EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Суспільне Запоріжжя
 http://s2.00x00.es/21008/index.m3u8?token=541452D7C056
 #EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Суспільне Київ HD
@@ -14455,24 +14243,16 @@ http://s2.00x00.es/21007/index.m3u8?token=541452D7C056
 http://s2.00x00.es/20937/index.m3u8?token=541452D7C056
 #EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Суспільне Культура HD UA
 http://f31d0b76.edemist.com/iptv/F5GDYXTUM2QBV3/31747/index.m3u8
-#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="suspilne-luck",Суспільне Луцьк
-http://138.201.201.47//playlist.php?id=suspilne-luck
 #EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Суспільне Львів
 http://s2.00x00.es/21011/index.m3u8?token=541452D7C056
 #EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Суспільне Миколаїв
 http://s2.00x00.es/21010/index.m3u8?token=541452D7C056
-#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="suspilne-odesa",Суспільне Одеса
-http://138.201.201.47//playlist.php?id=suspilne-odesa
 #EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Суспільне Перший (T2) (UA)
 http://portal.ott.pink/C5UK_SyspilnePershiyT2/index.m3u8?token=B0B73593320445A22451378DF37B3E76
 #EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Суспільне Полтава
 http://s2.00x00.es/21012/index.m3u8?token=541452D7C056
 #EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Суспільне Рівне
 http://s2.00x00.es/21015/index.m3u8?token=541452D7C056
-#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="suspilne-sumi",Суспільне Суми
-http://138.201.201.47//playlist.php?id=suspilne-sumi
-#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="suspilne-ternopil",Суспільне Тернопіль
-http://138.201.201.47//playlist.php?id=suspilne-ternopil
 #EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Суспільне Ужгород
 http://s2.00x00.es/21024/index.m3u8?token=541452D7C056
 #EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Суспільне Херсон
@@ -14481,8 +14261,6 @@ http://s2.00x00.es/21020/index.m3u8?token=541452D7C056
 http://s2.00x00.es/21017/index.m3u8?token=541452D7C056
 #EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Суспільне Черкаси
 http://s2.00x00.es/21022/index.m3u8?token=541452D7C056
-#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="suspilne-chernivtsi",Суспільне Чернівці
-http://138.201.201.47//playlist.php?id=suspilne-chernivtsi
 #EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Суспільне Чернігів
 http://s2.00x00.es/21021/index.m3u8?token=541452D7C056
 #EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Суспільне Івано-Франківськ
@@ -14513,8 +14291,6 @@ http://665fsd.akadatel.com/iptv/Y7SY2SWMEX28SXT9CYF8NVHZ/31727/index.m3u8
 http://s2.00x00.es/20938/index.m3u8?token=541452D7C056
 #EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Эспресо ТВ HD UA
 http://r9jgzc02.russtv.net/iptv/RDXD2KKG257QK5/6321/index.m3u8
-#EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-logo="https://res.cloudinary.com/drtfotkc8/image/upload/f_auto,q_auto/v1790270058/zxnmyoruldbitdzo3kip.jpg",ЮТС KG
-https://kgtv.online/live/yutc/index.m3u8
 #EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Яснае HD BY
 http://dtfcw0dz.vexiumis.top/iptv/QL63XCPSAXD83XW54XEES2PB/10035/index.m3u8
 #EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Інтер+ HD
@@ -15243,8 +15019,6 @@ https://video1.tizam.cc/files/2466071/kendra_lust_fucks_couples_2.mp4
 https://video2.tizam.cc/files/1570700/cyber_sex.mp4
 #EXTINF:0 group-title="18+",Кино 18+ International
 https://v2.catcast.tv/content/40381/index.m3u8
-#EXTINF:0 group-title="18+",КИНО [18+]
-http://autopilot.catcast.tv/content/40381/index.m3u8
 #EXTINF:0 group-title="18+",Кипящее желание
 https://video2.tizam.cc/files/2445132/boiling_desires.mp4
 #EXTINF:0 group-title="18+",Клуб Анальных Нянь / Anal Babysitters Club (2018)
@@ -15838,8 +15612,6 @@ https://social.tvp.pp.ru/public-playlist/q3sndMn4jxOpMXOiAx_OauuobFGwrYWiWO9SGtL
 http://cdn10.live-tv.od.ua:8081/itvrv/abr/playlist.m3u8?|User-Agent=http-user-agent=Lavf/56.15.102
 #EXTINF:0 group-title="Другие русские",Kanal Hovedstaden Дания
 http://khkbh.dk:8080/hls/livestream/index.m3u8
-#EXTINF:0 group-title="Другие русские",KHL Prime HD 50
-http://6blz5c3f.virelloso.top/iptv/BL23R8K282QAY4D2U49CYBDW/10028/index.m3u8
 #EXTINF:0 group-title="Другие русские" tvg-logo="http://kinowalk.hopto.org/static-content/logo/121?unique=2026-07-24+07%3A18%3A08.849860&access_token=1d582dcd-0d9f-4ce7-94b9-b85a9f3c6825",KinoMix Юрич (Дубль)
 https://assimilator.tv/uploads/kinomix%20double.m3u8
 #EXTINF:0 group-title="Другие русские",Liberty Дисней FHD
@@ -15952,6 +15724,8 @@ http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/30179/index.m3u8
 http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/30178/index.m3u8
 #EXTINF:0 group-title="Другие русские",Venera.TV Мишки Гамми
 http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/30177/index.m3u8
+#EXTINF:0 group-title="Другие русские",Venera.TV Ну, погоди!
+http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/30161/index.m3u8
 #EXTINF:0 group-title="Другие русские",Venera.TV Очень странные делишки
 http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/30176/index.m3u8
 #EXTINF:0 group-title="Другие русские",Venera.TV Панда и Антилопа
@@ -16205,8 +15979,6 @@ https://o3.anwap.be/ohls/RgWv15_LtCkMuAwqAxBJzg/1710494666/Zahodi__ne_bojsya_vyh
 https://o3.anwap.be/ohls/3ygcSTDFhDAIpzE59uhg2w/1710542710/Vyshe_neba-22615_(anwap.org).m3u8
 #EXTINF:0 group-title="Другие русские" tvg-logo="https://i.imgur.com/l5FEP9w.png",ГLAS PLUS
 http://85.238.112.69:8811/hls_sec/239.0.58.39-.m3u8
-#EXTINF:0 group-title="Другие русские" tvg-id="movi",Гарри Поттер
-https://bl.rutube.ru/livestream/f6a3656e5ef574982994ddf2e5003341/index.m3u8?s=_dIiKazzKOBh8vlAWd6_8Q&e=2092824603&scheme=https
 #EXTINF:0 group-title="Другие русские",Германия - Филин
 http://uhu.streaming.pixtura.de/live/Uhu2.stream/playlist.m3u8
 #EXTINF:0 group-title="Другие русские",Гитлер капут!
@@ -16664,16 +16436,12 @@ https://edge-b-02.ctc.ru/vod/hls/fta/9rORkApolAdlmB2h1ZHvVA/d4926d0567b4eb4a2735
 https://o8.anwap.be/ohls/L-nr5syEC-4x4f4Tn5rRlw/1703616065/Po_wuchqemu_veleniyu-39808_(anwap.org).m3u8
 #EXTINF:0 group-title="Другие русские",Повертайся до мене 2000 Девід Духовни
 https://calypso.tortuga.tw/content/stream/films/return.to.me.2000.bdremux.1080p.amc.mvo_104134/hls/1080/index.m3u8
-#EXTINF:0 group-title="Другие русские",Venera.TV Ну, погоди!
-http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/30161/index.m3u8
 #EXTINF:0 group-title="Другие русские",Позывной «Пассажир»
 https://o8.anwap.be/ohls/8kOZ23vI0O05Wxt2qZwLSw/1711175297/Pozyvnoj_Passazhir-41428_(anwap.org).m3u8
 #EXTINF:0 group-title="Другие русские" tvg-id="pravda_lviv",Правда ТУТ Львів
 http://138.201.201.47//playlist.php?id=pravda_lviv
 #EXTINF:0 group-title="Другие русские",Праведник 3 Остання глава
 https://calypso.tortuga.tw/content/stream/films/the_equalizer_3_2023_bdrip_1080p_92893/hls/1080/index.m3u8
-#EXTINF:0 group-title="Другие русские",Премиальное HD 50
-http://l7yc3pim.alfalt.fun/iptv/N8XCZUBS8ZU8C6DXVU5MW58Z/10017/index.m3u8
 #EXTINF:0 group-title="Другие русские",Прима
 https://bl.rutube.ru/livestream/3fd26103b82508289ef7b7f60c77d9c8/index.m3u8?s=1JLc6BOuVYTGZXO08J-tyg&e=2090147019&scheme=https
 #EXTINF:0 group-title="Другие русские",ПРНК SD
@@ -16726,8 +16494,6 @@ https://bl.rutube.ru/livestream/57486bf8e1c01d16a5a939c463867fab/index.m3u8?s=sS
 https://cityeden.catcast.tv/content/46503/index.m3u8?token=
 #EXTINF:0 group-title="Другие русские",Россия 1 +0 (Алания)
 http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/15403/index.m3u8
-#EXTINF:0 group-title="Другие русские" tvg-id="711" tvg-logo="http://epg.one/img2/984.png",Россия 1 HD 50
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9MSM7C9DAAU53WUVEM8CLGCG/15133/index.m3u8
 #EXTINF:0 group-title="Другие русские",Россия 24 +0 (Алания)
 http://l7yc3pim.alfalt.fun/iptv/N8XCZUBS8ZU8C6DXVU5MW58Z/15404/index.m3u8
 #EXTINF:0 group-title="Другие русские",Россия FHD
@@ -16901,8 +16667,6 @@ http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/14007/index.m3u8
 https://bl.rutube.ru/livestream/740503607d216b5d467694a1e8fb39a8/index.m3u8?s=HXdOb9tCHfkHfjFLxpmTJg&e=2066519810&scheme=https
 #EXTINF:0 group-title="Другие русские",ТНР24 HD (Нижневартовск)
 http://l7yc3pim.alfalt.fun/iptv/N8XCZUBS8ZU8C6DXVU5MW58Z/16028/index.m3u8
-#EXTINF:0 group-title="Другие русские",ТНТ HD 50
-http://l7yc3pim.alfalt.fun/iptv/N8XCZUBS8ZU8C6DXVU5MW58Z/10024/index.m3u8
 #EXTINF:0 group-title="Другие русские",ТНТ International HD
 http://6blz5c3f.virelloso.top/iptv/BL23R8K282QAY4D2U49CYBDW/15230/index.m3u8
 #EXTINF:0 group-title="Другие русские",ТНТ4 +0 (Тамбов)
