@@ -75,10 +75,23 @@ https://live.uspeh.my/8026/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
 http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/2417/index.m3u8
 #EXTINF:0 group-title="Федеральные" tvg-rec="7" catchup-days="7",Домашний HD
 http://l7yc3pim.alfalt.fun/iptv/N8XCZUBS8ZU8C6DXVU5MW58Z/514/index.m3u8
+#EXTINF:0 group-title="Федеральные" tvg-id="405" tvg-logo="http://epg.one/img2/405.png" tvg-rec="3",Звезда +2
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/E4U2DGXEHR9YCA/739/index.m3u8
 #EXTINF:0 group-title="Федеральные" tvg-rec="7" catchup-days="7",Звезда HD
 http://l7yc3pim.alfalt.fun/iptv/N8XCZUBS8ZU8C6DXVU5MW58Z/544/index.m3u8
+#EXTINF:0 group-title="Федеральные" tvg-id="4661" tvg-logo="http://epg.one/img2/4661.png" tvg-rec="7",Звезда Плюс
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/E4U2DGXEHR9YCA/10059/index.m3u8
+#EXTINF:0 group-title="Федеральные" tvg-id="7984" tvg-logo="http://epg.one/img2/7984.png" tvg-rec="3",Карусель +3
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/E4U2DGXEHR9YCA/740/index.m3u8
 #EXTINF:0 group-title="Федеральные" tvg-id="karusel-hd" tvg-rec="7" catchup-days="7" tvg-logo="https://af-play.com/storage/images/pack_logos/6cd0ed0b7e39363ee0e1de8214508b1d.png",Карусель HD
 http://chopin.af-stream.com:1600/s/ibsdizkf/karusel-hd/video.m3u8
+#EXTINF:0 group-title="Федеральные" tvg-id="2051" tvg-logo="http://epg.one/img2/2051.png" tvg-rec="3",Матч ТВ +2
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/E4U2DGXEHR9YCA/6012/index.m3u8
+#EXTINF:0 tvg-rec="3" group-title="Федеральные",Матч ТВ +4
+#EXTGRP:Спорт
+http://21e90456.ucomist.net/iptv/3FTNSL8YDGR472/6023/index.m3u8
+#EXTINF:0 group-title="Федеральные" tvg-id="2051" tvg-logo="http://epg.one/img2/2051.png" tvg-rec="3",Матч ТВ +8
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/E4U2DGXEHR9YCA/6052/index.m3u8
 #EXTINF:0 group-title="Федеральные" tvg-rec="3" catchup-days="3",МАТЧ!
 http://l7yc3pim.alfalt.fun/iptv/N8XCZUBS8ZU8C6DXVU5MW58Z/2413/index.m3u8
 #EXTINF:0 group-title="Федеральные" tvg-rec="7" catchup-days="7",Мир
@@ -87,12 +100,29 @@ http://6blz5c3f.virelloso.top/iptv/BL23R8K282QAY4D2U49CYBDW/113/index.m3u8
 https://tvbelgorod.ru:90/mirbelogorya/index.m3u8
 #EXTINF:0 group-title="Федеральные" tvg-rec="7" catchup-days="7",Муз ТВ
 http://6blz5c3f.virelloso.top/iptv/BL23R8K282QAY4D2U49CYBDW/116/index.m3u8
+#EXTINF:0 tvg-rec="3" group-title="Федеральные",НТВ +2
+#EXTGRP:новости
+http://64806bcb.ottrast.com/iptv/E4U2DGXEHR9YCA/713/index.m3u8
 #EXTINF:0 group-title="Федеральные" tvg-rec="7" catchup-days="7",ОТР HD
 http://6blz5c3f.virelloso.top/iptv/BL23R8K282QAY4D2U49CYBDW/705/index.m3u8
+#EXTINF:0 group-title="Федеральные" tvg-id="2034" tvg-logo="http://epg.one/img2/2034.png" tvg-rec="3",Первый канал +2
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/E4U2DGXEHR9YCA/714/index.m3u8
 #EXTINF:0 group-title="Федеральные" tvg-rec="3" catchup-days="3",Пятница HD
 http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/5031/index.m3u8
 #EXTINF:0 group-title="Федеральные" tvg-id="427" tvg-rec="7" catchup-days="7" tvg-logo="http://epg.one/img2/427.png",Пятый
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9MSM7C9DAAU53WUVEM8CLGCG/112/index.m3u8
+#EXTINF:0 group-title="Федеральные" tvg-id="427" tvg-logo="http://epg.one/img2/427.png" tvg-rec="7",Пятый канал
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/E4U2DGXEHR9YCA/112/index.m3u8
+#EXTINF:0 group-title="Федеральные" tvg-id="427" tvg-logo="http://epg.one/img2/427.png" tvg-rec="3",Пятый канал +2
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/E4U2DGXEHR9YCA/746/index.m3u8
+#EXTINF:0 tvg-rec="3" group-title="Федеральные",РЕН ТВ +2
+#EXTGRP:другие
+http://64806bcb.ottrast.com/iptv/E4U2DGXEHR9YCA/747/index.m3u8
+#EXTINF:0 tvg-rec="3" group-title="Федеральные",Россия 24 +2
+#EXTGRP:Новостные
+http://21e90456.ucomist.net/iptv/3FTNSL8YDGR472/6013/index.m3u8
+#EXTINF:0 group-title="Федеральные" tvg-id="187" tvg-logo="http://epg.one/img2/187.png" tvg-rec="7",Россия К
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/E4U2DGXEHR9YCA/505/index.m3u8
 #EXTINF:0 group-title="Федеральные" tvg-rec="7" catchup-days="7",Россия-24
 http://6blz5c3f.virelloso.top/iptv/BL23R8K282QAY4D2U49CYBDW/507/index.m3u8
 #EXTINF:0 group-title="Федеральные" tvg-rec="7" catchup-days="7",Россия-Культура Ⓢ
@@ -107,8 +137,13 @@ http://6blz5c3f.virelloso.top/iptv/BL23R8K282QAY4D2U49CYBDW/6303/index.m3u8
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9MSM7C9DAAU53WUVEM8CLGCG/103/index.m3u8
 #EXTINF:0 group-title="Федеральные" tvg-rec="7" catchup-days="7",СУББОТА! HD
 http://l7yc3pim.alfalt.fun/iptv/N8XCZUBS8ZU8C6DXVU5MW58Z/826/index.m3u8
+#EXTINF:0 tvg-rec="7" group-title="Федеральные",ТВ Центр
+#EXTGRP:другие
+http://64806bcb.ottrast.com/iptv/E4U2DGXEHR9YCA/520/index.m3u8
 #EXTINF:0 group-title="Федеральные" tvg-rec="3" catchup-days="3",ТВ-3 HD
 http://6blz5c3f.virelloso.top/iptv/BL23R8K282QAY4D2U49CYBDW/5033/index.m3u8
+#EXTINF:0 group-title="Федеральные" tvg-id="649" tvg-logo="http://epg.one/img2/649.png" tvg-rec="7",ТВЦ
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/E4U2DGXEHR9YCA/520/index.m3u8
 #EXTINF:0 group-title="Федеральные" tvg-id="649" tvg-rec="7" catchup-days="7" tvg-logo="http://epg.one/img2/649.png",ТВЦ FD
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9MSM7C9DAAU53WUVEM8CLGCG/520/index.m3u8
 #EXTINF:0 group-title="Федеральные" tvg-rec="3" catchup-days="3",ТНТ4 HD
@@ -117,6 +152,8 @@ http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/6370/index.m3u8
 http://l7yc3pim.alfalt.fun/iptv/N8XCZUBS8ZU8C6DXVU5MW58Z/513/index.m3u8
 #EXTINF:0 group-title="Федеральные" tvg-rec="7" catchup-days="7",Ю SD
 http://6blz5c3f.virelloso.top/iptv/BL23R8K282QAY4D2U49CYBDW/534/index.m3u8
+#EXTINF:0 group-title="Новости" tvg-id="2265" tvg-logo="http://epg.one/img2/2265.png" tvg-rec="3",360 HD
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/E4U2DGXEHR9YCA/2065/index.m3u8
 #EXTINF:0 group-title="Новости" tvg-rec="7" catchup-days="7",Euronews Россия
 http://6blz5c3f.virelloso.top/iptv/BL23R8K282QAY4D2U49CYBDW/828/index.m3u8
 #EXTINF:-1 tvg-id="START World HD" group-title="Новости"  tvg-logo="https://icon.uspeh.my/icon/START%20World%20HD.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8402/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="7", START World HD
@@ -170,6 +207,8 @@ http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PN72TRC6UNHLF9/16053/ind
 http://6blz5c3f.virelloso.top/iptv/BL23R8K282QAY4D2U49CYBDW/11096/index.m3u8
 #EXTINF:-1 tvg-rec="3" catchup-days="3" group-title="Кино и сериалы" tvg-id="63879" tvg-logo="http://epg.propg.net/img/channel_icons/63879.png" ,Star Cinema
 http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/63879/hlsx/pl.m3u8
+#EXTINF:0 group-title="Кино и сериалы" tvg-id="2145" tvg-logo="http://epg.one/img2/2145.png" tvg-rec="3",Star Cinema HD UA
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/E4U2DGXEHR9YCA/992/index.m3u8
 #EXTINF:0 group-title="Кино и сериалы" tvg-rec="3" catchup-days="3",Star Cinema Россия HD
 http://ub2vjlzp.virelloso.top/iptv/AMGSMZ4AXBSEPM/6325/index.m3u8
 #EXTINF:0 group-title="Кино и сериалы" tvg-id="9162" tvg-rec="3" catchup-days="3" tvg-logo="http://epg.one/img2/9162.png",Star Family Россия HD
@@ -1188,6 +1227,9 @@ http://6blz5c3f.virelloso.top/iptv/BL23R8K282QAY4D2U49CYBDW/711/index.m3u8
 http://6blz5c3f.virelloso.top/iptv/BL23R8K282QAY4D2U49CYBDW/120/index.m3u8
 #EXTINF:0 group-title="Музыка" tvg-rec="7" catchup-days="7",Bridge Фрэш HD
 http://l7yc3pim.alfalt.fun/iptv/N8XCZUBS8ZU8C6DXVU5MW58Z/9053/index.m3u8
+#EXTINF:0 tvg-rec="7" group-title="Музыка",Music Box Russia
+#EXTGRP:музыка
+http://64806bcb.ottrast.com/iptv/E4U2DGXEHR9YCA/2048/index.m3u8
 #EXTINF:0 group-title="Музыка" tvg-rec="3" catchup-days="3",Жар Птица
 http://6blz5c3f.virelloso.top/iptv/BL23R8K282QAY4D2U49CYBDW/2142/index.m3u8
 #EXTINF:0 group-title="Музыка" tvg-rec="3" catchup-days="3",Жара
@@ -1226,10 +1268,18 @@ http://l7yc3pim.alfalt.fun/iptv/N8XCZUBS8ZU8C6DXVU5MW58Z/2139/index.m3u8
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9MSM7C9DAAU53WUVEM8CLGCG/715/index.m3u8
 #EXTINF:0 group-title="Региональные РФ" tvg-rec="7" catchup-days="7",Сочи24 SD
 http://l7yc3pim.alfalt.fun/iptv/N8XCZUBS8ZU8C6DXVU5MW58Z/9040/index.m3u8
+#EXTINF:0 group-title="Региональные РФ" tvg-id="933" tvg-logo="http://epg.one/img2/933.png" tvg-rec="7",ТНВ Планета (Татарстан)
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/E4U2DGXEHR9YCA/515/index.m3u8
 #EXTINF:0 group-title="Региональные РФ" tvg-rec="3" catchup-days="3",Толк (Барнаул)
 http://l7yc3pim.alfalt.fun/iptv/N8XCZUBS8ZU8C6DXVU5MW58Z/2140/index.m3u8
 #EXTINF:0 group-title="Региональные РФ" tvg-rec="7" catchup-days="7",Тооку (Якутия)
 http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/9172/index.m3u8
+#EXTINF:0 tvg-rec="3" group-title="СНГ (Беларусь, Казахстан, Украина и др.)",1+1 Україна HD UA
+#EXTGRP:Украина | Українські
+http://21e90456.ucomist.net/iptv/3FTNSL8YDGR472/987/index.m3u8
+#EXTINF:0 tvg-rec="3" group-title="СНГ (Беларусь, Казахстан, Украина и др.)",Qazaqstan KZ
+#EXTGRP:қазақстан
+http://magnum.amazzin.pw/iptv/5BX4BGWT6LV8LN/2210/index.m3u8
 #EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="1+1 Україна HD UA" tvg-rec="3" catchup="default" catchup-days="3" catchup-source="https://live.uspeh.my/8482/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" tvg-logo="https://icon.uspeh.my/icon/1+1%20%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D0%B0%20HD.png",1+1 Україна HD UA
 https://live.uspeh.my/8482/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
 #EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="18015" tvg-rec="1" catchup-days="1" tvg-logo="http://epg.propg.net/img/channel_icons/18015.png",Прямий HD
@@ -1414,10 +1464,16 @@ http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9MSM7C9DAAU53WUVEM8CLGCG
 http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/27654/hlsx/pl.m3u8
 #EXTINF:-1 tvg-rec="3" catchup-days="3" group-title="Другие русские" tvg-id="18025" tvg-logo="http://epg.propg.net/img/channel_icons/18025.png" ,5 канал HD
 http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/18025/hlsx/pl.m3u8
+#EXTINF:0 group-title="Другие русские" tvg-id="4659" tvg-logo="http://epg.one/img2/4659.png" tvg-rec="3",8 канал orig
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/E4U2DGXEHR9YCA/9281/index.m3u8
+#EXTINF:0 group-title="Другие русские" tvg-id="2011" tvg-logo="http://epg.one/img2/2011.png" tvg-rec="7",Ani
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/E4U2DGXEHR9YCA/129/index.m3u8
 #EXTINF:-1 tvg-rec="3" catchup-days="3" group-title="Другие русские" tvg-id="11052" tvg-logo="http://epg.propg.net/img/channel_icons/11052.png" ,Bollywood HD
 http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/11052/hlsx/pl.m3u8
 #EXTINF:0 group-title="Другие русские" tvg-rec="7" catchup-days="7",CGTN Русский HD orig
 http://l7yc3pim.alfalt.fun/iptv/N8XCZUBS8ZU8C6DXVU5MW58Z/9223/index.m3u8
+#EXTINF:0 group-title="Другие русские" tvg-id="410" tvg-logo="http://epg.one/img2/410.png" tvg-rec="3",Da Vinci orig
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/E4U2DGXEHR9YCA/1033/index.m3u8
 #EXTINF:0 group-title="Другие русские" tvg-id="61885" tvg-rec="3" catchup-days="3" tvg-logo="http://epg.propg.net/img/channel_icons/61885.png",Enter-фільм HD
 http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/61885/hlsx/pl.m3u8
 #EXTINF:-1 tvg-rec="3" catchup-days="3" group-title="Другие русские" tvg-id="44864" tvg-logo="http://epg.propg.net/img/channel_icons/44864.png" ,EPIC Drama HD
@@ -1432,18 +1488,24 @@ http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/19510/hlsx/pl.m3u8
 https://live.uspeh.my/8051/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
 #EXTINF:-1 tvg-rec="3" catchup-days="3" group-title="Другие русские" tvg-id="26384" tvg-logo="http://epg.propg.net/img/channel_icons/26384.png" ,FX Life HD
 http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/26384/hlsx/pl.m3u8
+#EXTINF:0 group-title="Другие русские" tvg-id="2356" tvg-logo="http://epg.one/img2/2356.png" tvg-rec="7",History 2 FHD
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/E4U2DGXEHR9YCA/2033/index.m3u8
 #EXTINF:0 group-title="Другие русские" tvg-id="2685" tvg-rec="3" catchup-days="3" tvg-logo="http://epg.one/img2/2685.png",HOT HBO HD IL
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9MSM7C9DAAU53WUVEM8CLGCG/2354/index.m3u8
 #EXTINF:0 group-title="Другие русские" tvg-id="54742" tvg-rec="3" catchup-days="3" tvg-logo="http://epg.propg.net/img/channel_icons/54742.png",Iнтер+ HD
 http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/54742/hlsx/pl.m3u8
 #EXTINF:-1 tvg-id="KinoLiving" group-title="Другие русские"  tvg-logo="https://icon.uspeh.my/icon/kinoliving.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8148/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="7", KinoLiving
 https://live.uspeh.my/8148/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
+#EXTINF:0 group-title="Другие русские" tvg-id="2276" tvg-logo="http://epg.one/img2/2276.png" tvg-rec="3",MCM Top Russia orig
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/E4U2DGXEHR9YCA/9175/index.m3u8
 #EXTINF:-1 tvg-rec="1" catchup-days="1" group-title="Другие русские" tvg-id="82681" tvg-logo="http://epg.propg.net/img/channel_icons/82681.png" ,MS PRISONS HD
 http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/82681/hlsx/pl.m3u8
 #EXTINF:-1 tvg-rec="1" catchup-days="1" group-title="Другие русские" tvg-id="82729" tvg-logo="http://epg.propg.net/img/channel_icons/82729.png" ,MS YOUNG BLOOD HD
 http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/82729/hlsx/pl.m3u8
 #EXTINF:-1 tvg-rec="3" catchup-days="3" group-title="Другие русские" tvg-id="48273" tvg-logo="http://epg.propg.net/img/channel_icons/48273.png" ,RED HD
 http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/48273/hlsx/pl.m3u8
+#EXTINF:0 group-title="Другие русские" tvg-id="2497" tvg-logo="http://epg.one/img2/2497.png" tvg-rec="3",Russian Extreme HD
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/E4U2DGXEHR9YCA/2077/index.m3u8
 #EXTINF:-1 tvg-id="Russian Travel Guide HD" group-title="Другие русские"  tvg-logo="https://icon.uspeh.my/icon/RTG%20HD%20orig.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8173/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="7", Russian Travel Guide HD
 https://live.uspeh.my/8173/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
 #EXTINF:-1 tvg-rec="3" catchup-days="3" group-title="Другие русские" tvg-id="111" tvg-logo="http://epg.propg.net/img/channel_icons/111.png" ,Sci-Fi
@@ -1454,30 +1516,45 @@ http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/84903/hlsx/pl.m3u8
 http://l7yc3pim.alfalt.fun/iptv/N8XCZUBS8ZU8C6DXVU5MW58Z/6394/index.m3u8
 #EXTINF:-1 tvg-rec="3" catchup-days="3" group-title="Другие русские" tvg-id="78290" tvg-logo="http://epg.propg.net/img/channel_icons/78290.png" ,Star Family
 http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/78290/hlsx/pl.m3u8
+#EXTINF:0 group-title="Другие русские" tvg-id="4734" tvg-logo="http://epg.one/img2/4734.png" tvg-rec="7",StrahTV WWE Russian
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/E4U2DGXEHR9YCA/11056/index.m3u8
 #EXTINF:-1 tvg-id="TLC" group-title="Другие русские"  tvg-logo="https://icon.uspeh.my/icon/TLC%20DE.png" catchup="default" catchup-days="14" catchup-source="https://live.uspeh.my/8060/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="14", TLC
 https://live.uspeh.my/8060/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
 #EXTINF:-1 tvg-rec="1" catchup-days="1" group-title="Другие русские" tvg-id="42848" tvg-logo="http://epg.propg.net/img/channel_icons/42848.png" ,Zoom HD
 http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/42848/hlsx/pl.m3u8
+#EXTINF:0 group-title="Другие русские" tvg-id="2197" tvg-logo="http://epg.one/img2/2197.png" tvg-rec="3",Бігуді UA
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/E4U2DGXEHR9YCA/6330/index.m3u8
 #EXTINF:0 group-title="Другие русские" tvg-rec="7" catchup-days="7",Вместе-РФ orig
 http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/9124/index.m3u8
 #EXTINF:0 group-title="Другие русские" tvg-rec="7" catchup-days="7",Вопросы и ответы
 http://l7yc3pim.alfalt.fun/iptv/N8XCZUBS8ZU8C6DXVU5MW58Z/2026/index.m3u8
+#EXTINF:-1 group-title="Другие русские" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" tvg-id="vsio-tv",Всё ТВ
+#EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
+https://s72169.cdn.ngenix.net/hls/CH_VSETVHD/variant.m3u8
 #EXTINF:0 group-title="Другие русские" tvg-rec="7" catchup-days="7",Грозный SD
 http://6blz5c3f.virelloso.top/iptv/BL23R8K282QAY4D2U49CYBDW/855/index.m3u8
 #EXTINF:0 group-title="Другие русские" tvg-rec="7" catchup-days="7",Домашние Животные
 http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/158/index.m3u8
 #EXTINF:0 group-title="Другие русские" tvg-rec="7" catchup-days="7",ЕГЭ ТВ
 http://6blz5c3f.virelloso.top/iptv/BL23R8K282QAY4D2U49CYBDW/2020/index.m3u8
+#EXTINF:0 tvg-rec="3" group-title="Другие русские",Еспресо UA
+#EXTGRP:Украина | Українські
+http://21e90456.ucomist.net/iptv/3FTNSL8YDGR472/6311/index.m3u8
 #EXTINF:0 group-title="Другие русские" tvg-rec="3" catchup-days="3",Загородный
 http://6blz5c3f.virelloso.top/iptv/BL23R8K282QAY4D2U49CYBDW/2099/index.m3u8
 #EXTINF:0 group-title="Другие русские" tvg-id="19640" tvg-rec="7" catchup-days="7" tvg-logo="http://epg.propg.net/img/channel_icons/19640.png",Золотая коллекция
 http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/19640/hlsx/pl.m3u8
 #EXTINF:0 group-title="Другие русские" tvg-rec="7" catchup-days="7",Зоопарк
 http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/9097/index.m3u8
+#EXTINF:0 group-title="Другие русские" tvg-id="2099" tvg-logo="http://epg.one/img2/2099.png" tvg-rec="3",К2 UA
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/E4U2DGXEHR9YCA/930/index.m3u8
 #EXTINF:0 group-title="Другие русские" tvg-rec="3" catchup-days="3",Калейдоскоп ТВ
 http://l7yc3pim.alfalt.fun/iptv/N8XCZUBS8ZU8C6DXVU5MW58Z/5037/index.m3u8
 #EXTINF:-1 tvg-rec="3" catchup-days="3" group-title="Другие русские" tvg-id="43869" tvg-logo="http://epg.propg.net/img/channel_icons/43869.png" ,Канал HD
 http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/43869/hlsx/pl.m3u8
+#EXTINF:0 tvg-rec="3" group-title="Другие русские",Київ UA
+#EXTGRP:Украина | Українські
+http://21e90456.ucomist.net/iptv/3FTNSL8YDGR472/1045/index.m3u8
 #EXTINF:0 group-title="Другие русские" tvg-rec="3" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}",КРАСНАЯ ЛИНИЯ
 #EXTVLCOPT:http-user-agent=WINK
 http://s55766.cdn.ngenix.net/s55766-media-origin/rline_high/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTAvNC8yMDI1IDI6NDk6MzYgUE0maGFzaF92YWx1ZT12Q1hScElvWmtORUJNNU91R1k1alNnPT0mdmFsaWRtaW51dGVzPTQ4MA==
@@ -1489,6 +1566,9 @@ http://6blz5c3f.virelloso.top/iptv/BL23R8K282QAY4D2U49CYBDW/2110/index.m3u8
 http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/9055/index.m3u8
 #EXTINF:-1 tvg-rec="3" catchup-days="3" group-title="Другие русские" tvg-id="32881" tvg-logo="http://epg.propg.net/img/channel_icons/32881.png" ,Мега HD
 http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/32881/hlsx/pl.m3u8
+#EXTINF:0 tvg-rec="3" group-title="Другие русские",Мега UA
+#EXTGRP:Украина | Українські
+http://21e90456.ucomist.net/iptv/3FTNSL8YDGR472/929/index.m3u8
 #EXTINF:0 group-title="Другие русские" tvg-rec="7" catchup-days="7",Мужской HD
 http://l7yc3pim.alfalt.fun/iptv/N8XCZUBS8ZU8C6DXVU5MW58Z/2047/index.m3u8
 #EXTINF:0 group-title="Другие русские" tvg-rec="3" catchup-days="3",Наша тема
@@ -1499,6 +1579,8 @@ http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/743/index.m3u8
 http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/745/index.m3u8
 #EXTINF:-1 tvg-rec="3" catchup-days="3" group-title="Другие русские" tvg-id="32938" tvg-logo="http://epg.propg.net/img/channel_icons/32938.png" ,НТН HD
 http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/32938/hlsx/pl.m3u8
+#EXTINF:0 group-title="Другие русские" tvg-id="2105" tvg-logo="http://epg.one/img2/2105.png" tvg-rec="3",НТН UA
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/E4U2DGXEHR9YCA/936/index.m3u8
 #EXTINF:0 group-title="Другие русские" tvg-rec="3" catchup-days="3",о2тв HD
 http://6blz5c3f.virelloso.top/iptv/BL23R8K282QAY4D2U49CYBDW/2141/index.m3u8
 #EXTINF:0 group-title="Другие русские" tvg-rec="7" catchup-days="7",Океан HD
@@ -1507,18 +1589,43 @@ http://dtfcw0dz.vexiumis.top/iptv/QL63XCPSAXD83XW54XEES2PB/703/index.m3u8
 http://6blz5c3f.virelloso.top/iptv/BL23R8K282QAY4D2U49CYBDW/2078/index.m3u8
 #EXTINF:0 group-title="Другие русские" tvg-id="28449" tvg-rec="3" catchup-days="3" tvg-logo="http://epg.propg.net/img/channel_icons/28449.png",Оце
 http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/28449/hlsx/pl.m3u8
+#EXTINF:0 group-title="Другие русские" tvg-id="3351" tvg-logo="http://epg.one/img2/3351.png" tvg-rec="3",Оце HD UA
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/E4U2DGXEHR9YCA/6375/index.m3u8
 #EXTINF:-1 tvg-rec="1" catchup-days="1" group-title="Другие русские" tvg-id="46296" tvg-logo="http://epg.propg.net/img/channel_icons/46296.png" ,Перший
 http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/46296/hlsx/pl.m3u8
+#EXTINF:0 tvg-rec="3" group-title="Другие русские",Перший HD UA
+#EXTGRP:Украина | Українські
+http://21e90456.ucomist.net/iptv/3FTNSL8YDGR472/6376/index.m3u8
+#EXTINF:0 tvg-rec="3" group-title="Другие русские",Перший Міський HD (Одеса) UA
+#EXTGRP:Украина | Українські
+http://21e90456.ucomist.net/iptv/3FTNSL8YDGR472/981/index.m3u8
+#EXTINF:0 tvg-rec="3" group-title="Другие русские",ПлюсПлюс HD UA
+#EXTGRP:Украина | Українські
+http://21e90456.ucomist.net/iptv/3FTNSL8YDGR472/6379/index.m3u8
 #EXTINF:0 group-title="Другие русские" tvg-rec="7" catchup-days="7",Продвижение
 http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/851/index.m3u8
 #EXTINF:-1 tvg-rec="1" catchup-days="1" group-title="Другие русские" tvg-id="18015" tvg-logo="http://epg.propg.net/img/channel_icons/18015.png" ,Прямий HD
 http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/18015/hlsx/pl.m3u8
+#EXTINF:0 tvg-rec="3" group-title="Другие русские",Прямий HD UA
+#EXTGRP:Украина | Українські
+http://7ebf9762.ucomist.net/iptv/YEXEMMGCRW877K/1015/index.m3u8
 #EXTINF:0 group-title="Другие русские" tvg-rec="3" catchup-days="3",Пёс и Ко
 http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/2123/index.m3u8
 #EXTINF:0 group-title="Другие русские" tvg-rec="7" catchup-days="7",РЖД ТВ
 http://l7yc3pim.alfalt.fun/iptv/N8XCZUBS8ZU8C6DXVU5MW58Z/9118/index.m3u8
+#EXTINF:0 group-title="Другие русские" tvg-id="2950" tvg-logo="http://epg.one/img2/2950.png" tvg-rec="3",Рибалка FHD UA
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/E4U2DGXEHR9YCA/1058/index.m3u8
+#EXTINF:0 tvg-rec="3" group-title="Другие русские",СК1 UA
+#EXTGRP:Украина | Українські
+http://21e90456.ucomist.net/iptv/3FTNSL8YDGR472/982/index.m3u8
 #EXTINF:0 group-title="Другие русские" tvg-id="solovjinypomiot" tvg-rec="3" catchup="flussonic" tvg-logo="https://iptvx.one/picons/solovjinypomiot.png",Соловьев Live HD
 http://bpl.online24.pm/play/5343/F6E1DD42544DD10/video.m3u8
+#EXTINF:0 tvg-rec="3" group-title="Другие русские",Сонце UA
+#EXTGRP:Украина | Українські
+http://7ebf9762.ucomist.net/iptv/YEXEMMGCRW877K/1013/index.m3u8
+#EXTINF:0 tvg-rec="3" group-title="Другие русские",СТБ UA
+#EXTGRP:Украина | Українські
+http://21e90456.ucomist.net/iptv/3FTNSL8YDGR472/6304/index.m3u8
 #EXTINF:0 group-title="Другие русские" tvg-rec="3" catchup-days="3",Тайна
 http://6blz5c3f.virelloso.top/iptv/BL23R8K282QAY4D2U49CYBDW/2059/index.m3u8
 #EXTINF:0 group-title="Другие русские" tvg-rec="3" catchup-days="3",ТАМЫР (Уфа)
@@ -1527,21 +1634,33 @@ http://dtfcw0dz.vexiumis.top/iptv/QL63XCPSAXD83XW54XEES2PB/2109/index.m3u8
 http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/61548/hlsx/pl.m3u8
 #EXTINF:0 group-title="Другие русские" tvg-rec="7" catchup-days="7",ТВ 21
 http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/525/index.m3u8
+#EXTINF:0 tvg-rec="3" group-title="Другие русские",ТВА HD (Чернівці) UA
+#EXTGRP:Украина | Українські
+http://21e90456.ucomist.net/iptv/3FTNSL8YDGR472/998/index.m3u8
 #EXTINF:0 group-title="Другие русские" tvg-rec="3" catchup-days="3",Театр
 http://6blz5c3f.virelloso.top/iptv/BL23R8K282QAY4D2U49CYBDW/2431/index.m3u8
 #EXTINF:0 group-title="Другие русские" tvg-rec="7" catchup-days="7",Телекафе
 http://6blz5c3f.virelloso.top/iptv/BL23R8K282QAY4D2U49CYBDW/865/index.m3u8
 #EXTINF:-1 tvg-rec="3" catchup-days="3" group-title="Другие русские" tvg-id="29764" tvg-logo="http://epg.propg.net/img/channel_icons/29764.png" ,ТЕТ HD
 http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/29764/hlsx/pl.m3u8
+#EXTINF:0 group-title="Другие русские" tvg-id="2171" tvg-logo="http://epg.one/img2/2171.png" tvg-rec="3",ТЕТ HD UA
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/E4U2DGXEHR9YCA/6377/index.m3u8
 #EXTINF:0 group-title="Другие русские" tvg-rec="7" catchup-days="7",Точка отрыва
 http://dtfcw0dz.vexiumis.top/iptv/QL63XCPSAXD83XW54XEES2PB/159/index.m3u8
 #EXTINF:0 group-title="Другие русские" tvg-rec="3" catchup-days="3",Точка ТВ
 http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/2053/index.m3u8
 #EXTINF:0 group-title="Другие русские" tvg-rec="7" catchup-days="7",Точка.РФ FHD
 http://l7yc3pim.alfalt.fun/iptv/N8XCZUBS8ZU8C6DXVU5MW58Z/226/index.m3u8
+#EXTINF:0 group-title="Другие русские" tvg-id="4103" tvg-logo="http://epg.one/img2/4103.png" tvg-rec="3",Трофей UA
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/E4U2DGXEHR9YCA/9076/index.m3u8
+#EXTINF:0 tvg-rec="3" group-title="Другие русские",Уніaн Серіал HD UA
+#EXTGRP:Украина | Українські
+http://21e90456.ucomist.net/iptv/3FTNSL8YDGR472/1023/index.m3u8
 #EXTINF:0 group-title="Другие русские" tvg-rec="7" catchup-days="7",Успех
 http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/2041/index.m3u8
 #EXTINF:0 group-title="Другие русские" tvg-rec="3" catchup-days="3",Центральное телевидение
 http://6blz5c3f.virelloso.top/iptv/BL23R8K282QAY4D2U49CYBDW/2064/index.m3u8
 #EXTINF:0 group-title="Другие русские" tvg-rec="7" catchup-days="7",Эхо TV
 http://6blz5c3f.virelloso.top/iptv/BL23R8K282QAY4D2U49CYBDW/9339/index.m3u8
+#EXTINF:0 group-title="Другие русские" tvg-id="2106" tvg-logo="http://epg.one/img2/2106.png" tvg-rec="3",Інтер HD UA
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/E4U2DGXEHR9YCA/1047/index.m3u8
