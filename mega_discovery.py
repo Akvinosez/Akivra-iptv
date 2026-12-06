@@ -3,21 +3,22 @@
 """
 mega_discovery.py — Многоисточниковый поиск и валидация IPTV-плейлистов (.m3u / .m3u8).
 
-Источники (без Telegram — его можно подключить отдельным шагом):
-  1. GitHub Repositories Search (с GITHUB_TOKEN)
-  2. GitHub Code Search (поиск #EXTINF в .m3u с GITHUB_TOKEN)
-  3. GitHub Social Graph & Gists (звёзды ключевых репо + публичные Gist)
+Источники (8 рабочих модулей):
+  1. GitHub Repositories Search (с GITHUB_TOKEN + fallback без токена при 403)
+  2. GitHub Code Search (поиск #EXTINF в .m3u с GH_PAT / GITHUB_TOKEN)
+  3. GitHub Social Graph & Gists (звёзды ключевых репо + публичные репозитории)
   4. GitLab Public API (публичные проекты с .m3u)
   5. Serper.dev (Google Search по всему вебу, Pastebin, форумам и каталогам)
-  6. Reddit JSON API (/r/iptv и др.)
+  6. Reddit JSON API (/r/iptv и /r/IPTVGroupBuy)
   7. Открытые каталоги (m3u.su и др.)
-  8. Wayback Machine CDX API (спасение недавно умерших источников из links.txt)
+  8. Wayback Machine CDX API (спасение недавно умерших плейлистов из links.txt)
 
 Особенности:
-  - Все ключи берутся ТОЛЬКО из переменных среды (GITHUB_TOKEN, SERPER_KEY).
-  - Каждая найденная ссылка проверяется на HTTP 200 и наличие #EXTM3U/#EXTINF
-    перед записью в links.txt.
-  - Хронически мёртвые ссылки из links.txt удаляются после DEAD_STRIKE_LIMIT сбоев.
+  - Приоритетная очередь валидации: реально найденные ссылки (Serper, Reddit,
+    Catalogs, Wayback, GitHub Code, links.txt) проверяются ДО угаданных путей.
+  - Строгая проверка: отличает настоящий плейлист (>= 3 каналов #EXTINF)
+    от одиночного HLS-видеопотока (#EXT-X-TARGETDURATION / #EXT-X-STREAM-INF).
+  - Автоочистка .dead_sources.json от уже удалённых ссылок и одиночных потоков.
 """
 
 from __future__ import annotations
@@ -45,17 +46,33 @@ DEFAULT_MAX_NEW = 40
 DEAD_STRIKE_LIMIT = 5
 VALIDATE_WORKERS = 25
 HTTP_TIMEOUT = 15
+MAX_PRIORITY_VALIDATE = 250
+MAX_GUESSED_VALIDATE = 250
+MIN_PLAYLIST_CHANNELS = 3
 
 USER_AGENT = (
-    "Mozilla/5.0 (compatible; Akivra-IPTV-Discovery/4.0; "
+    "Mozilla/5.0 (compatible; Akivra-IPTV-Discovery/4.1; "
     "+https://github.com/Akvinosez/Akivra-iptv)"
 )
 
-GITHUB_TOKEN = os.environ.get("GITHUB_TOKEN", "").strip()
+# Если задан персональный GH_PAT — используем его для Code Search/Social (меньше 403/429)
+GH_PAT = os.environ.get("GH_PAT", "").strip()
+GITHUB_TOKEN = GH_PAT or os.environ.get("GITHUB_TOKEN", "").strip()
 SERPER_KEY = os.environ.get("SERPER_KEY", "").strip()
 
-M3U_URL_RE = re.compile(r'https?://[^\s"\'<>()\\]+\.(?:m3u8?|m3u\.gz)(?:\?[^\s"\'<>()\\]*)?', re.IGNORECASE)
-GIST_RAW_RE = re.compile(r'https?://gist\.githubusercontent\.com/[^\s"\'<>()\\]+/raw[^\s"\'<>()\\]*', re.IGNORECASE)
+M3U_URL_RE = re.compile(
+    r'https?://[^\s"\'<>()\\]+\.(?:m3u8?|m3u\.gz)(?:\?[^\s"\'<>()\\]*)?',
+    re.IGNORECASE,
+)
+GIST_RAW_RE = re.compile(
+    r'https?://gist\.githubusercontent\.com/[^\s"\'<>()\\]+/raw[^\s"\'<>()\\]*',
+    re.IGNORECASE,
+)
+HLS_SINGLE_STREAM_RE = re.compile(
+    r"#EXT-X-(?:TARGETDURATION|MEDIA-SEQUENCE|STREAM-INF|ENDLIST|VERSION)\b",
+    re.IGNORECASE,
+)
+EXTINF_CHANNEL_RE = re.compile(r"^#EXTINF\s*:[^,\r\n]*,\s*\S+", re.IGNORECASE | re.MULTILINE)
 
 COMMON_PLAYLIST_FILES = (
     "links.txt",
@@ -103,14 +120,24 @@ def http_get_text(url: str, headers: dict[str, str] | None = None, timeout: int 
     return raw.decode("utf-8", errors="ignore")
 
 
-def github_headers() -> dict[str, str]:
+def github_headers(use_token: bool = True) -> dict[str, str]:
     h = {
         "Accept": "application/vnd.github+json",
         "X-GitHub-Api-Version": "2022-11-28",
     }
-    if GITHUB_TOKEN:
+    if use_token and GITHUB_TOKEN:
         h["Authorization"] = f"Bearer {GITHUB_TOKEN}"
     return h
+
+
+def github_get_json(url: str, *, require_token: bool = False) -> dict | list:
+    """Делает GET к GitHub API; при 403/401 на публичных ручках пробует без токена."""
+    try:
+        return json.loads(http_get_text(url, headers=github_headers(use_token=True)))
+    except urllib.error.HTTPError as e:
+        if not require_token and e.code in (401, 403) and GITHUB_TOKEN:
+            return json.loads(http_get_text(url, headers=github_headers(use_token=False)))
+        raise
 
 
 def extract_playlist_urls(text: str) -> list[str]:
@@ -125,18 +152,34 @@ def extract_playlist_urls(text: str) -> list[str]:
     return found
 
 
+def is_single_stream_url(url: str) -> bool:
+    """Быстрая эвристика для отсева прямых потоков одного канала (не плейлистов)."""
+    ul = url.lower()
+    if re.search(r"/(?:live|hls|hlsx|bpk-tv|play|iptv)/[^/]+/(?:index|playlist|mono|video|pl)\.m3u8", ul):
+        return True
+    if re.search(r"https?://\d+\.\d+\.\d+\.\d+(?::\d+)?/(?:live|play|bpk-tv)/", ul):
+        return True
+    return False
+
+
 def inspect_playlist_url(url: str) -> tuple[bool, bool]:
     """
-    Проверяет URL плейлиста и возвращает (is_valid, has_archive).
-    Архив определяется по catchup / tvg-rec (не "0") / ngenix.net.
+    Проверяет URL плейлиста и возвращает (is_valid_playlist, has_archive).
+    Отличает настоящий M3U-плейлист (>= 3 каналов #EXTINF) от одиночного HLS-потока.
     """
     try:
-        status, raw = http_request(url, timeout=10, max_bytes=65536)
+        status, raw = http_request(url, timeout=10, max_bytes=131072)
         if status != 200 or not raw:
             return False, False
         head = raw.decode("utf-8", errors="ignore")
         up = head.upper()
         if ("#EXTM3U" not in up) and ("#EXTINF" not in up):
+            return False, False
+        # Отсекаем одиночные HLS-медиаплейлисты / master-манифесты одного канала
+        if HLS_SINGLE_STREAM_RE.search(head):
+            return False, False
+        # Требуем минимум MIN_PLAYLIST_CHANNELS записей каналов с названиями
+        if len(EXTINF_CHANNEL_RE.findall(head)) < MIN_PLAYLIST_CHANNELS:
             return False, False
         low = head.lower()
         has_archive = (
@@ -151,7 +194,6 @@ def inspect_playlist_url(url: str) -> tuple[bool, bool]:
 
 
 def is_valid_playlist_url(url: str) -> bool:
-    """Проверяет, что URL отвечает HTTP 200 и содержит признаки M3U-плейлиста."""
     ok, _ = inspect_playlist_url(url)
     return ok
 
@@ -184,7 +226,7 @@ def load_links() -> list[str]:
 # ============================================================
 # МОДУЛЬ 1: GitHub Repositories Search
 # ============================================================
-def module_github_repos(add_candidate, seen_repos: set[str]) -> None:
+def module_github_repos(add_priority, add_guessed, seen_repos: set[str]) -> None:
     queries = [
         "iptv archive catchup m3u",
         "русские iptv архив tvg-rec m3u",
@@ -192,14 +234,13 @@ def module_github_repos(add_candidate, seen_repos: set[str]) -> None:
         "русские iptv каналы m3u",
         "iptv playlist m3u8 ru",
     ]
-    headers = github_headers()
     for q in queries:
         url = (
             "https://api.github.com/search/repositories?"
             f"q={urllib.parse.quote(q)}&sort=updated&per_page=30"
         )
         try:
-            data = json.loads(http_get_text(url, headers=headers))
+            data = github_get_json(url, require_token=False)
         except Exception as e:
             print(f"[GitHub-Repos] ошибка для '{q}': {e}")
             continue
@@ -216,18 +257,18 @@ def module_github_repos(add_candidate, seen_repos: set[str]) -> None:
                     try:
                         body = http_get_text(raw_url, timeout=8)
                         for u in extract_playlist_urls(body):
-                            add_candidate(u)
+                            add_priority(u)
                     except Exception:
                         pass
                 else:
-                    add_candidate(raw_url)
+                    add_guessed(raw_url)
         time.sleep(1.5)
 
 
 # ============================================================
-# МОДУЛЬ 2: GitHub Code Search (требует GITHUB_TOKEN)
+# МОДУЛЬ 2: GitHub Code Search (требует GITHUB_TOKEN / GH_PAT)
 # ============================================================
-def module_github_code(add_candidate, seen_repos: set[str]) -> None:
+def module_github_code(add_priority, seen_repos: set[str]) -> None:
     if not GITHUB_TOKEN:
         print("[GitHub-Code] пропущен (нет GITHUB_TOKEN)")
         return
@@ -237,14 +278,19 @@ def module_github_code(add_candidate, seen_repos: set[str]) -> None:
         "#EXTINF Россия extension:m3u",
         "#EXTINF Первый extension:m3u",
     ]
-    headers = github_headers()
     for q in queries:
         url = f"https://api.github.com/search/code?q={urllib.parse.quote(q)}&per_page=30"
         try:
-            data = json.loads(http_get_text(url, headers=headers))
+            data = github_get_json(url, require_token=True)
         except urllib.error.HTTPError as e:
-            print(f"[GitHub-Code] лимит/доступ ({e.code}), пропускаем остаток модуля")
-            return
+            if e.code in (403, 429):
+                print(
+                    f"[GitHub-Code] лимит/доступ ({e.code}) — для глобального Code Search "
+                    "в Actions нужен секрет GH_PAT; пропускаем остаток модуля"
+                )
+                return
+            print(f"[GitHub-Code] HTTP {e.code}, пропускаем запрос")
+            continue
         except Exception as e:
             print(f"[GitHub-Code] ошибка: {e}")
             continue
@@ -253,36 +299,38 @@ def module_github_code(add_candidate, seen_repos: set[str]) -> None:
             repo = item.get("repository", {})
             full = repo.get("full_name", "")
             path = item.get("path", "")
+            branch = repo.get("default_branch") or ""
             if not full or not path:
                 continue
             key = f"code:{full}/{path}".lower()
             if key in seen_repos:
                 continue
             seen_repos.add(key)
-            for branch in ("main", "master"):
-                add_candidate(f"https://raw.githubusercontent.com/{full}/{branch}/{path}")
+            branches = (branch,) if branch else ("main", "master")
+            for br in branches:
+                add_priority(f"https://raw.githubusercontent.com/{full}/{br}/{path}")
         time.sleep(6.0)
 
 
 # ============================================================
-# МОДУЛЬ 3: GitHub Social Graph & Gists
+# МОДУЛЬ 3: GitHub Social Graph
 # ============================================================
-def module_github_social(add_candidate, seen_repos: set[str]) -> None:
-    headers = github_headers()
+def module_github_social(add_guessed, seen_repos: set[str]) -> None:
     seed_repos = ("iptv-org/iptv", "Spirt007/Tvru")
     for seed in seed_repos:
         try:
-            stars = json.loads(
-                http_get_text(
-                    f"https://api.github.com/repos/{seed}/stargazers?per_page=15",
-                    headers=headers,
-                )
+            stars = github_get_json(
+                f"https://api.github.com/repos/{seed}/stargazers?per_page=15",
+                require_token=False,
             )
         except urllib.error.HTTPError as e:
-            print(f"[GitHub-Social] доступ ограничен ({e.code}), пропускаем модуль")
+            print(f"[GitHub-Social] доступ ограничен ({e.code}) для {seed}, пропускаем модуль")
             return
         except Exception as e:
             print(f"[GitHub-Social] ошибка {seed}: {e}")
+            continue
+
+        if not isinstance(stars, list):
             continue
 
         for star in stars:
@@ -292,12 +340,12 @@ def module_github_social(add_candidate, seen_repos: set[str]) -> None:
                 continue
             seen_repos.add(user_key)
             try:
-                repos = json.loads(
-                    http_get_text(
-                        f"https://api.github.com/users/{login}/repos?sort=updated&per_page=20",
-                        headers=headers,
-                    )
+                repos = github_get_json(
+                    f"https://api.github.com/users/{login}/repos?sort=updated&per_page=20",
+                    require_token=False,
                 )
+                if not isinstance(repos, list):
+                    continue
                 for r in repos:
                     blob = f"{r.get('name', '')} {r.get('description') or ''}".lower()
                     if any(k in blob for k in ("iptv", "m3u", "tv", "playlist")):
@@ -305,7 +353,11 @@ def module_github_social(add_candidate, seen_repos: set[str]) -> None:
                         branch = r.get("default_branch", "main")
                         if full:
                             for fn in ("playlist.m3u", "iptv.m3u", "ru.m3u", "all.m3u"):
-                                add_candidate(f"https://raw.githubusercontent.com/{full}/{branch}/{fn}")
+                                add_guessed(f"https://raw.githubusercontent.com/{full}/{branch}/{fn}")
+            except urllib.error.HTTPError as e:
+                if e.code in (403, 429):
+                    print(f"[GitHub-Social] лимит ({e.code}), завершаем модуль досрочно")
+                    return
             except Exception:
                 pass
             time.sleep(0.5)
@@ -314,7 +366,7 @@ def module_github_social(add_candidate, seen_repos: set[str]) -> None:
 # ============================================================
 # МОДУЛЬ 4: GitLab Public API
 # ============================================================
-def module_gitlab(add_candidate, seen_repos: set[str]) -> None:
+def module_gitlab(add_guessed, seen_repos: set[str]) -> None:
     for q in ("iptv", "russian iptv", "m3u"):
         url = (
             "https://gitlab.com/api/v4/projects?"
@@ -326,6 +378,9 @@ def module_gitlab(add_candidate, seen_repos: set[str]) -> None:
             print(f"[GitLab] ошибка '{q}': {e}")
             continue
 
+        if not isinstance(projects, list):
+            continue
+
         for proj in projects:
             path_ns = proj.get("path_with_namespace", "")
             branch = proj.get("default_branch") or "main"
@@ -334,14 +389,14 @@ def module_gitlab(add_candidate, seen_repos: set[str]) -> None:
                 continue
             seen_repos.add(key)
             for fn in ("playlist.m3u", "iptv.m3u", "ru.m3u", "all.m3u"):
-                add_candidate(f"https://gitlab.com/{path_ns}/-/raw/{branch}/{fn}")
+                add_guessed(f"https://gitlab.com/{path_ns}/-/raw/{branch}/{fn}")
         time.sleep(1.0)
 
 
 # ============================================================
 # МОДУЛЬ 5: Serper.dev (Google Search по всему вебу + Pastebin + Gist)
 # ============================================================
-def module_serper(add_candidate) -> None:
+def module_serper(add_priority) -> None:
     if not SERPER_KEY:
         print("[Serper] пропущен (нет SERPER_KEY)")
         return
@@ -388,19 +443,18 @@ def module_serper(add_candidate) -> None:
             if "pastebin.com/" in link and "/raw/" not in link:
                 paste_id = link.rstrip("/").split("/")[-1]
                 if paste_id.isalnum():
-                    add_candidate(f"https://pastebin.com/raw/{paste_id}")
+                    add_priority(f"https://pastebin.com/raw/{paste_id}")
             elif "gist.github.com/" in link:
-                add_candidate(link.rstrip("/") + "/raw")
+                add_priority(link.rstrip("/") + "/raw")
             elif link.lower().endswith((".m3u", ".m3u8", ".m3u.gz")):
-                add_candidate(link)
+                add_priority(link)
             else:
                 for u in extract_playlist_urls(snippet):
-                    add_candidate(u)
-                # Пробуем вытащить ссылки со страницы каталога/форума
+                    add_priority(u)
                 try:
                     page = http_get_text(link, timeout=8)
                     for u in extract_playlist_urls(page)[:10]:
-                        add_candidate(u)
+                        add_priority(u)
                 except Exception:
                     pass
         time.sleep(1.5)
@@ -409,7 +463,7 @@ def module_serper(add_candidate) -> None:
 # ============================================================
 # МОДУЛЬ 6: Reddit JSON API
 # ============================================================
-def module_reddit(add_candidate) -> None:
+def module_reddit(add_priority) -> None:
     endpoints = (
         "https://www.reddit.com/r/iptv/new.json?limit=40",
         "https://www.reddit.com/r/IPTVGroupBuy/new.json?limit=25",
@@ -418,16 +472,16 @@ def module_reddit(add_candidate) -> None:
         try:
             text = http_get_text(url, timeout=12)
             for u in extract_playlist_urls(text):
-                add_candidate(u)
+                add_priority(u)
         except Exception as e:
-            print(f"[Reddit] ошибка {url}: {e}")
+            print(f"[Reddit] пропущен {url}: {e}")
         time.sleep(1.5)
 
 
 # ============================================================
 # МОДУЛЬ 7: Открытые каталоги
 # ============================================================
-def module_catalogs(add_candidate) -> None:
+def module_catalogs(add_priority) -> None:
     pages = (
         "https://m3u.su/",
         "https://m3u.su/catalog/",
@@ -436,16 +490,22 @@ def module_catalogs(add_candidate) -> None:
         try:
             html = http_get_text(page, timeout=12)
             for u in extract_playlist_urls(html):
-                add_candidate(u)
+                add_priority(u)
         except Exception as e:
             print(f"[Catalogs] пропущен {page}: {e}")
 
 
 # ============================================================
-# МОДУЛЬ 8: Wayback Machine (спасение умерших .m3u источников)
+# МОДУЛЬ 8: Wayback Machine (спасение недавно умерших .m3u плейлистов)
 # ============================================================
-def module_wayback(add_candidate, dead_sources: dict[str, int]) -> None:
-    candidates = [u for u, strikes in dead_sources.items() if strikes >= 2][:15]
+def module_wayback(add_priority, dead_sources: dict[str, int], active_links: set[str]) -> None:
+    # Берём только реальные плейлисты (не одиночные IP-потоки), которые ещё есть в links.txt
+    candidates = [
+        u for u, strikes in dead_sources.items()
+        if 2 <= strikes < DEAD_STRIKE_LIMIT
+        and u.lower() in active_links
+        and not is_single_stream_url(u)
+    ][:12]
     for dead_url in candidates:
         cdx_url = (
             "https://web.archive.org/cdx/search/cdx?"
@@ -456,9 +516,9 @@ def module_wayback(add_candidate, dead_sources: dict[str, int]) -> None:
             rows = json.loads(http_get_text(cdx_url, timeout=12))
             for row in rows[1:]:
                 ts, orig = row[1], row[2]
-                add_candidate(f"https://web.archive.org/web/{ts}id_/{orig}")
+                add_priority(f"https://web.archive.org/web/{ts}id_/{orig}")
         except Exception as e:
-            print(f"[Wayback] ошибка {dead_url}: {e}")
+            print(f"[Wayback] пропущен {dead_url}: {e}")
 
 
 # ============================================================
@@ -473,11 +533,11 @@ def audit_existing_links(
     if not existing_links:
         return [], 0
 
-    # В приоритете проверяем уже имевшие страйки + ротацию по дню года
     day_offset = (int(time.time() // 86400) * sample_limit) % max(len(existing_links), 1)
+    rotated = existing_links[day_offset:] + existing_links[:day_offset]
     to_check = list(dict.fromkeys(
         [u for u in existing_links if dead_sources.get(u, 0) > 0]
-        + existing_links[day_offset : day_offset + sample_limit]
+        + rotated[:sample_limit]
     ))[:sample_limit]
 
     with ThreadPoolExecutor(max_workers=VALIDATE_WORKERS) as pool:
@@ -499,8 +559,16 @@ def audit_existing_links(
     for u in existing_links:
         if dead_sources.get(u, 0) >= DEAD_STRIKE_LIMIT:
             removed += 1
+            dead_sources.pop(u, None)
         else:
             kept.append(u)
+
+    # Автоочистка .dead_sources.json от уже удалённых из links.txt ссылок и одиночных потоков
+    kept_set = set(kept)
+    stale_keys = [u for u in dead_sources if u not in kept_set]
+    for u in stale_keys:
+        dead_sources.pop(u, None)
+
     return kept, removed
 
 
@@ -518,42 +586,60 @@ def main() -> None:
     seen_repos: set[str] = set(load_json_file(STATE_FILE, []))
     dead_sources: dict[str, int] = load_json_file(DEAD_SOURCES_FILE, {})
 
-    candidates: list[str] = []
+    priority_candidates: list[str] = []
+    guessed_candidates: list[str] = []
     candidates_lower: set[str] = set()
 
-    def add_candidate(url: str) -> None:
+    def _add_to(target: list[str], url: str) -> None:
         u = url.strip()
         ul = u.lower()
         if not u or not ul.startswith(("http://", "https://")):
             return
+        if is_single_stream_url(u):
+            return
         if ul in known_lower or ul in candidates_lower:
             return
         candidates_lower.add(ul)
-        candidates.append(u)
+        target.append(u)
+
+    def add_priority(url: str) -> None:
+        _add_to(priority_candidates, url)
+
+    def add_guessed(url: str) -> None:
+        _add_to(guessed_candidates, url)
 
     print("=" * 60)
     print("MEGA-DISCOVERY: старт (8 рабочих источников)")
     print(
         f"Текущих ссылок: {len(existing_links)} | "
-        f"GITHUB_TOKEN: {'OK' if GITHUB_TOKEN else 'нет'} | "
+        f"GITHUB_TOKEN: {'PAT' if GH_PAT else ('OK' if GITHUB_TOKEN else 'нет')} | "
         f"SERPER_KEY: {'OK' if SERPER_KEY else 'нет'}"
     )
     print("=" * 60)
 
-    module_github_repos(add_candidate, seen_repos)
-    module_github_code(add_candidate, seen_repos)
-    module_github_social(add_candidate, seen_repos)
-    module_gitlab(add_candidate, seen_repos)
-    module_serper(add_candidate)
-    module_catalogs(add_candidate)
-    module_wayback(add_candidate, dead_sources)
+    module_github_repos(add_priority, add_guessed, seen_repos)
+    module_github_code(add_priority, seen_repos)
+    module_github_social(add_guessed, seen_repos)
+    module_gitlab(add_guessed, seen_repos)
+    module_serper(add_priority)
+    module_reddit(add_priority)
+    module_catalogs(add_priority)
+    module_wayback(add_priority, dead_sources, known_lower)
 
-    print(f"Найдено уникальных кандидатов до валидации: {len(candidates)}")
+    to_validate = (
+        priority_candidates[:MAX_PRIORITY_VALIDATE]
+        + guessed_candidates[:MAX_GUESSED_VALIDATE]
+    )
+    print(
+        f"Найдено уникальных кандидатов до валидации: "
+        f"{len(priority_candidates)} приоритетных + {len(guessed_candidates)} угаданных "
+        f"(проверяем {len(to_validate)})"
+    )
 
     valid_archive: list[str] = []
     valid_live: list[str] = []
     with ThreadPoolExecutor(max_workers=VALIDATE_WORKERS) as pool:
-        future_map = {pool.submit(inspect_playlist_url, u): u for u in candidates[:300]}
+        future_map = {pool.submit(inspect_playlist_url, u): u for u in to_validate}
         for fut in as_completed(future_map):
             u = future_map[fut]
             try:
@@ -566,7 +652,6 @@ def main() -> None:
             except Exception:
                 pass
 
-    # Приоритет: сначала все архивные до лимита, затем добираем обычные
     chosen_archive = valid_archive[: args.max]
     chosen_live = valid_live[: max(0, args.max - len(chosen_archive))]
     valid_new = chosen_archive + chosen_live
@@ -574,12 +659,15 @@ def main() -> None:
     removed_count = 0
     if not args.skip_audit:
         existing_links, removed_count = audit_existing_links(existing_links, dead_sources)
+    else:
+        # Даже при --skip-audit чистим .dead_sources.json от уже отсутствующих в links.txt ссылок
+        kept_set = set(existing_links)
+        for u in [k for k in dead_sources if k not in kept_set]:
+            dead_sources.pop(u, None)
 
-    # Архивные источники ставим в начало links.txt, обычные — в конец
     final_links = chosen_archive + existing_links + chosen_live
     LINKS_FILE.write_text("\n".join(final_links) + ("\n" if final_links else ""), encoding="utf-8")
 
-    # Ограничиваем размер .discovered_repos.json чтобы не раздувался бесконечно
     STATE_FILE.write_text(
         json.dumps(sorted(seen_repos)[-15000:], ensure_ascii=False, indent=1),
         encoding="utf-8",

@@ -102,6 +102,24 @@ STUB_URL_KEYWORDS = (
     "error.mp4", "plug.ts", "dummy", "limit_exceeded",
 )
 
+# Фильтр VOD-фильмов/мультиков, чтобы они не замусоривали live-плейлисты и reserve_pool.json
+VOD_URL_MARKERS = (
+    "/hls-vod/", "/vod/", "/film/", "/movie/", "/movies/", "/serial/",
+    "ashdi.vip", "anwap.be", "mvzd.ru/content/", "tizam.cc", "kinoleha.net",
+    "tom-dzherri.net", "video.drive-movie.com", "dmi3y-tv.online/hls/film/",
+    "marionetka.com/player/",
+)
+VOD_FILE_EXTS = (".mp4", ".mkv", ".avi", ".mov", ".webm")
+RESERVE_TTL_DAYS = 21
+MAX_PROMOTE_PER_RUN = 25
+
+# Стоп-слова, которые LLM не имеет права добавлять в categories.json
+LLM_KEYWORD_STOPWORDS = {
+    "red", "star", "zone", "drama", "eco", "zoom", "enter", "live", "plus",
+    "new", "top", "best", "pro", "max", "hit", "tv", "hd", "fhd", "uhd",
+    "4k", "rus", "ru", "ua", "kz", "by", "channel", "канал", "новый",
+}
+
 # Базовые правила категорий (при первом запуске сохраняются в categories.json)
 DEFAULT_CATEGORIES: dict[str, list[str]] = {
     "Самара": [
@@ -223,23 +241,58 @@ def save_categories(categories: dict[str, list[str]]) -> None:
     )
 
 
+def _kw_matches(kw: str, name_lower: str) -> bool:
+    kwl = kw.lower().strip()
+    if not kwl:
+        return False
+    # Для коротких ключей (<= 4 символов) проверяем границы слова, чтобы "мир" не ловил "владимир", а "еда" — "победа"
+    if len(kwl) <= 4 and re.fullmatch(r"[a-zа-яёіїєґў0-9+-]+", kwl):
+        return bool(re.search(rf"(?<![a-zа-яёіїєґў0-9]){re.escape(kwl)}(?![a-zа-яёіїєґў0-9])", name_lower))
+    return kwl in name_lower
+
+
 def classify_channel(name: str, categories: dict[str, list[str]]) -> str:
     nl = f" {name.lower()} "
     for cat_name, keywords in categories.items():
         if cat_name == "Другие русские" or not keywords:
             continue
         for kw in keywords:
-            if kw and kw.lower() in nl:
+            if _kw_matches(kw, nl):
                 return cat_name
     return "Другие русские"
 
 
+_CYR_TRANSLATE = str.maketrans({"ё": "е", "і": "и", "ї": "и", "є": "е", "ґ": "г", "ў": "у"})
+
+
 def canon_key(name: str) -> str:
-    s = name.lower()
+    s = name.lower().translate(_CYR_TRANSLATE)
     s = re.sub(r"\[[^\]]*\]|\([^)]*\)", " ", s)
     s = re.sub(r"\b(hd|fhd|uhd|4k|sd|hq|ru|rus|tv|тв|orig|original|50|60|fps|hevc|h265)\b", " ", s)
-    s = re.sub(r"[^a-zа-яё0-9]+", "", s)
+    s = re.sub(r"[^a-zа-я0-9]+", "", s)
     return s.strip()
+
+
+def is_vod_url(url: str) -> bool:
+    ul = url.lower().split("?", 1)[0]
+    if ul.endswith(VOD_FILE_EXTS):
+        return True
+    full_ul = url.lower()
+    return any(m in full_ul for m in VOD_URL_MARKERS)
+
+
+def is_vod_entry(name: str, group: str, url: str) -> bool:
+    if is_vod_url(url):
+        return True
+    gl = (group or "").lower()
+    if any(m in gl for m in ("vod", "фильмы (vod)", "сериалы (vod)", "видеотека")):
+        return True
+    nl = (name or "").lower().strip()
+    if nl.startswith(("фильм:", "сериал:", "vod ")):
+        return True
+    if re.search(r"\b(\d+\s*сезон|\d+\s*серия|серия\s*\d+)\b", nl):
+        return True
+    return False
 
 
 RU_LATIN_RE = re.compile(
@@ -377,7 +430,11 @@ def apply_llm_batch_decision(
             if not isinstance(kw, str):
                 continue
             clean_kw = kw.strip().lower()
-            if len(clean_kw) >= 3 and clean_kw not in existing_lower:
+            if (
+                len(clean_kw) >= 4
+                and clean_kw not in existing_lower
+                and clean_kw not in LLM_KEYWORD_STOPWORDS
+            ):
                 categories[cat_name].append(clean_kw)
                 existing_lower.add(clean_kw)
                 added_kws += 1
@@ -453,7 +510,8 @@ def run_llm_category_editor(
         "1. Предпочитай существующие категории. Если канал совсем непонятен — оставь 'Другие русские'.\n"
         f"2. Предлагай новую категорию в new_categories ТОЛЬКО если в текущем списке минимум "
         f"{MIN_CHANNELS_FOR_NEW_CAT} каналов явно относятся к ней и ни одна старая не подходит.\n"
-        "3. В add_keywords добавляй только точные, однозначные ключевые слова (>= 3 символов) в нижнем регистре."
+        "3. В add_keywords добавляй только точные бренды/названия телеканалов (>= 4 символов) в нижнем регистре. "
+        "ЗАПРЕЩЕНО добавлять общие английские слова (red, star, zone, eco, zoom, enter) и случайные слова из названий фильмов."
     )
 
     for start in range(0, len(target_names), LLM_BATCH_SIZE):
@@ -508,12 +566,29 @@ def get_attr(extinf: str, attr: str) -> str:
     return m.group(1).strip() if m else ""
 
 
+def split_extinf_header_name(extinf: str) -> tuple[str, str]:
+    """Безопасно делит #EXTINF на (заголовок_с_атрибутами, название_канала), игнорируя запятые внутри кавычек."""
+    in_quotes = False
+    comma_idx = -1
+    for idx, ch in enumerate(extinf):
+        if ch == '"':
+            in_quotes = not in_quotes
+        elif ch == "," and not in_quotes:
+            comma_idx = idx
+            break
+    if comma_idx == -1:
+        comma_idx = extinf.rfind(",")
+    if comma_idx == -1:
+        return extinf, "Unknown"
+    return extinf[:comma_idx], extinf[comma_idx + 1 :].strip() or "Unknown"
+
+
 def set_group_title(extinf: str, group: str) -> str:
     safe_group = group.replace('"', "'")
     if re.search(r'group-title="[^"]*"', extinf, re.IGNORECASE):
         return re.sub(r'group-title="[^"]*"', f'group-title="{safe_group}"', extinf, count=1, flags=re.IGNORECASE)
-    if "," in extinf:
-        left, right = extinf.split(",", 1)
+    left, right = split_extinf_header_name(extinf)
+    if left != extinf:
         return f'{left} group-title="{safe_group}",{right}'
     return extinf
 
@@ -544,7 +619,7 @@ def parse_m3u(text: str) -> list[ChannelEntry]:
                 url = cur
                 break
             if url and url.lower().startswith(("http://", "https://")):
-                name = extinf.split(",", 1)[1].strip() if "," in extinf else "Unknown"
+                _, name = split_extinf_header_name(extinf)
                 group = get_attr(extinf, "group-title")
                 entries.append(
                     ChannelEntry(
@@ -605,6 +680,8 @@ def evaluate_stream(url: str, require_live: bool = True) -> dict | None:
     1-я проверка для добавления потока в общий резервный пул и первичного рейтинга качества.
     Возвращает словарь метрик {"score", "height", "bitrate_kbps", "latency_ms"} или None.
     """
+    if require_live and is_vod_url(url):
+        return None
     t0 = time.monotonic()
     try:
         req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
@@ -732,7 +809,7 @@ def parse_ffprobe_tv_compat(probe_json: dict) -> tuple[bool, dict]:
     if audio_streams:
         audio_codecs = {str(a.get("codec_name", "")).lower() for a in audio_streams}
         if audio_codecs and audio_codecs.issubset(TV_BLOCKED_AUDIO_CODECS):
-            return False, {"reason": f"несовместимый аудиокодек: {','.join(sorted(audio_codecs))}"}
+            return False, {"reason": f"несовместимый аудиокодек: {','.join(sorted(audio_codecs))}", "hard_fail": True}
 
     fmt_br = int((probe_json.get("format") or {}).get("bit_rate") or 0)
     bitrate_kbps = (v_bitrate or fmt_br) // 1000
@@ -974,6 +1051,7 @@ def select_best_tv_verified_mirrors(
     scored_list: list[tuple[dict, ChannelEntry]],
     require_archive: bool | None = None,
     max_candidates: int = 4,
+    hard_failed_urls: set[str] | None = None,
 ) -> tuple[ChannelEntry | None, str, list[tuple[dict, ChannelEntry]]]:
     """
     Прогоняет через строгую TV-проверку до max_candidates лучших зеркал канала,
@@ -1010,6 +1088,8 @@ def select_best_tv_verified_mirrors(
             passed.append((merged_info, entry))
         else:
             last_reason = tv_info.get("reason", "не прошёл TV-проверку")
+            if hard_failed_urls is not None and tv_info.get("hard_fail"):
+                hard_failed_urls.add(entry.url)
 
     if not passed:
         return None, last_reason, []
@@ -1120,11 +1200,20 @@ def audit_existing_playlist(
                 )
                 backup_candidates.append((r, ce))
 
+        bad_reserve_urls: set[str] = set()
+        if hard_fail:
+            bad_reserve_urls.add(entry.url)
         replacement, rep_reason, _ = select_best_tv_verified_mirrors(
             backup_candidates,
             require_archive=True if require_archive else None,
             max_candidates=3,
+            hard_failed_urls=bad_reserve_urls,
         )
+        if bad_reserve_urls and k in reserve_pool:
+            reserve_pool[k] = [m for m in reserve_pool[k] if m.get("url") not in bad_reserve_urls]
+            if not reserve_pool[k]:
+                reserve_pool.pop(k, None)
+
         if replacement:
             replacement.group = entry.group
             tv_strikes.pop(entry.url, None)
@@ -1133,11 +1222,12 @@ def audit_existing_playlist(
             print(f"  [HEAL-TV {label}] {entry.name}: '{reason}' -> заменён из резерва ({rep_reason})")
         else:
             strikes = NETWORK_STRIKE_LIMIT if hard_fail else (tv_strikes.get(entry.url, 0) + 1)
-            tv_strikes[entry.url] = strikes
             if strikes >= NETWORK_STRIKE_LIMIT:
+                tv_strikes.pop(entry.url, None)
                 removed += 1
                 print(f"  [REMOVE-TV {label}] {entry.name}: удалён ({reason}, замены нет)")
             else:
+                tv_strikes[entry.url] = strikes
                 new_entries.append(entry)
                 print(f"  [STRIKE {strikes}/{NETWORK_STRIKE_LIMIT} {label}] {entry.name}: {reason}")
 
@@ -1168,10 +1258,58 @@ def main() -> None:
     live_keys = {canon_key(e.name) for e in live_entries if canon_key(e.name)}
     all_existing_keys = archive_keys | live_keys
 
+    def sanitize_reserve_pool(raw_pool: dict[str, list[dict]]) -> tuple[dict[str, list[dict]], int]:
+        """Очищает reserve_pool.json от VOD-фильмов, устаревших (> RESERVE_TTL_DAYS) зеркал и переиндексирует ключи."""
+        cleaned: dict[str, dict[str, dict]] = {}
+        cutoff_ts = time.time() - RESERVE_TTL_DAYS * 86400
+        dropped = 0
+        for old_k, items in raw_pool.items():
+            if not isinstance(items, list):
+                continue
+            for m in items:
+                if not isinstance(m, dict):
+                    continue
+                u = str(m.get("url") or "").strip()
+                n = str(m.get("name") or "").strip()
+                if not u or is_vod_entry(n, "", u):
+                    dropped += 1
+                    continue
+                chk = str(m.get("checked_at") or "")
+                if chk:
+                    try:
+                        dt = datetime.fromisoformat(chk.replace("Z", "+00:00"))
+                        if dt.timestamp() < cutoff_ts:
+                            dropped += 1
+                            continue
+                    except Exception:
+                        pass
+                new_k = canon_key(n) if n else old_k
+                if len(new_k) < 2:
+                    dropped += 1
+                    continue
+                cleaned.setdefault(new_k, {})[u] = m
+        out: dict[str, list[dict]] = {}
+        for k, by_url in cleaned.items():
+            out[k] = sorted(
+                by_url.values(),
+                key=lambda m: (
+                    -int(m.get("has_archive", False)),
+                    -int(m.get("tv_verified", False)),
+                    -int(m.get("height", 0)),
+                    -int(m.get("bitrate_kbps", 0)),
+                    -float(m.get("score", 0.0)),
+                ),
+            )[:MAX_MIRRORS_PER_CHANNEL]
+        return out, dropped
+
     reserve_pool: dict[str, list[dict]] = {}
     if RESERVE_POOL_FILE.exists():
         try:
-            reserve_pool = json.loads(RESERVE_POOL_FILE.read_text(encoding="utf-8"))
+            raw_pool = json.loads(RESERVE_POOL_FILE.read_text(encoding="utf-8"))
+            if isinstance(raw_pool, dict):
+                reserve_pool, dropped_vod = sanitize_reserve_pool(raw_pool)
+                if dropped_vod:
+                    print(f"[Reserve] автоочистка пула: убрано {dropped_vod} VOD/устаревших зеркал, осталось {len(reserve_pool)} каналов")
         except Exception:
             reserve_pool = {}
 
@@ -1201,6 +1339,8 @@ def main() -> None:
                 continue
             for entry in parse_m3u(body):
                 if not is_russian_or_cis_channel(entry.name, entry.group):
+                    continue
+                if is_vod_entry(entry.name, entry.group, entry.url):
                     continue
                 k = canon_key(entry.name)
                 if len(k) < 2:
@@ -1279,27 +1419,41 @@ def main() -> None:
     for k, scored_list in checked_by_key.items():
         upsert_reserve(k, scored_list)
 
-    # 1. Автоповышение (live -> архив): проверяем несколько архивных зеркал, берём лучшее по качеству
+    # 1. Автоповышение (live -> архив) в параллельном пуле (с ограничением MAX_PROMOTE_PER_RUN)
     promoted = 0
     tv_rejected = 0
-    remaining_live: list[ChannelEntry] = []
-    for entry in live_entries:
+    promote_jobs: list[tuple[int, str, ChannelEntry, list[tuple[dict, ChannelEntry]]]] = []
+    for idx, entry in enumerate(live_entries):
         k = canon_key(entry.name)
         arch_candidates = [x for x in checked_by_key.get(k, []) if x[1].has_archive]
         if arch_candidates and k not in archive_keys:
-            best_arch, reason, passed_list = select_best_tv_verified_mirrors(arch_candidates, require_archive=True)
-            if best_arch:
-                upsert_reserve(k, passed_list)
-                best_arch.group = entry.group or classify_channel(best_arch.name, categories)
-                archive_entries.append(best_arch)
-                archive_keys.add(k)
-                promoted += 1
-                print(f"  [TV-OK ↑ архив] {best_arch.name} ({reason}, проверено зеркал: {len(passed_list)})")
-                continue
-            else:
-                tv_rejected += 1
-        remaining_live.append(entry)
-    live_entries = remaining_live
+            promote_jobs.append((idx, k, entry, arch_candidates))
+
+    promoted_indices: set[int] = set()
+    if promote_jobs:
+        with ThreadPoolExecutor(max_workers=TV_VERIFY_WORKERS) as pool:
+            futs = {
+                pool.submit(select_best_tv_verified_mirrors, cands, True): (idx, k, entry)
+                for idx, k, entry, cands in promote_jobs[:MAX_PROMOTE_PER_RUN]
+            }
+            for fut in as_completed(futs):
+                idx, k, entry = futs[fut]
+                try:
+                    best_arch, reason, passed_list = fut.result()
+                except Exception:
+                    best_arch, reason, passed_list = None, "ошибка", []
+                if best_arch and k not in archive_keys:
+                    upsert_reserve(k, passed_list)
+                    best_arch.group = entry.group or classify_channel(best_arch.name, categories)
+                    archive_entries.append(best_arch)
+                    archive_keys.add(k)
+                    promoted_indices.add(idx)
+                    promoted += 1
+                    print(f"  [TV-OK ↑ архив] {best_arch.name} ({reason}, проверено зеркал: {len(passed_list)})")
+                else:
+                    tv_rejected += 1
+
+    live_entries = [e for idx, e in enumerate(live_entries) if idx not in promoted_indices]
     live_keys = {canon_key(e.name) for e in live_entries if canon_key(e.name)}
 
     # 2. Новые каналы: проходят ВСЕ проверки -> если зеркал несколько, отбираются между собой по качеству ->
@@ -1313,7 +1467,8 @@ def main() -> None:
         if k not in archive_keys and any(e.has_archive for _, e in checked_by_key.get(k, []))
     ]
     print(f"2-я ступень TV-проверки и отбор лучшего качества (архивные новинки): {len(arch_new_keys)} каналов...")
-    with ThreadPoolExecutor(max_workers=TV_VERIFY_WORKERS) as pool:
+    pool = ThreadPoolExecutor(max_workers=TV_VERIFY_WORKERS)
+    try:
         futs = {
             pool.submit(select_best_tv_verified_mirrors, checked_by_key[k], True): k
             for k in arch_new_keys[: args.max_new * 2]
@@ -1321,6 +1476,8 @@ def main() -> None:
         for fut in as_completed(futs):
             k = futs[fut]
             if added_archive >= args.max_new:
+                for pending in futs:
+                    pending.cancel()
                 break
             best, reason, passed_list = fut.result()
             if best:
@@ -1332,6 +1489,8 @@ def main() -> None:
                 print(f"  [TV-OK + архив] {best.name} -> {best.group} ({reason}, из {len(passed_list)} TV-зеркал)")
             else:
                 tv_rejected += 1
+    finally:
+        pool.shutdown(wait=False, cancel_futures=True)
 
     # Проход 2: новые каналы без архива (на остаток лимита, без пересечений с архивом)
     slots_left = max(0, args.max_new - added_archive)
@@ -1342,7 +1501,8 @@ def main() -> None:
             and any(not e.has_archive for _, e in checked_by_key.get(k, []))
         ]
         print(f"2-я ступень TV-проверки и отбор лучшего качества (live-новинки): {len(live_new_keys)} каналов...")
-        with ThreadPoolExecutor(max_workers=TV_VERIFY_WORKERS) as pool:
+        pool = ThreadPoolExecutor(max_workers=TV_VERIFY_WORKERS)
+        try:
             futs = {
                 pool.submit(select_best_tv_verified_mirrors, checked_by_key[k], False): k
                 for k in live_new_keys[: slots_left * 2]
@@ -1350,6 +1510,8 @@ def main() -> None:
             for fut in as_completed(futs):
                 k = futs[fut]
                 if added_live >= slots_left:
+                    for pending in futs:
+                        pending.cancel()
                     break
                 best, reason, passed_list = fut.result()
                 if best:
@@ -1361,6 +1523,8 @@ def main() -> None:
                     print(f"  [TV-OK + live] {best.name} -> {best.group} ({reason}, из {len(passed_list)} TV-зеркал)")
                 else:
                     tv_rejected += 1
+        finally:
+            pool.shutdown(wait=False, cancel_futures=True)
 
     # 3. Финальная жёсткая дедупликация: 0 дублей внутри и 0 пересечений между архивом и live
     dedup_archive: list[ChannelEntry] = []
@@ -1397,6 +1561,8 @@ def main() -> None:
     live_entries, live_healed, live_removed = audit_existing_playlist(
         live_entries, False, reserve_pool, checked_by_key, tv_strikes, live_budget, "live"
     )
+    active_urls = {e.url for e in archive_entries} | {e.url for e in live_entries}
+    tv_strikes = {u: cnt for u, cnt in tv_strikes.items() if u in active_urls and cnt < NETWORK_STRIKE_LIMIT}
     TV_STRIKES_FILE.write_text(json.dumps(tv_strikes, ensure_ascii=False, indent=1), encoding="utf-8")
 
     # 4. Запускаем LLM-редактор категорий (досортировка «Другие русские», создание/очистка категорий)
