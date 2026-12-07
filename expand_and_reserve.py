@@ -107,7 +107,16 @@ def extract_token_key(url: str) -> tuple[str, str]:
     u = urllib.parse.urlparse(url)
     host = u.netloc.lower()
     path = u.path
-    for pat in (r"/iptv/([^/]+)/", r"/s/([^/]+)/", r"/~([^/]+)/", r"/stream/([^/]+)/", r"/play/\d+/([^/]+)/"):
+    for pat in (
+        r"/iptv/([^/]+)/",
+        r"/s/([^/]+)/",
+        r"/~([^/]+)/",
+        r"/stream/([^/]+)/",
+        r"/play/\d+/([^/]+)/",
+        r"/play/([A-Za-z0-9_-]{8,})/",
+        r"/key/([^/]+)/",
+        r"^/([A-Za-z0-9_-]{10,})/\d+/",
+    ):
         m = re.search(pat, path, re.IGNORECASE)
         if m:
             return (host, m.group(1))
@@ -172,7 +181,7 @@ TV_MAX_SAFE_BITRATE_KBPS = 25000
 TV_PROBE_TIMEOUT = 7
 TV_MOTION_TIMEOUT = 12
 TV_VERIFY_WORKERS = int(os.environ.get("TV_VERIFY_WORKERS", "12"))
-DEFAULT_AUDIT_EXISTING = 300
+DEFAULT_AUDIT_EXISTING = 1200
 NETWORK_STRIKE_LIMIT = 2
 MAX_UPGRADES_PER_RUN = 20
 TV_MAX_HTTP_LATENCY_MS = 3000
@@ -186,6 +195,8 @@ STUB_URL_KEYWORDS = (
     "nosub", "no_sub", "subscribe", "subscription", "payment", "banned", "ban.",
     "offline", "placeholder", "maintenance", "error.m3u", "error.ts",
     "error.mp4", "plug.ts", "dummy", "limit_exceeded",
+    "invalid_key", "wrong_key", "bad_key", "no_key", "key_error", "error_key",
+    "auth_error", "auth_fail", "access_denied", "ottclub.tv/error", "403.ts", "404.ts",
 )
 
 # Фильтр VOD-фильмов/мультиков, чтобы они не замусоривали live-плейлисты и reserve_pool.json
@@ -387,7 +398,7 @@ def canon_key(name: str) -> str:
 def clean_channel_name(name: str) -> str:
     """Убирает технический мусор из названия канала для красивого вида и точного подбора EPG/логотипов."""
     s = (name or "").strip()
-    s = re.sub(r"^(?:RU|RUS|РФ)\s*[:|\-]\s*", "", s, flags=re.IGNORECASE)
+    s = re.sub(r"^(?:\[|\(|\|)?\s*(?:RU|RUS|РФ)\s*(?:\]|\)|\||:|-)\s*", "", s, flags=re.IGNORECASE)
     s = re.sub(r"\s*[\(\[]\s*(?:1080p|720p|576p|480p|360p|50fps|60fps|25fps|h\.?264|hevc|orig|original)\s*[\)\]]", "", s, flags=re.IGNORECASE)
     s = re.sub(r"\s+\|\s*(?:RU|RUS)\b", "", s, flags=re.IGNORECASE)
     s = re.sub(r"\s{2,}", " ", s).strip(" -|")
@@ -477,17 +488,118 @@ def is_wrong_region_or_tz(name: str, group: str = "") -> bool:
     return False
 
 
-RU_LATIN_RE = re.compile(
-    r"\b(russia|russian|russkiy|rus|ru|belarus|kazakhstan|qazaqstan|ukraine|viju|tv1000|eurosport|discovery|khl|amedia|filmbox|star cinema|epic drama)\b",
+NON_RU_CYRILLIC_RE = re.compile(r"[ІіЇїЄєҐґЎўӘәҒғҚқҢңӨөҰұҮүҺһҖҗҲҳҶҷ]")
+
+FOREIGN_TAG_RE = re.compile(
+    r"(?:^|[\s(\[|:_-])(?:"
+    r"ua|ukr|ukraine|by|belarus|kz|qazaq|uz|uzb|az|azer|am|armen|ge|georg|md|moldov|"
+    r"lv|lt|ee|pl|de|fr|it|es|tr|ar|lu|luxembourg|lëtzebuerg|letzebuerg|"
+    r"nl|be|ch|at|cz|sk|ro|bg|rs|hr|gr|pt|se|no|fi|dk|il|in|cn|jp|kr|ir|ae|kg|tj|tm|"
+    r"uk|us|en|eng|deu|fra|pol|tur|ara"
+    r")(?:$|[\s)\]|:_-])",
     re.IGNORECASE,
 )
 
+FOREIGN_GROUP_OR_NAME_KW = (
+    "украин", "україн", "укр ", "беларус", "белорус", "казахстан", "казах", "qazaq",
+    "узбекистан", "узбек", "азербайджан", "армени", "грузи", "молдов", "молдав",
+    "прибалтик", "балтия", "литва", "латвия", "эстония", "польш", "герман",
+    "франц", "итали", "испан", "турци", "турецк", "израил", "люксембург",
+    "зарубеж", "иностран", "международн", "foreign", "international",
+    "ukraine", "belarus", "kazakh", "uzbek", "azerbaijan", "armenia", "georgia",
+    "moldova", "latvia", "lithuania", "estonia", "poland", "germany", "france",
+    "turkey", "israel", "luxembourg", "letzebuerg", "lëtzebuerg",
+)
+
+FOREIGN_CHANNEL_EXACT_RE = re.compile(
+    r"(?:^|\b)(?:"
+    r"1\+1|2\+2|ictv|стб|новий|новый канал|интер|інтер|тет|к1|к2|нтн|униан|уніан|"
+    r"прямой|прямий|еспресо|эспресо|суспільне|суспильне|перший|рада|бігуді|бигуди|"
+    r"плюсплюс|пиксель|піксель|сонце|квартал тв|xsport|футбол\s*[123]\s*ua|"
+    r"онт|беларусь\s*[1-5]|ств\s*беларусь|хабар|qazaqstan|ктк|31\s*канал|ел\s*арна|"
+    r"rtl|zdf|ard|tf1|rai\s*[1-5]?|bbc|cnn|al\s*jazeera|trt|polsat|tvp|tvn|"
+    r"chamber\s*tv|lrt|ltv|etv|bfm|cnews|arte|prosieben|sat\.?1|vox|kabel\s*eins|"
+    r"canal\+|france\s*[2345]|france\s*24|deutsche\s*welle|nhk|cctv|cgtn|arirang|kbs|mbc|sbs"
+    r")(?:\b|$)",
+    re.IGNORECASE,
+)
+
+RU_EURO_EXCEPTIONS = ("европа плюс", "europa plus", "евроньюс", "euronews", "евроспорт", "eurosport", "еврокино")
+
+RU_LATIN_WHITELIST_RE = re.compile(
+    r"\b(?:"
+    r"russia|russian|russkiy|viju|tv\s*1000|vip\s*(?:premiere|megahit|comedy|serial)|"
+    r"amedia|discovery|nat\s*geo|national\s*geographic|animal\s*planet|tlc|hgtv|"
+    r"investigation\s*discovery|eurosport|setanta|khl|ufc|nhl|nba|fox|sony|sci-?fi|"
+    r"hollywood|cinema|filmbox|epic\s*drama|star\s*cinema|star\s*family|bolt|"
+    r"paramount|comedy\s*central|cartoon\s*network|nickelodeon|nick\s*jr|nicktoons|"
+    r"boomerang|tiji|ti\s*ji|gulli|disney|mtv|vh1|mezzo|bridge|europa\s*plus|"
+    r"fashion|world\s*fashion|rtg|ocean-?tv|2x2|bcu|yosso|kino|match|tnt|sts|ntv|"
+    r"ren|tv3|start|kion|okko|ivi|premier|wink|ctc|domashniy|karusel|spas|zvezda|"
+    r"mir|rbc|brazzers|playboy|hustler|redlight|vivid|dorcel|erox|pink\s*o|babes|"
+    r"penthouse|private|xxl|nuart|candyman|o-la-la|xxx|erotic|adult"
+    r")\b",
+    re.IGNORECASE,
+)
+
+FOREIGN_AUDIO_LANGS = {
+    "ukr", "uk", "ltz", "lb", "deu", "de", "ger", "fra", "fr", "fre",
+    "pol", "pl", "tur", "tr", "ara", "ar", "kaz", "kk", "bel", "be",
+    "uzb", "uz", "aze", "az", "arm", "hy", "geo", "ka", "ron", "ro",
+    "bul", "bg", "ces", "cs", "slk", "sk", "hun", "hu", "ita", "it",
+    "spa", "es", "por", "pt", "nld", "nl", "dut", "swe", "sv", "nor", "no",
+    "fin", "fi", "dan", "da", "ell", "el", "heb", "he", "hin", "hi",
+    "zho", "zh", "jpn", "ja", "kor", "ko", "lit", "lt", "lav", "lv", "est", "et",
+}
+
+
+def is_foreign_or_non_russian(name: str, group: str = "") -> bool:
+    """Строгий фильтр: оставляет только русскоязычные каналы (убирает Украину, Люксембург, Европу, СНГ)."""
+    n = (name or "").strip()
+    g = (group or "").strip()
+    nl = n.lower()
+    gl = g.lower()
+    blob = f"{nl} {gl}"
+
+    # 1. Нерусская кириллица (украинские ї/і/є/ґ, казахские, белорусские и т.д.)
+    if NON_RU_CYRILLIC_RE.search(n) or NON_RU_CYRILLIC_RE.search(g):
+        return True
+
+    # 2. Явные иностранные/украинские/СНГ названия каналов
+    if FOREIGN_CHANNEL_EXACT_RE.search(n):
+        return True
+
+    # 3. Явные иностранные группы и ключевые слова стран
+    if any(k in blob for k in FOREIGN_GROUP_OR_NAME_KW):
+        return True
+    if "европ" in gl and not any(ex in nl for ex in RU_EURO_EXCEPTIONS):
+        return True
+
+    # 4. Коды стран/языков в названии или группе (UA, LU, DE, FR, PL, KZ, BY и т.д.)
+    #    Исключаем безопасные совпадения вроде "TV1000" / "RUS" / "RU"
+    if FOREIGN_TAG_RE.search(n) or (g and FOREIGN_TAG_RE.search(g)):
+        # Не блокируем русские каналы, если случайно встретилось слово "in" / "at" / "no" / "it" внутри обычного названия
+        # Проверяем более строго: только в скобках/префиксе/суффиксе или явные коды
+        strict_tag = re.search(
+            r"(?:^|[\s(\[|:])(?:ua|ukr|by|kz|uz|az|am|ge|md|lv|lt|ee|pl|de|fr|tr|ar|lu|nl|ch|cz|sk|ro|bg|rs|hr|gr|pt|se|fi|dk|il|cn|jp|kr|ir|ae|kg|tj|tm|uk|us|en|eng|deu|fra|pol|tur|ara)(?:$|[\s)\]|:])|"
+            r"[\(\[](?:it|es|in|at|no|be|us|uk|en|ua|lu|de|fr|pl|by|kz)[\)\]]|"
+            r"^(?:it|es|be|at|no|lu|ua|de|fr|pl|tr|by|kz)\s*[:|\-]",
+            f"{n} | {g}",
+            re.IGNORECASE,
+        )
+        if strict_tag:
+            return True
+
+    # 5. Проверяем ИМЕННО название канала (не группу!): если в названии есть русская кириллица — ОК
+    if re.search(r"[А-Яа-яЁё]", n):
+        return False
+
+    # 6. Если название полностью на латинице — пускаем ТОЛЬКО известные русскоязычные/18+ бренды
+    return not bool(RU_LATIN_WHITELIST_RE.search(n))
+
 
 def is_russian_or_cis_channel(name: str, group: str) -> bool:
-    blob = f"{name} {group}"
-    if re.search(r"[А-Яа-яЁё]", blob):
-        return True
-    return bool(RU_LATIN_RE.search(blob))
+    return not is_foreign_or_non_russian(name, group)
 
 
 # ============================================================
@@ -870,6 +982,55 @@ def replace_extinf_name(extinf: str, new_name: str) -> str:
     return extinf
 
 
+EPG_QUALITY_STRIP_RE = re.compile(
+    r"\s*(?:\b(?:full\s*hd|fhd|uhd|4k|hd|sd|hq|orig|original|50fps|60fps|25fps|50|60|hevc|h265|vip|tv\+)?\b|\[[^\]]*\]|\([^)]*(?:hd|fps|orig|hevc)[^)]*\))\s*$",
+    re.IGNORECASE,
+)
+
+
+def make_epg_name(clean_name: str) -> str:
+    """Чистое название канала для точного сопоставления с http://epg.one/epg2.xml.gz."""
+    s = (clean_name or "").strip()
+    for _ in range(3):
+        ns = EPG_QUALITY_STRIP_RE.sub("", s).strip(" -|")
+        if not ns or ns == s:
+            break
+        s = ns
+    return s or clean_name
+
+
+def normalize_epg_attrs(extinf: str, clean_name: str) -> str:
+    """
+    Чистит битые/чужие tvg-id (числовые ID и префиксы чужих провайдеров),
+    которые ломают EPG в OTT-Play FOSS («Нет телепрограммы для этого канала»),
+    и проставляет чистый tvg-name для точного подхвата из epg.one.
+    """
+    epg_name = make_epg_name(clean_name).replace('"', "'")
+    left, right = split_extinf_header_name(extinf)
+    if left == extinf:
+        return extinf
+
+    # Удаляем мусорный tvg-id (чисто цифровой, слишком короткий или от чужого провайдера)
+    m_id = re.search(r'\s*tvg-id="([^"]*)"', left, re.IGNORECASE)
+    if m_id:
+        tid = m_id.group(1).strip()
+        if (
+            not tid
+            or re.fullmatch(r"\d+", tid)
+            or re.match(r"^(?:edem|ilook|ott|cbilling|ua|ext|ch|id|channel)[_-]", tid, re.IGNORECASE)
+            or NON_RU_CYRILLIC_RE.search(tid)
+        ):
+            left = left[: m_id.start()] + left[m_id.end() :]
+
+    # Проставляем или обновляем tvg-name на чистое имя без HD/50fps/ORIG
+    if re.search(r'tvg-name="[^"]*"', left, re.IGNORECASE):
+        left = re.sub(r'tvg-name="[^"]*"', f'tvg-name="{epg_name}"', left, count=1, flags=re.IGNORECASE)
+    else:
+        left = f'{left} tvg-name="{epg_name}"'
+
+    return f"{left},{right}"
+
+
 def write_m3u(path: Path, entries: list[ChannelEntry], cat_order: list[str]) -> None:
     order_map = {cat: idx for idx, cat in enumerate(cat_order)}
     entries_sorted = sorted(
@@ -880,6 +1041,7 @@ def write_m3u(path: Path, entries: list[ChannelEntry], cat_order: list[str]) -> 
     for e in entries_sorted:
         clean_name = clean_channel_name(e.name)
         ext = set_group_title(replace_extinf_name(e.extinf, clean_name), e.group)
+        ext = normalize_epg_attrs(ext, clean_name)
         out.append(ext)
         for ex in e.extra_lines:
             out.append(ex)
@@ -1028,6 +1190,14 @@ def parse_ffprobe_tv_compat(probe_json: dict) -> tuple[bool, dict]:
         if vcodec not in TV_ALLOWED_VIDEO_CODECS:
             reject_reason = f"несовместимый видеокодек: {vcodec or 'unknown'}"
             continue
+        vprofile = str(vs.get("profile", "")).lower()
+        vlevel = int(vs.get("level") or 0)
+        if any(badp in vprofile for badp in ("10", "4:2:2", "4:4:4", "high 4")):
+            reject_reason = f"несовместимый H.264 профиль для Tizen ({vprofile})"
+            continue
+        if vcodec == "h264" and vlevel > 51:
+            reject_reason = f"слишком высокий уровень H.264 для Tizen (level {vlevel})"
+            continue
         if pix_fmt and pix_fmt not in TV_SAFE_PIX_FMTS:
             reject_reason = f"несовместимый профиль цвета для ТВ ({pix_fmt})"
             continue
@@ -1052,11 +1222,22 @@ def parse_ffprobe_tv_compat(probe_json: dict) -> tuple[bool, dict]:
     valid_videos.sort(reverse=True)
     height, v_bitrate, width, vcodec = valid_videos[0]
 
-    # Если аудиодорожки есть, хотя бы одна должна быть совместимой с Tizen
+    # Если аудиодорожки есть, хотя бы одна должна быть совместимой с Tizen и не исключительно иностранной
     if audio_streams:
         audio_codecs = {str(a.get("codec_name", "")).lower() for a in audio_streams}
         if audio_codecs and audio_codecs.issubset(TV_BLOCKED_AUDIO_CODECS):
             return False, {"reason": f"несовместимый аудиокодек: {','.join(sorted(audio_codecs))}", "hard_fail": True}
+        audio_langs = {
+            str((a.get("tags") or {}).get("language", "")).strip().lower()
+            for a in audio_streams
+        }
+        explicit_langs = {lg for lg in audio_langs if lg and lg not in ("und", "mul", "zxx", "qaa")}
+        if explicit_langs and "rus" not in explicit_langs and "ru" not in explicit_langs:
+            if explicit_langs.issubset(FOREIGN_AUDIO_LANGS):
+                return False, {
+                    "reason": f"нерусская аудиодорожка ({','.join(sorted(explicit_langs))})",
+                    "hard_fail": True,
+                }
 
     fmt_br = int((probe_json.get("format") or {}).get("bit_rate") or 0)
     bitrate_kbps = (v_bitrate or fmt_br) // 1000
@@ -1140,6 +1321,8 @@ def check_stub_url_or_playlist(url: str) -> tuple[bool, str, int]:
     Возвращает (is_clean, reason, http_latency_ms).
     """
     low_u = url.lower()
+    if ".mpd" in low_u.split("?", 1)[0] or not low_u.startswith(("http://", "https://")):
+        return False, "неподдерживаемый формат/протокол (ошибка 3 на ТВ)", 0
     for kw in STUB_URL_KEYWORDS:
         if kw in low_u:
             return False, f"заглушка в URL ({kw})", 0
@@ -1607,11 +1790,17 @@ def main() -> None:
             e.group = classify_channel(e.name, categories)
 
     before_reg = len(archive_entries) + len(live_entries)
-    archive_entries = [e for e in archive_entries if not is_wrong_region_or_tz(e.name, e.group)]
-    live_entries = [e for e in live_entries if not is_wrong_region_or_tz(e.name, e.group)]
+    archive_entries = [
+        e for e in archive_entries
+        if not is_wrong_region_or_tz(e.name, e.group) and not is_foreign_or_non_russian(e.name, e.group)
+    ]
+    live_entries = [
+        e for e in live_entries
+        if not is_wrong_region_or_tz(e.name, e.group) and not is_foreign_or_non_russian(e.name, e.group)
+    ]
     dropped_reg = before_reg - (len(archive_entries) + len(live_entries))
     if dropped_reg:
-        print(f"[Регион/пояс] удалено каналов не по региону/поясу Самары: {dropped_reg}")
+        print(f"[Регион/язык] удалено нерусских и несамарских каналов: {dropped_reg}")
 
     # Никаких искусственных лимитов на число каналов: остаются все, кто проходит 100% проверку работоспособности
 
@@ -1633,7 +1822,7 @@ def main() -> None:
                     continue
                 u = str(m.get("url") or "").strip()
                 n = str(m.get("name") or "").strip()
-                if not u or is_vod_entry(n, "", u) or is_wrong_region_or_tz(n, ""):
+                if not u or is_vod_entry(n, "", u) or is_wrong_region_or_tz(n, "") or is_foreign_or_non_russian(n, ""):
                     dropped += 1
                     continue
                 chk = str(m.get("checked_at") or "")
@@ -2144,13 +2333,22 @@ def main() -> None:
     write_m3u(LIVE_PLAYLIST, live_entries, cat_order)
 
     # Общий плейлист: строго сначала все каналы с архивом, затем все каналы без архива
+    # В tv_all_ottplay.m3u попадают только каналы БЕЗ активных страйков (не сбоившие на последнем прогоне)
     order_map = {cat: idx for idx, cat in enumerate(cat_order)}
-    arch_sorted = sorted(archive_entries, key=lambda e: (order_map.get(e.group, len(order_map)), e.name.lower()))
-    live_sorted = sorted(live_entries, key=lambda e: (order_map.get(e.group, len(order_map)), e.name.lower()))
+    clean_arch = [e for e in archive_entries if tv_strikes.get(e.url, 0) == 0]
+    clean_live = [e for e in live_entries if tv_strikes.get(e.url, 0) == 0]
+    # Если уже накоплена база глубоко проверенных live-каналов (>= 50), не пускаем непроверенные в tv_all_ottplay.m3u
+    verified_live = [e for e in clean_live if tv_verified_at.get(e.url, 0) > 0]
+    if len(verified_live) >= 50:
+        clean_live = verified_live
+    arch_sorted = sorted(clean_arch, key=lambda e: (order_map.get(e.group, len(order_map)), e.name.lower()))
+    live_sorted = sorted(clean_live, key=lambda e: (order_map.get(e.group, len(order_map)), e.name.lower()))
     combined_lines = [EPG_HEADER]
     for e in arch_sorted + live_sorted:
         clean_name = clean_channel_name(e.name)
-        combined_lines.append(set_group_title(replace_extinf_name(e.extinf, clean_name), e.group))
+        ext = set_group_title(replace_extinf_name(e.extinf, clean_name), e.group)
+        ext = normalize_epg_attrs(ext, clean_name)
+        combined_lines.append(ext)
         for ex in e.extra_lines:
             combined_lines.append(ex)
         combined_lines.append(e.url)
