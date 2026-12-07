@@ -28,6 +28,7 @@ import os
 import re
 import shutil
 import subprocess
+import threading
 import time
 import urllib.error
 import urllib.parse
@@ -43,9 +44,12 @@ from pathlib import Path
 LINKS_FILE = Path("links.txt")
 ARCHIVE_PLAYLIST = Path("tv_archive_ottplay.m3u")
 LIVE_PLAYLIST = Path("tv_live_only_ottplay.m3u")
+COMBINED_PLAYLIST = Path("tv_all_ottplay.m3u")
 RESERVE_POOL_FILE = Path("reserve_pool.json")
 CATEGORIES_FILE = Path("categories.json")
 TV_STRIKES_FILE = Path(".tv_strikes.json")
+TV_VERIFIED_FILE = Path(".tv_verified_at.json")
+SOURCE_STATS_FILE = Path(".source_stats.json")
 
 MAX_MIRRORS_PER_CHANNEL = 6
 MAX_SOURCES_TO_SCAN = 120
@@ -77,10 +81,86 @@ PINNED_CATEGORIES = {
     "Кино и сериалы",
     "Спорт",
     "Детские и мультфильмы",
+    "18+",
     "Другие русские",
 }
 
 USER_AGENT = "Mozilla/5.0 (SmartHub; SMART-TV; U; Linux/SmartTV) AppleWebKit/537.36"
+WINK_USER_AGENT = "WINK"
+
+
+def ua_for_url(url: str) -> str:
+    return WINK_USER_AGENT if "ngenix.net" in url.lower() else USER_AGENT
+
+
+def is_shared_token_url(url: str) -> bool:
+    """Определяет чужие токенные ссылки (/iptv/ТОКЕН/, /~, token=), которые могут банить при переключении каналов."""
+    ul = url.lower()
+    if "ngenix.net" in ul:
+        return False
+    return bool(re.search(r"/(?:iptv|s)/[a-z0-9]{10,}/|/~[a-z0-9]{8,}/|[?&](?:token|key|auth)=", ul))
+
+
+def extract_token_key(url: str) -> tuple[str, str]:
+    """Выделяет связку (домен, токен) для мгновенной блокировки протухших подписок на лету."""
+    u = urllib.parse.urlparse(url)
+    host = u.netloc.lower()
+    path = u.path
+    for pat in (r"/iptv/([^/]+)/", r"/s/([^/]+)/", r"/~([^/]+)/", r"/stream/([^/]+)/", r"/play/\d+/([^/]+)/"):
+        m = re.search(pat, path, re.IGNORECASE)
+        if m:
+            return (host, m.group(1))
+    qs = urllib.parse.parse_qs(u.query)
+    for k in ("token", "key", "auth", "wmsAuthSign"):
+        if k in qs and qs[k]:
+            return (host, qs[k][0][:32])
+    return (host, "")
+
+
+class TokenCircuitBreaker:
+    """Автоблокировка протухших токенов/серверов на лету (после 3 заглушек или 10 отказов подряд)."""
+    def __init__(self) -> None:
+        self._lock = threading.Lock()
+        self._hard_fails: dict[tuple[str, str], int] = {}
+        self._net_fails: dict[tuple[str, str], int] = {}
+        self._ok: dict[tuple[str, str], int] = {}
+        self.tripped: dict[tuple[str, str], str] = {}
+
+    def is_tripped(self, url: str) -> str:
+        tk = extract_token_key(url)
+        if not tk[0]:
+            return ""
+        with self._lock:
+            return self.tripped.get(tk, "")
+
+    def record_ok(self, url: str) -> None:
+        tk = extract_token_key(url)
+        if not tk[0]:
+            return
+        with self._lock:
+            self._ok[tk] = self._ok.get(tk, 0) + 1
+            self._net_fails[tk] = 0
+
+    def record_fail(self, url: str, hard_fail: bool, reason: str = "") -> None:
+        tk = extract_token_key(url)
+        if not tk[0] or "ngenix.net" in tk[0]:
+            return
+        with self._lock:
+            if tk in self.tripped:
+                return
+            if hard_fail and tk[1]:
+                # Для конкретного токена: 3 заглушки/подписки истекли = весь токен протух
+                self._hard_fails[tk] = self._hard_fails.get(tk, 0) + 1
+                if self._hard_fails[tk] >= 3:
+                    self.tripped[tk] = f"протухший токен ({tk[0]}: {reason})"
+            elif not hard_fail:
+                self._net_fails[tk] = self._net_fails.get(tk, 0) + 1
+                limit = 8 if tk[1] else 15
+                if self._ok.get(tk, 0) == 0 and self._net_fails[tk] >= limit:
+                    self.tripped[tk] = f"мёртвый сервер/токен ({tk[0]})"
+
+
+CIRCUIT_BREAKER = TokenCircuitBreaker()
 BAD_CODECS = ("av01", "vp09", "vp9", "hev1", "hvc1")
 
 # Строгая 2-я ступень проверки перед добавлением в основной плейлист (Samsung Tizen / OTT-Play FOSS)
@@ -88,16 +168,21 @@ TV_ALLOWED_VIDEO_CODECS = {"h264", "mpeg2video"}
 TV_BLOCKED_AUDIO_CODECS = {"opus", "vorbis", "dts", "flac"}
 TV_MIN_HEIGHT = 240
 TV_MAX_SAFE_BITRATE_KBPS = 25000
-TV_PROBE_TIMEOUT = 10
-TV_MOTION_TIMEOUT = 14
-TV_VERIFY_WORKERS = 12
-DEFAULT_AUDIT_EXISTING = 80
+TV_PROBE_TIMEOUT = 7
+TV_MOTION_TIMEOUT = 12
+TV_VERIFY_WORKERS = int(os.environ.get("TV_VERIFY_WORKERS", "12"))
+DEFAULT_AUDIT_EXISTING = 300
 NETWORK_STRIKE_LIMIT = 2
+MAX_UPGRADES_PER_RUN = 20
+TV_MAX_HTTP_LATENCY_MS = 3000
+EVAL_MAX_LATENCY_MS = 3200
+TV_SAFE_PIX_FMTS = {"yuv420p", "yuvj420p", "nv12"}
 
 # Слова-маркеры заглушек ("Subscription expired", AntiFriz, бан, техработы и т.д.)
 STUB_URL_KEYWORDS = (
-    "expired", "antifriz", "stub", "blocked", "denied", "no_access",
-    "nosub", "no_sub", "subscribe", "payment", "banned", "ban.",
+    "expired", "antifriz", "af-stream", "af-play", "cinerama.uz",
+    "stub", "zaglushka", "blocked", "denied", "no_access",
+    "nosub", "no_sub", "subscribe", "subscription", "payment", "banned", "ban.",
     "offline", "placeholder", "maintenance", "error.m3u", "error.ts",
     "error.mp4", "plug.ts", "dummy", "limit_exceeded",
 )
@@ -253,6 +338,11 @@ def _kw_matches(kw: str, name_lower: str) -> bool:
 
 def classify_channel(name: str, categories: dict[str, list[str]]) -> str:
     nl = f" {name.lower()} "
+    # 18+ всегда проверяется первым, чтобы взрослые каналы никогда не смешивались с обычными
+    adult_kws = categories.get("18+") or DEFAULT_CATEGORIES.get("18+", [])
+    for kw in adult_kws:
+        if _kw_matches(kw, nl):
+            return "18+"
     for cat_name, keywords in categories.items():
         if cat_name == "Другие русские" or not keywords:
             continue
@@ -265,12 +355,42 @@ def classify_channel(name: str, categories: dict[str, list[str]]) -> str:
 _CYR_TRANSLATE = str.maketrans({"ё": "е", "і": "и", "ї": "и", "є": "е", "ґ": "г", "ў": "у"})
 
 
+EPG_HEADER = '#EXTM3U url-tvg="http://epg.one/epg2.xml.gz" tvg-shift=0'
+
+CANON_ALIASES = {
+    "1": "первыйканал",
+    "первый": "первыйканал",
+    "5": "пятыйканал",
+    "пятый": "пятыйканал",
+    "твц": "твцентр",
+    "россиякультура": "россияк",
+    "культура": "россияк",
+    "3": "тв3",
+    "стслав": "стсlove",
+    "матч": "матчтв",
+    "рен": "рентв",
+}
+
+
 def canon_key(name: str) -> str:
-    s = name.lower().translate(_CYR_TRANSLATE)
+    nl = name.lower().translate(_CYR_TRANSLATE)
+    has_plus1 = bool(re.search(r"(?<!\d)\+1\b", nl))
+    s = re.sub(r"(?<!\d)\+1\b", " ", nl)
     s = re.sub(r"\[[^\]]*\]|\([^)]*\)", " ", s)
-    s = re.sub(r"\b(hd|fhd|uhd|4k|sd|hq|ru|rus|tv|тв|orig|original|50|60|fps|hevc|h265)\b", " ", s)
-    s = re.sub(r"[^a-zа-я0-9]+", "", s)
-    return s.strip()
+    s = re.sub(r"\b(hd|fhd|uhd|4k|sd|hq|ru|rus|tv|тв|канал|orig|original|50|60|fps|hevc|h265)\b", " ", s)
+    s = re.sub(r"[^a-zа-я0-9]+", "", s).strip()
+    s = CANON_ALIASES.get(s, s)
+    return f"{s}_p1" if (s and has_plus1) else s
+
+
+def clean_channel_name(name: str) -> str:
+    """Убирает технический мусор из названия канала для красивого вида и точного подбора EPG/логотипов."""
+    s = (name or "").strip()
+    s = re.sub(r"^(?:RU|RUS|РФ)\s*[:|\-]\s*", "", s, flags=re.IGNORECASE)
+    s = re.sub(r"\s*[\(\[]\s*(?:1080p|720p|576p|480p|360p|50fps|60fps|25fps|h\.?264|hevc|orig|original)\s*[\)\]]", "", s, flags=re.IGNORECASE)
+    s = re.sub(r"\s+\|\s*(?:RU|RUS)\b", "", s, flags=re.IGNORECASE)
+    s = re.sub(r"\s{2,}", " ", s).strip(" -|")
+    return s or name.strip()
 
 
 def is_vod_url(url: str) -> bool:
@@ -291,6 +411,65 @@ def is_vod_entry(name: str, group: str, url: str) -> bool:
     if nl.startswith(("фильм:", "сериал:", "vod ")):
         return True
     if re.search(r"\b(\d+\s*сезон|\d+\s*серия|серия\s*\d+)\b", nl):
+        return True
+    return False
+
+
+# Фильтр региона (Самара / МСК+1): оставляем основные (МСК/+0), самарские и +1; убираем +2..+12 и чужие регионы РФ
+SAMARA_KEEP_KW = (
+    "самара", "самарск", "тольятти", "сызрань", "губерния", "скат",
+    "гис", "лада-медиа", "лада медиа", "новокуйбышевск", "жигулевск", "жигулёвск",
+)
+WRONG_TZ_RE = re.compile(
+    r"(?:(?<!\d)\s*[\(\[]?(?:мск|msk|utc|gmt)?\s*\+(?:[2-9]|1[0-2])[\)\]]?(?=\s|$|\()|"
+    r"\s*[\(\[]\s*(?:владивосток|хабаровск|магадан|камчатка|сахалин|якутск|иркутск|"
+    r"красноярск|томск|новосибирск|омск|барнаул|кемерово|уфа|екатеринбург|пермь|"
+    r"челябинск|тюмень|сургут|нижневартовск|калининград|урал|сибирь|дальний восток)\s*[\)\]])",
+    re.IGNORECASE,
+)
+OTHER_RF_REGION_KW = (
+    "белогорь", "белгород", "волгоград", "кавказ", "ставропол", "кубан", "дон 24",
+    "крым 24", "татарстан", "тнв", "башкортостан", "бст", "лентв", "санкт-петербург",
+    "москва доверие", "екатеринбург", "новосибирск", "нижний новгород", "ростов",
+    "казань", "омск", "томск", "красноярск", "иркутск", "хабаровск", "владивосток",
+    "кузбасс", "воронеж", "тула", "тульск", "пермь", "пермск", "калининград",
+    "сургут", "кызыл", "новокузнецк", "архыз", "калмык", "сочи", "приморь",
+    "забайкал", "рязан", "свердлов", "челябинск", "тюмен", "югра", "ямал",
+    "камчатк", "сахалин", "магадан", "якут", "бурят", "алтай", "барнаул",
+    "кемеров", "липецк", "курск", "брянск", "смоленск", "калуг", "тверь", "тверск",
+    "ярослав", "костром", "иваново", "пенз", "саратов", "ульяновск", "оренбург",
+    "астрахан", "чечн", "дагестан", "осети", "ингуш", "карел", "мурманск",
+    "архангельск", "вологд", "псков", "новгород", "подмосков", "удмурт", "ижевск",
+    "чуваш", "чебоксар", "марий", "мордов", "киров", "коми", "сыктывкар", "курган",
+    "хакас", "абакан", "благовещенск", "биробиджан", "элист", "великие луки",
+    "тосно", "нижневартовск", "гтрк ", "отв ", "ткр ", "ртк ", "нтк ", "атв ",
+)
+
+
+UNWANTED_TAG_RE = re.compile(
+    r"[\(\[]\s*(?:not\s*24/7|geo-?blocked|offline|test)\s*[\)\]]",
+    re.IGNORECASE,
+)
+WEBCAM_FILTER_KW = (
+    "webcam", "веб-кам", "вебкам", "камера ", "cam ", "перекресток", "перекрёсток",
+    "вечный огонь", "вид на ", "набережная", "площадь ", "аэропорт ",
+)
+
+
+def is_wrong_region_or_tz(name: str, group: str = "") -> bool:
+    nl = f" {(name or '').lower()} "
+    gl = (group or "").strip()
+    if UNWANTED_TAG_RE.search(name or ""):
+        return True
+    if gl == "Веб-камеры" or any(k in nl for k in WEBCAM_FILTER_KW):
+        return True
+    if any(k in nl for k in SAMARA_KEEP_KW):
+        return False
+    if WRONG_TZ_RE.search(name or ""):
+        return True
+    if gl == "Региональные РФ":
+        return True
+    if any(k in nl for k in OTHER_RF_REGION_KW):
         return True
     return False
 
@@ -561,6 +740,52 @@ def detect_archive(extinf: str, url: str) -> bool:
     return False
 
 
+def verify_real_catchup(extinf: str, url: str) -> bool:
+    """
+    Проверяет, реально ли работает перемотка архива (1 час назад), если указан catchup-source.
+    Для ngenix.net (WINK) и стандартного flussonic без catchup-source возвращает True.
+    """
+    if "ngenix.net" in url.lower():
+        return True
+    cs = get_attr(extinf, "catchup-source")
+    if not cs:
+        return True
+    ts_start = int(time.time()) - 3600
+    ts_end = ts_start + 1800
+    dt_s = datetime.fromtimestamp(ts_start, tz=timezone.utc)
+    test_u = cs
+    for tok, val in (
+        ("${start}", str(ts_start)),
+        ("{utc}", str(ts_start)),
+        ("${timestamp}", str(ts_start)),
+        ("${end}", str(ts_end)),
+        ("{utcend}", str(ts_end)),
+        ("${duration}", "1800"),
+        ("${offset}", "3600"),
+        ("${Y}", dt_s.strftime("%Y")),
+        ("${m}", dt_s.strftime("%m")),
+        ("${d}", dt_s.strftime("%d")),
+        ("${H}", dt_s.strftime("%H")),
+        ("${M}", dt_s.strftime("%M")),
+        ("${S}", dt_s.strftime("%S")),
+    ):
+        test_u = test_u.replace(tok, val)
+    # Если остались нераспознанные шаблоны — не бракуем ложно
+    if "{" in test_u or "}" in test_u:
+        return True
+    if not test_u.lower().startswith(("http://", "https://")):
+        test_u = urllib.parse.urljoin(url, test_u)
+    try:
+        req = urllib.request.Request(test_u, headers={"User-Agent": ua_for_url(test_u)})
+        with urllib.request.urlopen(req, timeout=STREAM_TIMEOUT) as resp:
+            if resp.status != 200:
+                return False
+            chunk = resp.read(8192)
+            return looks_like_video(chunk) or (b"#EXTM3U" in chunk.upper())
+    except Exception:
+        return False
+
+
 def get_attr(extinf: str, attr: str) -> str:
     m = re.search(rf'{attr}="([^"]*)"', extinf, re.IGNORECASE)
     return m.group(1).strip() if m else ""
@@ -635,15 +860,24 @@ def parse_m3u(text: str) -> list[ChannelEntry]:
     return entries
 
 
+def replace_extinf_name(extinf: str, new_name: str) -> str:
+    left, _ = split_extinf_header_name(extinf)
+    if left != extinf:
+        return f"{left},{new_name}"
+    return extinf
+
+
 def write_m3u(path: Path, entries: list[ChannelEntry], cat_order: list[str]) -> None:
     order_map = {cat: idx for idx, cat in enumerate(cat_order)}
     entries_sorted = sorted(
         entries,
         key=lambda e: (order_map.get(e.group, len(order_map)), e.name.lower()),
     )
-    out = ["#EXTM3U"]
+    out = [EPG_HEADER]
     for e in entries_sorted:
-        out.append(set_group_title(e.extinf, e.group))
+        clean_name = clean_channel_name(e.name)
+        ext = set_group_title(replace_extinf_name(e.extinf, clean_name), e.group)
+        out.append(ext)
         for ex in e.extra_lines:
             out.append(ex)
         out.append(e.url)
@@ -684,7 +918,7 @@ def evaluate_stream(url: str, require_live: bool = True) -> dict | None:
         return None
     t0 = time.monotonic()
     try:
-        req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
+        req = urllib.request.Request(url, headers={"User-Agent": ua_for_url(url)})
         with urllib.request.urlopen(req, timeout=STREAM_TIMEOUT) as resp:
             if resp.status != 200:
                 return None
@@ -695,6 +929,8 @@ def evaluate_stream(url: str, require_live: bool = True) -> dict | None:
 
     elapsed = max(time.monotonic() - t0, 0.05)
     latency_ms = int(elapsed * 1000)
+    if latency_ms > EVAL_MAX_LATENCY_MS:
+        return None
 
     if looks_like_video(chunk):
         score = round(80.0 + min(30.0 / elapsed, 30.0), 2)
@@ -735,12 +971,20 @@ def evaluate_stream(url: str, require_live: bool = True) -> dict | None:
         return None
 
     try:
-        req2 = urllib.request.Request(next_url, headers={"User-Agent": USER_AGENT})
+        req2 = urllib.request.Request(next_url, headers={"User-Agent": ua_for_url(next_url)})
         with urllib.request.urlopen(req2, timeout=STREAM_TIMEOUT) as resp2:
             if resp2.status != 200:
                 return None
-            seg = resp2.read(4096)
-            if not (looks_like_video(seg) or b"#EXTM3U" in seg.upper()):
+            seg = resp2.read(16384)
+            if looks_like_video(seg):
+                pass
+            elif b"#EXTM3U" in seg.upper():
+                seg_txt = seg.decode("utf-8", errors="ignore").lower()
+                if "#ext-x-key" in seg_txt or "#ext-x-map" in seg_txt or any(c in seg_txt for c in BAD_CODECS):
+                    return None
+                if require_live and "#ext-x-endlist" in seg_txt:
+                    return None
+            else:
                 return None
     except Exception:
         return None
@@ -781,8 +1025,8 @@ def parse_ffprobe_tv_compat(probe_json: dict) -> tuple[bool, dict]:
         if vcodec not in TV_ALLOWED_VIDEO_CODECS:
             reject_reason = f"несовместимый видеокодек: {vcodec or 'unknown'}"
             continue
-        if any(tag in pix_fmt for tag in ("10le", "10be", "p10", "12le", "12be")):
-            reject_reason = f"несовместимый 10-bit профиль ({pix_fmt})"
+        if pix_fmt and pix_fmt not in TV_SAFE_PIX_FMTS:
+            reject_reason = f"несовместимый профиль цвета для ТВ ({pix_fmt})"
             continue
         if h < TV_MIN_HEIGHT or w < 320:
             reject_reason = f"битое разрешение: {w}x{h}"
@@ -887,37 +1131,58 @@ def _fallback_python_tv_check(url: str) -> tuple[bool, str]:
     return False, "нет видеоданных"
 
 
-def check_stub_url_or_playlist(url: str) -> tuple[bool, str]:
+def check_stub_url_or_playlist(url: str) -> tuple[bool, str, int]:
     """
-    Быстрый детектор заглушек по URL, редиректу и зацикленным сегментам HLS.
-    Возвращает (is_clean, reason).
+    Быстрый детектор заглушек по URL, редиректу, шифрованию и зацикленным сегментам HLS.
+    Возвращает (is_clean, reason, http_latency_ms).
     """
     low_u = url.lower()
     for kw in STUB_URL_KEYWORDS:
         if kw in low_u:
-            return False, f"заглушка в URL ({kw})"
+            return False, f"заглушка в URL ({kw})", 0
 
+    t_http = time.monotonic()
+    ua = ua_for_url(url)
     try:
-        req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
+        req = urllib.request.Request(url, headers={"User-Agent": ua})
         with urllib.request.urlopen(req, timeout=STREAM_TIMEOUT) as resp:
+            http_ms = int((time.monotonic() - t_http) * 1000)
             final_url = resp.geturl().lower()
             for kw in STUB_URL_KEYWORDS:
                 if kw in final_url:
-                    return False, f"редирект на заглушку ({kw})"
+                    return False, f"редирект на заглушку ({kw})", http_ms
             head = resp.read(32768)
     except Exception:
-        return True, ""
+        return True, "", 0
 
     text = head.decode("utf-8", errors="ignore")
     if "#EXTM3U" in text.upper():
         low_t = text.lower()
         for kw in STUB_URL_KEYWORDS:
             if kw in low_t:
-                return False, f"заглушка в манифесте ({kw})"
+                return False, f"заглушка в манифесте ({kw})", http_ms
+        if "#ext-x-key" in low_t or "#ext-x-map" in low_t:
+            return False, "шифрование/fMP4 (ошибка 3 на ТВ)", http_ms
         segs = [ln.strip() for ln in text.splitlines() if ln.strip() and not ln.strip().startswith("#")]
         if len(segs) >= 3 and len(set(segs)) == 1:
-            return False, "зацикленный одиночный сегмент-заглушка"
-    return True, ""
+            return False, "зацикленный одиночный сегмент-заглушка", http_ms
+        # Если это master-плейлист, проверяем первый вариант на #EXT-X-KEY / #EXT-X-MAP / заглушку
+        if "#ext-x-stream-inf" in low_t and segs:
+            v_url = urllib.parse.urljoin(final_url, segs[0])
+            if any(kw in v_url.lower() for kw in STUB_URL_KEYWORDS):
+                return False, "заглушка в варианте HLS", http_ms
+            try:
+                req_v = urllib.request.Request(v_url, headers={"User-Agent": ua})
+                with urllib.request.urlopen(req_v, timeout=STREAM_TIMEOUT) as rv:
+                    vt = rv.read(16384).decode("utf-8", errors="ignore").lower()
+                    if "#ext-x-key" in vt or "#ext-x-map" in vt:
+                        return False, "шифрование/fMP4 в варианте (ошибка 3 на ТВ)", http_ms
+                    vsegs = [ln.strip() for ln in vt.splitlines() if ln.strip() and not ln.strip().startswith("#")]
+                    if len(vsegs) >= 3 and len(set(vsegs)) == 1:
+                        return False, "зацикленная заглушка в варианте", http_ms
+            except Exception:
+                pass
+    return True, "", http_ms
 
 
 def check_frame_motion(url: str) -> tuple[bool, str]:
@@ -935,14 +1200,14 @@ def check_frame_motion(url: str) -> tuple[bool, str]:
     cmd = [ffmpeg_bin, "-v", "error"]
     if url.lower().startswith(("http://", "https://")):
         cmd += [
-            "-user_agent", USER_AGENT,
+            "-user_agent", ua_for_url(url),
             "-rw_timeout", str(int(TV_PROBE_TIMEOUT * 1_000_000)),
         ]
     cmd += [
         "-i", url,
         "-an", "-sn", "-dn",
-        "-vf", "fps=1/2,scale=64:36,format=gray",
-        "-frames:v", "2",
+        "-vf", "fps=1/1.5,scale=64:36,format=gray",
+        "-frames:v", "3",
         "-f", "rawvideo",
         "pipe:1",
     ]
@@ -959,22 +1224,23 @@ def check_frame_motion(url: str) -> tuple[bool, str]:
 
     raw = proc.stdout
     if len(raw) < frame_size * 2:
-        # Если поток даже 2 кадра за 14 сек не отдал — он битый или мёртвый
-        return False, "не удалось прочитать 2 кадра потока"
+        return False, "не удалось прочитать кадры потока"
 
     f1 = raw[:frame_size]
-    f2 = raw[frame_size : frame_size * 2]
+    f_last = raw[frame_size * 2 : frame_size * 3] if len(raw) >= frame_size * 3 else raw[frame_size : frame_size * 2]
 
-    # 1. Проверка на полностью чёрный/синий/однотонный экран (разброс яркости < 4)
+    # 1. Проверка на полностью чёрный/синий/однотонный экран
     mean1 = sum(f1) / frame_size
     var1 = sum((px - mean1) ** 2 for px in f1) / frame_size
     if var1 < 16.0:
         return False, f"однотонный/чёрный экран (std={var1**0.5:.1f})"
 
-    # 2. Проверка на неподвижную заглушку (среднее отличие пикселей между кадрами < 1.2)
-    mad = sum(abs(a - b) for a, b in zip(f1, f2)) / frame_size
-    if mad < 1.2:
-        return False, f"статичная заглушка/стоп-кадр (diff={mad:.2f})"
+    # 2. Проверка на неподвижную или слабо-мигающую заглушку (должно меняться > 3% пикселей)
+    diffs = [abs(a - b) for a, b in zip(f1, f_last)]
+    mad = sum(diffs) / frame_size
+    changed_pct = (sum(1 for d in diffs if d >= 8) * 100.0) / frame_size
+    if mad < 1.5 or changed_pct < 3.0:
+        return False, f"статичная заглушка/стоп-кадр (diff={mad:.2f}, chg={changed_pct:.1f}%)"
 
     return True, f"motion={mad:.1f}"
 
@@ -986,10 +1252,19 @@ def verify_for_tv(url: str, base_score: float = 0.0, check_motion: bool = True) 
       2) ffprobe: реальный кодек (H.264/MPEG2 8-bit), разрешение, звук, безопасный битрейт;
       3) ffmpeg: детектор статичных заглушек ("Subscription expired") и чёрного экрана.
     """
+    tripped_reason = CIRCUIT_BREAKER.is_tripped(url)
+    if tripped_reason:
+        is_hard_trip = "протухший токен" in tripped_reason
+        return False, {"reason": tripped_reason, "hard_fail": is_hard_trip}
+
     t0 = time.monotonic()
-    clean_url, stub_reason = check_stub_url_or_playlist(url)
+    clean_url, stub_reason, http_ms = check_stub_url_or_playlist(url)
     if not clean_url:
+        CIRCUIT_BREAKER.record_fail(url, hard_fail=True, reason=stub_reason)
         return False, {"reason": stub_reason, "hard_fail": True}
+    # Отсекаем зависающие серверы сразу по реальному HTTP-отклику (ДО тяжёлых ffprobe/ffmpeg!)
+    if http_ms > TV_MAX_HTTP_LATENCY_MS:
+        return False, {"reason": f"слишком долгий HTTP-отклик ({http_ms} мс > {TV_MAX_HTTP_LATENCY_MS} мс)", "hard_fail": False}
 
     ffprobe_bin = shutil.which("ffprobe")
     if not ffprobe_bin:
@@ -1001,17 +1276,17 @@ def verify_for_tv(url: str, base_score: float = 0.0, check_motion: bool = True) 
             "reason": reason,
             "height": 0,
             "bitrate_kbps": 0,
-            "latency_ms": int(elapsed * 1000),
+            "latency_ms": http_ms or int(elapsed * 1000),
             "tv_score": round(base_score + min(30.0 / elapsed, 30.0), 2),
         }
 
     cmd = [
         ffprobe_bin,
         "-v", "error",
-        "-user_agent", USER_AGENT,
+        "-user_agent", ua_for_url(url),
         "-rw_timeout", str(int(TV_PROBE_TIMEOUT * 1_000_000)),
-        "-analyzeduration", "5000000",
-        "-probesize", "2000000",
+        "-analyzeduration", "3000000",
+        "-probesize", "1500000",
         "-show_entries", "stream=codec_type,codec_name,pix_fmt,width,height,bit_rate:format=bit_rate",
         "-of", "json",
         url,
@@ -1025,23 +1300,29 @@ def verify_for_tv(url: str, base_score: float = 0.0, check_motion: bool = True) 
         )
         elapsed = max(time.monotonic() - t0, 0.05)
         if proc.returncode != 0 or not proc.stdout.strip():
+            CIRCUIT_BREAKER.record_fail(url, hard_fail=False, reason="ffprobe")
             return False, {"reason": "ffprobe не смог открыть поток", "hard_fail": False}
         data = json.loads(proc.stdout)
         ok, info = parse_ffprobe_tv_compat(data)
         if not ok:
+            CIRCUIT_BREAKER.record_fail(url, hard_fail=bool(info.get("hard_fail")), reason=info.get("reason", ""))
             return False, info
 
         if check_motion:
             mot_ok, mot_reason = check_frame_motion(url)
             if not mot_ok:
                 is_hard = ("заглушка" in mot_reason) or ("однотонный" in mot_reason)
+                CIRCUIT_BREAKER.record_fail(url, hard_fail=is_hard, reason=mot_reason)
                 return False, {"reason": mot_reason, "hard_fail": is_hard}
             info["reason"] = f"{info['reason']} {mot_reason}"
 
-        info["latency_ms"] = int(elapsed * 1000)
-        info["tv_score"] = round(info["tv_score"] + min(25.0 / elapsed, 25.0), 2)
+        CIRCUIT_BREAKER.record_ok(url)
+        latency_ms = http_ms or int(elapsed * 1000)
+        info["latency_ms"] = latency_ms
+        info["tv_score"] = round(info["tv_score"] + min(40.0 / max(latency_ms / 1000.0, 0.05), 40.0), 2)
         return True, info
     except subprocess.TimeoutExpired:
+        CIRCUIT_BREAKER.record_fail(url, hard_fail=False, reason="таймаут")
         return False, {"reason": "таймаут ffprobe", "hard_fail": False}
     except Exception as e:
         return False, {"reason": f"ошибка ffprobe: {e}", "hard_fail": False}
@@ -1074,7 +1355,8 @@ def select_best_tv_verified_mirrors(
     passed: list[tuple[dict, ChannelEntry]] = []
     last_reason = "нет кандидатов"
 
-    for metrics, entry in filtered[:max_candidates]:
+    clean_filtered = [x for x in filtered if not CIRCUIT_BREAKER.is_tripped(x[1].url)]
+    for metrics, entry in clean_filtered[:max_candidates]:
         ok, tv_info = verify_for_tv(entry.url, base_score=float(metrics.get("score", 0.0)))
         if ok:
             merged_info = {
@@ -1116,7 +1398,9 @@ def audit_existing_playlist(
     tv_strikes: dict[str, int],
     max_to_audit: int,
     label: str,
-) -> tuple[list[ChannelEntry], int, int]:
+    allow_hd_upgrade: bool = True,
+    tv_verified_at: dict[str, int] | None = None,
+) -> tuple[list[ChannelEntry], int, int, int]:
     """
     Умная проверка уже существующих каналов основного плейлиста:
       - в первую очередь проверяет 4K / UHD и каналы, уже получившие страйк;
@@ -1128,7 +1412,7 @@ def audit_existing_playlist(
     Возвращает (обновлённый_список, заменено, удалено).
     """
     if not entries or max_to_audit <= 0:
-        return entries, 0, 0
+        return entries, 0, 0, 0
 
     priority_idx: list[int] = []
     regular_idx: list[int] = []
@@ -1140,14 +1424,10 @@ def audit_existing_playlist(
         else:
             regular_idx.append(idx)
 
-    day_idx = int(time.time() // 86400)
-    if regular_idx:
-        off = (day_idx * max_to_audit) % len(regular_idx)
-        regular_rot = regular_idx[off:] + regular_idx[:off]
-    else:
-        regular_rot = []
-
-    selected_idx = (priority_idx + regular_rot)[:max_to_audit]
+    # Умный отбор по памяти проверок: сначала никогда не проверенные и самые давно проверенные
+    v_map = tv_verified_at if tv_verified_at is not None else {}
+    regular_sorted = sorted(regular_idx, key=lambda i: (int(v_map.get(entries[i].url, 0)), i))
+    selected_idx = (priority_idx + regular_sorted)[:max_to_audit]
     print(f"Умный аудит существующих каналов [{label}]: {len(selected_idx)} из {len(entries)} (приоритетных 4K/страйков: {len(priority_idx)})...")
 
     results: dict[int, tuple[bool, dict]] = {}
@@ -1160,26 +1440,14 @@ def audit_existing_playlist(
             except Exception as exc:
                 results[idx] = (False, {"reason": str(exc), "hard_fail": False})
 
-    healed = 0
-    removed = 0
-    new_entries: list[ChannelEntry] = []
-
-    for idx, entry in enumerate(entries):
-        if idx not in results:
-            new_entries.append(entry)
-            continue
-
-        ok, info = results[idx]
+    # Параллельный подбор замен для всех сбойных каналов (чтобы не зависать в 1 поток)
+    heal_jobs: dict[int, tuple[str, list[tuple[dict, ChannelEntry]], bool]] = {}
+    for idx, (ok, info) in results.items():
         if ok:
-            tv_strikes.pop(entry.url, None)
-            new_entries.append(entry)
             continue
-
-        reason = info.get("reason", "сбой")
-        hard_fail = bool(info.get("hard_fail", False))
+        entry = entries[idx]
         k = canon_key(entry.name)
-
-        # Собираем запасные кандидаты из текущего прогона + reserve_pool.json
+        hard_fail = bool(info.get("hard_fail", False))
         backup_candidates: list[tuple[dict, ChannelEntry]] = []
         seen_urls = {entry.url}
         for m, ce in checked_by_key.get(k, []):
@@ -1199,16 +1467,95 @@ def audit_existing_playlist(
                     extra_lines=list(entry.extra_lines),
                 )
                 backup_candidates.append((r, ce))
+        if backup_candidates:
+            heal_jobs[idx] = (k, backup_candidates, hard_fail)
 
-        bad_reserve_urls: set[str] = set()
+    heal_outcomes: dict[int, tuple[ChannelEntry | None, str, set[str]]] = {}
+    if heal_jobs:
+        def _run_heal(job_idx: int):
+            _, cands, _ = heal_jobs[job_idx]
+            bad_u: set[str] = set()
+            rep, rep_r, _ = select_best_tv_verified_mirrors(
+                cands,
+                require_archive=True if require_archive else None,
+                max_candidates=3,
+                hard_failed_urls=bad_u,
+            )
+            return job_idx, rep, rep_r, bad_u
+
+        with ThreadPoolExecutor(max_workers=TV_VERIFY_WORKERS) as hpool:
+            for fut in as_completed([hpool.submit(_run_heal, j) for j in heal_jobs]):
+                try:
+                    j_idx, rep, rep_r, bad_u = fut.result()
+                    heal_outcomes[j_idx] = (rep, rep_r, bad_u)
+                except Exception:
+                    pass
+
+    healed = 0
+    removed = 0
+    upgraded = 0
+    new_entries: list[ChannelEntry] = []
+
+    for idx, entry in enumerate(entries):
+        if idx not in results:
+            new_entries.append(entry)
+            continue
+
+        ok, info = results[idx]
+        if ok and require_archive and not verify_real_catchup(entry.extinf, entry.url):
+            ok = False
+            info = {"reason": "фейковый архив (catchup-source не отдаёт запись)", "hard_fail": True}
+        if ok:
+            tv_strikes.pop(entry.url, None)
+            if tv_verified_at is not None:
+                tv_verified_at[entry.url] = int(time.time())
+            cur_h = int(info.get("height") or 0)
+            if allow_hd_upgrade and upgraded < MAX_UPGRADES_PER_RUN and 0 < cur_h < 1080:
+                k = canon_key(entry.name)
+                hd_cands: list[tuple[dict, ChannelEntry]] = []
+                for m in reserve_pool.get(k, []):
+                    mu = str(m.get("url") or "").strip()
+                    mh = int(m.get("height") or 0)
+                    if (
+                        mu
+                        and mu != entry.url
+                        and m.get("tv_verified")
+                        and mh >= 1080
+                        and (not require_archive or m.get("has_archive"))
+                    ):
+                        hd_cands.append((
+                            m,
+                            ChannelEntry(
+                                name=entry.name,
+                                extinf=entry.extinf,
+                                url=mu,
+                                group=entry.group,
+                                has_archive=bool(m.get("has_archive", require_archive)),
+                                extra_lines=list(entry.extra_lines),
+                            ),
+                        ))
+                if hd_cands:
+                    best_hd, hd_reason, _ = select_best_tv_verified_mirrors(
+                        hd_cands,
+                        require_archive=True if require_archive else None,
+                        max_candidates=2,
+                    )
+                    if best_hd:
+                        best_hd.group = entry.group
+                        new_entries.append(best_hd)
+                        upgraded += 1
+                        print(f"  [UPGRADE-HD {label}] {entry.name}: {cur_h}p -> {hd_reason}")
+                        continue
+            new_entries.append(entry)
+            continue
+
+        reason = info.get("reason", "сбой")
+        hard_fail = bool(info.get("hard_fail", False))
+        k = canon_key(entry.name)
+
+        replacement, rep_reason, bad_reserve_urls = heal_outcomes.get(idx, (None, "", set()))
         if hard_fail:
             bad_reserve_urls.add(entry.url)
-        replacement, rep_reason, _ = select_best_tv_verified_mirrors(
-            backup_candidates,
-            require_archive=True if require_archive else None,
-            max_candidates=3,
-            hard_failed_urls=bad_reserve_urls,
-        )
         if bad_reserve_urls and k in reserve_pool:
             reserve_pool[k] = [m for m in reserve_pool[k] if m.get("url") not in bad_reserve_urls]
             if not reserve_pool[k]:
@@ -1217,6 +1564,8 @@ def audit_existing_playlist(
         if replacement:
             replacement.group = entry.group
             tv_strikes.pop(entry.url, None)
+            if tv_verified_at is not None:
+                tv_verified_at[replacement.url] = int(time.time())
             new_entries.append(replacement)
             healed += 1
             print(f"  [HEAL-TV {label}] {entry.name}: '{reason}' -> заменён из резерва ({rep_reason})")
@@ -1231,7 +1580,7 @@ def audit_existing_playlist(
                 new_entries.append(entry)
                 print(f"  [STRIKE {strikes}/{NETWORK_STRIKE_LIMIT} {label}] {entry.name}: {reason}")
 
-    return new_entries, healed, removed
+    return new_entries, healed, removed, upgraded
 
 # ============================================================
 # MAIN
@@ -1240,7 +1589,8 @@ def main() -> None:
     parser = argparse.ArgumentParser(description="Expand IPTV playlists, LLM-edit categories, and maintain reserve pool")
     parser.add_argument("--max-sources", type=int, default=MAX_SOURCES_TO_SCAN)
     parser.add_argument("--max-new", type=int, default=MAX_NEW_CHANNELS_PER_RUN)
-    parser.add_argument("--audit-existing", type=int, default=DEFAULT_AUDIT_EXISTING, help="Сколько существующих каналов проверять через TV-детектор")
+    parser.add_argument("--audit-existing", type=int, default=DEFAULT_AUDIT_EXISTING, help="Сколько live-каналов проверять через TV-детектор")
+    parser.add_argument("--no-full-archive-audit", action="store_true", help="Проверять только порцию архива вместо 100%%")
     parser.add_argument("--skip-llm", action="store_true", help="Отключить LLM-редактор категорий")
     args = parser.parse_args()
 
@@ -1252,6 +1602,15 @@ def main() -> None:
     for e in archive_entries + live_entries:
         if not e.group or e.group not in categories:
             e.group = classify_channel(e.name, categories)
+
+    before_reg = len(archive_entries) + len(live_entries)
+    archive_entries = [e for e in archive_entries if not is_wrong_region_or_tz(e.name, e.group)]
+    live_entries = [e for e in live_entries if not is_wrong_region_or_tz(e.name, e.group)]
+    dropped_reg = before_reg - (len(archive_entries) + len(live_entries))
+    if dropped_reg:
+        print(f"[Регион/пояс] удалено каналов не по региону/поясу Самары: {dropped_reg}")
+
+    # Никаких искусственных лимитов на число каналов: остаются все, кто проходит 100% проверку работоспособности
 
     archive_keys = {canon_key(e.name) for e in archive_entries if canon_key(e.name)}
     live_entries = [e for e in live_entries if canon_key(e.name) not in archive_keys]
@@ -1271,7 +1630,7 @@ def main() -> None:
                     continue
                 u = str(m.get("url") or "").strip()
                 n = str(m.get("name") or "").strip()
-                if not u or is_vod_entry(n, "", u):
+                if not u or is_vod_entry(n, "", u) or is_wrong_region_or_tz(n, ""):
                     dropped += 1
                     continue
                 chk = str(m.get("checked_at") or "")
@@ -1323,31 +1682,71 @@ def main() -> None:
         if line.strip() and not line.strip().startswith("#")
     ]
 
-    day_idx = int(time.time() // 86400)
-    offset = (day_idx * args.max_sources) % max(len(all_links), 1)
-    selected_sources = (all_links[offset:] + all_links[:offset])[: args.max_sources]
+    source_stats: dict[str, dict] = {}
+    if SOURCE_STATS_FILE.exists():
+        try:
+            raw_ss = json.loads(SOURCE_STATS_FILE.read_text(encoding="utf-8"))
+            if isinstance(raw_ss, dict):
+                source_stats = raw_ss
+        except Exception:
+            source_stats = {}
 
-    print(f"Сканирование {len(selected_sources)} источников из {len(all_links)}...")
+    # Рейтинг источников: половина бюджета — лучшие по отдаче русских/архивных каналов, половина — ротация остальных
+    top_quota = args.max_sources // 2
+    scored_sources = sorted(
+        [u for u in all_links if u in source_stats],
+        key=lambda u: -(
+            int(source_stats[u].get("arch", 0)) * 3
+            + int(source_stats[u].get("ru", 0))
+            - int(source_stats[u].get("fails", 0)) * 50
+        ),
+    )
+    top_selected = scored_sources[:top_quota]
+    top_set = set(top_selected)
+    rest_links = [u for u in all_links if u not in top_set]
+
+    day_idx = int(time.time() // 86400)
+    rot_need = max(0, args.max_sources - len(top_selected))
+    offset = (day_idx * max(rot_need, 1)) % max(len(rest_links), 1)
+    rot_selected = (rest_links[offset:] + rest_links[:offset])[:rot_need] if rest_links else []
+    selected_sources = top_selected + rot_selected
+
+    print(f"Сканирование {len(selected_sources)} источников из {len(all_links)} (топ-рейтинг: {len(top_selected)}, ротация: {len(rot_selected)})...")
 
     discovered_by_key: dict[str, list[ChannelEntry]] = {}
     with ThreadPoolExecutor(max_workers=DOWNLOAD_WORKERS) as pool:
         future_map = {pool.submit(fetch_source, u): u for u in selected_sources}
         for fut in as_completed(future_map):
+            src_url = future_map[fut]
             try:
                 body = fut.result()
             except Exception:
+                st = source_stats.setdefault(src_url, {"ru": 0, "arch": 0, "fails": 0})
+                st["fails"] = int(st.get("fails", 0)) + 1
                 continue
+            ru_cnt = 0
+            arch_cnt = 0
             for entry in parse_m3u(body):
                 if not is_russian_or_cis_channel(entry.name, entry.group):
                     continue
                 if is_vod_entry(entry.name, entry.group, entry.url):
                     continue
+                if is_wrong_region_or_tz(entry.name, entry.group):
+                    continue
+                ru_cnt += 1
+                if entry.has_archive:
+                    arch_cnt += 1
                 k = canon_key(entry.name)
                 if len(k) < 2:
                     continue
                 bucket = discovered_by_key.setdefault(k, [])
                 if len(bucket) < 12 and all(x.url != entry.url for x in bucket):
                     bucket.append(entry)
+            source_stats[src_url] = {"ru": ru_cnt, "arch": arch_cnt, "fails": 0}
+
+    all_links_set = set(all_links)
+    source_stats = {u: v for u, v in source_stats.items() if u in all_links_set}
+    SOURCE_STATS_FILE.write_text(json.dumps(source_stats, ensure_ascii=False, indent=1), encoding="utf-8")
 
     print(f"Собрано уникальных каналов-кандидатов: {len(discovered_by_key)}")
 
@@ -1545,7 +1944,10 @@ def main() -> None:
             dedup_live.append(e)
     live_entries = dedup_live
 
-    # 3.5. Умный аудит уже существующих каналов (4K в приоритете + детектор заглушек + замена из резерва)
+    # 3.5. Умный аудит: память проверок + автоблокировка протухших токенов + лечение перед удалением + Rollback Guard
+    orig_archive_snapshot = list(archive_entries)
+    orig_live_snapshot = list(live_entries)
+
     tv_strikes: dict[str, int] = {}
     if TV_STRIKES_FILE.exists():
         try:
@@ -1553,17 +1955,148 @@ def main() -> None:
         except Exception:
             tv_strikes = {}
 
-    arch_budget = max(10, args.audit_existing // 2) if args.audit_existing > 0 else 0
-    live_budget = max(0, args.audit_existing - arch_budget)
-    archive_entries, arch_healed, arch_removed = audit_existing_playlist(
-        archive_entries, True, reserve_pool, checked_by_key, tv_strikes, arch_budget, "архив"
+    tv_verified_at: dict[str, int] = {}
+    if TV_VERIFIED_FILE.exists():
+        try:
+            raw_v = json.loads(TV_VERIFIED_FILE.read_text(encoding="utf-8"))
+            if isinstance(raw_v, dict):
+                tv_verified_at = {str(k): int(v) for k, v in raw_v.items()}
+        except Exception:
+            tv_verified_at = {}
+
+    # Быстрая 100% предпроверка ВСЕХ live-каналов с попыткой лечения из резерва ДО удаления
+    fast_live_healed = 0
+    fast_live_removed = 0
+    if live_entries:
+        print(f"Быстрая 100% проверка живости и скорости всех live-каналов ({len(live_entries)} шт)...")
+        fast_ok: dict[int, bool] = {}
+
+        def _fast_live_check(u: str) -> bool:
+            if CIRCUIT_BREAKER.is_tripped(u):
+                return False
+            clean, reason, http_ms = check_stub_url_or_playlist(u)
+            if not clean:
+                CIRCUIT_BREAKER.record_fail(u, hard_fail=True, reason=reason)
+                return False
+            if http_ms > TV_MAX_HTTP_LATENCY_MS:
+                CIRCUIT_BREAKER.record_fail(u, hard_fail=False, reason="slow")
+                return False
+            ok_ev = evaluate_stream(u, require_live=True) is not None
+            if ok_ev:
+                CIRCUIT_BREAKER.record_ok(u)
+            else:
+                CIRCUIT_BREAKER.record_fail(u, hard_fail=False, reason="dead")
+            return ok_ev
+
+        with ThreadPoolExecutor(max_workers=CHECK_WORKERS) as fpool:
+            fmap = {fpool.submit(_fast_live_check, e.url): i for i, e in enumerate(live_entries)}
+            for fut in as_completed(fmap):
+                idx = fmap[fut]
+                try:
+                    fast_ok[idx] = bool(fut.result())
+                except Exception:
+                    fast_ok[idx] = False
+
+        # Для провалившихся на 2-м страйке сначала пытаемся найти замену в reserve_pool (параллельно)
+        fast_heal_jobs: dict[int, list[tuple[dict, ChannelEntry]]] = {}
+        for idx, e in enumerate(live_entries):
+            if fast_ok.get(idx, False):
+                continue
+            if tv_strikes.get(e.url, 0) + 1 >= NETWORK_STRIKE_LIMIT:
+                k = canon_key(e.name)
+                cands: list[tuple[dict, ChannelEntry]] = []
+                seen_u = {e.url}
+                for m, ce in checked_by_key.get(k, []):
+                    if ce.url not in seen_u:
+                        seen_u.add(ce.url)
+                        cands.append((m, ce))
+                for r in reserve_pool.get(k, []):
+                    ru = str(r.get("url") or "").strip()
+                    if ru and ru not in seen_u:
+                        seen_u.add(ru)
+                        cands.append((r, ChannelEntry(e.name, e.extinf, ru, e.group, bool(r.get("has_archive", False)), list(e.extra_lines))))
+                if cands:
+                    fast_heal_jobs[idx] = cands
+
+        fast_healed_map: dict[int, ChannelEntry] = {}
+        if fast_heal_jobs:
+            with ThreadPoolExecutor(max_workers=TV_VERIFY_WORKERS) as fhpool:
+                futs = {
+                    fhpool.submit(select_best_tv_verified_mirrors, cands, None, 2): idx
+                    for idx, cands in list(fast_heal_jobs.items())[:120]
+                }
+                for fut in as_completed(futs):
+                    idx = futs[fut]
+                    try:
+                        rep, _, _ = fut.result()
+                        if rep:
+                            rep.group = live_entries[idx].group
+                            fast_healed_map[idx] = rep
+                    except Exception:
+                        pass
+
+        survived_live: list[ChannelEntry] = []
+        for idx, e in enumerate(live_entries):
+            if fast_ok.get(idx, False):
+                survived_live.append(e)
+            elif idx in fast_healed_map:
+                rep = fast_healed_map[idx]
+                tv_strikes.pop(e.url, None)
+                tv_verified_at[rep.url] = int(time.time())
+                survived_live.append(rep)
+                fast_live_healed += 1
+            else:
+                st = tv_strikes.get(e.url, 0) + 1
+                if st >= NETWORK_STRIKE_LIMIT:
+                    tv_strikes.pop(e.url, None)
+                    fast_live_removed += 1
+                else:
+                    tv_strikes[e.url] = st
+                    survived_live.append(e)
+        live_entries = survived_live
+        if fast_live_healed or fast_live_removed:
+            print(f"  [Fast-Live] вылечено из резерва: {fast_live_healed}, удалено мёртвых: {fast_live_removed}, осталось: {len(live_entries)}")
+
+    arch_budget = (
+        max(10, args.audit_existing // 2)
+        if args.no_full_archive_audit
+        else len(archive_entries)
     )
-    live_entries, live_healed, live_removed = audit_existing_playlist(
-        live_entries, False, reserve_pool, checked_by_key, tv_strikes, live_budget, "live"
+    live_budget = max(0, args.audit_existing)
+    archive_entries, arch_healed, arch_removed, arch_upgraded = audit_existing_playlist(
+        archive_entries, True, reserve_pool, checked_by_key, tv_strikes, arch_budget, "архив", True, tv_verified_at
     )
+    live_entries, live_healed, live_removed, live_upgraded = audit_existing_playlist(
+        live_entries, False, reserve_pool, checked_by_key, tv_strikes, live_budget, "live", True, tv_verified_at
+    )
+    live_healed += fast_live_healed
+    live_removed += fast_live_removed
+
+    # Rollback Guard: защита от обнуления плейлиста при сетевом сбое раннера GitHub Actions (>60% потерь за 1 прогон)
+    if len(orig_archive_snapshot) >= 30 and len(archive_entries) < int(len(orig_archive_snapshot) * 0.4):
+        print(f"[GUARD] Аварийная защита: архив просел с {len(orig_archive_snapshot)} до {len(archive_entries)} — оставляем прошлую копию!")
+        archive_entries = orig_archive_snapshot
+    if len(orig_live_snapshot) >= 50 and len(live_entries) < int(len(orig_live_snapshot) * 0.4):
+        print(f"[GUARD] Аварийная защита: live просел с {len(orig_live_snapshot)} до {len(live_entries)} — оставляем прошлую копию!")
+        live_entries = orig_live_snapshot
+
+    # Вычищаем протухшие токены Circuit Breaker прямо из reserve_pool.json
+    if CIRCUIT_BREAKER.tripped:
+        purged_cb = 0
+        for k in list(reserve_pool.keys()):
+            kept_m = [m for m in reserve_pool[k] if not CIRCUIT_BREAKER.is_tripped(str(m.get("url") or ""))]
+            purged_cb += len(reserve_pool[k]) - len(kept_m)
+            if kept_m:
+                reserve_pool[k] = kept_m
+            else:
+                reserve_pool.pop(k, None)
+        print(f"[CircuitBreaker] заблокировано протухших токенов/серверов: {len(CIRCUIT_BREAKER.tripped)}, очищено из резерва: {purged_cb} зеркал")
+
     active_urls = {e.url for e in archive_entries} | {e.url for e in live_entries}
     tv_strikes = {u: cnt for u, cnt in tv_strikes.items() if u in active_urls and cnt < NETWORK_STRIKE_LIMIT}
     TV_STRIKES_FILE.write_text(json.dumps(tv_strikes, ensure_ascii=False, indent=1), encoding="utf-8")
+    tv_verified_at = {u: ts for u, ts in tv_verified_at.items() if u in active_urls}
+    TV_VERIFIED_FILE.write_text(json.dumps(tv_verified_at, ensure_ascii=False, indent=1), encoding="utf-8")
 
     # 4. Запускаем LLM-редактор категорий (досортировка «Другие русские», создание/очистка категорий)
     if not args.skip_llm:
@@ -1574,13 +2107,26 @@ def main() -> None:
 
     write_m3u(ARCHIVE_PLAYLIST, archive_entries, cat_order)
     write_m3u(LIVE_PLAYLIST, live_entries, cat_order)
+
+    # Общий плейлист: строго сначала все каналы с архивом, затем все каналы без архива
+    order_map = {cat: idx for idx, cat in enumerate(cat_order)}
+    arch_sorted = sorted(archive_entries, key=lambda e: (order_map.get(e.group, len(order_map)), e.name.lower()))
+    live_sorted = sorted(live_entries, key=lambda e: (order_map.get(e.group, len(order_map)), e.name.lower()))
+    combined_lines = [EPG_HEADER]
+    for e in arch_sorted + live_sorted:
+        clean_name = clean_channel_name(e.name)
+        combined_lines.append(set_group_title(replace_extinf_name(e.extinf, clean_name), e.group))
+        for ex in e.extra_lines:
+            combined_lines.append(ex)
+        combined_lines.append(e.url)
+    COMBINED_PLAYLIST.write_text("\n".join(combined_lines) + "\n", encoding="utf-8")
     RESERVE_POOL_FILE.write_text(
         json.dumps(reserve_pool, ensure_ascii=False, indent=1),
         encoding="utf-8",
     )
 
     print(
-        f"Готово! Аудит: вылечено {arch_healed + live_healed}, удалено {arch_removed + live_removed} | Повышено в архив: {promoted} | Новых (TV-OK): +{added_archive} (архив), "
+        f"Готово! Аудит: вылечено {arch_healed + live_healed}, HD-апгрейд {arch_upgraded + live_upgraded}, удалено {arch_removed + live_removed} | Повышено в архив: {promoted} | Новых (TV-OK): +{added_archive} (архив), "
         f"+{added_live} (live) | Отсеяно на TV-проверке: {tv_rejected} | Пересечений: 0 | Категорий: {len(categories)} | "
         f"Каналов в reserve_pool.json: {len(reserve_pool)}"
     )

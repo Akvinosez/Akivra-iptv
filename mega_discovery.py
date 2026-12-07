@@ -25,6 +25,7 @@ from __future__ import annotations
 
 import argparse
 import gzip
+import html as html_lib
 import json
 import os
 import re
@@ -41,13 +42,24 @@ from pathlib import Path
 LINKS_FILE = Path("links.txt")
 STATE_FILE = Path(".discovered_repos.json")
 DEAD_SOURCES_FILE = Path(".dead_sources.json")
+TG_CHANNELS_FILE = Path("tg_channels.txt")
 
-DEFAULT_MAX_NEW = 40
+DEFAULT_TG_CHANNELS = (
+    "strbypas",
+    "iptv_aggregator",
+    "iptv_free_m3u",
+    "freeiptv_ru",
+    "m3u_iptv",
+    "iptvplaylist_ru",
+    "iptv_m3u_free",
+)
+
+DEFAULT_MAX_NEW = 100
 DEAD_STRIKE_LIMIT = 5
-VALIDATE_WORKERS = 25
+VALIDATE_WORKERS = 40
 HTTP_TIMEOUT = 15
-MAX_PRIORITY_VALIDATE = 250
-MAX_GUESSED_VALIDATE = 250
+MAX_PRIORITY_VALIDATE = 700
+MAX_GUESSED_VALIDATE = 400
 MIN_PLAYLIST_CHANNELS = 3
 
 USER_AGENT = (
@@ -66,6 +78,10 @@ M3U_URL_RE = re.compile(
 )
 GIST_RAW_RE = re.compile(
     r'https?://gist\.githubusercontent\.com/[^\s"\'<>()\\]+/raw[^\s"\'<>()\\]*',
+    re.IGNORECASE,
+)
+XTREAM_URL_RE = re.compile(
+    r'https?://[^\s"\'<>()\\]+/get\.php\?[^\s"\'<>()\\]*type=m3u[^\s"\'<>()\\]*',
     re.IGNORECASE,
 )
 HLS_SINGLE_STREAM_RE = re.compile(
@@ -141,10 +157,11 @@ def github_get_json(url: str, *, require_token: bool = False) -> dict | list:
 
 
 def extract_playlist_urls(text: str) -> list[str]:
+    unescaped = html_lib.unescape(text)
     found: list[str] = []
     seen: set[str] = set()
-    for rx in (M3U_URL_RE, GIST_RAW_RE):
-        for m in rx.finditer(text):
+    for rx in (M3U_URL_RE, GIST_RAW_RE, XTREAM_URL_RE):
+        for m in rx.finditer(unescaped):
             url = m.group(0).rstrip(".,;)]}")
             if url.lower() not in seen:
                 seen.add(url.lower())
@@ -251,17 +268,18 @@ def module_github_repos(add_priority, add_guessed, seen_repos: set[str]) -> None
             if not full or full.lower() in seen_repos:
                 continue
             seen_repos.add(full.lower())
+            # Извлекаем все реальные ссылки из README.md и links.txt репозитория
+            for meta_fn in ("README.md", "readme.md", "links.txt"):
+                try:
+                    body = http_get_text(f"https://raw.githubusercontent.com/{full}/{branch}/{meta_fn}", timeout=7)
+                    for u in extract_playlist_urls(body):
+                        add_priority(u)
+                except Exception:
+                    pass
             for fn in COMMON_PLAYLIST_FILES:
-                raw_url = f"https://raw.githubusercontent.com/{full}/{branch}/{fn}"
                 if fn == "links.txt":
-                    try:
-                        body = http_get_text(raw_url, timeout=8)
-                        for u in extract_playlist_urls(body):
-                            add_priority(u)
-                    except Exception:
-                        pass
-                else:
-                    add_guessed(raw_url)
+                    continue
+                add_guessed(f"https://raw.githubusercontent.com/{full}/{branch}/{fn}")
         time.sleep(1.5)
 
 
@@ -366,7 +384,7 @@ def module_github_social(add_guessed, seen_repos: set[str]) -> None:
 # ============================================================
 # МОДУЛЬ 4: GitLab Public API
 # ============================================================
-def module_gitlab(add_guessed, seen_repos: set[str]) -> None:
+def module_gitlab(add_priority, add_guessed, seen_repos: set[str]) -> None:
     for q in ("iptv", "russian iptv", "m3u"):
         url = (
             "https://gitlab.com/api/v4/projects?"
@@ -388,6 +406,12 @@ def module_gitlab(add_guessed, seen_repos: set[str]) -> None:
             if not path_ns or key in seen_repos:
                 continue
             seen_repos.add(key)
+            try:
+                readme = http_get_text(f"https://gitlab.com/{path_ns}/-/raw/{branch}/README.md", timeout=7)
+                for u in extract_playlist_urls(readme):
+                    add_priority(u)
+            except Exception:
+                pass
             for fn in ("playlist.m3u", "iptv.m3u", "ru.m3u", "all.m3u"):
                 add_guessed(f"https://gitlab.com/{path_ns}/-/raw/{branch}/{fn}")
         time.sleep(1.0)
@@ -401,14 +425,37 @@ def module_serper(add_priority) -> None:
         print("[Serper] пропущен (нет SERPER_KEY)")
         return
 
-    queries = [
+    all_queries = [
+        "filetype:m3u EXTM3U Россия",
+        "filetype:m3u8 EXTM3U Первый канал",
         "русские каналы iptv плейлист m3u архив",
         "iptv russia archive playlist m3u catchup",
         "site:gist.github.com EXTM3U iptv russia",
         "site:pastebin.com EXTM3U iptv russia",
+        "site:paste.ee iptv m3u",
+        "site:dpaste.org iptv m3u",
         "site:reddit.com/r/iptv m3u playlist",
         "iptv russia playlist m3u8 2026",
+        "site:t.me/s iptv m3u playlist",
+        "site:t.me/s плейлист m3u архив",
+        "site:4pda.to iptv плейлист m3u архив",
+        "site:telegra.ph iptv m3u плейлист",
+        "site:rentry.co iptv m3u",
+        "site:codeberg.org iptv m3u",
+        "site:gitlab.com iptv russia m3u",
+        "site:vk.com iptv m3u плейлист",
+        "site:dropbox.com iptv russia m3u",
+        "raw.githubusercontent.com catchup m3u russia",
+        "самообновляемый плейлист iptv m3u 2026",
+        "плейлист iptv архив ngenix m3u",
+        "site:bitbucket.org iptv m3u",
+        "site:controlc.com iptv m3u",
     ]
+    # Берём по 8 разных запросов за прогон по кругу — покрывает все 24 направления и бережёт лимит Serper
+    run_slot = int(time.time() // 14400)
+    per_run = 8
+    start_idx = (run_slot * per_run) % len(all_queries)
+    queries = (all_queries[start_idx:] + all_queries[:start_idx])[:per_run]
     for q in queries:
         payload = json.dumps({"q": q, "num": 10}).encode("utf-8")
         try:
@@ -485,7 +532,20 @@ def module_catalogs(add_priority) -> None:
     pages = (
         "https://m3u.su/",
         "https://m3u.su/catalog/",
+        "https://smarttvnews.ru/apps/iptvchannels.m3u",
+        "https://smarttvnews.ru/iptv-plejlisty-m3u/",
+        "https://iptvm3u.ru/",
+        "https://webarmen.com/my/iptv/",
+        "https://raw.githubusercontent.com/iptv-org/iptv/master/README.md",
+        "https://raw.githubusercontent.com/Free-TV/IPTV/master/README.md",
     )
+    seed_playlists = (
+        "https://iptv-org.github.io/iptv/countries/ru.m3u",
+        "https://iptv-org.github.io/iptv/languages/rus.m3u",
+        "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_russia.m3u8",
+    )
+    for u in seed_playlists:
+        add_priority(u)
     for page in pages:
         try:
             html = http_get_text(page, timeout=12)
@@ -493,6 +553,171 @@ def module_catalogs(add_priority) -> None:
                 add_priority(u)
         except Exception as e:
             print(f"[Catalogs] пропущен {page}: {e}")
+
+
+# ============================================================
+# МОДУЛЬ 10: GitHub Public Gists (свежие публичные .m3u/.m3u8)
+# ============================================================
+def module_github_gists(add_priority, seen_repos: set[str]) -> None:
+    try:
+        gists = github_get_json("https://api.github.com/gists/public?per_page=100", require_token=False)
+    except Exception as e:
+        print(f"[GitHub-Gists] пропущен: {e}")
+        return
+    if not isinstance(gists, list):
+        return
+    found = 0
+    for g in gists:
+        gid = g.get("id", "")
+        gkey = f"gist:{gid}".lower()
+        if not gid or gkey in seen_repos:
+            continue
+        files = g.get("files") or {}
+        matched = False
+        for fname, finfo in files.items():
+            fl = fname.lower()
+            raw_u = (finfo or {}).get("raw_url", "")
+            if raw_u and (fl.endswith((".m3u", ".m3u8")) or "iptv" in fl or "playlist" in fl):
+                add_priority(raw_u)
+                found += 1
+                matched = True
+        if matched:
+            seen_repos.add(gkey)
+    print(f"[GitHub-Gists] найдено свежих Gist-плейлистов: {found}")
+
+
+# ============================================================
+# МОДУЛЬ 11: Codeberg.org Public API (открытые IPTV-репозитории)
+# ============================================================
+def module_codeberg(add_priority, add_guessed, seen_repos: set[str]) -> None:
+    found_repos = 0
+    for q in ("iptv", "m3u", "russian tv"):
+        url = f"https://codeberg.org/api/v1/repos/search?q={urllib.parse.quote(q)}&limit=25&sort=updated"
+        try:
+            data = json.loads(http_get_text(url, timeout=12))
+        except Exception as e:
+            print(f"[Codeberg] пропущен '{q}': {e}")
+            continue
+        for repo in data.get("data", []):
+            full = repo.get("full_name", "")
+            branch = repo.get("default_branch") or "main"
+            key = f"codeberg:{full}".lower()
+            if not full or key in seen_repos:
+                continue
+            seen_repos.add(key)
+            found_repos += 1
+            try:
+                readme = http_get_text(f"https://codeberg.org/{full}/raw/branch/{branch}/README.md", timeout=7)
+                for u in extract_playlist_urls(readme):
+                    add_priority(u)
+            except Exception:
+                pass
+            for fn in ("playlist.m3u", "iptv.m3u", "ru.m3u", "all.m3u", "channels.m3u"):
+                add_guessed(f"https://codeberg.org/{full}/raw/branch/{branch}/{fn}")
+        time.sleep(0.8)
+    print(f"[Codeberg] проверено новых репозиториев: {found_repos}")
+
+
+# ============================================================
+# МОДУЛЬ 12: GitHub Topics & свежие форки ключевых IPTV-репо
+# ============================================================
+def module_github_topics_and_forks(add_priority, add_guessed, seen_repos: set[str]) -> None:
+    topic_queries = (
+        "topic:iptv-playlist",
+        "topic:m3u8 iptv",
+        "topic:iptv-channels",
+    )
+    found = 0
+    for q in topic_queries:
+        url = f"https://api.github.com/search/repositories?q={urllib.parse.quote(q)}&sort=updated&per_page=25"
+        try:
+            data = github_get_json(url, require_token=False)
+        except Exception:
+            continue
+        for repo in data.get("items", []):
+            full = repo.get("full_name", "")
+            branch = repo.get("default_branch", "main")
+            if not full or full.lower() in seen_repos:
+                continue
+            seen_repos.add(full.lower())
+            found += 1
+            for meta_fn in ("README.md", "links.txt", "sources.txt"):
+                try:
+                    body = http_get_text(f"https://raw.githubusercontent.com/{full}/{branch}/{meta_fn}", timeout=6)
+                    for u in extract_playlist_urls(body):
+                        add_priority(u)
+                except Exception:
+                    pass
+            for fn in ("playlist.m3u", "iptv.m3u", "ru.m3u", "all.m3u"):
+                add_guessed(f"https://raw.githubusercontent.com/{full}/{branch}/{fn}")
+        time.sleep(1.0)
+
+    # Свежие форки популярных IPTV-репозиториев (люди часто коммитят туда рабочие зеркала)
+    for seed in ("Spirt007/Tvru", "Free-TV/IPTV"):
+        try:
+            forks = github_get_json(
+                f"https://api.github.com/repos/{seed}/forks?sort=newest&per_page=15",
+                require_token=False,
+            )
+            if not isinstance(forks, list):
+                continue
+            for fk in forks:
+                full = fk.get("full_name", "")
+                branch = fk.get("default_branch", "main")
+                key = f"fork:{full}".lower()
+                if not full or key in seen_repos:
+                    continue
+                seen_repos.add(key)
+                found += 1
+                for fn in ("Rus.m3u", "playlist.m3u", "iptv.m3u", "links.txt"):
+                    raw_u = f"https://raw.githubusercontent.com/{full}/{branch}/{fn}"
+                    if fn == "links.txt":
+                        try:
+                            for u in extract_playlist_urls(http_get_text(raw_u, timeout=6)):
+                                add_priority(u)
+                        except Exception:
+                            pass
+                    else:
+                        add_guessed(raw_u)
+        except Exception:
+            pass
+    print(f"[GitHub-Topics/Forks] обработано новых репо/форков: {found}")
+
+
+# ============================================================
+# МОДУЛЬ 13: Bitbucket Public API v2
+# ============================================================
+def module_bitbucket(add_priority, add_guessed, seen_repos: set[str]) -> None:
+    found = 0
+    for kw in ("iptv", "m3u"):
+        q_expr = f'name~"{kw}"'
+        url = (
+            "https://api.bitbucket.org/2.0/repositories?"
+            f"q={urllib.parse.quote(q_expr)}&sort=-updated_on&pagelen=20"
+        )
+        try:
+            data = json.loads(http_get_text(url, timeout=12))
+        except Exception as e:
+            print(f"[Bitbucket] пропущен '{kw}': {e}")
+            continue
+        for repo in data.get("values", []):
+            full = repo.get("full_name", "")
+            branch = (repo.get("mainbranch") or {}).get("name") or "master"
+            key = f"bb:{full}".lower()
+            if not full or key in seen_repos:
+                continue
+            seen_repos.add(key)
+            found += 1
+            try:
+                readme = http_get_text(f"https://bitbucket.org/{full}/raw/{branch}/README.md", timeout=6)
+                for u in extract_playlist_urls(readme):
+                    add_priority(u)
+            except Exception:
+                pass
+            for fn in ("playlist.m3u", "iptv.m3u", "ru.m3u", "all.m3u"):
+                add_guessed(f"https://bitbucket.org/{full}/raw/{branch}/{fn}")
+        time.sleep(0.8)
+    print(f"[Bitbucket] проверено новых репозиториев: {found}")
 
 
 # ============================================================
@@ -519,6 +744,43 @@ def module_wayback(add_priority, dead_sources: dict[str, int], active_links: set
                 add_priority(f"https://web.archive.org/web/{ts}id_/{orig}")
         except Exception as e:
             print(f"[Wayback] пропущен {dead_url}: {e}")
+
+
+# ============================================================
+# МОДУЛЬ 9: Открытые Telegram-каналы через веб-превью (t.me/s/...)
+# ============================================================
+def load_tg_channels() -> list[str]:
+    channels: list[str] = list(DEFAULT_TG_CHANNELS)
+    if TG_CHANNELS_FILE.exists():
+        for line in TG_CHANNELS_FILE.read_text(encoding="utf-8", errors="ignore").splitlines():
+            raw = line.strip()
+            if not raw or raw.startswith("#"):
+                continue
+            raw = re.sub(r"^https?://t\.me/(?:s/)?", "", raw, flags=re.IGNORECASE).lstrip("@").split("/")[0].strip()
+            if raw and raw.lower() not in {c.lower() for c in channels}:
+                channels.append(raw)
+    return channels
+
+
+def module_telegram_web(add_priority) -> None:
+    channels = load_tg_channels()
+    tg_headers = {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36",
+        "Accept-Language": "ru-RU,ru;q=0.9,en;q=0.8",
+    }
+    total_found = 0
+    for ch in channels:
+        url = f"https://t.me/s/{ch}"
+        try:
+            page = http_get_text(url, headers=tg_headers, timeout=12)
+            urls = extract_playlist_urls(page)
+            for u in urls:
+                add_priority(u)
+            total_found += len(urls)
+        except Exception as e:
+            print(f"[Telegram-Web] пропущен @{ch}: {e}")
+        time.sleep(0.8)
+    print(f"[Telegram-Web] проверено каналов: {len(channels)}, найдено ссылок: {total_found}")
 
 
 # ============================================================
@@ -609,7 +871,7 @@ def main() -> None:
         _add_to(guessed_candidates, url)
 
     print("=" * 60)
-    print("MEGA-DISCOVERY: старт (8 рабочих источников)")
+    print("MEGA-DISCOVERY: старт (14 источников: GitHub/Topics/Forks/Gists/GitLab/Codeberg/Bitbucket/Serper-24/Telegram/Catalogs/Wayback)")
     print(
         f"Текущих ссылок: {len(existing_links)} | "
         f"GITHUB_TOKEN: {'PAT' if GH_PAT else ('OK' if GITHUB_TOKEN else 'нет')} | "
@@ -620,10 +882,15 @@ def main() -> None:
     module_github_repos(add_priority, add_guessed, seen_repos)
     module_github_code(add_priority, seen_repos)
     module_github_social(add_guessed, seen_repos)
-    module_gitlab(add_guessed, seen_repos)
+    module_github_topics_and_forks(add_priority, add_guessed, seen_repos)
+    module_github_gists(add_priority, seen_repos)
+    module_gitlab(add_priority, add_guessed, seen_repos)
+    module_codeberg(add_priority, add_guessed, seen_repos)
+    module_bitbucket(add_priority, add_guessed, seen_repos)
     module_serper(add_priority)
     module_reddit(add_priority)
     module_catalogs(add_priority)
+    module_telegram_web(add_priority)
     module_wayback(add_priority, dead_sources, known_lower)
 
     to_validate = (
