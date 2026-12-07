@@ -4,13 +4,13 @@ https://s68149.cdn.ngenix.net/s68149-media-origin/lvs/tvgub/tracks-v1a1/mono.m3u
 #EXTINF:0 group-title="4K / UHD" tvg-id="4756" tvg-rec="7" catchup-days="7" tvg-logo="http://epg.one/img2/4756.png",BCU Kids 4K
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9MSM7C9DAAU53WUVEM8CLGCG/11035/index.m3u8
 #EXTINF:0 group-title="4K / UHD" tvg-id="eurosport-hd-orig" tvg-rec="7" catchup-days="7" tvg-logo="https://af-play.com/storage/images/channel_logos/eurosport-hd-orig.png",Eurosport 1 UHD
-http://64806bcb.ottrast.com/iptv/E4U2DGXEHR9YCA/228/index.m3u8
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/E4U2DGXEHR9YCA/228/index.m3u8
 #EXTINF:0 group-title="4K / UHD" tvg-id="eurosport2" tvg-rec="7" catchup-days="7" tvg-logo="https://af-play.com/storage/images/channel_logos/evrosport-2.png",Eurosport 2 UHD
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/E4U2DGXEHR9YCA/7203/index.m3u8
 #EXTINF:0 group-title="4K / UHD" tvg-rec="3" catchup-days="3",Глазами Туриста 4K
 http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/2104/index.m3u8
 #EXTINF:0 group-title="4K / UHD" tvg-rec="7" catchup-days="7",НТВ UHD
-http://6blz5c3f.virelloso.top/iptv/BL23R8K282QAY4D2U49CYBDW/213/index.m3u8
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/E4U2DGXEHR9YCA/213/index.m3u8
 #EXTINF:0 tvg-rec="3" group-title="4K / UHD",Окко Футбол HD
 #EXTGRP:Спорт
 http://66a7f85a.amazzin.pw/iptv/RSZ4CMSH483GSAY2FW9QY54E/6554/index.m3u8
@@ -587,63 +587,61 @@ http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/91639/hlsx/pl.m3u8
 #EXTINF:-1 tvg-id="MM OldSchool HD" group-title="Кинозалы и марафоны"  tvg-logo="https://icon.uspeh.my/icon/MM%20OldSchool%20HD.png" catchup="default" catchup-days="3" catchup-source="https://live.uspeh.my/8644/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="3", MM OldSchool HD
 https://live.uspeh.my/8644/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
 #EXTINF:-1 tvg-rec="2" catchup-days="2" group-title="Кинозалы и марафоны" tvg-id="90832" tvg-logo="http://epg.propg.net/img/channel_icons/90832.png" ,MM Translation HD
-http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/90832/hlsx/pl.m3u8
+https://live.uspeh.my/8633/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
 #EXTINF:-1 tvg-rec="2" catchup-days="2" group-title="Кинозалы и марафоны" tvg-id="99226" tvg-logo="http://epg.propg.net/img/channel_icons/99226.png" ,MM UFO HD
-http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/99226/hlsx/pl.m3u8
+https://live.uspeh.my/8410/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
 #EXTINF:-1 tvg-rec="2" catchup-days="2" group-title="Кинозалы и марафоны" tvg-id="98226" tvg-logo="http://epg.propg.net/img/channel_icons/98226.png" ,MM USSR 1941-1945 HD
-http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/98226/hlsx/pl.m3u8
+https://live.uspeh.my/8614/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
 #EXTINF:0 group-title="Кинозалы и марафоны" tvg-id="5209" tvg-rec="7" catchup-days="7" tvg-logo="http://epg.one/img2/5209.png",MM USSR Детектив HD
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PN72TRC6UNHLF9/13096/index.m3u8
+https://live.uspeh.my/8656/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
 #EXTINF:0 group-title="Кинозалы и марафоны" tvg-id="8001" tvg-rec="7" catchup-days="7" tvg-logo="http://epg.one/img2/8001.png",MM USSR Драма HD
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PN72TRC6UNHLF9/13022/index.m3u8
+https://live.uspeh.my/8894/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
 #EXTINF:0 group-title="Кинозалы и марафоны" tvg-id="5132" tvg-rec="7" catchup-days="7" tvg-logo="http://epg.one/img2/5132.png",MM USSR Комедия HD
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PN72TRC6UNHLF9/13019/index.m3u8
 #EXTINF:0 group-title="Кинозалы и марафоны" tvg-id="5570" tvg-rec="7" catchup-days="7" tvg-logo="http://epg.one/img2/5570.png",MM USSR Приключения HD
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PN72TRC6UNHLF9/13060/index.m3u8
+https://live.uspeh.my/8615/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
 #EXTINF:-1 tvg-id="MM USSR Сказки HD" group-title="Кинозалы и марафоны"  tvg-logo="https://icon.uspeh.my/icon/MM%20USSR%20%D0%A1%D0%BA%D0%B0%D0%B7%D0%BA%D0%B8%20HD.png" catchup="default" catchup-days="3" catchup-source="https://live.uspeh.my/8616/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="3", MM USSR Сказки HD
 https://live.uspeh.my/8616/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
 #EXTINF:0 group-title="Кинозалы и марафоны" tvg-id="5137" tvg-rec="7" catchup-days="7" tvg-logo="http://epg.one/img2/5137.png",MM Агата Кристи HD
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PN72TRC6UNHLF9/13024/index.m3u8
+https://live.uspeh.my/8618/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
 #EXTINF:0 group-title="Кинозалы и марафоны" tvg-id="5140" tvg-rec="7" catchup-days="7" tvg-logo="http://epg.one/img2/5140.png",MM Боевик Classic HD
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PN72TRC6UNHLF9/13027/index.m3u8
+https://live.uspeh.my/8411/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
 #EXTINF:0 group-title="Кинозалы и марафоны" tvg-id="5141" tvg-rec="7" catchup-days="7" tvg-logo="http://epg.one/img2/5141.png",MM Боевик HD
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PN72TRC6UNHLF9/13028/index.m3u8
+https://live.uspeh.my/8745/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
 #EXTINF:0 group-title="Кинозалы и марафоны" tvg-id="5142" tvg-rec="7" catchup-days="7" tvg-logo="http://epg.one/img2/5142.png",MM Вестерн HD
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PN72TRC6UNHLF9/13029/index.m3u8
 #EXTINF:0 group-title="Кинозалы и марафоны" tvg-id="5144" tvg-rec="7" catchup-days="7" tvg-logo="http://epg.one/img2/5144.png",MM Воронины HD
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PN72TRC6UNHLF9/13031/index.m3u8
+https://live.uspeh.my/8620/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
 #EXTINF:0 group-title="Кинозалы и марафоны" tvg-id="5138" tvg-rec="7" catchup-days="7" tvg-logo="http://epg.one/img2/5138.png",MM Грайндхаус HD
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PN72TRC6UNHLF9/13025/index.m3u8
+https://live.uspeh.my/8621/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
 #EXTINF:0 group-title="Кинозалы и марафоны" tvg-id="6065" tvg-rec="7" catchup-days="7" tvg-logo="http://epg.one/img2/6065.png",MM Драма HD
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PN72TRC6UNHLF9/16086/index.m3u8
 #EXTINF:0 group-title="Кинозалы и марафоны" tvg-id="5145" tvg-rec="7" catchup-days="7" tvg-logo="http://epg.one/img2/5145.png",MM Затмение HD
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PN72TRC6UNHLF9/13032/index.m3u8
+https://live.uspeh.my/8685/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
 #EXTINF:0 group-title="Кинозалы и марафоны" tvg-id="5146" tvg-rec="7" catchup-days="7" tvg-logo="http://epg.one/img2/5146.png",MM История HD
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PN72TRC6UNHLF9/13033/index.m3u8
 #EXTINF:0 group-title="Кинозалы и марафоны" tvg-id="5147" tvg-rec="7" catchup-days="7" tvg-logo="http://epg.one/img2/5147.png",MM Катастрофа HD
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PN72TRC6UNHLF9/13034/index.m3u8
-#EXTINF:0 group-title="Кинозалы и марафоны" tvg-id="76353" tvg-rec="2" catchup-days="2" tvg-logo="http://epg.propg.net/img/channel_icons/76353.png",MM Квартирник HD
-http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/76353/hlsx/pl.m3u8
+https://live.uspeh.my/8746/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
 #EXTINF:0 group-title="Кинозалы и марафоны" tvg-id="5149" tvg-rec="7" catchup-days="7" tvg-logo="http://epg.one/img2/5149.png",MM Киберпанк HD
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PN72TRC6UNHLF9/13036/index.m3u8
+https://live.uspeh.my/8545/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
 #EXTINF:0 group-title="Кинозалы и марафоны" tvg-id="91748" tvg-rec="1" catchup-days="1" tvg-logo="http://epg.propg.net/img/channel_icons/91748.png",MM Кинофестиваль HD
-http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/91748/hlsx/pl.m3u8
+https://live.uspeh.my/8658/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
 #EXTINF:0 group-title="Кинозалы и марафоны" tvg-id="5150" tvg-rec="7" catchup-days="7" tvg-logo="http://epg.one/img2/5150.png",MM Комедия Classic HD
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PN72TRC6UNHLF9/13037/index.m3u8
+https://live.uspeh.my/8789/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
 #EXTINF:0 group-title="Кинозалы и марафоны" tvg-id="5151" tvg-rec="7" catchup-days="7" tvg-logo="http://epg.one/img2/5151.png",MM Комедия HD
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PN72TRC6UNHLF9/13038/index.m3u8
+https://live.uspeh.my/8708/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
 #EXTINF:0 group-title="Кинозалы и марафоны" tvg-id="5152" tvg-rec="7" catchup-days="7" tvg-logo="http://epg.one/img2/5152.png",MM Криминал HD
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PN72TRC6UNHLF9/13039/index.m3u8
 #EXTINF:0 group-title="Кинозалы и марафоны" tvg-id="5153" tvg-rec="7" catchup-days="7" tvg-logo="http://epg.one/img2/5153.png",MM Крутые 90-е HD
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PN72TRC6UNHLF9/13040/index.m3u8
+https://live.uspeh.my/8547/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
 #EXTINF:0 group-title="Кинозалы и марафоны" tvg-id="5154" tvg-rec="7" catchup-days="7" tvg-logo="http://epg.one/img2/5154.png",MM Кунг-Фу HD
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PN72TRC6UNHLF9/13041/index.m3u8
+https://live.uspeh.my/8559/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
 #EXTINF:0 group-title="Кинозалы и марафоны" tvg-id="6410" tvg-rec="7" catchup-days="7" tvg-logo="http://epg.one/img2/6410.png",MM Микромир HD
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PN72TRC6UNHLF9/18193/index.m3u8
 #EXTINF:0 group-title="Кинозалы и марафоны" tvg-id="5157" tvg-rec="7" catchup-days="7" tvg-logo="http://epg.one/img2/5157.png",MM Мифология HD
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PN72TRC6UNHLF9/13044/index.m3u8
+https://live.uspeh.my/8625/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
 #EXTINF:0 group-title="Кинозалы и марафоны" tvg-id="5158" tvg-rec="7" catchup-days="7" tvg-logo="http://epg.one/img2/5158.png",MM Нуар HD
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PN72TRC6UNHLF9/13045/index.m3u8
+https://live.uspeh.my/8733/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
 #EXTINF:0 group-title="Кинозалы и марафоны" tvg-id="5160" tvg-rec="7" catchup-days="7" tvg-logo="http://epg.one/img2/5160.png",MM Погружение HD
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PN72TRC6UNHLF9/13047/index.m3u8
 #EXTINF:0 group-title="Кинозалы и марафоны" tvg-id="5162" tvg-rec="7" catchup-days="7" tvg-logo="http://epg.one/img2/5162.png",MM Полицейский с Рублёвки HD
@@ -1524,7 +1522,7 @@ http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9MSM7C9DAAU53WUVEM8CLGCG
 #EXTINF:0 group-title="СНГ (Беларусь, Казахстан, Украина и др.)" tvg-id="2106" tvg-logo="http://epg.one/img2/2106.png" tvg-rec="3",Інтер HD UA
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/E4U2DGXEHR9YCA/1047/index.m3u8
 #EXTINF:0 group-title="Религиозные" tvg-rec="3" catchup-days="3",МузСоюз
-http://6blz5c3f.virelloso.top/iptv/BL23R8K282QAY4D2U49CYBDW/2137/index.m3u8
+http://64806bcb.ottrast.com/iptv/E4U2DGXEHR9YCA/2137/index.m3u8
 #EXTINF:0 tvg-rec="3" group-title="Религиозные",Надежда
 #EXTGRP:Общие
 http://66a7f85a.amazzin.pw/iptv/RSZ4CMSH483GSAY2FW9QY54E/2116/index.m3u8
@@ -1589,7 +1587,7 @@ http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9MSM7C9DAAU53WUVEM8CLGCG
 #EXTINF:0 group-title="18+" tvg-id="2104" tvg-rec="3" catchup-days="3" tvg-logo="http://epg.one/img2/2104.png",Новий Канал HD UA
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9MSM7C9DAAU53WUVEM8CLGCG/935/index.m3u8
 #EXTINF:0 group-title="18+" tvg-rec="7" catchup-days="7",Первый канал UHD
-http://6blz5c3f.virelloso.top/iptv/BL23R8K282QAY4D2U49CYBDW/2402/index.m3u8
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/E4U2DGXEHR9YCA/204/index.m3u8
 #EXTINF:0 group-title="18+" tvg-id="2571" tvg-rec="3" catchup-days="3" tvg-logo="http://epg.one/img2/2571.png",Первый канал Евразия KZ
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9MSM7C9DAAU53WUVEM8CLGCG/2212/index.m3u8
 #EXTINF:0 group-title="18+" tvg-rec="3" catchup-days="3",Русская Ночь
