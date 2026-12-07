@@ -78,3 +78,65 @@ jobs:
               sleep 5
             done
           fi
+
+      - name: Send Telegram Bot status report (US Cloud)
+        if: always()
+        env:
+          TG_BOT_TOKEN: ${{ secrets.TG_BOT_TOKEN }}
+          TG_CHAT_ID: ${{ secrets.TG_CHAT_ID }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          if [ -z "$TG_BOT_TOKEN" ] || [ -z "$TG_CHAT_ID" ]; then
+            echo "[TG-Bot] пропущен (нет TG_BOT_TOKEN или TG_CHAT_ID)"
+            exit 0
+          fi
+          python3 - << 'PYEOF'
+          import json, os, urllib.request
+          from datetime import datetime, timezone, timedelta
+          from pathlib import Path
+
+          def count_m3u(fn: str) -> int:
+              p = Path(fn)
+              if not p.exists():
+                  return 0
+              return sum(1 for ln in p.read_text(encoding="utf-8", errors="ignore").splitlines() if ln.startswith("#EXTINF"))
+
+          def count_lines(fn: str) -> int:
+              p = Path(fn)
+              if not p.exists():
+                  return 0
+              return sum(1 for ln in p.read_text(encoding="utf-8", errors="ignore").splitlines() if ln.strip() and not ln.strip().startswith("#"))
+
+          cats = 0
+          if Path("categories.json").exists():
+              try:
+                  cats = len(json.loads(Path("categories.json").read_text(encoding="utf-8")))
+              except Exception:
+                  pass
+
+          now_samara = datetime.now(timezone(timedelta(hours=4))).strftime("%d.%m.%Y %H:%M (Самара)")
+          n_all = count_m3u("tv_all_ottplay.m3u")
+          n_arch = count_m3u("tv_archive_ottplay.m3u")
+          n_live = count_m3u("tv_live_only_ottplay.m3u")
+          n_links = count_lines("links.txt")
+          n_tg = count_lines("tg_channels.txt")
+          run_url = os.environ.get("RUN_URL", "")
+
+          text = (
+              f"📺 Akivra-IPTV — облачное обновление (США)\n"
+              f"🕒 {now_samara}\n\n"
+              f"• Единый плейлист (ТВ): {n_all} каналов\n"
+              f"• С архивом: {n_arch} | Live: {n_live}\n"
+              f"• Категорий (Gemini): {cats}\n"
+              f"• Источников в links.txt: {n_links} | TG-каналов: {n_tg}\n"
+              f"🔗 Лог: {run_url}"
+          )
+          req = urllib.request.Request(
+              f"https://api.telegram.org/bot{os.environ['TG_BOT_TOKEN']}/sendMessage",
+              data=json.dumps({"chat_id": os.environ["TG_CHAT_ID"], "text": text, "disable_web_page_preview": True}).encode("utf-8"),
+              headers={"Content-Type": "application/json"},
+              method="POST",
+          )
+          with urllib.request.urlopen(req, timeout=15) as r:
+              print("[TG-Bot] отчёт отправлен, HTTP", r.status)
+          PYEOF
