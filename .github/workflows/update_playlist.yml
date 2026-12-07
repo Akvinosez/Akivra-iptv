@@ -924,39 +924,48 @@ jobs:
           with open(REMOVED_FILE, "w", encoding="utf-8") as f:
               json.dump(removed, f, ensure_ascii=False, indent=2)
 
-          # 3. Обновляем сводку в README.md по самарскому времени (UTC+4)
+          # 3. Обновляем ТОЛЬКО живой блок статистики внутри README.md (сохраняя красивое оформление)
           samara_now = datetime.now(timezone(timedelta(hours=4))).strftime("%d.%m.%Y %H:%M (Самара, UTC+4)")
-          md = [
-              f"# {REPO_SLUG.split('/')[-1]}",
-              "",
+          stats_md = [
               f"**Последняя автопроверка:** {samara_now}  ",
               f"**Резервный пул зеркал:** {len(reserve_pool)} уникальных каналов (источников `links.txt`: {ok_sources}/{len(mirror_urls)})",
-              "",
-              "## Актуальные плейлисты для OTT-Play FOSS",
               "",
               "| Плейлист | Каналов | Вылечено | Воскрешено | Карантин | Удалено | Прямая ссылка |",
               "|---|---:|---:|---:|---:|---:|---|",
           ]
           if combined_cnt:
               all_url = f"https://raw.githubusercontent.com/{REPO_SLUG}/main/tv_all_ottplay.m3u"
-              md.append(f"| `tv_all_ottplay.m3u` (**Единый: архив → live**) | {combined_cnt} | — | — | — | — | [Raw]({all_url}) |")
+              stats_md.append(f"| `tv_all_ottplay.m3u` (**Единый: архив → live**) | {combined_cnt} | — | — | — | — | [Raw]({all_url}) |")
           for fn, cnt, h_cnt, r_cnt, q_cnt, d_cnt in readme_rows:
               raw_url = f"https://raw.githubusercontent.com/{REPO_SLUG}/main/{fn}"
-              md.append(f"| `{fn}` | {cnt} | {h_cnt} | {r_cnt} | {q_cnt} | {d_cnt} | [Raw]({raw_url}) |")
+              stats_md.append(f"| `{fn}` | {cnt} | {h_cnt} | {r_cnt} | {q_cnt} | {d_cnt} | [Raw]({raw_url}) |")
 
           if os.path.exists("vod_movies_tizen_ok.m3u"):
               vod_url = f"https://raw.githubusercontent.com/{REPO_SLUG}/main/vod_movies_tizen_ok.m3u"
-              md.append(f"| `vod_movies_tizen_ok.m3u` | VOD | — | — | — | — | [Raw]({vod_url}) |")
+              stats_md.append(f"| `vod_movies_tizen_ok.m3u` | VOD | — | — | — | — | [Raw]({vod_url}) |")
 
           if stub_report:
-              md.append("")
-              md.append("## Обнаруженные и заменённые заглушки")
-              md.append("")
+              stats_md.append("")
+              stats_md.append("<details><summary>Обнаруженные и заменённые заглушки</summary>")
+              stats_md.append("")
               for line in stub_report[:20]:
-                  md.append(f"- {line}")
+                  stats_md.append(f"- {line}")
+              stats_md.append("</details>")
 
+          stats_body = "\n".join(stats_md)
+          start_tag, end_tag = "<!-- AUTO_STATS_START -->", "<!-- AUTO_STATS_END -->"
+          existing_readme = ""
+          if os.path.exists(README_FILE):
+              with open(README_FILE, "r", encoding="utf-8", errors="replace") as rf:
+                  existing_readme = rf.read()
+          if start_tag in existing_readme and end_tag in existing_readme:
+              s_idx = existing_readme.index(start_tag) + len(start_tag)
+              e_idx = existing_readme.index(end_tag, s_idx)
+              new_readme = existing_readme[:s_idx] + "\n" + stats_body + "\n" + existing_readme[e_idx:]
+          else:
+              new_readme = f"# {REPO_SLUG.split('/')[-1]}\n\n{start_tag}\n{stats_body}\n{end_tag}\n"
           with open(README_FILE, "w", encoding="utf-8") as f:
-              f.write("\n".join(md) + "\n")
+              f.write(new_readme)
           print(f"Сводка обновлена в {README_FILE}.")
           EOF
 
