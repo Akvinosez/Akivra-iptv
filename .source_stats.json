@@ -290,7 +290,7 @@
   "fails": 0
  },
  "https://iptv-org.github.io/iptv/categories/culture.m3u": {
-  "ru": 2,
+  "ru": 4,
   "arch": 0,
   "fails": 0
  },
@@ -537,7 +537,7 @@
  "https://smart-iptv.ru/russia.m3u": {
   "ru": 80,
   "arch": 2,
-  "fails": 0
+  "fails": 1
  },
  "https://raw.githubusercontent.com/slava-67/TV/IPTV/vpn.m3u": {
   "ru": 491,
@@ -557,7 +557,7 @@
  "https://smart-iptv.ru/kids.m3u": {
   "ru": 4,
   "arch": 0,
-  "fails": 0
+  "fails": 1
  },
  "https://smart-iptv.ru/vsefilms.m3u": {
   "ru": 0,
@@ -667,7 +667,7 @@
  "https://smart-iptv.ru/radio.m3u": {
   "ru": 211,
   "arch": 0,
-  "fails": 0
+  "fails": 1
  },
  "https://m3u8.su/p/ahaab4e.m3u8": {
   "ru": 0,
@@ -767,7 +767,7 @@
  "https://m3u.su/de4": {
   "ru": 0,
   "arch": 0,
-  "fails": 1
+  "fails": 2
  },
  "https://m3u.su/de0": {
   "ru": 0,
@@ -777,57 +777,57 @@
  "https://m3u.su/de5": {
   "ru": 0,
   "arch": 0,
-  "fails": 1
+  "fails": 2
  },
  "https://m3u.su/de6": {
   "ru": 0,
   "arch": 0,
-  "fails": 1
+  "fails": 2
  },
  "https://m3u.su/de3": {
   "ru": 0,
   "arch": 0,
-  "fails": 1
+  "fails": 2
  },
  "https://m3u.su/der": {
   "ru": 0,
   "arch": 0,
-  "fails": 1
+  "fails": 2
  },
  "https://m3u.su/d5m1": {
   "ru": 0,
   "arch": 0,
-  "fails": 1
+  "fails": 2
  },
  "https://m3u.su/de9": {
   "ru": 0,
   "arch": 0,
-  "fails": 1
+  "fails": 2
  },
  "https://m3u.su/dzm1": {
   "ru": 0,
   "arch": 0,
-  "fails": 1
+  "fails": 2
  },
  "https://m3u.su/d1m1": {
   "ru": 0,
   "arch": 0,
-  "fails": 1
+  "fails": 2
  },
  "https://m3u.su/d5m2": {
   "ru": 0,
   "arch": 0,
-  "fails": 1
+  "fails": 2
  },
  "https://m3u.su/de8": {
   "ru": 0,
   "arch": 0,
-  "fails": 1
+  "fails": 2
  },
  "https://m3u.su/de7": {
   "ru": 0,
   "arch": 0,
-  "fails": 1
+  "fails": 2
  },
  "https://m3u.su/de2": {
   "ru": 0,
@@ -837,291 +837,316 @@
  "https://m3u.su/d1g": {
   "ru": 0,
   "arch": 0,
-  "fails": 1
+  "fails": 2
  },
  "https://m3u.su/d1m2": {
   "ru": 0,
   "arch": 0,
-  "fails": 1
+  "fails": 2
  },
  "https://m3u.su/dmg": {
   "ru": 0,
   "arch": 0,
-  "fails": 1
+  "fails": 2
  },
  "https://m3u.su/dzg": {
   "ru": 0,
   "arch": 0,
-  "fails": 1
+  "fails": 2
  },
  "https://m3u.su/dzm2": {
   "ru": 0,
   "arch": 0,
-  "fails": 1
+  "fails": 2
  },
  "https://m3u.su/dza": {
   "ru": 0,
   "arch": 0,
-  "fails": 1
+  "fails": 2
  },
  "https://m3u.su/dza2": {
   "ru": 0,
   "arch": 0,
-  "fails": 1
+  "fails": 2
  },
  "https://m3u.su/dzal": {
   "ru": 0,
   "arch": 0,
-  "fails": 1
+  "fails": 2
  },
  "https://m3u.su/dzar": {
   "ru": 0,
   "arch": 0,
-  "fails": 1
+  "fails": 2
  },
  "https://m3u.su/dzas": {
   "ru": 0,
   "arch": 0,
-  "fails": 1
+  "fails": 2
  },
  "https://m3u.su/dzar2": {
   "ru": 0,
   "arch": 0,
-  "fails": 1
+  "fails": 2
  },
  "https://m3u.su/dzac": {
   "ru": 0,
   "arch": 0,
-  "fails": 1
+  "fails": 2
  },
  "https://m3u.su/dzb": {
   "ru": 0,
   "arch": 0,
-  "fails": 1
+  "fails": 2
  },
  "https://m3u.su/dzbe": {
   "ru": 0,
   "arch": 0,
-  "fails": 1
+  "fails": 2
  },
  "https://m3u.su/dzas2": {
   "ru": 0,
   "arch": 0,
-  "fails": 1
+  "fails": 2
  },
  "https://m3u.su/dzbo": {
   "ru": 0,
   "arch": 0,
-  "fails": 1
+  "fails": 2
  },
  "https://m3u.su/dzbl": {
   "ru": 0,
   "arch": 0,
-  "fails": 1
+  "fails": 2
  },
  "https://m3u.su/dzbi": {
   "ru": 0,
   "arch": 0,
-  "fails": 1
+  "fails": 2
  },
  "https://m3u.su/dzd": {
   "ru": 0,
   "arch": 0,
-  "fails": 1
+  "fails": 2
  },
  "https://m3u.su/dzby2": {
   "ru": 0,
   "arch": 0,
-  "fails": 1
+  "fails": 2
  },
  "https://m3u.su/dzbr": {
   "ru": 0,
   "arch": 0,
-  "fails": 1
+  "fails": 2
  },
  "https://m3u.su/dzby": {
   "ru": 0,
   "arch": 0,
-  "fails": 1
+  "fails": 2
  },
  "https://m3u.su/dzbu": {
   "ru": 0,
   "arch": 0,
-  "fails": 1
+  "fails": 2
  },
  "https://m3u.su/dzvg": {
   "ru": 0,
   "arch": 0,
-  "fails": 1
+  "fails": 2
  },
  "https://m3u.su/dzvl": {
   "ru": 0,
   "arch": 0,
-  "fails": 1
+  "fails": 2
  },
  "https://m3u.su/dzvk": {
   "ru": 0,
   "arch": 0,
-  "fails": 1
+  "fails": 2
  },
  "https://m3u.su/dzvn": {
   "ru": 0,
   "arch": 0,
-  "fails": 1
+  "fails": 2
  },
  "https://m3u.su/dzvo": {
   "ru": 0,
   "arch": 0,
-  "fails": 1
+  "fails": 2
  },
  "https://m3u.su/dzv": {
   "ru": 0,
   "arch": 0,
-  "fails": 1
+  "fails": 2
  },
  "https://m3u.su/dzvgo": {
   "ru": 0,
   "arch": 0,
-  "fails": 1
+  "fails": 2
  },
  "https://m3u.su/dzvd": {
   "ru": 0,
   "arch": 0,
-  "fails": 1
+  "fails": 2
  },
  "https://m3u.su/dzvdo": {
   "ru": 0,
   "arch": 0,
-  "fails": 1
+  "fails": 2
  },
  "https://m3u.su/dzvr": {
   "ru": 0,
   "arch": 0,
-  "fails": 1
+  "fails": 2
  },
  "https://m3u.su/dzvro": {
   "ru": 0,
   "arch": 0,
-  "fails": 1
+  "fails": 2
  },
  "https://m3u.su/dze": {
   "ru": 0,
   "arch": 0,
-  "fails": 1
+  "fails": 2
  },
  "https://m3u.su/dzir": {
   "ru": 0,
   "arch": 0,
-  "fails": 1
+  "fails": 2
  },
  "https://m3u.su/dzio": {
   "ru": 0,
   "arch": 0,
-  "fails": 1
+  "fails": 2
  },
  "https://m3u.su/dzi": {
   "ru": 0,
   "arch": 0,
-  "fails": 1
+  "fails": 2
  },
  "https://m3u.su/dzig": {
   "ru": 0,
   "arch": 0,
-  "fails": 1
+  "fails": 2
  },
  "https://m3u.su/dziz": {
   "ru": 0,
   "arch": 0,
-  "fails": 1
+  "fails": 2
  },
  "https://m3u.su/dzkl": {
   "ru": 0,
   "arch": 0,
-  "fails": 1
+  "fails": 2
  },
  "https://m3u.su/dzy": {
   "ru": 0,
   "arch": 0,
-  "fails": 1
+  "fails": 2
  },
  "https://m3u.su/dzk": {
   "ru": 0,
   "arch": 0,
-  "fails": 1
+  "fails": 2
  },
  "https://m3u.su/dzke": {
   "ru": 0,
   "arch": 0,
-  "fails": 1
+  "fails": 2
  },
  "https://m3u.su/dzks": {
   "ru": 0,
   "arch": 0,
-  "fails": 1
+  "fails": 2
  },
  "https://m3u.su/dzkeo": {
   "ru": 0,
   "arch": 0,
-  "fails": 1
+  "fails": 2
  },
  "https://m3u.su/dzga": {
   "ru": 0,
   "arch": 0,
-  "fails": 1
+  "fails": 2
  },
  "https://m3u.su/dzkg": {
   "ru": 0,
   "arch": 0,
-  "fails": 1
+  "fails": 2
  },
  "https://m3u.su/dzka": {
   "ru": 0,
   "arch": 0,
-  "fails": 1
+  "fails": 2
  },
  "https://m3u.su/dzkk": {
   "ru": 0,
   "arch": 0,
-  "fails": 1
+  "fails": 2
  },
  "https://m3u.su/dzkkk": {
   "ru": 0,
   "arch": 0,
-  "fails": 1
+  "fails": 2
  },
  "https://m3u.su/dzkd": {
   "ru": 0,
   "arch": 0,
-  "fails": 1
+  "fails": 2
  },
  "https://m3u.su/dzki": {
   "ru": 0,
   "arch": 0,
-  "fails": 1
+  "fails": 2
  },
  "https://m3u.su/dzko": {
   "ru": 0,
   "arch": 0,
-  "fails": 1
+  "fails": 2
  },
  "https://m3u.su/dzkdk": {
   "ru": 0,
   "arch": 0,
-  "fails": 1
+  "fails": 2
  },
  "https://m3u.su/dzku": {
   "ru": 0,
   "arch": 0,
-  "fails": 1
+  "fails": 2
  },
  "https://m3u.su/dzkur": {
   "ru": 0,
   "arch": 0,
-  "fails": 1
+  "fails": 2
  },
  "https://m3u.su/dzkoro": {
   "ru": 0,
   "arch": 0,
+  "fails": 2
+ },
+ "https://m3u.su/dzt": {
+  "ru": 0,
+  "arch": 0,
   "fails": 1
+ },
+ "https://m3u.su/dzl": {
+  "ru": 0,
+  "arch": 0,
+  "fails": 1
+ },
+ "https://m3u.su/dzmh": {
+  "ru": 18,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://m3u.su/dzm": {
+  "ru": 0,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://m3u.su/dzma": {
+  "ru": 5,
+  "arch": 0,
+  "fails": 0
  }
 }
