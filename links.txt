@@ -107,7 +107,6 @@ https://raw.githubusercontent.com/kilirushi/iptv/master/ru_zabava.m3u
 https://iman-py.github.io/open-tv-atlas/playlists/rus/hd.m3u
 https://iman-py.github.io/open-tv-atlas/playlists/rus/sd.m3u
 https://web.archive.org/web/20250823153808id_/https://raw.githubusercontent.com/smolnp/IPTVru/refs/heads/gh-pages/IPTVstable.m3u8
-https://web.archive.org/web/20251115013832id_/https://raw.githubusercontent.com/smolnp/IPTVru/refs/heads/gh-pages/IPTVstable.m3u8
 https://gist.github.com/Vitaleksi/15d57d137d997135d3993a9024a04856/raw
 https://gist.github.com/ityshchenko/2ab16ce214f03740883428fb789c5cde/raw
 https://ngrch.github.io/iptv/ru.m3u

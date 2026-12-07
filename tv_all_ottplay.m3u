@@ -638,6 +638,8 @@ http://dmi3y-tv.online/hls/film/THE_MATRIX.m3u8
 http://dmi3y-tv.online/hls/film/METRO.m3u8
 #EXTINF:0 group-title="Кино и сериалы" tvg-name="Механик",Механик [США/2010]
 http://dmi3y-tv.online/hls/film/MEHANIK.m3u8
+#EXTINF:0 group-title="Кино и сериалы" tvg-name="Милицейское братство",Милицейское братство
+https://autopilot.catcast.tv/content/41669/index.m3u8
 #EXTINF:0 group-title="Кино и сериалы" tvg-name="Миссия невыполнима 3",Миссия невыполнима 3 [США/2006]
 http://dmi3y-tv.online/hls/film/MISSIYA_NEVYPOLNIMA3.m3u8
 #EXTINF:0 group-title="Кино и сериалы" tvg-name="Миссия невыполнима",Миссия невыполнима [США/1996]
@@ -1159,6 +1161,8 @@ https://cdn.rostelekom-cdn.sbs/live/PozL8HU5hRm1BjRO.m3u8
 https://cdn.rostelekom-cdn.sbs/live/gzTbuM_MKizPhfcY.m3u8
 #EXTINF:0 group-title="Кинозалы и марафоны" tvg-id="kadr-semya" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-semya/picon.png" tvg-name="КАДР Семья",КАДР Семья
 https://cdn.rostelekom-cdn.sbs/live/HyZZmNF3BeFwF6D1.m3u8
+#EXTINF:0 group-title="Музыка" tvg-id="simpleTVFakeEpgId" tvg-logo="http://sarkor.tv/static/images/channels/МУЗ-ТВ УЗ.png" tvg-name="МУЗ-ТВ УЗ",МУЗ-ТВ УЗ
+https://watcher.uz:443/105/video.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjb250cmFjdF9pZCI6NDQ3MzUzLCJsb2dpbiI6InR2LTQ0NzM1MyIsInRlbXBvcmFyeSI6ZmFsc2UsImlzX29hdXRoIjpmYWxzZSwiY3JlYXRlZF90aW1lIjoxNzUyNDAzNDM2fQ.tf_qQXH-Bv0TZXdTuK5CJmQIjPTMfNvk0W2WCt1zzQg:20
 #EXTINF:0 group-title="Музыка" tvg-id="tnt-music" tvg-name="ТНТ Music",ТНТ Music
 http://cdn-01.bonus-tv.ru/tntmusic/playlist.m3u8
 #EXTINF:0 group-title="Музыка" tvg-name="МузТВ",МузТВ HD
@@ -1232,8 +1236,12 @@ https://cdn.rostelekom-cdn.sbs/live/Y6NZxDBnRmUx4fBF.m3u8
 https://cdn.rostelekom-cdn.sbs/live/rCOSD0VJIkdUJ4nT.m3u8
 #EXTINF:0 group-title="Познавательные и природа" tvg-id="kadr-priklyucheniya" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-priklyucheniya/picon.png" tvg-name="КАДР Приключения",КАДР Приключения
 https://cdn.rostelekom-cdn.sbs/live/a4nhRo601Xc9LTio.m3u8
+#EXTINF:0 group-title="Познавательные и природа" tvg-name="Мой мир",Мой мир
+https://bl.rutube.ru/livestream/0064bd09060c8b8469fef19f269e8a8a/index.m3u8?s=y0jIZvEsxScDYvbeB9c6Hg&e=2081939597&scheme=https
 #EXTINF:0 group-title="Познавательные и природа" tvg-name="Неизвестная Планета",Неизвестная Планета
 http://stitch.teletarget.ru/api/v1/hls/vintera/neplaneta/index.m3u8
+#EXTINF:0 group-title="Познавательные и природа" tvg-name="Овервен Bloemendaal Beach",Овервен Bloemendaal Beach
+https://wowza01.crossmediaventures.com/beachcam/beachcam.smil/playlist.m3u8
 #EXTINF:0 group-title="Познавательные и природа" tvg-name="Полёт ТВ",Полёт ТВ
 http://stitch.teletarget.ru/vintera/flighttv/index.m3u8
 #EXTINF:0 group-title="Познавательные и природа" tvg-name="РТР Планета",РТР Планета
@@ -1258,6 +1266,8 @@ https://cdn.rostelekom-cdn.sbs/live/72fK66eh5lJAzD5r.m3u8
 https://cdn.rostelekom-cdn.sbs/live/hRkylz7ZlQfUbXu0.m3u8
 #EXTINF:0 group-title="Развлекательные и юмор" tvg-logo="https://i.ibb.co/JxsftFt/Bgs-HOk-LS-400x400.jpg" tvg-name="Залипательные ролики 2",Залипательные ролики 2
 https://30a-tv.com/feeds/720p/63.m3u8
+#EXTINF:0 group-title="Развлекательные и юмор" tvg-logo="https://i.imgur.com/EOLrXvB.png" tvg-name="Наша ТВ",Наша ТВ
+https://stream.nasatv.com.mk/hls/nasatv_live.m3u8
 #EXTINF:0 group-title="Развлекательные и юмор" tvg-id="tvoetv-humor" tvg-logo="https://epg.iptvx.one/picons/tvoetv-humor.png" tvg-name="ТВОЁ ТВ Юмор",ТВОЁ ТВ Юмор
 http://tvoetv.space:8080/tvoetv_humor/index.m3u8
 #EXTINF:0 group-title="Развлекательные и юмор" tvg-name="ТВОЁ ТВ ЮМОР 2",ТВОЁ ТВ ЮМОР 2
@@ -1282,6 +1292,8 @@ https://stream.trafjam.ru/tvcom/studio/tracks-v1a1/rewind-43200.m3u8
 https://digilive.rcs-rds.ro/digilivedge/braila_desktop.stream/index.m3u8
 #EXTINF:0 group-title="Региональные РФ" tvg-name="ВЕТТА 24",ВЕТТА 24
 https://bl.rutube.ru/livestream/3053eeaecc60e0adef57b81d3498fdd0/index.m3u8?s=8S_Gptvam5xHKr6bfr_CuA&e=2069285063&scheme=https
+#EXTINF:0 group-title="Региональные РФ" tvg-id="vitebsk" tvg-logo="https://i.imgur.com/qr26qQn.png" tvg-name="Витебск",Витебск SD
+https://live.dc.beltelecom.by/vtv/vitebsk.stream/playlist.m3u8
 #EXTINF:0 group-title="Региональные РФ" tvg-name="Восток ТВ",Восток ТВ
 https://bl.rutube.ru/livestream/da7bcfc0c302a2f0a46f030c9ef8a02b/index.m3u8?s=VoCacC9uCktgvBV956FODA&e=2066519855&scheme=https
 #EXTINF:0 group-title="Региональные РФ" tvg-name="ВТК 41 Аргус",ВТК 41 Аргус
@@ -1300,6 +1312,30 @@ https://istoki.tv/live/stream1/playlist.m3u8
 https://bl.rutube.ru/livestream/5e56eba895d87d84749e756720a71e73/index.m3u8?s=iNdPOE_nr8u6jbgOaAkY-A&e=2069285063&scheme=https
 #EXTINF:0 group-title="Региональные РФ" tvg-name="Киржач 2",Киржач 2
 https://flussonic.kirzhachtelecom.ru/Selevanovo/tracks-v1/mono.m3u8
+#EXTINF:0 group-title="Региональные РФ" tvg-name="Лен ТВ 24",Лен ТВ 24
+https://bl.rutube.ru/livestream/dd022de9cc6c8af89409513fa0a6117a/index.m3u8?s=XS03hfBChrR0NYV16gl8Tg&e=2090146992&scheme=https
+#EXTINF:0 group-title="Региональные РФ" tvg-name="Лида",Лида
+https://hlspackager.akamaized.net/live/DB/BELARUS_TOMORROW/HLS/BELARUS_TOMORROW.m3u8
+#EXTINF:0 group-title="Региональные РФ" tvg-name="ЛТВ",ЛТВ
+https://bl.rutube.ru/livestream/067561b5754d0b7844762fa92939716b/index.m3u8?s=JTt9UD1Q34jySSRpgBCTXw&e=2069285060&scheme=https
+#EXTINF:0 group-title="Региональные РФ" tvg-logo="https://televizor24tochka.ru/logo/100/lugansk-24.png" tvg-name="Луганск 24",Луганск 24
+https://streaming.televizor-24-tochka.ru/live/29-req_offset_28000000-req_window_0-1k_v5.m3u8
+#EXTINF:0 group-title="Региональные РФ" tvg-name="Магас",Магас
+https://bl.rutube.ru/livestream/15bb032337c7425983757d211713eb7d/index.m3u8?s=usYcG68wztfPI9913hX07A&e=2068506960&scheme=https
+#EXTINF:0 group-title="Региональные РФ" tvg-name="НВК Саха",НВК Саха
+https://live-saha.cdnvideo.ru/saha/saha/playlist.m3u8
+#EXTINF:0 group-title="Региональные РФ" tvg-id="nika-tv" tvg-logo="https://iptvx.one/picons/nika-tv.png" tvg-name="НИКА ТВ",НИКА ТВ
+https://live-nikatv.cdnvideo.ru/nikatv/nikatv.sdp/playlist.m3u8
+#EXTINF:0 group-title="Региональные РФ" tvg-name="ННТВ",ННТВ
+https://bl.rutube.ru/livestream/333f94ef9af118c0ac51006243053e07/index.m3u8?s=-DmNYwfOi2wr5Jj6jN6Rrw&e=2090147010&scheme=https
+#EXTINF:0 group-title="Региональные РФ" tvg-id="ntm" tvg-logo="https://epg.iptvx.one/picons/ntm.png" tvg-name="НТМ",НТМ
+http://live-ntm13.cdnvideo.ru/ntm13/smil:ntm13.smil/playlist.m3u8
+#EXTINF:0 group-title="Региональные РФ" tvg-logo="https://pic.rtbcdn.ru/user/8a/63/8a63f9316e1d8cc618e79963d7c93a2f.jpg?size=s" tvg-name="НТС",НТС
+https://bl.rutube.ru/livestream/b4c501ea4129408a3c195f9ae4359c0e/index.m3u8?s=ilQ7EudgVpriraw_5wmtMw&e=2087407098&scheme=https
+#EXTINF:0 group-title="Региональные РФ" tvg-name="НТС Севастополь",НТС Севастополь
+http://peqk71plnjy.a.trbcdn.net/livemaster/w4kz7pki62_nts_tv/playlist.m3u8
+#EXTINF:0 group-title="Региональные РФ" tvg-name="ОБКОМ ТВ",ОБКОМ ТВ
+https://www.omsk-kprf.ru/hls/stream.m3u8
 #EXTINF:0 group-title="Сериалы (VOD)" tvg-id="kriminal" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kriminal/picon.png" tvg-name="ANTENNA Криминальная Россия",ANTENNA Криминальная Россия
 https://cdn.rostelekom-cdn.sbs/live/KGJLbz0se9s_q7H2.m3u8
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-id="movi" tvg-name="Властелин колец",Властелин колец
@@ -1315,6 +1351,8 @@ https://river-4-417.rtbcdn.ru/hls-vod/iUaAk30qvWFHRjv0xJHjAQ/1797109030/2688/0x5
 https://video4.tizam.cc/films/pensionat-heizblutiger-teens.mp4
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-id="movi" tvg-name="Звездные войны",Звездные войны
 https://bl.rutube.ru/livestream/dcd36c7833f9431e6e6c902515c6c3ac/index.m3u8?s=9bl6TSNJO3Gc3I54nw6ufw&e=2092824602&scheme=https
+#EXTINF:0 group-title="Фильмы (VOD)" tvg-name="Мы",Мы
+https://bl.rutube.ru/livestream/ee431650738a594119c3516ceda72775/index.m3u8?s=t2wmXP7B4JSBtiYd__LYJA&e=2090146995&scheme=https
 #EXTINF:0 group-title="Другие русские" tvg-name="Твое ТВ",Твое ТВ HD
 http://84.38.180.145:8080/tvoetv/video.m3u8
 #EXTINF:0 group-title="Другие русские" tvg-name="ЯСНАе TV",ЯСНАе TV HD
@@ -1333,8 +1371,6 @@ http://edge14.vedge.infomaniak.com/livecast/ik:telebielinguech/chunklist.m3u8
 http://streaming10.huberwebmedia.at/LiveApp/streams/238985177034727564068269.m3u8
 #EXTINF:0 group-title="Другие русские" tvg-name="Австрия 4",Австрия 4
 http://stream1.panocloud.com/KlagenfurtNeuerPlatz/KlagenfurtNeuerPlatz.stream/playlist.m3u8
-#EXTINF:0 group-title="Другие русские" tvg-id="vitebsk" tvg-logo="https://i.imgur.com/qr26qQn.png" tvg-name="Витебск",Витебск SD
-https://live.dc.beltelecom.by/vtv/vitebsk.stream/playlist.m3u8
 #EXTINF:0 group-title="Другие русские" tvg-logo="https://pic.rtbcdn.ru/user/d0/24/d02422c0078c8517a1a4c2678a25529b.jpg" tvg-name="Двач",Двач
 https://bl.rutube.ru/livestream/300560a65014ec501a25b1f79df9ad90/index.m3u8?s=gDOhfmWnk0J89LgBtDU-BQ&e=2089560978&scheme=https
 #EXTINF:0 group-title="Другие русские" tvg-name="Дианэт)",Дианэт)
@@ -1343,44 +1379,8 @@ http://sahri4x5.tvclub.xyz/iptv/MMMNMXMBCGWMZQ/15288/index.m3u8
 http://sahri4x5.tvclub.xyz/iptv/MMMNMXMBCGWMZQ/15284/index.m3u8
 #EXTINF:0 group-title="Другие русские" tvg-id="Ключайка" tvg-logo="https://pic.rutubelist.ru/video/2025-12-19/56/cf/56cf3398388a803e6595c3c5dceb4fd8.jpg?width=500" tvg-name="Ключайка",Ключайка
 https://bl.rutube.ru/livestream/ed497bdb28846536f3928849f8f7e469/index.m3u8?s=8hKIWF5Ng40B0-kW7qvWBA&e=2070122249&scheme=https
-#EXTINF:0 group-title="Другие русские" tvg-name="Лен ТВ 24",Лен ТВ 24
-https://bl.rutube.ru/livestream/dd022de9cc6c8af89409513fa0a6117a/index.m3u8?s=XS03hfBChrR0NYV16gl8Tg&e=2090146992&scheme=https
-#EXTINF:0 group-title="Другие русские" tvg-name="Лида",Лида
-https://hlspackager.akamaized.net/live/DB/BELARUS_TOMORROW/HLS/BELARUS_TOMORROW.m3u8
-#EXTINF:0 group-title="Другие русские" tvg-name="ЛТВ",ЛТВ
-https://bl.rutube.ru/livestream/067561b5754d0b7844762fa92939716b/index.m3u8?s=JTt9UD1Q34jySSRpgBCTXw&e=2069285060&scheme=https
-#EXTINF:0 group-title="Другие русские" tvg-logo="https://televizor24tochka.ru/logo/100/lugansk-24.png" tvg-name="Луганск 24",Луганск 24
-https://streaming.televizor-24-tochka.ru/live/29-req_offset_28000000-req_window_0-1k_v5.m3u8
-#EXTINF:0 group-title="Другие русские" tvg-name="Магас",Магас
-https://bl.rutube.ru/livestream/15bb032337c7425983757d211713eb7d/index.m3u8?s=usYcG68wztfPI9913hX07A&e=2068506960&scheme=https
-#EXTINF:0 group-title="Другие русские" tvg-name="Милицейское братство",Милицейское братство
-https://autopilot.catcast.tv/content/41669/index.m3u8
-#EXTINF:0 group-title="Другие русские" tvg-name="Мой мир",Мой мир
-https://bl.rutube.ru/livestream/0064bd09060c8b8469fef19f269e8a8a/index.m3u8?s=y0jIZvEsxScDYvbeB9c6Hg&e=2081939597&scheme=https
-#EXTINF:0 group-title="Другие русские" tvg-id="simpleTVFakeEpgId" tvg-logo="http://sarkor.tv/static/images/channels/МУЗ-ТВ УЗ.png" tvg-name="МУЗ-ТВ УЗ",МУЗ-ТВ УЗ
-https://watcher.uz:443/105/video.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjb250cmFjdF9pZCI6NDQ3MzUzLCJsb2dpbiI6InR2LTQ0NzM1MyIsInRlbXBvcmFyeSI6ZmFsc2UsImlzX29hdXRoIjpmYWxzZSwiY3JlYXRlZF90aW1lIjoxNzUyNDAzNDM2fQ.tf_qQXH-Bv0TZXdTuK5CJmQIjPTMfNvk0W2WCt1zzQg:20
-#EXTINF:0 group-title="Другие русские" tvg-name="Мы",Мы
-https://bl.rutube.ru/livestream/ee431650738a594119c3516ceda72775/index.m3u8?s=t2wmXP7B4JSBtiYd__LYJA&e=2090146995&scheme=https
-#EXTINF:0 group-title="Другие русские" tvg-logo="https://i.imgur.com/EOLrXvB.png" tvg-name="Наша ТВ",Наша ТВ
-https://stream.nasatv.com.mk/hls/nasatv_live.m3u8
-#EXTINF:0 group-title="Другие русские" tvg-name="НВК Саха",НВК Саха
-https://live-saha.cdnvideo.ru/saha/saha/playlist.m3u8
-#EXTINF:0 group-title="Другие русские" tvg-id="nika-tv" tvg-logo="https://iptvx.one/picons/nika-tv.png" tvg-name="НИКА ТВ",НИКА ТВ
-https://live-nikatv.cdnvideo.ru/nikatv/nikatv.sdp/playlist.m3u8
-#EXTINF:0 group-title="Другие русские" tvg-name="ННТВ",ННТВ
-https://bl.rutube.ru/livestream/333f94ef9af118c0ac51006243053e07/index.m3u8?s=-DmNYwfOi2wr5Jj6jN6Rrw&e=2090147010&scheme=https
 #EXTINF:0 group-title="Другие русские" tvg-name="Новое SD 🇰🇿",Новое SD 🇰🇿
 http://serv25.vintera.tv:8081/novoetv/nov_tv/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTAvNC8yMDI1IDI6NDk6MzYgUE0maGFzaF92YWx1ZT12Q1hScElvWmtORUJNNU91R1k1alNnPT0mdmFsaWRtaW51dGVzPTQ4MA==
-#EXTINF:0 group-title="Другие русские" tvg-id="ntm" tvg-logo="https://epg.iptvx.one/picons/ntm.png" tvg-name="НТМ",НТМ
-http://live-ntm13.cdnvideo.ru/ntm13/smil:ntm13.smil/playlist.m3u8
-#EXTINF:0 group-title="Другие русские" tvg-logo="https://pic.rtbcdn.ru/user/8a/63/8a63f9316e1d8cc618e79963d7c93a2f.jpg?size=s" tvg-name="НТС",НТС
-https://bl.rutube.ru/livestream/b4c501ea4129408a3c195f9ae4359c0e/index.m3u8?s=ilQ7EudgVpriraw_5wmtMw&e=2087407098&scheme=https
-#EXTINF:0 group-title="Другие русские" tvg-name="НТС Севастополь",НТС Севастополь
-http://peqk71plnjy.a.trbcdn.net/livemaster/w4kz7pki62_nts_tv/playlist.m3u8
-#EXTINF:0 group-title="Другие русские" tvg-name="ОБКОМ ТВ",ОБКОМ ТВ
-https://www.omsk-kprf.ru/hls/stream.m3u8
-#EXTINF:0 group-title="Другие русские" tvg-name="Овервен Bloemendaal Beach",Овервен Bloemendaal Beach
-https://wowza01.crossmediaventures.com/beachcam/beachcam.smil/playlist.m3u8
 #EXTINF:0 group-title="Другие русские" tvg-logo="https://i.imgur.com/RvUkId2.png" tvg-name="Оплот ТВ (Донецк)",Оплот ТВ (Донецк)
 http://31.131.139.253:9002/oplot_hd/index.m3u8
 #EXTINF:0 group-title="Другие русские" tvg-logo="https://smotret.tv/images/pervyj-informacionnyj.webp" tvg-name="Первый Информацыйнный",Первый Информацыйнный
