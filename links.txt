@@ -1,3 +1,6 @@
+https://raw.githubusercontent.com/slava-67/TV/refs/heads/IPTV/tva1.m3u
+https://raw.githubusercontent.com/slava-67/TV/refs/heads/IPTV/provayder.m3u
+http://epg.it999.ru/edem_epg_ico3.m3u8
 https://dl.dropbox.com/s/3jaul2v9tbynfnp/PlayList-Karnei4-M3U-1763.m3u
 https://gist.github.com/edwe-cell/d668bbd70c43ba771d295902101760e7/raw
 https://web.archive.org/web/20260424031749id_/http://25f44bca5f69.mylistbest.com/playlists/uplist/25724edcd116e9e1729846dbf5a1018b/playlist.m3u8
@@ -952,3 +955,6 @@ https://api.init7.net/tvchannels.m3u?rp=true
 https://api.init7.net/tvchannels.m3u
 https://iptv.org.ua/iptv/radio.m3u
 https://dl.dropbox.com/s/f9pmi12ztcdrxbr/RadioEBM_Karnei4.m3u
+https://gist.github.com/Sergeydigl3/810f1ed4ef17b76ea54be60812fd8147/raw
+https://gist.github.com/andrexx/40eace30c03fa288db2454e7c1261572/raw
+https://iptv.org.ua/iptv/iptv.m3u

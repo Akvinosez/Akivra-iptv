@@ -1,10 +1,18 @@
-# Список Telegram-каналов и чатов с IPTV-плейлистами (по одному в строке, до 25 шт.)
-# Можно указывать @username, ссылку t.me/... или числовой ID закрытого чата
-strbypas
-iptv_playlist_free
-iptv_m3u_playlist
+# Список Telegram-каналов с IPTV-плейлистами (автопоиск MAX-SCALE, сортировка по продуктивности, read-only)
+# Можно вручную дописать любой @username или ID закрытого чата по одному на строку
+AtlantaVPN
+darkbitVPN
 freeiptv_ru
+iptv_aggregator_bot
+iptv_m3u_playlist
+iptv_playlist_free
 iptv_russia
-iptv_playlists
-iptv_free_m3u
-https://t.me/strbypass/690641
+loopuh_kakoyta
+OttPlayerTvBot
+samaraznakomstvoo
+skysmart_ans_bot
+strbypas
+strbypass
+VPNprankbot
+whitenetvpn_bot
+znakomstwasamara

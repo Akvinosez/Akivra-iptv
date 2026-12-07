@@ -1,6 +1,11 @@
 {
- "https://m3u.su/dzsf": 3,
- "https://web.archive.org/web/20251115013832id_/https://raw.githubusercontent.com/smolnp/IPTVru/refs/heads/gh-pages/IPTVstable.m3u8": 2,
- "https://m3u.su/dzkg": 1,
- "https://m3u.su/dzk": 1
+ "https://m3u.su/dzsf": 4,
+ "https://web.archive.org/web/20251115013832id_/https://raw.githubusercontent.com/smolnp/IPTVru/refs/heads/gh-pages/IPTVstable.m3u8": 3,
+ "https://ncdn.site/free-playlist.m3u": 1,
+ "https://iptv-org.github.io/iptv/subdivisions/de-by.m3u": 1,
+ "https://raw.githubusercontent.com/slava-67/TV/IPTV/avto-full.m3u": 1,
+ "https://raw.githubusercontent.com/slava-67/TV/IPTV/tva5.m3u": 1,
+ "https://raw.githubusercontent.com/slava-67/TV/IPTV/kinofilm.m3u": 1,
+ "http://kinowalk.hopto.org/kinowalk_live": 1,
+ "http://kinowalk.hopto.org/kinopro_live": 1
 }
