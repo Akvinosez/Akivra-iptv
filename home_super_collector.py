@@ -305,7 +305,7 @@ def _discover_tg_channels_from_web() -> list[str]:
     if serper_key:
         for q in web_qs[:2]:
             try:
-                payload = json.dumps({"q": q, "num": 30}).encode("utf-8")
+                payload = json.dumps({"q": q, "num": 10}).encode("utf-8")
                 req = urllib.request.Request(
                     "https://google.serper.dev/search",
                     data=payload,
@@ -416,7 +416,7 @@ async def _collect_telegram_async(add_url) -> None:
         print("[Telethon] нет TG_API_ID/TG_API_HASH или сессии (TG_SESSION_STRING / файла) — пропускаем")
         return
 
-    channels: list[str] = ["strbypas"]
+    channels: list[str] = ["strbypass"]
     if TG_CHANNELS_FILE.exists():
         for line in TG_CHANNELS_FILE.read_text(encoding="utf-8", errors="ignore").splitlines():
             h = _normalize_tg_handle(line)
@@ -438,11 +438,17 @@ async def _collect_telegram_async(add_url) -> None:
         ch_links = 0
         entity = await client.get_entity(ch)
         async for msg in client.iter_messages(entity, limit=msg_limit):
+            text_urls: list[str] = []
             if msg.message:
-                for u in extract_urls(msg.message):
-                    add_url(u)
-                    links_found += 1
-                    ch_links += 1
+                text_urls.extend(extract_urls(msg.message))
+            for ent_m in getattr(msg, "entities", None) or []:
+                eu = getattr(ent_m, "url", None)
+                if eu:
+                    text_urls.extend(extract_urls(eu))
+            for u in dict.fromkeys(text_urls):
+                add_url(u)
+                links_found += 1
+                ch_links += 1
                 for m in TG_MENTION_RE.findall(msg.message):
                     if m.lower() not in TG_BAD_HANDLES:
                         discovered_mentions.append(m)
@@ -510,7 +516,7 @@ async def _collect_telegram_async(add_url) -> None:
         # 2. Сканируем текущие каналы из tg_channels.txt (топ-25 глубже по 40 постов, остальные по 20)
         for idx_c, ch in enumerate(channels[:MAX_TG_CHANNELS]):
             try:
-                lim = 40 if idx_c < 25 else 20
+                lim = 60 if idx_c < 25 else 25
                 cf, cl, ent = await scan_channel(client, ch, msg_limit=lim)
                 channel_yield[ch.lower()] = cf * 5 + cl
                 if (cf > 0 or cl > 0) and ent is not None:
@@ -518,13 +524,19 @@ async def _collect_telegram_async(add_url) -> None:
                 await asyncio.sleep(0.7)
             except (UsernameInvalidError, UsernameNotOccupiedError, ChannelPrivateError) as e:
                 print(f"[Telethon] удаляем недоступный канал {ch}: {type(e).__name__}")
-                if ch.lower() != "strbypas":
+                if ch.lower() != "strbypass":
                     dead_handles.add(ch.lower())
             except FloodWaitError as fw:
                 print(f"[Telethon] FloodWait {fw.seconds}s — аккуратно завершаем цикл")
                 break
             except Exception as e:
-                print(f"[Telethon] пропущен {ch}: {e}")
+                msg_e = str(e)
+                if "No user has" in msg_e or "Cannot find any entity" in msg_e:
+                    print(f"[Telethon] удаляем несуществующий канал {ch}")
+                    if ch.lower() != "strbypass":
+                        dead_handles.add(ch.lower())
+                else:
+                    print(f"[Telethon] пропущен {ch}: {e}")
 
         # 3. Масштабный безопасный сбор кандидатов из 5 источников (без подписки!)
         known_low = {c.lower() for c in channels} | dead_handles
@@ -551,7 +563,7 @@ async def _collect_telegram_async(add_url) -> None:
             try:
                 recs = await client(functions.channels.GetChannelRecommendationsRequest(channel=ent))
                 for chat in getattr(recs, "chats", []) or []:
-                    if getattr(chat, "broadcast", False):
+                    if getattr(chat, "broadcast", False) or getattr(chat, "megagroup", False):
                         add_cand(getattr(chat, "username", "") or "", getattr(chat, "title", "") or "")
                 await asyncio.sleep(1.5)
             except FloodWaitError as fw:
@@ -567,7 +579,7 @@ async def _collect_telegram_async(add_url) -> None:
             try:
                 res = await client(functions.contacts.SearchRequest(q=q, limit=20))
                 for chat in getattr(res, "chats", []) or []:
-                    if getattr(chat, "broadcast", False):
+                    if getattr(chat, "broadcast", False) or getattr(chat, "megagroup", False):
                         add_cand(getattr(chat, "username", "") or "", getattr(chat, "title", "") or "")
                 await asyncio.sleep(1.8)
             except FloodWaitError as fw:
