@@ -50,6 +50,7 @@ CATEGORIES_FILE = Path("categories.json")
 TV_STRIKES_FILE = Path(".tv_strikes.json")
 TV_VERIFIED_FILE = Path(".tv_verified_at.json")
 SOURCE_STATS_FILE = Path(".source_stats.json")
+LOCAL_SOURCES_DIR = Path("local_sources")
 
 MAX_MIRRORS_PER_CHANNEL = 6
 MAX_SOURCES_TO_SCAN = 120
@@ -1748,6 +1749,38 @@ def main() -> None:
     source_stats = {u: v for u, v in source_stats.items() if u in all_links_set}
     SOURCE_STATS_FILE.write_text(json.dumps(source_stats, ensure_ascii=False, indent=1), encoding="utf-8")
 
+    # Также автоматически подхватываем локальные .m3u/.m3u8 файлы из local_sources/ (Telegram Telethon и ручные файлы)
+    if LOCAL_SOURCES_DIR.exists():
+        local_files = [
+            p for p in LOCAL_SOURCES_DIR.iterdir()
+            if p.is_file() and p.name.lower().endswith((".m3u", ".m3u8", ".m3u.gz"))
+        ]
+        if local_files:
+            local_cnt = 0
+            for lf in local_files:
+                try:
+                    raw_b = lf.read_bytes()
+                    if lf.name.lower().endswith(".gz"):
+                        raw_b = gzip.decompress(raw_b)
+                    body = raw_b.decode("utf-8", errors="ignore")
+                    for entry in parse_m3u(body):
+                        if not is_russian_or_cis_channel(entry.name, entry.group):
+                            continue
+                        if is_vod_entry(entry.name, entry.group, entry.url):
+                            continue
+                        if is_wrong_region_or_tz(entry.name, entry.group):
+                            continue
+                        k = canon_key(entry.name)
+                        if len(k) < 2:
+                            continue
+                        bucket = discovered_by_key.setdefault(k, [])
+                        if len(bucket) < 12 and all(x.url != entry.url for x in bucket):
+                            bucket.append(entry)
+                            local_cnt += 1
+                except Exception:
+                    continue
+            print(f"[LocalSources] обработано локальных файлов: {len(local_files)}, добавлено кандидатов: {local_cnt}")
+
     print(f"Собрано уникальных каналов-кандидатов: {len(discovered_by_key)}")
 
     # В каждом ведре кандидатов сначала ставим потоки с архивом
@@ -2125,11 +2158,32 @@ def main() -> None:
         encoding="utf-8",
     )
 
-    print(
+    summary_msg = (
         f"Готово! Аудит: вылечено {arch_healed + live_healed}, HD-апгрейд {arch_upgraded + live_upgraded}, удалено {arch_removed + live_removed} | Повышено в архив: {promoted} | Новых (TV-OK): +{added_archive} (архив), "
         f"+{added_live} (live) | Отсеяно на TV-проверке: {tv_rejected} | Пересечений: 0 | Категорий: {len(categories)} | "
         f"Каналов в reserve_pool.json: {len(reserve_pool)}"
     )
+    print(summary_msg)
+
+    tg_bot = os.environ.get("TG_BOT_TOKEN", "").strip()
+    tg_chat = os.environ.get("TG_CHAT_ID", "").strip()
+    if tg_bot and tg_chat:
+        try:
+            tg_text = (
+                f"📺 Akivra-IPTV обновлён!\n"
+                f"• Архив: {len(archive_entries)} | Live: {len(live_entries)} | Всего: {len(archive_entries) + len(live_entries)}\n"
+                f"• Вылечено: {arch_healed + live_healed} | HD-апгрейд: {arch_upgraded + live_upgraded} | Удалено: {arch_removed + live_removed}\n"
+                f"• Новых TV-OK: +{added_archive} (архив), +{added_live} (live)"
+            )
+            req = urllib.request.Request(
+                f"https://api.telegram.org/bot{tg_bot}/sendMessage",
+                data=json.dumps({"chat_id": tg_chat, "text": tg_text}).encode("utf-8"),
+                headers={"Content-Type": "application/json"},
+                method="POST",
+            )
+            urllib.request.urlopen(req, timeout=10).read()
+        except Exception as e:
+            print(f"[TG-Notify] не удалось отправить отчёт: {e}")
 
 
 if __name__ == "__main__":
