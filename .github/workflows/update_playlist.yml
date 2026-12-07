@@ -17,25 +17,36 @@ concurrency:
 
 jobs:
   heal-and-update:
-    runs-on: ubuntu-latest
+    runs-on: self-hosted
+    timeout-minutes: 45
+    defaults:
+      run:
+        shell: bash
+    env:
+      PYTHONUTF8: "1"
+      PYTHONIOENCODING: "utf-8"
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Set up Python
-        uses: actions/setup-python@v5
-        with:
-          python-version: '3.12'
+      - name: Check local Python & ffprobe (Windows Self-Hosted)
+        run: |
+          PY=$(command -v python || command -v python3)
+          echo "Python: $("$PY" --version)"
+          ffprobe -version | head -n 1 || echo "ffprobe не найден в PATH"
 
       - name: Smart self-heal (stub detector + quarantine + resurrection + README status)
         run: |
-          python3 -u - << 'EOF'
+          PY=$(command -v python || command -v python3)
+          "$PY" -u - << 'EOF'
           import gzip
           import hashlib
           import json
           import os
           import re
+          import shutil
           import ssl
+          import subprocess
           import threading
           import time
           import urllib.error
@@ -71,6 +82,7 @@ jobs:
           ]
 
           TIMEOUT = 3.0
+          MAX_TOTAL_PROBE_TIME = 4.0
           DOWNLOAD_TIMEOUT = 8.0
           WORKERS = 100
           DEAD_DOMAIN_FAIL_LIMIT = 25
@@ -81,8 +93,8 @@ jobs:
           HEADERS_WINK = {"User-Agent": "WINK"}
           STRICT_SSL = ssl.create_default_context()
           BAD_CODECS = ("av01", "vp09", "vp9", "hev1", "hvc1")
-          BAD_DOMAINS = ("af-stream.com", "af-play.com", "antifriz")
-          STUB_WORDS = ("expired", "zaglushka", "nosignal", "no_signal", "subscription", "/stub", "stub.", "/ban.", "blocked.")
+          BAD_DOMAINS = ("af-stream.com", "af-play.com", "antifriz", "cinerama.uz")
+          STUB_WORDS = ("expired", "zaglushka", "nosignal", "no_signal", "subscription", "subscribe", "no_access", "nosub", "/stub", "stub.", "/ban.", "blocked.", "dummy", "limit_exceeded")
 
           dom_lock = threading.Lock()
           dom_fails = defaultdict(int)
@@ -215,7 +227,9 @@ jobs:
           def apply_category(ext: str, url: str):
               old_cat = _attr(ext, "group-title")
               name = get_name(ext)
-              if old_cat and old_cat in KNOWN_CATEGORIES:
+              if any(k in name.lower() for k in ADULT_KW):
+                  new_cat = "18+"
+              elif old_cat and old_cat in KNOWN_CATEGORIES:
                   new_cat = old_cat
               else:
                   new_cat = recategorize(name, old_cat, url)
@@ -235,17 +249,22 @@ jobs:
               cp = c.find(",", lq + 1) if lq != -1 else c.find(",")
               return c[cp + 1:].strip() if cp != -1 else ""
 
+          _CYR_TRANS = str.maketrans({"ё": "е", "і": "и", "ї": "и", "є": "е", "ґ": "г", "ў": "у"})
+
           def canon_key(name: str) -> str:
-              nl = name.lower().replace("х", "x")
+              nl = name.lower().translate(_CYR_TRANS).replace("х", "x")
               has_plus1 = bool(re.search(r"\+1\b", nl))
               n = re.sub(r"\+1\b", "", nl)
               n = re.sub(r"\s*\([^)]*\)", " ", n)
               n = re.sub(r"\b(hd|fhd|uhd|4k|sd|fd|orig|original|tv|тв|канал|ru|rus|plus|плюс)\b", "", n)
-              n = re.sub(r"[^a-zа-яё0-9]+", "", n)
+              n = re.sub(r"[^a-zа-я0-9]+", "", n)
               aliases = {
-                  "5": "пятый", "1": "первый", "твц": "твцентр",
+                  "5": "пятыйканал", "пятый": "пятыйканал",
+                  "1": "первыйканал", "первый": "первыйканал",
+                  "твц": "твцентр",
                   "россиякультура": "россияк", "культура": "россияк",
                   "3": "тв3", "стслав": "стсlove",
+                  "матч": "матчтв", "рен": "рентв",
               }
               n = aliases.get(n, n)
               return f"{n}_p1" if (n and has_plus1) else n
@@ -267,6 +286,43 @@ jobs:
 
           def is_token_url(url: str) -> bool:
               return bool(source_key(url)[1]) or any(t in url.lower() for t in ("token=", "hash=", "/~", "/iptv/"))
+
+          SAMARA_KEEP_KW = (
+              "самара", "самарск", "тольятти", "сызрань", "губерния", "скат",
+              "гис", "лада-медиа", "лада медиа", "новокуйбышевск", "жигулевск", "жигулёвск",
+          )
+          WRONG_TZ_RE = re.compile(
+              r"(?:(?<!\d)\s*[\(\[]?(?:мск|msk|utc|gmt)?\s*\+(?:[2-9]|1[0-2])[\)\]]?(?=\s|$|\()|"
+              r"\s*[\(\[]\s*(?:владивосток|хабаровск|магадан|камчатка|сахалин|якутск|иркутск|"
+              r"красноярск|томск|новосибирск|омск|барнаул|кемерово|уфа|екатеринбург|пермь|"
+              r"челябинск|тюмень|сургут|нижневартовск|калининград|урал|сибирь|дальний восток)\s*[\)\]])",
+              re.I,
+          )
+
+          UNWANTED_TAG_RE = re.compile(
+              r"[\(\[]\s*(?:not\s*24/7|geo-?blocked|offline|test)\s*[\)\]]",
+              re.I,
+          )
+          EPG_HEADER = '#EXTM3U url-tvg="http://epg.one/epg2.xml.gz" tvg-shift=0'
+
+          def is_wrong_region_or_tz(name: str, cat: str = "") -> bool:
+              nl = f" {(name or '').lower()} "
+              cl = (cat or "").strip()
+              if UNWANTED_TAG_RE.search(name or ""):
+                  return True
+              if cl == "Веб-камеры" or any(k in nl for k in WEBCAM_KW):
+                  return True
+              if any(k in nl for k in SAMARA_KEEP_KW):
+                  return False
+              if WRONG_TZ_RE.search(name or ""):
+                  return True
+              if cl == "Региональные РФ":
+                  return True
+              if "уральские пельмени" in nl or "москва 24" in nl:
+                  return False
+              if "белогорь" in nl or any(k in nl for k in REGIONS_RF_KW):
+                  return True
+              return False
 
           def is_tizen_ok(url: str) -> bool:
               u = url.lower()
@@ -326,7 +382,7 @@ jobs:
 
           def bad_hls(txt: str, check_endlist: bool) -> bool:
               up = txt.upper()
-              if "#EXT-X-KEY" in up:
+              if "#EXT-X-KEY" in up or "#EXT-X-MAP" in up:
                   return True
               if check_endlist and "#EXT-X-ENDLIST" in up:
                   return True
@@ -334,6 +390,48 @@ jobs:
                   if any(b in m.group(1).lower() for b in BAD_CODECS):
                       return True
               return False
+
+          FFPROBE_BIN = shutil.which("ffprobe")
+          TV_ALLOWED_CODECS = {"h264", "mpeg2video"}
+          TV_SAFE_PIX_FMTS = {"yuv420p", "yuvj420p", "nv12"}
+
+          def ffprobe_tizen_ok(url: str) -> bool:
+              """Быстрая проверка кодека замены через ffprobe (отсекает HEVC 10-bit и AV1/VP9 для Samsung Tizen)."""
+              if not FFPROBE_BIN:
+                  return True
+              try:
+                  proc = subprocess.run(
+                      [
+                          FFPROBE_BIN, "-v", "error",
+                          "-user_agent", (HEADERS_WINK["User-Agent"] if "ngenix.net" in url.lower() else HEADERS_DEFAULT["User-Agent"]),
+                          "-rw_timeout", "6000000",
+                          "-analyzeduration", "2500000",
+                          "-probesize", "1200000",
+                          "-select_streams", "v:0",
+                          "-show_entries", "stream=codec_name,pix_fmt,width,height",
+                          "-of", "json",
+                          url,
+                      ],
+                      capture_output=True, text=True, timeout=8,
+                  )
+                  if proc.returncode != 0 or not proc.stdout.strip():
+                      return False
+                  streams = json.loads(proc.stdout).get("streams") or []
+                  if not streams:
+                      return False
+                  vs = streams[0]
+                  vcodec = str(vs.get("codec_name", "")).lower()
+                  pix = str(vs.get("pix_fmt", "")).lower()
+                  h = int(vs.get("height") or 0)
+                  if vcodec not in TV_ALLOWED_CODECS:
+                      return False
+                  if pix and pix not in TV_SAFE_PIX_FMTS:
+                      return False
+                  if h < 240:
+                      return False
+                  return True
+              except Exception:
+                  return False
 
           def parse_hls_quality(txt: str):
               max_h, max_bw = 0, 0
@@ -422,6 +520,8 @@ jobs:
                       dom_ok[dom] += 1
 
                   elapsed = time.monotonic() - t0
+                  if elapsed > MAX_TOTAL_PROBE_TIME:
+                      raise ValueError("too slow")
                   seg_dt = max(0.03, time.monotonic() - t_seg0)
                   kbps = (len(seg_data) / 1024.0) / seg_dt
 
@@ -457,6 +557,8 @@ jobs:
           reserve_pool = defaultdict(list)
           seen_pair = set()
 
+          tv_verified_urls = set()
+
           def add_to_pool(entries):
               cnt = 0
               for ext, _, u in entries:
@@ -490,6 +592,8 @@ jobs:
                               if not _ck or (_ck, _u) in seen_pair:
                                   continue
                               seen_pair.add((_ck, _u))
+                              if _m.get("tv_verified"):
+                                  tv_verified_urls.add(_u)
                               reserve_pool[_ck].append((bool(_m.get("has_archive", False)), _u))
                               _rp_added += 1
                   print(f"Резерв из reserve_pool.json: +{_rp_added} проверенных зеркал.")
@@ -530,7 +634,16 @@ jobs:
                   return murl, []
 
           ok_sources = 0
-          if mirror_urls:
+          links_loaded = False
+
+          def ensure_links_loaded():
+              global ok_sources, links_loaded
+              if links_loaded:
+                  return
+              links_loaded = True
+              if not mirror_urls:
+                  return
+              print(f"Докачиваю {len(mirror_urls)} источников из links.txt для невылеченных каналов...")
               total_from_links = 0
               with ThreadPoolExecutor(max_workers=25) as ex:
                   for _, entries in ex.map(download_source, mirror_urls):
@@ -539,7 +652,10 @@ jobs:
                           total_from_links += add_to_pool(entries)
               print(f"Из links.txt ответило {ok_sources}/{len(mirror_urls)} источников: +{total_from_links} новых зеркал.")
 
-          print(f"Итого в резервном пуле: {len(reserve_pool)} уникальных каналов.\n")
+          if len(reserve_pool) < 300:
+              ensure_links_loaded()
+
+          print(f"Итого в быстром резервном пуле: {len(reserve_pool)} уникальных каналов.\n")
 
           # 2. Обрабатываем целевые плейлисты: проверка -> заглушки -> лечение -> воскрешение
           new_strikes = {}
@@ -556,9 +672,15 @@ jobs:
                   raw_text = f.read()
 
               first_line = next((l.strip() for l in raw_text.splitlines() if l.strip()), "")
-              header = first_line if first_line.startswith("#EXTM3U") else "#EXTM3U"
+              header = EPG_HEADER
               parsed = parse_m3u_entries(raw_text)
-              entries = [(i, ext, extras, url) for i, (ext, extras, url) in enumerate(parsed)]
+              filtered_parsed = [
+                  (ext, extras, url) for ext, extras, url in parsed
+                  if not is_wrong_region_or_tz(get_name(ext), _attr(ext, "group-title"))
+              ]
+              if len(filtered_parsed) != len(parsed):
+                  print(f"  [Регион/пояс] отфильтровано чужих регионов/поясов в {fn}: {len(parsed) - len(filtered_parsed)}")
+              entries = [(i, ext, extras, url) for i, (ext, extras, url) in enumerate(filtered_parsed)]
               print(f"--- Проверяю {fn} ({len(entries)} каналов) ---")
 
               # Проход 1: проверка текущих ссылок + сбор хэшей сегментов
@@ -626,13 +748,17 @@ jobs:
                   best_url = None
                   best_score = -1.0
 
-                  for is_arch, alt_url in alts:
+                  # Для архивного плейлиста берём строго архивные зеркала; приоритет — tv_verified (токенные и открытые на равных)
+                  eligible = [x for x in alts if not prefer_archive or x[0]]
+                  sorted_alts = sorted(eligible, key=lambda x: (x[1] not in tv_verified_urls, not x[0]))
+                  for is_arch, alt_url in sorted_alts[:8]:
                       if alt_url == url:
                           continue
                       a_st, a_sc, _ = probe_stream(alt_url, is_arch, prefer_archive, allow_403=False)
                       if a_st == "ok" and a_sc > best_score:
-                          best_score = a_sc
-                          best_url = alt_url
+                          if alt_url in tv_verified_urls or ffprobe_tizen_ok(alt_url):
+                              best_score = a_sc
+                              best_url = alt_url
 
                   if best_url:
                       new_extras = [x for x in extras if not x.startswith("#EXTVLCOPT:http-user-agent=")]
@@ -642,12 +768,35 @@ jobs:
                   return (idx, "unhealed", ext, extras, url, reason)
 
               if need_heal:
+                  first_pass_unhealed = []
                   with ThreadPoolExecutor(max_workers=WORKERS) as ex:
                       futs = [ex.submit(heal_one, item) for item in need_heal]
-                      done = 0
                       for f in as_completed(futs):
-                          done += 1
                           idx, res_st, ext, extras, url, reason = f.result()
+                          if res_st == "healed":
+                              ck = canon_key(get_name(ext))
+                              kept.append((idx, ext, extras, url))
+                              healed_cnt += 1
+                              if ck:
+                                  kept_cks.add(ck)
+                                  global_active_cks.add(ck)
+                                  removed.pop(f"{fn}::{ck}", None)
+                          else:
+                              first_pass_unhealed.append((idx, ext, extras, url, reason))
+
+                  if first_pass_unhealed and not links_loaded:
+                      ensure_links_loaded()
+                      final_results = []
+                      with ThreadPoolExecutor(max_workers=WORKERS) as ex:
+                          for f in as_completed([ex.submit(heal_one, it) for it in first_pass_unhealed]):
+                              final_results.append(f.result())
+                  else:
+                      final_results = [(idx, "unhealed", ext, extras, url, reason) for idx, ext, extras, url, reason in first_pass_unhealed]
+
+                  if True:
+                      done = len(need_heal) - len(final_results)
+                      for idx, res_st, ext, extras, url, reason in final_results:
+                          done += 1
                           ck = canon_key(get_name(ext))
                           if res_st == "healed":
                               kept.append((idx, ext, extras, url))
@@ -753,6 +902,23 @@ jobs:
               print(f"[OK] {fn}: было {len(entries)} | осталось {len(kept)} | вылечено: {healed_cnt} | воскрешено: {revived_cnt} | карантин: {quarantined_cnt} | удалено: {dead_cnt}\n")
               readme_rows.append((fn, len(kept), healed_cnt, revived_cnt, quarantined_cnt, dead_cnt))
 
+          # 2.5. Собираем единый плейлист tv_all_ottplay.m3u: сначала ВСЕ каналы с архивом, затем без архива
+          combined_out = [EPG_HEADER]
+          combined_cnt = 0
+          for src_fn in ("tv_archive_ottplay.m3u", "tv_live_only_ottplay.m3u"):
+              if not os.path.exists(src_fn):
+                  continue
+              with open(src_fn, "r", encoding="utf-8", errors="replace") as sf:
+                  for ext_l, exs_l, u_l in parse_m3u_entries(sf.read()):
+                      combined_out.append(ext_l)
+                      for x_l in exs_l:
+                          combined_out.append(x_l)
+                      combined_out.append(u_l)
+                      combined_cnt += 1
+          with open("tv_all_ottplay.m3u", "w", encoding="utf-8") as cf:
+              cf.write("\n".join(combined_out) + "\n")
+          print(f"[OK] tv_all_ottplay.m3u собран: {combined_cnt} каналов (сначала архив, затем live).")
+
           with open(STRIKES_FILE, "w", encoding="utf-8") as f:
               json.dump(new_strikes, f, ensure_ascii=False, indent=2)
           with open(REMOVED_FILE, "w", encoding="utf-8") as f:
@@ -771,6 +937,9 @@ jobs:
               "| Плейлист | Каналов | Вылечено | Воскрешено | Карантин | Удалено | Прямая ссылка |",
               "|---|---:|---:|---:|---:|---:|---|",
           ]
+          if combined_cnt:
+              all_url = f"https://raw.githubusercontent.com/{REPO_SLUG}/main/tv_all_ottplay.m3u"
+              md.append(f"| `tv_all_ottplay.m3u` (**Единый: архив → live**) | {combined_cnt} | — | — | — | — | [Raw]({all_url}) |")
           for fn, cnt, h_cnt, r_cnt, q_cnt, d_cnt in readme_rows:
               raw_url = f"https://raw.githubusercontent.com/{REPO_SLUG}/main/{fn}"
               md.append(f"| `{fn}` | {cnt} | {h_cnt} | {r_cnt} | {q_cnt} | {d_cnt} | [Raw]({raw_url}) |")
@@ -795,7 +964,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add tv_archive_ottplay.m3u tv_live_only_ottplay.m3u samara_region_archive_ottplay.m3u .dead_strikes.json .removed_channels.json README.md 2>/dev/null || true
+          git add tv_all_ottplay.m3u tv_archive_ottplay.m3u tv_live_only_ottplay.m3u samara_region_archive_ottplay.m3u .dead_strikes.json .removed_channels.json README.md 2>/dev/null || true
           if ! git diff --staged --quiet; then
             git commit -m "Auto-heal OTT-Play FOSS playlists"
             git pull --rebase --autostash origin main

@@ -16,9 +16,10 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  discover-and-expand:
+  # 1. ПОИСК: крутится в облаке GitHub (США) — свободно обходит Telegram, Pastebin, GitHub, GitLab, Codeberg, Bitbucket без VPN
+  mega-discovery:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 20
 
     steps:
       - name: Checkout repository
@@ -29,38 +30,79 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: Ensure ffprobe (ffmpeg) is available for strict TV check
-        run: |
-          if ! command -v ffprobe >/dev/null 2>&1 || ! command -v ffmpeg >/dev/null 2>&1; then
-            sudo apt-get update && sudo apt-get install -y --no-install-recommends ffmpeg
-          fi
-          ffprobe -version | head -n 1
-
-      - name: Run Mega-Discovery (8 sources + validation)
+      - name: Run Mega-Discovery (MAX 14 sources + 24 Serper queries)
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GH_PAT: ${{ secrets.GH_PAT }}
           SERPER_KEY: ${{ secrets.SERPER_KEY }}
-        run: python3 mega_discovery.py --max 40
+        run: python3 -u mega_discovery.py --max 100
 
-      - name: Expand channels, LLM category editor & reserve pool
+      - name: Commit discovered sources
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          for f in links.txt .discovered_repos.json .dead_sources.json; do
+            [ -f "$f" ] && git add "$f"
+          done
+          if git diff --cached --quiet; then
+            echo "Новых источников для коммита нет."
+          else
+            git commit -m "Auto (Cloud): mega-discovery links.txt"
+            git pull --rebase --autostash origin main
+            git push
+          fi
+
+  # 2. ПРОВЕРКА И СБОРКА: крутится на домашнем Windows-ПК БЕЗ VPN — 100% проверка под ваш домашний интернет и ТВ
+  expand-and-verify:
+    needs: mega-discovery
+    if: always()
+    runs-on: self-hosted
+    timeout-minutes: 90
+    defaults:
+      run:
+        shell: bash
+
+    env:
+      PYTHONUTF8: "1"
+      PYTHONIOENCODING: "utf-8"
+      TV_VERIFY_WORKERS: "12"
+
+    steps:
+      - name: Checkout latest repository (with fresh links.txt)
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Check local Python & ffmpeg (Windows Self-Hosted)
+        run: |
+          PY=$(command -v python || command -v python3)
+          echo "Python: $("$PY" --version)"
+          if ! command -v ffprobe >/dev/null 2>&1 || ! command -v ffmpeg >/dev/null 2>&1; then
+            echo "ВНИМАНИЕ: ffmpeg/ffprobe не найдены в PATH! Установите: winget install Gyan.FFmpeg и перезапустите службу раннера."
+            exit 1
+          fi
+          ffprobe -version | head -n 1
+
+      - name: Expand channels, 100% TV audit, LLM categories & combined playlist
         env:
           LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
           LLM_BASE_URL: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions
           LLM_MODEL: gemini-3.1-flash-lite
-        run: python3 expand_and_reserve.py --max-sources 120 --max-new 40
+        run: |
+          PY=$(command -v python || command -v python3)
+          "$PY" -u expand_and_reserve.py --max-sources 150 --max-new 50
 
-      - name: Commit and push updates
+      - name: Commit verified playlists & pool
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          for f in links.txt .discovered_repos.json .dead_sources.json .tv_strikes.json reserve_pool.json categories.json tv_archive_ottplay.m3u tv_live_only_ottplay.m3u; do
+          for f in .tv_strikes.json .tv_verified_at.json .source_stats.json reserve_pool.json categories.json tv_archive_ottplay.m3u tv_live_only_ottplay.m3u tv_all_ottplay.m3u; do
             [ -f "$f" ] && git add "$f"
           done
           if git diff --cached --quiet; then
             echo "Нет изменений для коммита."
           else
-            git commit -m "Auto: mega-discovery + LLM categories + reserve pool"
+            git commit -m "Auto (Home PC): 100% TV audit + LLM categories + combined playlist"
             git pull --rebase --autostash origin main
             git push
           fi
