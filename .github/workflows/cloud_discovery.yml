@@ -1,0 +1,58 @@
+name: Cloud Mega-Discovery (US, no RU blocks)
+
+on:
+  schedule:
+    # Запускается за 20 минут ДО домашнего ПК (по Самаре UTC+4):
+    # Будни: 10:17 и 14:17 Самара -> 06:17 и 10:17 UTC
+    - cron: '17 6,10 * * 1-5'
+    # Выходные: 03:53 Самара (суббота/воскресенье) -> 23:53 UTC (пятница/суббота)
+    - cron: '53 23 * * 5,6'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  # Своя отдельная очередь для облака + автоотмена, если прошлый облачный запуск залип
+  group: akivra-cloud-discovery
+  cancel-in-progress: true
+
+jobs:
+  cloud-discovery:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Run Mega-Discovery in US Cloud (14 sources)
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_PAT: ${{ secrets.GH_PAT }}
+          SERPER_KEY: ${{ secrets.SERPER_KEY }}
+        run: python3 -u mega_discovery.py --max 100
+
+      - name: Mark cloud discovery timestamp & push
+        run: |
+          date -u +%s > .last_cloud_discovery
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          for f in links.txt .discovered_repos.json .dead_sources.json .last_cloud_discovery; do
+            [ -f "$f" ] && git add "$f"
+          done
+          if git diff --cached --quiet; then
+            echo "Нет изменений для коммита."
+          else
+            git commit -m "Auto (US Cloud): mega-discovery links.txt"
+            for attempt in 1 2 3; do
+              git pull --rebase -X ours --autostash origin main || (git rebase --abort 2>/dev/null || true)
+              if git push; then break; fi
+              sleep 5
+            done
+          fi
