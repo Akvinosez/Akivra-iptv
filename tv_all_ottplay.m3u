@@ -1045,6 +1045,18 @@ http://l7yc3pim.alfalt.fun/iptv/N8XCZUBS8ZU8C6DXVU5MW58Z/14173/index.m3u8
 http://6blz5c3f.virelloso.top/iptv/BL23R8K282QAY4D2U49CYBDW/31618/index.m3u8
 #EXTINF:0 group-title="Кинозалы и марафоны" tvg-name="Yosso TV Science",Yosso TV Science
 http://l7yc3pim.alfalt.fun/iptv/N8XCZUBS8ZU8C6DXVU5MW58Z/31617/index.m3u8
+#EXTINF:0 group-title="Кинозалы и марафоны" tvg-id="movi" tvg-name="Вселенная DC",Вселенная DC
+https://bl.rutube.ru/livestream/31cd70d4054fbbde3b169d9a6972515c/index.m3u8?s=D9ZInOiIQpGcfQ0pXHjaUQ&e=2092824603&scheme=https
+#EXTINF:0 group-title="Кинозалы и марафоны" tvg-logo="https://i.pinimg.com/736x/f6/52/c6/f652c68dba9c7266c85651afe8657901.jpg" tvg-name="ВСЕЛЕННАЯ ГАРРИ ПОТТЕРА",ВСЕЛЕННАЯ ГАРРИ ПОТТЕРА
+https://bl.rutube.ru/livestream/f6a3656e5ef574982994ddf2e5003341/index.m3u8?s=N6pIx7Fi--1aRyMicxiNYA&e=2087898209&scheme=https
+#EXTINF:0 group-title="Кинозалы и марафоны" tvg-logo="https://pic.rtbcdn.ru/video/2026-09-22/c4/b5/c4b5532615d00561704f79b6ca6ed7c1.jpg?width=500" tvg-name="ВСЕЛЕННАЯ РИКА И МОРТИ",ВСЕЛЕННАЯ РИКА И МОРТИ
+https://bl.rutube.ru/livestream/478a825bfd784e1e9de08ceceb3d2121/index.m3u8?s=ahuXGeS6k7qpWvoUD8XSmA&e=2089561706&scheme=https
+#EXTINF:0 group-title="Фильмы (VOD)" tvg-id="movi" tvg-name="Властелин колец",Властелин колец
+https://bl.rutube.ru/livestream/6f99d2a36810a41acc8f66af25441ae3/index.m3u8?s=Jk8ag4TttC8bMy1ll8DOQg&e=2092824603&scheme=https
+#EXTINF:0 group-title="Фильмы (VOD)" tvg-name="Врангель 29",Врангель 29
+http://city.vtvn.ru:88/hls_65_35/stream_65_35.m3u8
+#EXTINF:0 group-title="Фильмы (VOD)" tvg-name="Врангель 9",Врангель 9
+http://city.vtvn.ru:88/hls_65_12/stream_65_12.m3u8
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://pic.rtbcdn.ru/video/2025-05-21/2c/25/2c25171d4e63a9724c52e651b49a1ab6.jpg" tvg-name="Да здравствует Цезарь! (2016)",Да здравствует Цезарь! (2016)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
 https://river-4-417.rtbcdn.ru/hls-vod/iUaAk30qvWFHRjv0xJHjAQ/1797109030/2688/0x5000039ce838dc35/1b83d7b022b049d8a828bddfb261bd3d.mp4.m3u8?i=3840x2080_13433&streams=v1a1
@@ -1185,6 +1197,8 @@ http://dmi3y-tv.online/hls/multfilm/SPIRIT_NEPOKORNYI.m3u8
 http://dmi3y-tv.online/hls/multfilm/TRIBOGATYRYA_NA_DALNIH_BEREGAH.m3u8
 #EXTINF:0 group-title="Развлекательные и юмор" tvg-id="tvcentr" tvg-logo="https://i.postimg.cc/3Jg421y4/1.jpg" tvg-name="TV ШАНС",TV ШАНС
 https://autopilot.catcast.tv/content/40722/index.m3u8
+#EXTINF:0 group-title="Развлекательные и юмор" tvg-logo="https://i.imgur.com/l5FEP9w.png" tvg-name="ГLAS PLUS",ГLAS PLUS
+http://85.238.112.69:8811/hls_sec/239.0.58.39-.m3u8
 #EXTINF:0 group-title="Развлекательные и юмор" tvg-id="eshe-svaty" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/eshe-svaty/picon.png" tvg-name="ещё Сваты",ещё Сваты
 https://cdn.rostelekom-cdn.sbs/live/72fK66eh5lJAzD5r.m3u8
 #EXTINF:0 group-title="Развлекательные и юмор" tvg-id="eshe-univer" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/eshe-univer/picon.png" tvg-name="ещё Универ",ещё Универ
@@ -1223,12 +1237,24 @@ http://live-tvkrasnodar.cdnvideo.ru/tvkrasnodar2/tvkrasnodarradio/playlist.m3u8
 http://live.stranafm.cdnvideo.ru/stranafm/stranafm_hd.sdp/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9Ny82LzIwMjUgMTo0OToyMyBQTSZoYXNoX3ZhbHVlPTVDZkpPbWo5L3dvM2tqNnQ5dDQvK3c9PSZ2YWxpZG1pbnV0ZXM9NDgw
 #EXTINF:0 group-title="Музыка" tvg-id="tnt-music" tvg-name="ТНТ Music",ТНТ Music
 http://cdn-01.bonus-tv.ru/tntmusic/playlist.m3u8
+#EXTINF:0 group-title="Региональные РФ" tvg-name="ВЕТТА 24",ВЕТТА 24
+https://bl.rutube.ru/livestream/3053eeaecc60e0adef57b81d3498fdd0/index.m3u8?s=8S_Gptvam5xHKr6bfr_CuA&e=2069285063&scheme=https
+#EXTINF:0 group-title="Региональные РФ" tvg-name="Восток ТВ",Восток ТВ
+https://bl.rutube.ru/livestream/da7bcfc0c302a2f0a46f030c9ef8a02b/index.m3u8?s=VoCacC9uCktgvBV956FODA&e=2066519855&scheme=https
+#EXTINF:0 group-title="Региональные РФ" tvg-name="Вся Уфа",Вся Уфа HD
+https://bl.rutube.ru/livestream/5a88a8d75565c5cdebeb11d87bfc61e9/index.m3u8?s=T6taRwAipt9M4x6hxshLlQ&e=2066519788&scheme=https
+#EXTINF:0 group-title="Региональные РФ" tvg-name="ВТК 41 Аргус",ВТК 41 Аргус
+http://4kfp3cm483g.a.trbcdn.net/livemaster/753nqiuemp_VTC-41/tracks-v1a1/mono.m3u8
+#EXTINF:0 group-title="Региональные РФ" tvg-name="Глазов 2",Глазов 2
+http://91.210.192.74:8081/hls/192502/96005cb302ad71f01749/playlist.m3u8
 #EXTINF:0 group-title="Религиозные" tvg-name="Taivas TV7 (Финляндия)",Taivas TV7 (Финляндия)
 http://vod.tv7.fi:1935/tv7-fi/tv7-fi.stream_720p/playlist.m3u8
 #EXTINF:0 group-title="Религиозные" tvg-name="TV ХРАМ",TV ХРАМ
 https://vod1.laki.eu/live/hram/index.m3u8
 #EXTINF:0 group-title="Религиозные" tvg-name="Yosso TV Союзмульт",Yosso TV Союзмульт
 http://dtfcw0dz.vexiumis.top/iptv/QL63XCPSAXD83XW54XEES2PB/14178/index.m3u8
+#EXTINF:0 group-title="Религиозные" tvg-name="Глас",Глас
+http://85.238.112.69:8811/hls_sec/239.0.4.18-.m3u8
 #EXTINF:0 group-title="Религиозные" tvg-name="ТВ МАНА ВАШ",ТВ МАНА ВАШ
 https://w1.manasat.com/tvmana-leste/tvmana-leste/chunklist.m3u8
 #EXTINF:0 group-title="Религиозные" tvg-name="Три Ангела",Три Ангела SD
@@ -1269,36 +1295,10 @@ http://streaming10.huberwebmedia.at/LiveApp/streams/238985177034727564068269.m3u
 http://stream1.panocloud.com/KlagenfurtNeuerPlatz/KlagenfurtNeuerPlatz.stream/playlist.m3u8
 #EXTINF:0 group-title="Другие русские" tvg-name="Брэила Кольцевая развязка",Брэила Кольцевая развязка
 https://digilive.rcs-rds.ro/digilivedge/braila_desktop.stream/index.m3u8
-#EXTINF:0 group-title="Другие русские" tvg-name="ВЕТТА 24",ВЕТТА 24
-https://bl.rutube.ru/livestream/3053eeaecc60e0adef57b81d3498fdd0/index.m3u8?s=8S_Gptvam5xHKr6bfr_CuA&e=2069285063&scheme=https
 #EXTINF:0 group-title="Другие русские" tvg-id="vitebsk" tvg-logo="https://i.imgur.com/qr26qQn.png" tvg-name="Витебск",Витебск SD
 https://live.dc.beltelecom.by/vtv/vitebsk.stream/playlist.m3u8
 #EXTINF:0 group-title="Другие русские" tvg-logo="https://i.imgur.com/lzQsVfn.png" tvg-name="Витрина ТВ",Витрина ТВ HD
 https://live-11cinema.cdnvideo.ru/11cinema/11cinema/playlist.m3u8
-#EXTINF:0 group-title="Другие русские" tvg-id="movi" tvg-name="Властелин колец",Властелин колец
-https://bl.rutube.ru/livestream/6f99d2a36810a41acc8f66af25441ae3/index.m3u8?s=Jk8ag4TttC8bMy1ll8DOQg&e=2092824603&scheme=https
-#EXTINF:0 group-title="Другие русские" tvg-name="Восток ТВ",Восток ТВ
-https://bl.rutube.ru/livestream/da7bcfc0c302a2f0a46f030c9ef8a02b/index.m3u8?s=VoCacC9uCktgvBV956FODA&e=2066519855&scheme=https
-#EXTINF:0 group-title="Другие русские" tvg-name="Врангель 29",Врангель 29
-http://city.vtvn.ru:88/hls_65_35/stream_65_35.m3u8
-#EXTINF:0 group-title="Другие русские" tvg-name="Врангель 9",Врангель 9
-http://city.vtvn.ru:88/hls_65_12/stream_65_12.m3u8
-#EXTINF:0 group-title="Другие русские" tvg-id="movi" tvg-name="Вселенная DC",Вселенная DC
-https://bl.rutube.ru/livestream/31cd70d4054fbbde3b169d9a6972515c/index.m3u8?s=D9ZInOiIQpGcfQ0pXHjaUQ&e=2092824603&scheme=https
-#EXTINF:0 group-title="Другие русские" tvg-logo="https://i.pinimg.com/736x/f6/52/c6/f652c68dba9c7266c85651afe8657901.jpg" tvg-name="ВСЕЛЕННАЯ ГАРРИ ПОТТЕРА",ВСЕЛЕННАЯ ГАРРИ ПОТТЕРА
-https://bl.rutube.ru/livestream/f6a3656e5ef574982994ddf2e5003341/index.m3u8?s=N6pIx7Fi--1aRyMicxiNYA&e=2087898209&scheme=https
-#EXTINF:0 group-title="Другие русские" tvg-logo="https://pic.rtbcdn.ru/video/2026-09-22/c4/b5/c4b5532615d00561704f79b6ca6ed7c1.jpg?width=500" tvg-name="ВСЕЛЕННАЯ РИКА И МОРТИ",ВСЕЛЕННАЯ РИКА И МОРТИ
-https://bl.rutube.ru/livestream/478a825bfd784e1e9de08ceceb3d2121/index.m3u8?s=ahuXGeS6k7qpWvoUD8XSmA&e=2089561706&scheme=https
-#EXTINF:0 group-title="Другие русские" tvg-name="Вся Уфа",Вся Уфа HD
-https://bl.rutube.ru/livestream/5a88a8d75565c5cdebeb11d87bfc61e9/index.m3u8?s=T6taRwAipt9M4x6hxshLlQ&e=2066519788&scheme=https
-#EXTINF:0 group-title="Другие русские" tvg-name="ВТК 41 Аргус",ВТК 41 Аргус
-http://4kfp3cm483g.a.trbcdn.net/livemaster/753nqiuemp_VTC-41/tracks-v1a1/mono.m3u8
-#EXTINF:0 group-title="Другие русские" tvg-logo="https://i.imgur.com/l5FEP9w.png" tvg-name="ГLAS PLUS",ГLAS PLUS
-http://85.238.112.69:8811/hls_sec/239.0.58.39-.m3u8
-#EXTINF:0 group-title="Другие русские" tvg-name="Глазов 2",Глазов 2
-http://91.210.192.74:8081/hls/192502/96005cb302ad71f01749/playlist.m3u8
-#EXTINF:0 group-title="Другие русские" tvg-name="Глас",Глас
-http://85.238.112.69:8811/hls_sec/239.0.4.18-.m3u8
 #EXTINF:0 group-title="Другие русские" tvg-logo="https://pic.rtbcdn.ru/user/d0/24/d02422c0078c8517a1a4c2678a25529b.jpg" tvg-name="Двач",Двач
 https://bl.rutube.ru/livestream/300560a65014ec501a25b1f79df9ad90/index.m3u8?s=gDOhfmWnk0J89LgBtDU-BQ&e=2089560978&scheme=https
 #EXTINF:0 group-title="Другие русские" tvg-name="Дзержинск ТВ",Дзержинск ТВ
