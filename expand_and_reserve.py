@@ -2296,12 +2296,13 @@ def main() -> None:
     live_healed += fast_live_healed
     live_removed += fast_live_removed
 
-    # Rollback Guard: защита от обнуления плейлиста при сетевом сбое раннера GitHub Actions (>60% потерь за 1 прогон)
-    if len(orig_archive_snapshot) >= 30 and len(archive_entries) < int(len(orig_archive_snapshot) * 0.4):
-        print(f"[GUARD] Аварийная защита: архив просел с {len(orig_archive_snapshot)} до {len(archive_entries)} — оставляем прошлую копию!")
+    # Rollback Guard: срабатывает ТОЛЬКО при реальном обрыве интернета (когда выжило <15 архивных или <50 live-каналов),
+    # но НЕ мешает массовой зачистке мёртвых/иностранных/заглушек, если сотни рабочих каналов прошли проверку
+    if len(orig_archive_snapshot) >= 30 and len(archive_entries) < min(15, int(len(orig_archive_snapshot) * 0.15)):
+        print(f"[GUARD] Аварийная защита (обрыв сети): архив просел с {len(orig_archive_snapshot)} до {len(archive_entries)} — оставляем прошлую копию!")
         archive_entries = orig_archive_snapshot
-    if len(orig_live_snapshot) >= 50 and len(live_entries) < int(len(orig_live_snapshot) * 0.4):
-        print(f"[GUARD] Аварийная защита: live просел с {len(orig_live_snapshot)} до {len(live_entries)} — оставляем прошлую копию!")
+    if len(orig_live_snapshot) >= 50 and len(live_entries) < min(50, int(len(orig_live_snapshot) * 0.1)):
+        print(f"[GUARD] Аварийная защита (обрыв сети): live просел с {len(orig_live_snapshot)} до {len(live_entries)} — оставляем прошлую копию!")
         live_entries = orig_live_snapshot
 
     # Вычищаем протухшие токены Circuit Breaker прямо из reserve_pool.json
