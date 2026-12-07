@@ -66,7 +66,7 @@ LLM_BASE_URL = os.environ.get(
     "LLM_BASE_URL",
     "https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
 ).strip()
-LLM_MODEL = os.environ.get("LLM_MODEL", "gemini-2.5-flash").strip()
+LLM_MODEL = os.environ.get("LLM_MODEL", "gemini-3.5-flash-lite").strip()
 
 MAX_TOTAL_CATEGORIES = 25
 MIN_CHANNELS_FOR_NEW_CAT = 5
@@ -665,9 +665,9 @@ def call_llm_json(system_prompt: str, user_prompt: str, timeout: int = 45, _mode
             err_body = e.read().decode("utf-8", errors="ignore")[:300]
         except Exception:
             pass
-        if e.code == 404 and active_model != "gemini-2.5-flash" and "generativelanguage.googleapis.com" in LLM_BASE_URL:
-            print(f"[LLM] модель {active_model} недоступна (404) — пробуем gemini-2.5-flash...")
-            return call_llm_json(system_prompt, user_prompt, timeout=timeout, _model_override="gemini-2.5-flash")
+        if e.code == 404 and active_model != "gemini-3.5-flash-lite" and "generativelanguage.googleapis.com" in LLM_BASE_URL:
+            print(f"[LLM] модель {active_model} недоступна (404) — пробуем gemini-3.5-flash-lite...")
+            return call_llm_json(system_prompt, user_prompt, timeout=timeout, _model_override="gemini-3.5-flash-lite")
         print(f"[LLM] HTTP {e.code} (оставляем текущие категории): {err_body or e}")
         return None
     except json.JSONDecodeError as e:
@@ -1035,11 +1035,139 @@ def normalize_epg_attrs(extinf: str, clean_name: str) -> str:
     return f"{left},{right}"
 
 
+
+# ============================================================
+# УМНАЯ СОРТИРОВКА КАТЕГОРИЙ И КАНАЛОВ ПО ВАЖНОСТИ
+# ============================================================
+CATEGORY_PRIORITY: list[str] = [
+    "Федеральные",
+    "Самара",
+    "Кино и сериалы",
+    "Спорт",
+    "Новости",
+    "Познавательные",
+    "Развлекательные",
+    "Детские и мультфильмы",
+    "4K / UHD",
+    "Кинозалы и марафоны",
+    "Музыка",
+    "Религиозные",
+    "Магазин на диване",
+]
+
+# Флагманские каналы по важности внутри категорий (идут первыми, сначала с архивом)
+TOP_CHANNELS_BY_CAT: dict[str, list[str]] = {
+    "Федеральные": [
+        "первый канал", "россия 1", "матч тв", "нтв", "пятый канал",
+        "россия к", "культура", "россия 24", "карусель", "отр",
+        "тв центр", "твц", "рен тв", "спас", "стс", "домашний",
+        "тв-3", "тв3", "пятница", "звезда", "мир", "тнт", "муз-тв",
+        "ю", "че!", "суббота", "тнт4", "стс love", "2x2", "солнце",
+    ],
+    "Самара": [
+        "самара 24", "губерния", "самара-гис", "самара гис", "скат",
+        "тольятти 24", "лада-медиа", "лада медиа",
+    ],
+    "Кино и сериалы": [
+        "кинопремьера", "кинохит", "киносемья", "киномикс", "киносвидание",
+        "кинокомедия", "киносерия", "мужское кино", "наше новое кино",
+        "родное кино", "дом кино премиум", "дом кино", "мосфильм",
+        "viju+ premiere", "viju+ megahit", "viju+ comedy", "viju+ serial",
+        "viju tv1000 русское", "viju tv1000 action", "viju tv1000",
+        "tv1000 русское кино", "tv1000 action", "tv1000",
+        "amedia premium", "amedia hit", "amedia 1", "amedia 2",
+        "start air", "start world", "kion", "кинотв", "нст",
+    ],
+    "Спорт": [
+        "матч тв", "матч! премьер", "матч премьер",
+        "матч! футбол 1", "матч футбол 1", "матч! футбол 2", "матч футбол 2",
+        "матч! футбол 3", "матч футбол 3", "матч! арена", "матч арена",
+        "матч! игра", "матч игра", "матч! страна", "матч страна",
+        "матч! боец", "матч боец", "кхл prime", "кхл",
+        "eurosport 1", "eurosport 2", "setanta sports 1", "setanta sports 2",
+        "ufc тв", "ufc", "бокс тв", "старт триумф", "старт",
+    ],
+    "Новости": [
+        "россия 24", "известия", "рбк", "москва 24", "мир 24", "euronews", "евроньюс", "rt",
+    ],
+    "Познавательные": [
+        "discovery channel", "discovery", "national geographic", "nat geo wild",
+        "animal planet", "моя планета", "наука", "история", "живая планета",
+        "viasat history", "viasat explore", "viasat nature", "дикий",
+        "охота и рыбалка", "tlc", "hgtv", "rtg",
+    ],
+    "Развлекательные": [
+        "тнт4", "стс love", "суббота", "че!", "ю", "2x2", "квн тв", "сарафан", "анекдот тв",
+    ],
+    "Детские и мультфильмы": [
+        "карусель", "мульт", "мультиландия", "союзмультфильм", "в гостях у сказки",
+        "nickelodeon", "cartoon network", "детский мир", "о!", "мама", "tiji", "gulli",
+    ],
+    "Музыка": [
+        "муз-тв", "тнт music", "ru.tv", "европа плюс тв", "bridge tv",
+        "жара", "mtv", "шансон тв", "ля-минор",
+    ],
+}
+
+
+def build_category_order(categories: dict[str, list[str]]) -> list[str]:
+    """Сортирует категории по важности: главные вверху, «Другие русские» внизу, «18+» строго в самом конце."""
+    tail = {"Другие русские", "18+"}
+    ordered: list[str] = []
+    for c in CATEGORY_PRIORITY:
+        if c in categories and c not in ordered:
+            ordered.append(c)
+    extras = sorted(c for c in categories if c not in ordered and c not in tail)
+    ordered.extend(extras)
+    if "Другие русские" in categories:
+        ordered.append("Другие русские")
+    if "18+" in categories:
+        ordered.append("18+")
+    return ordered
+
+
+def _channel_quality_tier(name: str) -> int:
+    nl = (name or "").lower()
+    if re.search(r"\b(4k|uhd|2160p)\b", nl):
+        return 0
+    if re.search(r"\b(fhd|full\s*hd|1080p?)\b", nl):
+        return 1
+    if re.search(r"\b(hd|720p?)\b", nl):
+        return 2
+    return 3
+
+
+def _channel_flagship_rank(name: str, group: str) -> int:
+    nl = clean_channel_name(name).lower().replace("ё", "е")
+    # Убираем +1 и технические суффиксы для точного сопоставления базового имени канала
+    base = re.sub(r"\s*(?:\+1|\b(?:4k|uhd|fhd|hd|sd|hq|orig|50fps|60fps|hevc)\b)\s*", " ", nl)
+    base = re.sub(r"\s{2,}", " ", base).strip(" -|")
+    top_list = TOP_CHANNELS_BY_CAT.get(group, [])
+    for idx, kw in enumerate(top_list):
+        kw_n = kw.replace("ё", "е")
+        if base == kw_n or base.startswith(kw_n + " ") or (len(kw_n) >= 5 and kw_n in base):
+            # Точное совпадение (без "+1") чуть выше "+1" версии
+            plus_penalty = 1 if "+1" in nl else 0
+            return idx * 2 + plus_penalty
+    return 9999
+
+
+def channel_sort_key(e: ChannelEntry, order_map: dict[str, int]) -> tuple:
+    """Порядок внутри плейлиста: важность категории -> наличие архива -> важность канала -> качество (HD) -> алфавит."""
+    return (
+        order_map.get(e.group, len(order_map)),
+        0 if e.has_archive else 1,
+        _channel_flagship_rank(e.name, e.group),
+        _channel_quality_tier(e.name),
+        clean_channel_name(e.name).lower(),
+    )
+
+
 def write_m3u(path: Path, entries: list[ChannelEntry], cat_order: list[str]) -> None:
     order_map = {cat: idx for idx, cat in enumerate(cat_order)}
     entries_sorted = sorted(
         entries,
-        key=lambda e: (order_map.get(e.group, len(order_map)), e.name.lower()),
+        key=lambda e: channel_sort_key(e, order_map),
     )
     out = [EPG_HEADER]
     for e in entries_sorted:
@@ -1814,7 +1942,7 @@ def main() -> None:
 
         run_llm_category_editor(archive_entries + live_entries, categories)
         save_categories(categories)
-        cat_order = [k for k in categories if k != "Другие русские"] + ["Другие русские"]
+        cat_order = build_category_order(categories)
         write_m3u(ARCHIVE_PLAYLIST, archive_entries, cat_order)
         write_m3u(LIVE_PLAYLIST, live_entries, cat_order)
 
@@ -1824,8 +1952,8 @@ def main() -> None:
         verified_live = [e for e in clean_live if tv_verified_at.get(e.url, 0) > 0]
         if len(verified_live) >= 50:
             clean_live = verified_live
-        arch_sorted = sorted(clean_arch, key=lambda e: (order_map.get(e.group, len(order_map)), e.name.lower()))
-        live_sorted = sorted(clean_live, key=lambda e: (order_map.get(e.group, len(order_map)), e.name.lower()))
+        arch_sorted = sorted(clean_arch, key=lambda e: channel_sort_key(e, order_map))
+        live_sorted = sorted(clean_live, key=lambda e: channel_sort_key(e, order_map))
         combined_lines = [EPG_HEADER]
         for e in arch_sorted + live_sorted:
             clean_name = clean_channel_name(e.name)
@@ -2378,7 +2506,7 @@ def main() -> None:
         run_llm_category_editor(archive_entries + live_entries, categories)
 
     save_categories(categories)
-    cat_order = [k for k in categories if k != "Другие русские"] + ["Другие русские"]
+    cat_order = build_category_order(categories)
 
     write_m3u(ARCHIVE_PLAYLIST, archive_entries, cat_order)
     write_m3u(LIVE_PLAYLIST, live_entries, cat_order)
@@ -2392,8 +2520,8 @@ def main() -> None:
     verified_live = [e for e in clean_live if tv_verified_at.get(e.url, 0) > 0]
     if len(verified_live) >= 50:
         clean_live = verified_live
-    arch_sorted = sorted(clean_arch, key=lambda e: (order_map.get(e.group, len(order_map)), e.name.lower()))
-    live_sorted = sorted(clean_live, key=lambda e: (order_map.get(e.group, len(order_map)), e.name.lower()))
+    arch_sorted = sorted(clean_arch, key=lambda e: channel_sort_key(e, order_map))
+    live_sorted = sorted(clean_live, key=lambda e: channel_sort_key(e, order_map))
     combined_lines = [EPG_HEADER]
     for e in arch_sorted + live_sorted:
         clean_name = clean_channel_name(e.name)
