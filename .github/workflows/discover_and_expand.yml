@@ -82,7 +82,7 @@ jobs:
           TG_CHAT_ID: ${{ secrets.TG_CHAT_ID }}
         run: |
           PY=$(command -v python || command -v python3)
-          "$PY" -u expand_and_reserve.py --max-sources 150 --max-new 50 --audit-existing 1200
+          "$PY" -u expand_and_reserve.py --max-sources 150 --max-new 50 --audit-existing 1200 --skip-llm
 
       - name: Commit and push updates
         run: |

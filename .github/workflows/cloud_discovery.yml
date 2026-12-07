@@ -38,18 +38,25 @@ jobs:
           SERPER_KEY: ${{ secrets.SERPER_KEY }}
         run: python3 -u mega_discovery.py --max 100
 
+      - name: Run LLM Category Editor in US Cloud (Gemini API)
+        env:
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+          LLM_BASE_URL: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions
+          LLM_MODEL: gemini-2.5-flash
+        run: python3 -u expand_and_reserve.py --llm-only
+
       - name: Mark cloud discovery timestamp & push
         run: |
           date -u +%s > .last_cloud_discovery
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          for f in links.txt .discovered_repos.json .dead_sources.json .last_cloud_discovery; do
+          for f in links.txt .discovered_repos.json .dead_sources.json .last_cloud_discovery categories.json tv_archive_ottplay.m3u tv_live_only_ottplay.m3u tv_all_ottplay.m3u; do
             [ -f "$f" ] && git add "$f"
           done
           if git diff --cached --quiet; then
             echo "Нет изменений для коммита."
           else
-            git commit -m "Auto (US Cloud): mega-discovery links.txt"
+            git commit -m "Auto (US Cloud): mega-discovery + Gemini LLM categories"
             for attempt in 1 2 3; do
               git pull --rebase -X ours --autostash origin main || (git rebase --abort 2>/dev/null || true)
               if git push; then break; fi
