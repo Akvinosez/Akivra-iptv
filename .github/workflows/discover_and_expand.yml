@@ -86,6 +86,7 @@ jobs:
 
       - name: Commit and push updates
         run: |
+          git config --global --add safe.directory '*'
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           for f in links.txt .discovered_repos.json .dead_sources.json .tv_strikes.json .tv_verified_at.json .source_stats.json reserve_pool.json categories.json tv_archive_ottplay.m3u tv_live_only_ottplay.m3u tv_all_ottplay.m3u; do
