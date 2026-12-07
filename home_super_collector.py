@@ -19,6 +19,7 @@ import asyncio
 import gzip
 import html as html_lib
 import os
+import sys
 import re
 import time
 import urllib.parse
@@ -242,15 +243,17 @@ def run_playwright_collector(add_url) -> None:
 async def _collect_telegram_async(add_url) -> None:
     try:
         from telethon import TelegramClient  # type: ignore
+        from telethon.sessions import StringSession  # type: ignore
     except ImportError:
         print("[Telethon] не установлен — пропускаем (для включения: pip install telethon)")
         return
 
     api_id = os.environ.get("TG_API_ID", "").strip()
     api_hash = os.environ.get("TG_API_HASH", "").strip()
+    session_str = os.environ.get("TG_SESSION_STRING", "").strip()
     session_file = Path(str(TG_SESSION_PATH) + ".session")
-    if not (api_id and api_hash and session_file.exists()):
-        print("[Telethon] нет TG_API_ID/TG_API_HASH или файла сессии — пропускаем")
+    if not (api_id and api_hash and (session_str or session_file.exists())):
+        print("[Telethon] нет TG_API_ID/TG_API_HASH или сессии (TG_SESSION_STRING / файла) — пропускаем")
         return
 
     channels: list[str] = ["strbypas"]
@@ -266,7 +269,8 @@ async def _collect_telegram_async(add_url) -> None:
     files_saved = 0
     links_found = 0
 
-    async with TelegramClient(str(TG_SESSION_PATH), int(api_id), api_hash) as client:
+    session_obj = StringSession(session_str) if session_str else str(TG_SESSION_PATH)
+    async with TelegramClient(session_obj, int(api_id), api_hash, use_ipv6=False) as client:
         for ch in channels[:25]:
             try:
                 async for msg in client.iter_messages(ch, limit=30):
@@ -292,7 +296,7 @@ async def _collect_telegram_async(add_url) -> None:
                                             raw = gzip.decompress(raw)
                                         except Exception:
                                             pass
-                                    if is_valid_playlist_bytes(raw):
+                                    if len(raw) <= 2_000_000 and is_valid_playlist_bytes(raw):
                                         dest.write_bytes(raw)
                                         files_saved += 1
             except Exception as e:
@@ -302,8 +306,9 @@ async def _collect_telegram_async(add_url) -> None:
 
 
 def main() -> None:
+    tg_only = "--telegram-only" in sys.argv
     print("=" * 60)
-    print("HOME SUPER-COLLECTOR: DDG/Bing + Playwright + Telegram Telethon")
+    print("TELEGRAM TELETHON COLLECTOR (US Cloud)" if tg_only else "HOME SUPER-COLLECTOR: DDG/Bing + Playwright + Telegram Telethon")
     print("=" * 60)
 
     existing_links: list[str] = []
@@ -325,9 +330,26 @@ def main() -> None:
         cand_lower.add(ul)
         candidates.append(u.strip())
 
-    run_free_metasearch(add_url)
-    run_playwright_collector(add_url)
-    asyncio.run(_collect_telegram_async(add_url))
+    if not tg_only:
+        run_free_metasearch(add_url)
+        run_playwright_collector(add_url)
+    try:
+        asyncio.run(_collect_telegram_async(add_url))
+    except Exception as e:
+        print(f"[Telethon] ошибка: {e}")
+
+    # Ротация local_sources/: держим не более 40 свежих .m3u файлов, чтобы репозиторий не раздувался
+    if LOCAL_SOURCES_DIR.exists():
+        m3u_files = sorted(
+            [f for f in LOCAL_SOURCES_DIR.iterdir() if f.is_file() and f.suffix.lower() in (".m3u", ".m3u8")],
+            key=lambda f: f.stat().st_mtime,
+            reverse=True,
+        )
+        for old_f in m3u_files[40:]:
+            try:
+                old_f.unlink()
+            except Exception:
+                pass
 
     if not candidates:
         print("Новых ссылок-кандидатов не найдено.")

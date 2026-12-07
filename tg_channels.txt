@@ -1,0 +1,9 @@
+# Список Telegram-каналов и чатов с IPTV-плейлистами (по одному в строке, до 25 шт.)
+# Можно указывать @username, ссылку t.me/... или числовой ID закрытого чата
+strbypas
+iptv_playlist_free
+iptv_m3u_playlist
+freeiptv_ru
+iptv_russia
+iptv_playlists
+iptv_free_m3u
