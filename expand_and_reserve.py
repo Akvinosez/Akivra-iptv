@@ -413,6 +413,8 @@ def is_vod_entry(name: str, group: str, url: str) -> bool:
         return True
     if re.search(r"\b(\d+\s*сезон|\d+\s*серия|серия\s*\d+)\b", nl):
         return True
+    if re.search(r"[\[\(][^\]\)]*/(?:19\d\d|20[0-2]\d)[\]\)]", nl):
+        return True
     return False
 
 
