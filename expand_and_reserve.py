@@ -605,12 +605,13 @@ def is_russian_or_cis_channel(name: str, group: str) -> bool:
 # ============================================================
 # LLM-РЕДАКТОР КАТЕГОРИЙ (КОНТРОЛИРУЕМАЯ АВТОНОМИЯ)
 # ============================================================
-def call_llm_json(system_prompt: str, user_prompt: str, timeout: int = 45) -> dict | None:
+def call_llm_json(system_prompt: str, user_prompt: str, timeout: int = 45, _model_override: str | None = None) -> dict | None:
     if not LLM_API_KEY:
         return None
+    active_model = _model_override or LLM_MODEL
     payload = json.dumps(
         {
-            "model": LLM_MODEL,
+            "model": active_model,
             "messages": [
                 {"role": "system", "content": system_prompt},
                 {"role": "user", "content": user_prompt},
@@ -664,6 +665,9 @@ def call_llm_json(system_prompt: str, user_prompt: str, timeout: int = 45) -> di
             err_body = e.read().decode("utf-8", errors="ignore")[:300]
         except Exception:
             pass
+        if e.code == 404 and active_model != "gemini-2.5-flash" and "generativelanguage.googleapis.com" in LLM_BASE_URL:
+            print(f"[LLM] модель {active_model} недоступна (404) — пробуем gemini-2.5-flash...")
+            return call_llm_json(system_prompt, user_prompt, timeout=timeout, _model_override="gemini-2.5-flash")
         print(f"[LLM] HTTP {e.code} (оставляем текущие категории): {err_body or e}")
         return None
     except json.JSONDecodeError as e:
@@ -1778,6 +1782,7 @@ def main() -> None:
     parser.add_argument("--audit-existing", type=int, default=DEFAULT_AUDIT_EXISTING, help="Сколько live-каналов проверять через TV-детектор")
     parser.add_argument("--no-full-archive-audit", action="store_true", help="Проверять только порцию архива вместо 100%%")
     parser.add_argument("--skip-llm", action="store_true", help="Отключить LLM-редактор категорий")
+    parser.add_argument("--llm-only", action="store_true", help="Только LLM-сортировка категорий (для запуска в облаке США)")
     args = parser.parse_args()
 
     categories = load_categories()
@@ -1788,6 +1793,51 @@ def main() -> None:
     for e in archive_entries + live_entries:
         if not e.group or e.group not in categories:
             e.group = classify_channel(e.name, categories)
+
+    if args.llm_only:
+        tv_strikes: dict[str, int] = {}
+        if TV_STRIKES_FILE.exists():
+            try:
+                raw_st = json.loads(TV_STRIKES_FILE.read_text(encoding="utf-8"))
+                if isinstance(raw_st, dict):
+                    tv_strikes = {str(k): int(v) for k, v in raw_st.items()}
+            except Exception:
+                tv_strikes = {}
+        tv_verified_at: dict[str, int] = {}
+        if TV_VERIFIED_FILE.exists():
+            try:
+                raw_v = json.loads(TV_VERIFIED_FILE.read_text(encoding="utf-8"))
+                if isinstance(raw_v, dict):
+                    tv_verified_at = {str(k): int(v) for k, v in raw_v.items()}
+            except Exception:
+                tv_verified_at = {}
+
+        run_llm_category_editor(archive_entries + live_entries, categories)
+        save_categories(categories)
+        cat_order = [k for k in categories if k != "Другие русские"] + ["Другие русские"]
+        write_m3u(ARCHIVE_PLAYLIST, archive_entries, cat_order)
+        write_m3u(LIVE_PLAYLIST, live_entries, cat_order)
+
+        order_map = {cat: idx for idx, cat in enumerate(cat_order)}
+        clean_arch = [e for e in archive_entries if tv_strikes.get(e.url, 0) == 0]
+        clean_live = [e for e in live_entries if tv_strikes.get(e.url, 0) == 0]
+        verified_live = [e for e in clean_live if tv_verified_at.get(e.url, 0) > 0]
+        if len(verified_live) >= 50:
+            clean_live = verified_live
+        arch_sorted = sorted(clean_arch, key=lambda e: (order_map.get(e.group, len(order_map)), e.name.lower()))
+        live_sorted = sorted(clean_live, key=lambda e: (order_map.get(e.group, len(order_map)), e.name.lower()))
+        combined_lines = [EPG_HEADER]
+        for e in arch_sorted + live_sorted:
+            clean_name = clean_channel_name(e.name)
+            ext = set_group_title(replace_extinf_name(e.extinf, clean_name), e.group)
+            ext = normalize_epg_attrs(ext, clean_name)
+            combined_lines.append(ext)
+            for ex in e.extra_lines:
+                combined_lines.append(ex)
+            combined_lines.append(e.url)
+        COMBINED_PLAYLIST.write_text("\n".join(combined_lines) + "\n", encoding="utf-8")
+        print(f"[LLM-Only] Готово! Категорий: {len(categories)} | Архив: {len(archive_entries)} | Live: {len(live_entries)}")
+        return
 
     before_reg = len(archive_entries) + len(live_entries)
     archive_entries = [
