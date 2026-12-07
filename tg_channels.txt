@@ -2,16 +2,12 @@
 # Можно вручную дописать любой @username или ID закрытого чата по одному на строку
 AtlantaVPN
 darkbitVPN
-freeiptv_ru
 iptv_aggregator_bot
 iptv_m3u_playlist
-iptv_playlist_free
-iptv_russia
 loopuh_kakoyta
 OttPlayerTvBot
 samaraznakomstvoo
 skysmart_ans_bot
-strbypas
 strbypass
 VPNprankbot
 whitenetvpn_bot

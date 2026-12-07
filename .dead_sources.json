@@ -1,11 +1,15 @@
 {
- "https://m3u.su/dzsf": 4,
- "https://web.archive.org/web/20251115013832id_/https://raw.githubusercontent.com/smolnp/IPTVru/refs/heads/gh-pages/IPTVstable.m3u8": 3,
- "https://ncdn.site/free-playlist.m3u": 1,
- "https://iptv-org.github.io/iptv/subdivisions/de-by.m3u": 1,
- "https://raw.githubusercontent.com/slava-67/TV/IPTV/avto-full.m3u": 1,
- "https://raw.githubusercontent.com/slava-67/TV/IPTV/tva5.m3u": 1,
- "https://raw.githubusercontent.com/slava-67/TV/IPTV/kinofilm.m3u": 1,
- "http://kinowalk.hopto.org/kinowalk_live": 1,
- "http://kinowalk.hopto.org/kinopro_live": 1
+ "https://web.archive.org/web/20251115013832id_/https://raw.githubusercontent.com/smolnp/IPTVru/refs/heads/gh-pages/IPTVstable.m3u8": 4,
+ "https://ncdn.site/free-playlist.m3u": 2,
+ "https://iptv-org.github.io/iptv/subdivisions/de-by.m3u": 2,
+ "https://raw.githubusercontent.com/slava-67/TV/IPTV/avto-full.m3u": 2,
+ "https://raw.githubusercontent.com/slava-67/TV/IPTV/tva5.m3u": 2,
+ "https://raw.githubusercontent.com/slava-67/TV/IPTV/kinofilm.m3u": 2,
+ "http://kinowalk.hopto.org/kinowalk_live": 2,
+ "http://kinowalk.hopto.org/kinopro_live": 2,
+ "https://raw.githubusercontent.com/IPTVRU2026/IPTVMIR/main/IPTV_MEGA_PLAYLIST.m3u": 1,
+ "https://www.dropbox.com/s/ztw4mo1hhiqulcx/DEOOLEG.m3u?dl=1": 1,
+ "http://185485.dns11.eu:80/get.php?username=mustafa89755145&password=mustafa970134&type=m3u_plus": 1,
+ "http://184585.ipturk.eu:80/get.php?username=alvin1&password=021121a1&type=m3u_plus": 1,
+ "http://184585.ipturk.eu:80/get.php?username=joshr&password=fUoNWg3oaM&type=m3u_plus": 1
 }

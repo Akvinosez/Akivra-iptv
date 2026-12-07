@@ -294,7 +294,6 @@ https://m3u.su/dzsa
 https://m3u.su/dzsr
 https://m3u.su/dzsh
 https://m3u.su/dzsho
-https://m3u.su/dzsf
 https://m3u.su/dzsm
 https://m3u.su/dzso
 https://m3u.su/dzst
@@ -958,3 +957,4 @@ https://dl.dropbox.com/s/f9pmi12ztcdrxbr/RadioEBM_Karnei4.m3u
 https://gist.github.com/Sergeydigl3/810f1ed4ef17b76ea54be60812fd8147/raw
 https://gist.github.com/andrexx/40eace30c03fa288db2454e7c1261572/raw
 https://iptv.org.ua/iptv/iptv.m3u
+https://raw.githubusercontent.com/zunotv/iptv/refs/heads/main/zunotvplus.m3u
