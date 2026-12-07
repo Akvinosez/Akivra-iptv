@@ -26,7 +26,7 @@ jobs:
     env:
       PYTHONUTF8: "1"
       PYTHONIOENCODING: "utf-8"
-      TV_VERIFY_WORKERS: "12"
+      TV_VERIFY_WORKERS: "16"
 
     steps:
       - name: Checkout repository
@@ -82,7 +82,7 @@ jobs:
           TG_CHAT_ID: ${{ secrets.TG_CHAT_ID }}
         run: |
           PY=$(command -v python || command -v python3)
-          "$PY" -u expand_and_reserve.py --max-sources 150 --max-new 50
+          "$PY" -u expand_and_reserve.py --max-sources 150 --max-new 50 --audit-existing 1200
 
       - name: Commit and push updates
         run: |

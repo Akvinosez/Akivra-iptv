@@ -94,7 +94,7 @@ jobs:
           STRICT_SSL = ssl.create_default_context()
           BAD_CODECS = ("av01", "vp09", "vp9", "hev1", "hvc1")
           BAD_DOMAINS = ("af-stream.com", "af-play.com", "antifriz", "cinerama.uz")
-          STUB_WORDS = ("expired", "zaglushka", "nosignal", "no_signal", "subscription", "subscribe", "no_access", "nosub", "/stub", "stub.", "/ban.", "blocked.", "dummy", "limit_exceeded")
+          STUB_WORDS = ("expired", "zaglushka", "nosignal", "no_signal", "subscription", "subscribe", "no_access", "nosub", "/stub", "stub.", "/ban.", "blocked.", "dummy", "limit_exceeded", "invalid_key", "wrong_key", "bad_key", "no_key", "key_error", "auth_fail", "access_denied")
 
           dom_lock = threading.Lock()
           dom_fails = defaultdict(int)
