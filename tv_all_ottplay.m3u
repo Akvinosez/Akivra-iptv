@@ -351,6 +351,10 @@ http://sgebmqzq.lunexas.top/iptv/9GB8GBVRVC2TSZ/243/index.m3u8
 http://sgebmqzq.lunexas.top/iptv/9GB8GBVRVC2TSZ/147/index.m3u8
 #EXTINF:0 group-title="Федеральные" tvg-id="tro" tvg-name="БелРос",БелРос
 https://bl.rutube.ru/livestream/46c03b7f1a7255326900f4a60a9b44e0/index.m3u8?s=OuduzD2weaBHOqlMItI9XQ&e=2081939581&scheme=https
+#EXTINF:0 group-title="Федеральные" tvg-logo="https://i.imgur.com/ti4OMBv.png" tvg-name="Первый Республиканский (Донецк) FD",Первый Республиканский (Донецк) FD
+https://streaming.televizor-24-tochka.ru/live/27-1k_v5.m3u8
+#EXTINF:0 group-title="Федеральные" tvg-name="Россия-РТР",Россия-РТР
+https://streaming.televizor-24-tochka.ru/live/211.m3u8
 #EXTINF:-1 tvg-id="gubernia-samara" tvg-logo="https://iptvx.one/picons/gubernia-samara.png" group-title="Самара" tvg-name="Губерния Самара",Губерния Самара
 http://live.guberniatv.cdnvideo.ru/guberniatv/guberniatv.sdp/playlist.m3u8
 #EXTINF:0 group-title="Самара" tvg-id="gis-samara" tvg-logo="https://iptvx.one/picons/gis-samara.png" tvg-name="Самара ГИС",Самара ГИС HD
@@ -738,8 +742,12 @@ http://dmi3y-tv.online/hls/film/PROKLYATY_DOM.m3u8
 http://dmi3y-tv.online/hls/film/PTICHKA_NA_PROVODE.m3u8
 #EXTINF:0 group-title="Кино и сериалы" tvg-name="Робин Гуд",Робин Гуд [США/2010]
 http://dmi3y-tv.online/hls/film/ROBIN_GUD.m3u8
+#EXTINF:-1 group-title="Кино и сериалы" tvg-name="Роман",Роман
+http://185.46.16.239:8000/Russkiy_roman
 #EXTINF:0 group-title="Кино и сериалы" tvg-name="С меня хватит",С меня хватит [США/2002]
 http://dmi3y-tv.online/hls/film/S_MENYA_HVATIT.m3u8
+#EXTINF:0 group-title="Кино и сериалы" tvg-name="Сангат",Сангат
+https://bl.rutube.ru/livestream/dce1080977de5e89dcbd1dd24d014b4e/index.m3u8?s=LijyWOx0G5EJZ2APVmtqlg&e=2090146997&scheme=https
 #EXTINF:0 group-title="Кино и сериалы" tvg-name="Святые из Бундока 2. День всех святых",Святые из Бундока 2. День всех святых [США/2009]
 http://dmi3y-tv.online/hls/film/SVYATYE_IZ_BUNDOKA2.m3u8
 #EXTINF:0 group-title="Кино и сериалы" tvg-name="Сделка с дьяволом",Сделка с дьяволом [США/2006]
@@ -886,6 +894,8 @@ https://bl.rutube.ru/livestream/cc1b56aa4955a144f324ad58998513bb/index.m3u8?s=3-
 http://stitch.teletarget.ru/vintera/motodrive/index.m3u8
 #EXTINF:0 group-title="Спорт" tvg-name="Овертайм ТВ",Овертайм ТВ SD
 http://live.overtime26.ru/app/potok/playlist.m3u8
+#EXTINF:0 group-title="Спорт" tvg-id="rybalka" tvg-name="Рибалка",Рибалка SD
+https://dash2.antik.sk/live/test_rybalka_tv_atktv/playlist.m3u8
 #EXTINF:0 group-title="Новости" tvg-name="Радио Свобода",Радио Свобода HD
 https://rferl-ingest.akamaized.net/hls/live/2121773/tvmc08-radio/playlist_1080.m3u8
 #EXTINF:0 group-title="Новости" tvg-logo="https://cdn.teleon.tv/logo/100-news-ua.jpg" tvg-name="100% News (Одесса)",100% News (Одесса)
@@ -902,6 +912,8 @@ https://s10host3.localnow.api.cms.amdvids.com/v1/master/c189661feba961c19bc5fb60
 http://31.131.139.253:9002/novoros/index.m3u8
 #EXTINF:0 group-title="Новости" tvg-name="ОСН",ОСН
 http://osnmedia.servicecdn.ru/streams/17603_88089/playlist.m3u8
+#EXTINF:0 group-title="Новости" tvg-logo="https://smotret.tv/images/pervyj-informacionnyj.webp" tvg-name="Первый Информацыйнный",Первый Информацыйнный
+https://ngtrk.dc.beltelecom.by/ngtrk/smil:informacionnyy.smil/playlist.m3u8
 #EXTINF:-1 group-title="Детские и мультфильмы" tvg-name="Мульт",Мульт HD
 http://185.46.16.239:8000/Mir_24
 #EXTINF:0 group-title="Детские и мультфильмы" tvg-name="Босс-молокосос 2",Босс-молокосос 2 [МУЛЬТ/США/2021]
@@ -1256,6 +1268,8 @@ https://live-11cinema.cdnvideo.ru/11cinema/11cinema/playlist.m3u8
 http://185.57.68.33/232/mpegts
 #EXTINF:0 group-title="Развлекательные и юмор" tvg-logo="https://i.imgur.com/IcWtXCZ.png" tvg-name="Ювелирочка",Ювелирочка HD
 https://live-uvelirochka.cdnvideo.ru/uvelirochka/uvelirochka_720p3/playlist.m3u8
+#EXTINF:0 group-title="Развлекательные и юмор" tvg-name="ЯСНАе TV",ЯСНАе TV HD
+https://dl.dropbox.com/scl/fi/38oxgltllynkx89dkh43q/YASNAe_HD.m3u8?rlkey=fkekh8kzpa3hl6q3xi28fk230
 #EXTINF:0 group-title="Развлекательные и юмор" tvg-id="tvcentr" tvg-logo="https://i.postimg.cc/3Jg421y4/1.jpg" tvg-name="TV ШАНС",TV ШАНС
 https://autopilot.catcast.tv/content/40722/index.m3u8
 #EXTINF:0 group-title="Развлекательные и юмор" tvg-logo="https://i.imgur.com/l5FEP9w.png" tvg-name="ГLAS PLUS",ГLAS PLUS
@@ -1336,6 +1350,18 @@ https://bl.rutube.ru/livestream/b4c501ea4129408a3c195f9ae4359c0e/index.m3u8?s=il
 http://peqk71plnjy.a.trbcdn.net/livemaster/w4kz7pki62_nts_tv/playlist.m3u8
 #EXTINF:0 group-title="Региональные РФ" tvg-name="ОБКОМ ТВ",ОБКОМ ТВ
 https://www.omsk-kprf.ru/hls/stream.m3u8
+#EXTINF:0 group-title="Региональные РФ" tvg-logo="https://i.imgur.com/RvUkId2.png" tvg-name="Оплот ТВ (Донецк)",Оплот ТВ (Донецк)
+http://31.131.139.253:9002/oplot_hd/index.m3u8
+#EXTINF:0 group-title="Региональные РФ" tvg-name="Регион 67",Регион 67
+http://212.3.155.126:8181/udp/233.67.67.177:5510
+#EXTINF:0 group-title="Региональные РФ" tvg-name="Рифей-ТВ",Рифей-ТВ
+https://bl.rutube.ru/livestream/57486bf8e1c01d16a5a939c463867fab/index.m3u8?s=sS4H-vdeI5bYvvs6S6p-Dg&e=2081939596&scheme=https
+#EXTINF:0 group-title="Региональные РФ" tvg-name="САМОТЛОР",САМОТЛОР
+https://bl.rutube.ru/livestream/695f0fdefc96b6f7f2b4a311b71f596b/index.m3u8?s=pgjKxYsM7EBiEASUTTn0fA&e=2068506954&scheme=https
+#EXTINF:0 group-title="Региональные РФ" tvg-name="Сампо ТВ (Петрозаводск)",Сампо ТВ (Петрозаводск)
+http://iptv-hls.karelia.pro/streams/Sampo360/stream.m3u8
+#EXTINF:0 group-title="Региональные РФ" tvg-name="Сибай ТВ",Сибай ТВ
+http://stvserver.sibaytv.ru:10082/canals/canal1/stream.m3u8
 #EXTINF:0 group-title="Сериалы (VOD)" tvg-id="kriminal" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kriminal/picon.png" tvg-name="ANTENNA Криминальная Россия",ANTENNA Криминальная Россия
 https://cdn.rostelekom-cdn.sbs/live/KGJLbz0se9s_q7H2.m3u8
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-id="movi" tvg-name="Властелин колец",Властелин колец
@@ -1355,8 +1381,6 @@ https://bl.rutube.ru/livestream/dcd36c7833f9431e6e6c902515c6c3ac/index.m3u8?s=9b
 https://bl.rutube.ru/livestream/ee431650738a594119c3516ceda72775/index.m3u8?s=t2wmXP7B4JSBtiYd__LYJA&e=2090146995&scheme=https
 #EXTINF:0 group-title="Другие русские" tvg-name="Твое ТВ",Твое ТВ HD
 http://84.38.180.145:8080/tvoetv/video.m3u8
-#EXTINF:0 group-title="Другие русские" tvg-name="ЯСНАе TV",ЯСНАе TV HD
-https://dl.dropbox.com/scl/fi/38oxgltllynkx89dkh43q/YASNAe_HD.m3u8?rlkey=fkekh8kzpa3hl6q3xi28fk230
 #EXTINF:0 group-title="Другие русские" tvg-name="Carac 1 Швейцария",Carac 1 Швейцария
 https://edge11.vedge.infomaniak.com/livecast/ik:event/playlist.m3u8
 #EXTINF:0 group-title="Другие русские" tvg-name="Kanal Hovedstaden Дания",Kanal Hovedstaden Дания
@@ -1381,30 +1405,6 @@ http://sahri4x5.tvclub.xyz/iptv/MMMNMXMBCGWMZQ/15284/index.m3u8
 https://bl.rutube.ru/livestream/ed497bdb28846536f3928849f8f7e469/index.m3u8?s=8hKIWF5Ng40B0-kW7qvWBA&e=2070122249&scheme=https
 #EXTINF:0 group-title="Другие русские" tvg-name="Новое SD 🇰🇿",Новое SD 🇰🇿
 http://serv25.vintera.tv:8081/novoetv/nov_tv/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTAvNC8yMDI1IDI6NDk6MzYgUE0maGFzaF92YWx1ZT12Q1hScElvWmtORUJNNU91R1k1alNnPT0mdmFsaWRtaW51dGVzPTQ4MA==
-#EXTINF:0 group-title="Другие русские" tvg-logo="https://i.imgur.com/RvUkId2.png" tvg-name="Оплот ТВ (Донецк)",Оплот ТВ (Донецк)
-http://31.131.139.253:9002/oplot_hd/index.m3u8
-#EXTINF:0 group-title="Другие русские" tvg-logo="https://smotret.tv/images/pervyj-informacionnyj.webp" tvg-name="Первый Информацыйнный",Первый Информацыйнный
-https://ngtrk.dc.beltelecom.by/ngtrk/smil:informacionnyy.smil/playlist.m3u8
-#EXTINF:0 group-title="Другие русские" tvg-logo="https://i.imgur.com/ti4OMBv.png" tvg-name="Первый Республиканский (Донецк) FD",Первый Республиканский (Донецк) FD
-https://streaming.televizor-24-tochka.ru/live/27-1k_v5.m3u8
-#EXTINF:0 group-title="Другие русские" tvg-name="Регион 67",Регион 67
-http://212.3.155.126:8181/udp/233.67.67.177:5510
-#EXTINF:0 group-title="Другие русские" tvg-id="rybalka" tvg-name="Рибалка",Рибалка SD
-https://dash2.antik.sk/live/test_rybalka_tv_atktv/playlist.m3u8
-#EXTINF:0 group-title="Другие русские" tvg-name="Рифей-ТВ",Рифей-ТВ
-https://bl.rutube.ru/livestream/57486bf8e1c01d16a5a939c463867fab/index.m3u8?s=sS4H-vdeI5bYvvs6S6p-Dg&e=2081939596&scheme=https
-#EXTINF:-1 group-title="Другие русские" tvg-name="Роман",Роман
-http://185.46.16.239:8000/Russkiy_roman
-#EXTINF:0 group-title="Другие русские" tvg-name="Россия-РТР",Россия-РТР
-https://streaming.televizor-24-tochka.ru/live/211.m3u8
-#EXTINF:0 group-title="Другие русские" tvg-name="САМОТЛОР",САМОТЛОР
-https://bl.rutube.ru/livestream/695f0fdefc96b6f7f2b4a311b71f596b/index.m3u8?s=pgjKxYsM7EBiEASUTTn0fA&e=2068506954&scheme=https
-#EXTINF:0 group-title="Другие русские" tvg-name="Сампо ТВ (Петрозаводск)",Сампо ТВ (Петрозаводск)
-http://iptv-hls.karelia.pro/streams/Sampo360/stream.m3u8
-#EXTINF:0 group-title="Другие русские" tvg-name="Сангат",Сангат
-https://bl.rutube.ru/livestream/dce1080977de5e89dcbd1dd24d014b4e/index.m3u8?s=LijyWOx0G5EJZ2APVmtqlg&e=2090146997&scheme=https
-#EXTINF:0 group-title="Другие русские" tvg-name="Сибай ТВ",Сибай ТВ
-http://stvserver.sibaytv.ru:10082/canals/canal1/stream.m3u8
 #EXTINF:0 group-title="Другие русские" tvg-name="СТВ",СТВ
 http://dmi3y-tv.online/hls/blrus/CH_CTBHD720.m3u8
 #EXTINF:0 group-title="Другие русские" tvg-name="Таврия",Таврия

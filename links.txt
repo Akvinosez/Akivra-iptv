@@ -1,3 +1,4 @@
+https://web.archive.org/web/20260423224631id_/https://raw.githubusercontent.com/IPTVRU2026/IPTVMIR/main/IPTV_MEGA_PLAYLIST.m3u
 https://raw.githubusercontent.com/slava-67/TV/refs/heads/IPTV/tva1.m3u
 https://raw.githubusercontent.com/slava-67/TV/refs/heads/IPTV/provayder.m3u
 http://epg.it999.ru/edem_epg_ico3.m3u8
@@ -957,3 +958,6 @@ https://gist.github.com/Sergeydigl3/810f1ed4ef17b76ea54be60812fd8147/raw
 https://gist.github.com/andrexx/40eace30c03fa288db2454e7c1261572/raw
 https://iptv.org.ua/iptv/iptv.m3u
 https://raw.githubusercontent.com/zunotv/iptv/refs/heads/main/zunotvplus.m3u
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/by.m3u
+https://raw.githubusercontent.com/akuncadangans1tu-beep/Palembang-CCTV-Streams/main/streams.m3u8
+https://palembang-cctv-streams.akuncadangans1tu.workers.dev/streams.m3u8
