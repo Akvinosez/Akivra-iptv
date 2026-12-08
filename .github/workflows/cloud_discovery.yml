@@ -36,7 +36,7 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GH_PAT: ${{ secrets.GH_PAT }}
           SERPER_KEY: ${{ secrets.SERPER_KEY }}
-        run: python3 -u mega_discovery.py --max 100
+        run: python3 -u mega_discovery.py --max 100 | tee /tmp/cloud_mega.log
 
       - name: Run Telegram Telethon Collector in US Cloud (no RU blocks)
         env:
@@ -47,7 +47,7 @@ jobs:
         run: |
           if [ -n "$TG_API_ID" ] && [ -n "$TG_API_HASH" ] && [ -n "$TG_SESSION_STRING" ] && [ -f home_super_collector.py ]; then
             pip install --quiet telethon
-            python3 -u home_super_collector.py --telegram-only
+            python3 -u home_super_collector.py --telegram-only | tee /tmp/cloud_tg.log
           else
             echo "[Telethon] пропущен (добавьте TG_SESSION_STRING в GitHub Secrets)"
           fi
@@ -57,14 +57,17 @@ jobs:
           LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
           LLM_BASE_URL: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions
           LLM_MODEL: gemini-3.5-flash-lite
-        run: python3 -u expand_and_reserve.py --llm-only
+        run: python3 -u expand_and_reserve.py --llm-only | tee /tmp/cloud_llm.log
+
+      - name: Build compact 12h EPG guide (epg_now.json for Mini App)
+        run: '[ -f build_epg_now.py ] && python3 -u build_epg_now.py || true'
 
       - name: Mark cloud discovery timestamp & push
         run: |
           date -u +%s > .last_cloud_discovery
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          for f in links.txt tg_channels.txt .discovered_repos.json .dead_sources.json .last_cloud_discovery categories.json tv_archive_ottplay.m3u tv_live_only_ottplay.m3u tv_all_ottplay.m3u; do
+          for f in links.txt tg_channels.txt .discovered_repos.json .dead_sources.json .last_cloud_discovery categories.json tv_archive_ottplay.m3u tv_live_only_ottplay.m3u tv_all_ottplay.m3u epg_now.json; do
             [ -f "$f" ] && git add "$f"
           done
           [ -d local_sources ] && git add local_sources/
@@ -84,59 +87,120 @@ jobs:
         env:
           TG_BOT_TOKEN: ${{ secrets.TG_BOT_TOKEN }}
           TG_CHAT_ID: ${{ secrets.TG_CHAT_ID }}
+          JOB_STATUS: ${{ job.status }}
           RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+          REPO_URL: ${{ github.server_url }}/${{ github.repository }}
         run: |
           if [ -z "$TG_BOT_TOKEN" ] || [ -z "$TG_CHAT_ID" ]; then
             echo "[TG-Bot] пропущен (нет TG_BOT_TOKEN или TG_CHAT_ID)"
             exit 0
           fi
           python3 - << 'PYEOF'
-          import json, os, urllib.request
+          import html, json, os, re, urllib.request
+          from collections import Counter
           from datetime import datetime, timezone, timedelta
           from pathlib import Path
 
-          def count_m3u(fn: str) -> int:
+          def read_txt(fn: str) -> str:
               p = Path(fn)
-              if not p.exists():
-                  return 0
-              return sum(1 for ln in p.read_text(encoding="utf-8", errors="ignore").splitlines() if ln.startswith("#EXTINF"))
+              return p.read_text(encoding="utf-8", errors="ignore") if p.exists() else ""
+
+          def count_m3u(fn: str) -> int:
+              return sum(1 for ln in read_txt(fn).splitlines() if ln.startswith("#EXTINF"))
 
           def count_lines(fn: str) -> int:
-              p = Path(fn)
-              if not p.exists():
-                  return 0
-              return sum(1 for ln in p.read_text(encoding="utf-8", errors="ignore").splitlines() if ln.strip() and not ln.strip().startswith("#"))
+              return sum(1 for ln in read_txt(fn).splitlines() if ln.strip() and not ln.strip().startswith("#"))
 
-          cats = 0
-          if Path("categories.json").exists():
+          # 1. Разбивка итогового tv_all_ottplay.m3u по категориям
+          all_txt = read_txt("tv_all_ottplay.m3u")
+          cat_counts = Counter()
+          n_all = 0
+          n_all_arch = 0
+          for ln in all_txt.splitlines():
+              if ln.startswith("#EXTINF"):
+                  n_all += 1
+                  if re.search(r"catchup|tvg-rec=", ln, re.IGNORECASE):
+                      n_all_arch += 1
+                  m = re.search(r'group-title="([^"]+)"', ln, re.IGNORECASE)
+                  cat_counts[m.group(1) if m else "Без группы"] += 1
+          n_all_live = max(0, n_all - n_all_arch)
+
+          # 2. Резервный пул
+          res_channels, res_mirrors = 0, 0
+          if Path("reserve_pool.json").exists():
               try:
-                  cats = len(json.loads(Path("categories.json").read_text(encoding="utf-8")))
+                  rp = json.loads(read_txt("reserve_pool.json"))
+                  if isinstance(rp, dict):
+                      res_channels = len(rp)
+                      res_mirrors = sum(len(v) for v in rp.values() if isinstance(v, list))
               except Exception:
                   pass
 
-          now_samara = datetime.now(timezone(timedelta(hours=4))).strftime("%d.%m.%Y %H:%M (Самара)")
-          n_all = count_m3u("tv_all_ottplay.m3u")
-          n_arch = count_m3u("tv_archive_ottplay.m3u")
-          n_live = count_m3u("tv_live_only_ottplay.m3u")
+          # 3. Парсим точные итоги шагов из /tmp/*.log
+          mega_log = read_txt("/tmp/cloud_mega.log")
+          tg_log = read_txt("/tmp/cloud_tg.log")
+          llm_log = read_txt("/tmp/cloud_llm.log")
+
+          mega_line = "без изменений"
+          m_mega = re.search(r"Добавлено источников:\s*(\d+)\s*с архивом\s*\+\s*(\d+)\s*без архива\s*\|\s*Удалено мёртвых:\s*(\d+)", mega_log)
+          if m_mega:
+              mega_line = f"+{m_mega.group(1)} архив, +{m_mega.group(2)} live, −{m_mega.group(3)} мёртвых"
+
+          tg_files, tg_links = 0, 0
+          m_tg = re.search(r"скачано новых .*?:\s*(\d+),\s*найдено ссылок:\s*(\d+)", tg_log)
+          if m_tg:
+              tg_files, tg_links = int(m_tg.group(1)), int(m_tg.group(2))
+          new_tg_chans = re.findall(r"\[Telethon \+канал\]\s*(@\S+)", tg_log)
+
+          llm_line = "пропущен"
+          m_llm = re.search(r"рассортировано каналов=(\d+),\s*создано категорий=(\d+),\s*добавлено ключевых слов=(\d+)", llm_log)
+          if m_llm:
+              llm_line = f"рассортировано {m_llm.group(1)}, +{m_llm.group(3)} ключей"
+
           n_links = count_lines("links.txt")
           n_tg = count_lines("tg_channels.txt")
-          run_url = os.environ.get("RUN_URL", "")
+          n_cats = len(cat_counts)
+          n_other = cat_counts.get("Другие русские", 0)
+          top_cats = [(c, cnt) for c, cnt in cat_counts.most_common(8) if c != "Другие русские"][:6]
+          top_cats_str = ", ".join(f"{html.escape(c)}: <b>{cnt}</b>" for c, cnt in top_cats)
 
-          text = (
-              f"📺 Akivra-IPTV — облачное обновление (США)\n"
-              f"🕒 {now_samara}\n\n"
-              f"• Единый плейлист (ТВ): {n_all} каналов\n"
-              f"• С архивом: {n_arch} | Live: {n_live}\n"
-              f"• Категорий (Gemini): {cats}\n"
-              f"• Источников в links.txt: {n_links} | TG-каналов: {n_tg}\n"
-              f"🔗 Лог: {run_url}"
-          )
+          status_icon = "✅" if os.environ.get("JOB_STATUS") == "success" else "⚠️"
+          now_samara = datetime.now(timezone(timedelta(hours=4))).strftime("%d.%m.%Y %H:%M (Самара)")
+          run_url = html.escape(os.environ.get("RUN_URL", ""))
+          repo_url = html.escape(os.environ.get("REPO_URL", ""))
+
+          lines = [
+              f"{status_icon} <b>Akivra-IPTV — Облачный прогон (США)</b>",
+              f"🕒 {now_samara}",
+              "",
+              f"📺 <b>Плейлист для ТВ (tv_all_ottplay.m3u):</b> <b>{n_all}</b> каналов",
+              f"   ├ ⏪ С архивом: <b>{n_all_arch}</b>",
+              f"   └ 📡 Проверенный live: <b>{n_all_live}</b>",
+              f"🗂 <b>Категорий:</b> {n_cats} (в «Другие русские»: {n_other})",
+          ]
+          if top_cats_str:
+              lines.append(f"   └ Топ: {top_cats_str}")
+          lines += [
+              "",
+              f"🌐 <b>Веб-поиск (links.txt — {n_links}):</b> {mega_line}",
+              f"✈️ <b>Telegram ({n_tg} каналов):</b> +{tg_files} файлов, +{tg_links} ссылок" + (f" | Новые: {', '.join(new_tg_chans[:5])}" if new_tg_chans else ""),
+              f"🧠 <b>Gemini ИИ:</b> {llm_line}",
+              f"🛡 <b>Резерв:</b> {res_channels} каналов ({res_mirrors} зеркал)",
+              "",
+              f'🔗 <a href="{run_url}">Лог прогона</a> · <a href="{repo_url}">Репозиторий</a>',
+          ]
+
           req = urllib.request.Request(
               f"https://api.telegram.org/bot{os.environ['TG_BOT_TOKEN']}/sendMessage",
-              data=json.dumps({"chat_id": os.environ["TG_CHAT_ID"], "text": text, "disable_web_page_preview": True}).encode("utf-8"),
+              data=json.dumps({
+                  "chat_id": os.environ["TG_CHAT_ID"],
+                  "text": "\n".join(lines),
+                  "parse_mode": "HTML",
+                  "disable_web_page_preview": True,
+              }).encode("utf-8"),
               headers={"Content-Type": "application/json"},
               method="POST",
           )
           with urllib.request.urlopen(req, timeout=15) as r:
-              print("[TG-Bot] отчёт отправлен, HTTP", r.status)
+              print("[TG-Bot] подробный отчёт отправлен, HTTP", r.status)
           PYEOF
