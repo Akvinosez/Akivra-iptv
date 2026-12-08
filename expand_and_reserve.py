@@ -50,6 +50,7 @@ CATEGORIES_FILE = Path("categories.json")
 TV_STRIKES_FILE = Path(".tv_strikes.json")
 TV_VERIFIED_FILE = Path(".tv_verified_at.json")
 SOURCE_STATS_FILE = Path(".source_stats.json")
+BLOCKED_CHANNELS_FILE = Path(".blocked_channels.txt")
 LOCAL_SOURCES_DIR = Path("local_sources")
 
 MAX_MIRRORS_PER_CHANNEL = 6
@@ -597,6 +598,19 @@ def is_foreign_or_non_russian(name: str, group: str = "") -> bool:
     # 6. Если название полностью на латинице — пускаем ТОЛЬКО известные русскоязычные/18+ бренды
     return not bool(RU_LATIN_WHITELIST_RE.search(n))
 
+
+
+def load_blocked_channel_keys() -> set[str]:
+    if not BLOCKED_CHANNELS_FILE.exists():
+        return set()
+    keys: set[str] = set()
+    for ln in BLOCKED_CHANNELS_FILE.read_text(encoding="utf-8", errors="ignore").splitlines():
+        s = ln.strip()
+        if s and not s.startswith("#"):
+            k = canon_key(s)
+            if k:
+                keys.add(k)
+    return keys
 
 def is_russian_or_cis_channel(name: str, group: str) -> bool:
     return not is_foreign_or_non_russian(name, group)
@@ -1967,14 +1981,19 @@ def main() -> None:
         print(f"[LLM-Only] Готово! Категорий: {len(categories)} | Архив: {len(archive_entries)} | Live: {len(live_entries)}")
         return
 
+    blocked_keys = load_blocked_channel_keys()
     before_reg = len(archive_entries) + len(live_entries)
     archive_entries = [
         e for e in archive_entries
-        if not is_wrong_region_or_tz(e.name, e.group) and not is_foreign_or_non_russian(e.name, e.group)
+        if not is_wrong_region_or_tz(e.name, e.group)
+        and not is_foreign_or_non_russian(e.name, e.group)
+        and canon_key(e.name) not in blocked_keys
     ]
     live_entries = [
         e for e in live_entries
-        if not is_wrong_region_or_tz(e.name, e.group) and not is_foreign_or_non_russian(e.name, e.group)
+        if not is_wrong_region_or_tz(e.name, e.group)
+        and not is_foreign_or_non_russian(e.name, e.group)
+        and canon_key(e.name) not in blocked_keys
     ]
     dropped_reg = before_reg - (len(archive_entries) + len(live_entries))
     if dropped_reg:
