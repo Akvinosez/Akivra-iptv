@@ -1,0 +1,49 @@
+name: AI Maintainer (Gemini PR Agent)
+
+on:
+  schedule:
+    # Еженедельный плановый ИИ-аудит: каждое воскресенье в 05:30 по Самаре (01:30 UTC)
+    - cron: '30 1 * * 0'
+  workflow_dispatch:
+    inputs:
+      task:
+        description: 'Что улучшить или добавить в репозитории?'
+        required: false
+        default: ''
+
+permissions:
+  contents: write
+  pull-requests: write
+  actions: read
+
+concurrency:
+  group: akivra-ai-maintainer
+  cancel-in-progress: false
+
+jobs:
+  ai-maintain:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.GH_PAT || secrets.GITHUB_TOKEN }}
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Run AI Maintainer (PR-only with syntax guard)
+        env:
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+          LLM_BASE_URL: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions
+          LLM_MODEL: gemini-3.5-flash-lite
+          GH_PAT: ${{ secrets.GH_PAT }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TG_BOT_TOKEN: ${{ secrets.TG_BOT_TOKEN }}
+          TG_CHAT_ID: ${{ secrets.TG_CHAT_ID }}
+          TASK_INPUT: ${{ github.event.inputs.task }}
+        run: python3 -u ai_maintainer.py --task "$TASK_INPUT"
