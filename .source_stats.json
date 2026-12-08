@@ -1325,12 +1325,12 @@
   "fails": 0
  },
  "https://dearbulut.github.io/iptv/playlists/country/ru.m3u": {
-  "ru": 123,
+  "ru": 107,
   "arch": 0,
   "fails": 0
  },
  "https://dearbulut.github.io/iptv/playlists/language/rus.m3u": {
-  "ru": 145,
+  "ru": 125,
   "arch": 0,
   "fails": 0
  },
@@ -1370,12 +1370,12 @@
   "fails": 0
  },
  "https://dearbulut.github.io/iptv/playlists/country/ua.m3u": {
-  "ru": 14,
+  "ru": 8,
   "arch": 0,
   "fails": 0
  },
  "https://dearbulut.github.io/iptv/playlists/country/uk.m3u": {
-  "ru": 8,
+  "ru": 7,
   "arch": 0,
   "fails": 0
  },
@@ -1405,7 +1405,7 @@
   "fails": 0
  },
  "https://dearbulut.github.io/iptv/playlists/country/nl.m3u": {
-  "ru": 3,
+  "ru": 4,
   "arch": 0,
   "fails": 0
  },
@@ -1455,12 +1455,12 @@
   "fails": 0
  },
  "https://dearbulut.github.io/iptv/playlists/best.m3u": {
-  "ru": 524,
+  "ru": 497,
   "arch": 0,
   "fails": 0
  },
  "https://dearbulut.github.io/iptv/playlists/online.m3u": {
-  "ru": 471,
+  "ru": 426,
   "arch": 0,
   "fails": 0
  },
@@ -1485,8 +1485,103 @@
   "fails": 0
  },
  "https://dearbulut.github.io/iptv/playlists/index.m3u": {
-  "ru": 993,
+  "ru": 933,
   "arch": 10,
+  "fails": 0
+ },
+ "https://m3u.su/dzoro": {
+  "ru": 19,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://m3u.su/dzos": {
+  "ru": 8,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://dearbulut.github.io/iptv/playlists/country/ec.m3u": {
+  "ru": 0,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://dearbulut.github.io/iptv/playlists/country/bo.m3u": {
+  "ru": 0,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://dearbulut.github.io/iptv/playlists/country/bg.m3u": {
+  "ru": 9,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://dearbulut.github.io/iptv/playlists/country/ve.m3u": {
+  "ru": 0,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://dearbulut.github.io/iptv/playlists/country/hn.m3u": {
+  "ru": 0,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://dearbulut.github.io/iptv/playlists/country/gr.m3u": {
+  "ru": 0,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://dearbulut.github.io/iptv/playlists/country/cr.m3u": {
+  "ru": 0,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://dearbulut.github.io/iptv/playlists/country/sa.m3u": {
+  "ru": 2,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://dearbulut.github.io/iptv/playlists/country/iq.m3u": {
+  "ru": 0,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://dearbulut.github.io/iptv/playlists/country/th.m3u": {
+  "ru": 0,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://dearbulut.github.io/iptv/playlists/country/ng.m3u": {
+  "ru": 1,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://dearbulut.github.io/iptv/playlists/country/il.m3u": {
+  "ru": 0,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://dearbulut.github.io/iptv/playlists/country/gt.m3u": {
+  "ru": 0,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://dearbulut.github.io/iptv/playlists/country/pt.m3u": {
+  "ru": 3,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://dearbulut.github.io/iptv/playlists/country/py.m3u": {
+  "ru": 0,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://dearbulut.github.io/iptv/playlists/country/kr.m3u": {
+  "ru": 0,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://dearbulut.github.io/iptv/playlists/country/sk.m3u": {
+  "ru": 0,
+  "arch": 0,
   "fails": 0
  }
 }
