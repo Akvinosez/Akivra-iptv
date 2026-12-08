@@ -1,3 +1,4 @@
+https://dl.dropboxusercontent.com/s/u9a0m18jmdr44tb/playlist_free.m3u8
 https://raw.githubusercontent.com/Akvinosez/Akivra-iptv/main/tv_all_ottplay.m3u
 https://web.archive.org/web/20260423224631id_/https://raw.githubusercontent.com/IPTVRU2026/IPTVMIR/main/IPTV_MEGA_PLAYLIST.m3u
 https://raw.githubusercontent.com/slava-67/TV/refs/heads/IPTV/tva1.m3u
@@ -950,3 +951,20 @@ https://raw.githubusercontent.com/zunotv/iptv/refs/heads/main/zunotvplus.m3u
 https://raw.githubusercontent.com/iptv-org/iptv/master/streams/by.m3u
 https://raw.githubusercontent.com/akuncadangans1tu-beep/Palembang-CCTV-Streams/main/streams.m3u8
 https://palembang-cctv-streams.akuncadangans1tu.workers.dev/streams.m3u8
+https://raw.githubusercontent.com/nonton2020dirumah-gif/indoiptv/main/playlists/nasional.m3u
+https://raw.githubusercontent.com/nonton2020dirumah-gif/indoiptv/main/playlists/religi.m3u
+https://raw.githubusercontent.com/nonton2020dirumah-gif/indoiptv/main/playlists/daerah.m3u
+https://raw.githubusercontent.com/mammadow/az-tr-iptv/main/dist/playlist.m3u
+https://raw.githubusercontent.com/abusaeeidx/Mrgify-Tv/refs/heads/main/playlist.m3u
+https://raw.githubusercontent.com/nonton2020dirumah-gif/indoiptv/main/playlist.m3u
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ua.m3u
+https://ottbangla-by-xfireflix.pages.dev/playlist.m3u
+https://iptv-scraper-zilla.pages.dev/SamsungTVPlus-All.m3u
+https://github.com/abusaeeidx/Mrgify-BDIX-IPTV/raw/main/playlist.m3u
+https://playlist-share-abux.pages.dev/sun-network.m3u
+https://github.com/abusaeeidx/Ayna-BDIX-IPTV-Playlist/raw/main/ayna-playlist.m3u
+https://cdn-data-margify-tv-for-user.pages.dev/playlist.m3u
+https://raw.githubusercontent.com/iptv-org/iptv/a54f22a294241ce145f82f42400d8e2b63cac3cb/channels/it.m3u
+https://github.com/Tundrak/IPTV-Italia/raw/main/iptvitaplus.m3u
+https://github.com/Tundrak/IPTV-Italia/raw/main/ipradioita.m3u
+http://inthemix.altervista.org/tv.m3u
