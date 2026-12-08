@@ -499,15 +499,6 @@ https://dearbulut.github.io/iptv/playlists/country/gu.m3u
 https://dearbulut.github.io/iptv/playlists/country/kp.m3u
 https://dearbulut.github.io/iptv/playlists/country/mr.m3u
 https://dearbulut.github.io/iptv/playlists/country/nc.m3u
-https://dearbulut.github.io/iptv/playlists/country/pf.m3u
-https://dearbulut.github.io/iptv/playlists/country/pg.m3u
-https://dearbulut.github.io/iptv/playlists/country/sl.m3u
-https://dearbulut.github.io/iptv/playlists/country/td.m3u
-https://dearbulut.github.io/iptv/playlists/country/va.m3u
-https://dearbulut.github.io/iptv/playlists/country/vc.m3u
-https://dearbulut.github.io/iptv/playlists/country/ws.m3u
-https://dearbulut.github.io/iptv/playlists/country/zw.m3u
-https://dearbulut.github.io/iptv/playlists/country/mw.m3u
 https://dearbulut.github.io/iptv/playlists/language/eng.m3u
 https://dearbulut.github.io/iptv/playlists/language/spa.m3u
 https://dearbulut.github.io/iptv/playlists/language/por.m3u
@@ -968,3 +959,4 @@ https://raw.githubusercontent.com/iptv-org/iptv/a54f22a294241ce145f82f42400d8e2b
 https://github.com/Tundrak/IPTV-Italia/raw/main/iptvitaplus.m3u
 https://github.com/Tundrak/IPTV-Italia/raw/main/ipradioita.m3u
 http://inthemix.altervista.org/tv.m3u
+https://gist.githubusercontent.com/Sylvester0102/2c6474fc0e45ab6b9d37fa7b53380eaf/raw/1d223514ae15f2157a1be21fa91ea4d0d54e606d/astro_aec.m3u
