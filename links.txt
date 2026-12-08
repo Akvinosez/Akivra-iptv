@@ -792,15 +792,10 @@ https://vega-int.ru/18.m3u
 http://borpas.info/iptv/webtv.m3u
 http://prosmarttv.ru/iptv.m3u
 https://dl.dropbox.com/s/tb2ji7o9f0srids/Kinodrom.m3u
-https://www.dropbox.com/s/ztw4mo1hhiqulcx/DEOOLEG.m3u?dl=1
 https://raw.githubusercontent.com/CrocoUser/zabava-project/refs/heads/main/zabava-reg.m3u
 https://raw.githubusercontent.com/CrocoUser/zabava-project/refs/heads/main/zabava-ef.m3u
-https://raw.githubusercontent.com/IPTVRU2026/IPTVMIR/main/IPTV_MEGA_PLAYLIST.m3u
 https://raw.githubusercontent.com/Nexterr-origin/simpleTV-Playlists/main/regions
 https://iptv-org.github.io/iptv/subdivisions/ru-sam.m3u
-http://185485.dns11.eu:80/get.php?username=mustafa89755145&password=mustafa970134&type=m3u_plus
-http://184585.ipturk.eu:80/get.php?username=alvin1&password=021121a1&type=m3u_plus
-http://184585.ipturk.eu:80/get.php?username=joshr&password=fUoNWg3oaM&type=m3u_plus
 http://85.209.134.200:48090/upload/DAVE_RUsskiy/XXX.m3u8
 http://85.209.134.200:48090/upload/DAVE_RUsskiy/xxx%20%281%29.m3u8
 http://31.131.141.195:8000/playlist.m3u8
