@@ -49,6 +49,8 @@ RESERVE_POOL_FILE = Path("reserve_pool.json")
 CATEGORIES_FILE = Path("categories.json")
 TV_STRIKES_FILE = Path(".tv_strikes.json")
 TV_VERIFIED_FILE = Path(".tv_verified_at.json")
+URL_STABILITY_FILE = Path(".url_stability.json")
+FAVORITES_TV_FILE = Path(".favorites_tv.json")
 SOURCE_STATS_FILE = Path(".source_stats.json")
 BLOCKED_CHANNELS_FILE = Path(".blocked_channels.txt")
 LOCAL_SOURCES_DIR = Path("local_sources")
@@ -101,6 +103,30 @@ def is_shared_token_url(url: str) -> bool:
     if "ngenix.net" in ul:
         return False
     return bool(re.search(r"/(?:iptv|s)/[a-z0-9]{10,}/|/~[a-z0-9]{8,}/|[?&](?:token|key|auth)=", ul))
+
+
+def has_expiring_token(url: str) -> bool:
+    """Распознаёт ссылки с временными/протухающими токенами (живут 15-60 мин и часто вызывают бан архива)."""
+    ul = (url or "").lower()
+    if not ul or "ngenix.net" in ul:
+        return False
+    if is_shared_token_url(ul):
+        return True
+    return bool(
+        re.search(
+            r"[?&](?:exp|expires|wmsauthsign|md5|sig|signature|hash|hdnea|e|t|s)=",
+            ul,
+        )
+    )
+
+
+def url_host(url: str) -> str:
+    """Возвращает нормализованный домен/хост (без порта) для проверки разнесения резерва по разным серверам."""
+    try:
+        h = (urllib.parse.urlparse(url).hostname or "").lower().strip()
+        return h
+    except Exception:
+        return ""
 
 
 def extract_token_key(url: str) -> tuple[str, str]:
@@ -873,50 +899,132 @@ def detect_archive(extinf: str, url: str) -> bool:
     return False
 
 
+def _probe_archive_url(test_u: str) -> bool | None:
+    """Проверяет тестовый URL архива: True=отдаёт видео/M3U8, False=явный отказ/HTML, None=таймаут/сеть."""
+    try:
+        req = urllib.request.Request(test_u, headers={"User-Agent": ua_for_url(test_u)})
+        with urllib.request.urlopen(req, timeout=min(STREAM_TIMEOUT, 6)) as resp:
+            if resp.status in (401, 403, 404, 410, 429):
+                return False
+            if resp.status != 200:
+                return False
+            chunk = resp.read(8192)
+            up = chunk.upper()
+            if b"<HTML" in up or b"<!DOCTYPE" in up:
+                return False
+            return looks_like_video(chunk) or (b"#EXTM3U" in up)
+    except urllib.error.HTTPError as he:
+        if he.code in (401, 403, 404, 410, 429):
+            return False
+        return None
+    except Exception:
+        return None
+
+
 def verify_real_catchup(extinf: str, url: str) -> bool:
     """
-    Проверяет, реально ли работает перемотка архива (1 час назад), если указан catchup-source.
-    Для ngenix.net (WINK) и стандартного flussonic без catchup-source возвращает True.
+    Настоящая проверка архива за 1 час назад:
+    - Для ngenix.net (WINK) возвращает True.
+    - Если есть catchup-source: подставляет метку времени (now - 3600) и проверяет отдачу.
+    - Если catchup-source нет, но это Flussonic (index.m3u8/mono.m3u8/video.m3u8): пробует реальный архивный URL.
     """
-    if "ngenix.net" in url.lower():
-        return True
-    cs = get_attr(extinf, "catchup-source")
-    if not cs:
+    low_url = (url or "").lower()
+    if "ngenix.net" in low_url:
         return True
     ts_start = int(time.time()) - 3600
     ts_end = ts_start + 1800
     dt_s = datetime.fromtimestamp(ts_start, tz=timezone.utc)
-    test_u = cs
-    for tok, val in (
-        ("${start}", str(ts_start)),
-        ("{utc}", str(ts_start)),
-        ("${timestamp}", str(ts_start)),
-        ("${end}", str(ts_end)),
-        ("{utcend}", str(ts_end)),
-        ("${duration}", "1800"),
-        ("${offset}", "3600"),
-        ("${Y}", dt_s.strftime("%Y")),
-        ("${m}", dt_s.strftime("%m")),
-        ("${d}", dt_s.strftime("%d")),
-        ("${H}", dt_s.strftime("%H")),
-        ("${M}", dt_s.strftime("%M")),
-        ("${S}", dt_s.strftime("%S")),
-    ):
-        test_u = test_u.replace(tok, val)
-    # Если остались нераспознанные шаблоны — не бракуем ложно
-    if "{" in test_u or "}" in test_u:
-        return True
-    if not test_u.lower().startswith(("http://", "https://")):
-        test_u = urllib.parse.urljoin(url, test_u)
-    try:
-        req = urllib.request.Request(test_u, headers={"User-Agent": ua_for_url(test_u)})
-        with urllib.request.urlopen(req, timeout=STREAM_TIMEOUT) as resp:
-            if resp.status != 200:
-                return False
-            chunk = resp.read(8192)
-            return looks_like_video(chunk) or (b"#EXTM3U" in chunk.upper())
-    except Exception:
+    cs = get_attr(extinf, "catchup-source")
+    if cs:
+        test_u = cs
+        for tok, val in (
+            ("${start}", str(ts_start)),
+            ("{utc}", str(ts_start)),
+            ("${timestamp}", str(ts_start)),
+            ("${end}", str(ts_end)),
+            ("{utcend}", str(ts_end)),
+            ("${duration}", "1800"),
+            ("${offset}", "3600"),
+            ("${Y}", dt_s.strftime("%Y")),
+            ("${m}", dt_s.strftime("%m")),
+            ("${d}", dt_s.strftime("%d")),
+            ("${H}", dt_s.strftime("%H")),
+            ("${M}", dt_s.strftime("%M")),
+            ("${S}", dt_s.strftime("%S")),
+        ):
+            test_u = test_u.replace(tok, val)
+        if "{" in test_u or "}" in test_u:
+            return True
+        if not test_u.lower().startswith(("http://", "https://")):
+            test_u = urllib.parse.urljoin(url, test_u)
+        res = _probe_archive_url(test_u)
+        return res if res is not None else False
+
+    # Без catchup-source: пробуем стандартный Flussonic-архив (index-UTC-1800.m3u8 / archive-UTC-1800.m3u8)
+    m_fl = re.search(r"/(index|mono|video|playlist)\.m3u8(\?.*)?$", url, re.IGNORECASE)
+    if m_fl:
+        base_prefix = url[: m_fl.start()]
+        qs = m_fl.group(2) or ""
+        fname = m_fl.group(1)
+        for cand_name in (f"{fname}-{ts_start}-1800.m3u8", f"archive-{ts_start}-1800.m3u8"):
+            r = _probe_archive_url(f"{base_prefix}/{cand_name}{qs}")
+            if r is True:
+                return True
+            if r is None:
+                return True  # не бракуем при сетевом таймауте
         return False
+
+    # Для shift/append без catchup-source пробуем ?utc=...
+    sep = "&" if "?" in url else "?"
+    r = _probe_archive_url(f"{url}{sep}utc={ts_start}&lutc={int(time.time())}")
+    if r is False:
+        return False
+    return True
+
+
+def normalize_catchup_attrs(extinf: str, url: str, has_archive: bool) -> str:
+    """
+    Авто-подбор точного протокола catchup под OTT-Play FOSS (Samsung Smart TV),
+    чтобы архив не зависал на стыках передач из-за кривого catchup="default".
+    """
+    if not has_archive:
+        return extinf
+    left, right = split_extinf_header_name(extinf)
+    if left == extinf:
+        return extinf
+    low_url = (url or "").lower()
+    if "ngenix.net" in low_url:
+        return extinf
+
+    cur_cu = get_attr(left, "catchup").lower()
+    cur_cs = get_attr(left, "catchup-source")
+    cur_days = get_attr(left, "catchup-days") or get_attr(left, "tvg-rec")
+
+    # Определяем оптимальный протокол по формату URL
+    target_cu = cur_cu
+    if not cur_cu or cur_cu == "default":
+        if cur_cs:
+            target_cu = "append" if cur_cs.startswith(("?", "&")) else "default"
+        elif re.search(r"/(?:index|mono|video|playlist|tracks-[^/]+)\.m3u8", low_url):
+            target_cu = "flussonic"
+        elif "timeshift" in low_url or "/mpegts" in low_url:
+            target_cu = "shift"
+        else:
+            target_cu = "flussonic"
+
+    if target_cu and target_cu != cur_cu:
+        if re.search(r'catchup="[^"]*"', left, re.IGNORECASE):
+            left = re.sub(r'catchup="[^"]*"', f'catchup="{target_cu}"', left, count=1, flags=re.IGNORECASE)
+        else:
+            left = f'{left} catchup="{target_cu}"'
+
+    days_val = cur_days if (cur_days and cur_days.isdigit() and int(cur_days) > 0) else "3"
+    if not re.search(r'catchup-days="[^"]*"', left, re.IGNORECASE):
+        left = f'{left} catchup-days="{days_val}"'
+    if not re.search(r'tvg-rec="[^"]*"', left, re.IGNORECASE):
+        left = f'{left} tvg-rec="{days_val}"'
+
+    return f"{left},{right}"
 
 
 def get_attr(extinf: str, attr: str) -> str:
@@ -1679,6 +1787,7 @@ def select_best_tv_verified_mirrors(
     filtered.sort(
         key=lambda x: (
             -int(x[1].has_archive),
+            int(has_expiring_token(x[1].url)),
             -int(x[0].get("height", 0)),
             -float(x[0].get("score", 0.0)),
         )
@@ -1712,6 +1821,7 @@ def select_best_tv_verified_mirrors(
     passed.sort(
         key=lambda x: (
             -int(x[1].has_archive),
+            int(has_expiring_token(x[1].url)),
             -int(x[0].get("height", 0)),
             -int(x[0].get("bitrate_kbps", 0)),
             -float(x[0].get("score", 0.0)),
@@ -2520,6 +2630,27 @@ def main() -> None:
     tv_verified_at = {u: ts for u, ts in tv_verified_at.items() if u in active_urls}
     TV_VERIFIED_FILE.write_text(json.dumps(tv_verified_at, ensure_ascii=False, indent=1), encoding="utf-8")
 
+    # 3B. История стабильности источников (.url_stability.json) для папки «⭐ Стабильные»
+    now_ts = int(time.time())
+    url_stability: dict[str, dict] = {}
+    if URL_STABILITY_FILE.exists():
+        try:
+            raw_us = json.loads(URL_STABILITY_FILE.read_text(encoding="utf-8"))
+            if isinstance(raw_us, dict):
+                url_stability = raw_us
+        except Exception:
+            url_stability = {}
+    new_stability: dict[str, dict] = {}
+    for u in active_urls:
+        prev = url_stability.get(u) if isinstance(url_stability.get(u), dict) else {}
+        if tv_strikes.get(u, 0) > 0:
+            new_stability[u] = {"first_ok": now_ts, "last_ok": int(prev.get("last_ok", 0)), "streak": 0}
+        else:
+            first_ok = int(prev.get("first_ok") or tv_verified_at.get(u) or now_ts)
+            streak = int(prev.get("streak") or 0) + 1
+            new_stability[u] = {"first_ok": first_ok, "last_ok": now_ts, "streak": streak}
+    URL_STABILITY_FILE.write_text(json.dumps(new_stability, ensure_ascii=False, indent=1), encoding="utf-8")
+
     # 4. Запускаем LLM-редактор категорий (досортировка «Другие русские», создание/очистка категорий)
     if not args.skip_llm:
         run_llm_category_editor(archive_entries + live_entries, categories)
@@ -2530,26 +2661,133 @@ def main() -> None:
     write_m3u(ARCHIVE_PLAYLIST, archive_entries, cat_order)
     write_m3u(LIVE_PLAYLIST, live_entries, cat_order)
 
-    # Общий плейлист: строго сначала все каналы с архивом, затем все каналы без архива
-    # В tv_all_ottplay.m3u попадают только каналы БЕЗ активных страйков (не сбоившие на последнем прогоне)
+    # Общий плейлист:
+    # 1) ❤️ Мои каналы (из .favorites_tv.json, синхронизируется с Telegram-ботом)
+    # 2) ⭐ Стабильные (проверенные без сбоев 3+ дня/прогона и без временных токенов)
+    # 3) Основные категории: строго сначала архив, затем live
+    # 4) 🛡 Резерв (запасные зеркала строго с ДРУГОГО сервера/домена из reserve_pool.json)
     order_map = {cat: idx for idx, cat in enumerate(cat_order)}
     clean_arch = [e for e in archive_entries if tv_strikes.get(e.url, 0) == 0]
     clean_live = [e for e in live_entries if tv_strikes.get(e.url, 0) == 0]
-    # Если уже накоплена база глубоко проверенных live-каналов (>= 50), не пускаем непроверенные в tv_all_ottplay.m3u
     verified_live = [e for e in clean_live if tv_verified_at.get(e.url, 0) > 0]
     if len(verified_live) >= 50:
         clean_live = verified_live
     arch_sorted = sorted(clean_arch, key=lambda e: channel_sort_key(e, order_map))
     live_sorted = sorted(clean_live, key=lambda e: channel_sort_key(e, order_map))
+    all_main_entries = arch_sorted + live_sorted
+
     combined_lines = [EPG_HEADER]
-    for e in arch_sorted + live_sorted:
-        clean_name = clean_channel_name(e.name)
-        ext = set_group_title(replace_extinf_name(e.extinf, clean_name), e.group)
-        ext = normalize_epg_attrs(ext, clean_name)
+
+    def _emit_entry(entry: ChannelEntry, group_override: str | None = None, name_override: str | None = None, url_override: str | None = None) -> None:
+        c_name = clean_channel_name(entry.name)
+        disp_name = name_override or c_name
+        grp = group_override or entry.group
+        u_final = url_override or entry.url
+        ext = set_group_title(replace_extinf_name(entry.extinf, disp_name), grp)
+        ext = normalize_epg_attrs(ext, c_name)
+        ext = normalize_catchup_attrs(ext, u_final, entry.has_archive)
         combined_lines.append(ext)
-        for ex in e.extra_lines:
+        for ex in entry.extra_lines:
             combined_lines.append(ex)
-        combined_lines.append(e.url)
+        combined_lines.append(u_final)
+
+    # Блок 1: ❤️ Мои каналы (синхронизация с Telegram-ботом)
+    fav_keys: list[str] = []
+    fav_matched_entries: list[ChannelEntry] = []
+    if FAVORITES_TV_FILE.exists():
+        try:
+            raw_fav = json.loads(FAVORITES_TV_FILE.read_text(encoding="utf-8"))
+            if isinstance(raw_fav, list):
+                fav_keys = [canon_key(str(x)) for x in raw_fav if str(x).strip()]
+        except Exception:
+            fav_keys = []
+    if fav_keys:
+        by_ck = {canon_key(clean_channel_name(e.name)): e for e in all_main_entries}
+        seen_fav: set[str] = set()
+        for fk in fav_keys:
+            if fk in by_ck and fk not in seen_fav:
+                seen_fav.add(fk)
+                fav_matched_entries.append(by_ck[fk])
+                _emit_entry(by_ck[fk], group_override="❤️ Мои каналы")
+
+    # Блок 2: ⭐ Стабильные (без временных токенов, 0 страйков, 3+ дня или 3+ чистых прогона)
+    stable_entries: list[ChannelEntry] = []
+    for e in arch_sorted + live_sorted:
+        if has_expiring_token(e.url):
+            continue
+        st_rec = new_stability.get(e.url, {})
+        age_days = (now_ts - int(st_rec.get("first_ok", now_ts))) / 86400.0
+        streak = int(st_rec.get("streak", 0))
+        if (age_days >= 3.0 or streak >= 3) and (e.has_archive or len(stable_entries) < 80):
+            stable_entries.append(e)
+    # Если база стабильности только стартовала (< 15 каналов), берём лучшие архивные без временных токенов
+    if len(stable_entries) < 15:
+        seen_st = {e.url for e in stable_entries}
+        for e in arch_sorted:
+            if e.url not in seen_st and not has_expiring_token(e.url):
+                stable_entries.append(e)
+                seen_st.add(e.url)
+                if len(stable_entries) >= 40:
+                    break
+    for e in stable_entries[:80]:
+        _emit_entry(e, group_override="⭐ Стабильные")
+
+    # Блок 3: Все основные категории (архив -> live)
+    for e in all_main_entries:
+        _emit_entry(e)
+
+    # Блок 4: 🛡 Резерв (строго с ДРУГОГО домена/сервера для Избранных + Архивных + Флагманов)
+    reserve_targets: list[ChannelEntry] = []
+    seen_rt: set[str] = set()
+    for e in fav_matched_entries + arch_sorted + [x for x in live_sorted if _channel_flagship_rank(x.name, x.group) < 20]:
+        ck = canon_key(clean_channel_name(e.name))
+        if ck not in seen_rt:
+            seen_rt.add(ck)
+            reserve_targets.append(e)
+
+    reserve_added_cnt = 0
+    for e in reserve_targets:
+        ck = canon_key(clean_channel_name(e.name))
+        mirrors = reserve_pool.get(ck) or []
+        if not mirrors:
+            continue
+        main_host = url_host(e.url)
+        # Отбираем только зеркала с ДРУГОГО домена/сервера и не в Circuit Breaker
+        diff_host_mirrors = []
+        for m in mirrors:
+            mu = str(m.get("url") or "").strip()
+            if not mu or mu == e.url or CIRCUIT_BREAKER.is_tripped(mu):
+                continue
+            mh = url_host(mu)
+            if main_host and mh == main_host:
+                continue
+            diff_host_mirrors.append(m)
+        if not diff_host_mirrors:
+            continue
+        diff_host_mirrors.sort(
+            key=lambda m: (
+                -int(bool(m.get("has_archive", False))),
+                int(has_expiring_token(str(m.get("url") or ""))),
+                -float(m.get("score", 0.0)),
+            )
+        )
+        best_r = diff_host_mirrors[0]
+        ru = str(best_r.get("url") or "").strip()
+        r_arch = bool(best_r.get("has_archive", False))
+        r_ext = str(best_r.get("extinf") or e.extinf)
+        r_entry = ChannelEntry(
+            name=e.name,
+            extinf=r_ext,
+            url=ru,
+            group="🛡 Резерв",
+            has_archive=r_arch,
+            extra_lines=list(e.extra_lines),
+        )
+        c_name = clean_channel_name(e.name)
+        _emit_entry(r_entry, group_override="🛡 Резерв", name_override=f"{c_name} [Резерв]", url_override=ru)
+        reserve_added_cnt += 1
+
+    print(f"[Archive-Shield] ❤️ Мои каналы: {len(fav_matched_entries)} | ⭐ Стабильные: {min(len(stable_entries), 80)} | 🛡 Резерв (другой сервер): {reserve_added_cnt}")
     COMBINED_PLAYLIST.write_text("\n".join(combined_lines) + "\n", encoding="utf-8")
     RESERVE_POOL_FILE.write_text(
         json.dumps(reserve_pool, ensure_ascii=False, indent=1),
