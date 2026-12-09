@@ -1,12 +1,13 @@
 # Список Telegram-каналов с IPTV-плейлистами (автопоиск MAX-SCALE, сортировка по продуктивности, read-only)
 # Можно вручную дописать любой @username или ID закрытого чата по одному на строку
 IPTV_VIPdz
-IPTV_ANIMETOMOVIE_RU
 akivra_iptv_bot
 AtlantaVPN
 darkbitVPN
 iptv_aggregator_bot
+IPTV_ANIMETOMOVIE_RU
 iptv_m3u_playlist
+leomatchbot
 loopuh_kakoyta
 OttPlayerTvBot
 samaraznakomstvoo
