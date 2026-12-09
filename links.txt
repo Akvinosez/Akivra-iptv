@@ -965,3 +965,7 @@ https://raw.githubusercontent.com/IamJony/IPTVListaLibre/refs/heads/main/ar_cana
 https://raw.githubusercontent.com/IamJony/IPTVListaLibre/refs/heads/main/cine.m3u
 https://raw.githubusercontent.com/IamJony/IPTVListaLibre/refs/heads/main/es_unificado.m3u
 https://raw.githubusercontent.com/IamJony/IPTVListaLibre/refs/heads/main/pe_canales.m3u
+https://gist.githubusercontent.com/Milos1311/0acfd47c42ef526763ba9adaa2a61ca2/raw/0c424e6aad28ba3edc23b4a8b971a74e5519b36d/balkan.m3u
+https://gist.github.com/fiksani/9827055b019258cc5f7988c483e229cf/raw
+https://gist.github.com/nsdevaraj/48239b1a55a1df69be38126ed1092e13/raw
+https://dl.dropboxusercontent.com/scl/fi/nzkh8hx2zi12l9glps3yp/ANIME_MOVIE_RU.M3U?rlkey=ag6a0o1dqmxvwdu577qew5moi&st=eb33x79n&dl=0
