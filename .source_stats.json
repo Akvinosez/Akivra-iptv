@@ -280,7 +280,7 @@
   "fails": 0
  },
  "https://iptv-org.github.io/iptv/categories/documentary.m3u": {
-  "ru": 32,
+  "ru": 33,
   "arch": 0,
   "fails": 0
  },
@@ -405,7 +405,7 @@
   "fails": 0
  },
  "https://iptv-org.github.io/iptv/regions/balkan.m3u": {
-  "ru": 69,
+  "ru": 70,
   "arch": 0,
   "fails": 0
  },
@@ -430,12 +430,12 @@
   "fails": 0
  },
  "https://iptv-org.github.io/iptv/regions/eur.m3u": {
-  "ru": 326,
+  "ru": 327,
   "arch": 0,
   "fails": 0
  },
  "https://iptv-org.github.io/iptv/regions/eu.m3u": {
-  "ru": 187,
+  "ru": 188,
   "arch": 0,
   "fails": 0
  },
@@ -460,7 +460,7 @@
   "fails": 0
  },
  "https://iptv-org.github.io/iptv/regions/cee.m3u": {
-  "ru": 243,
+  "ru": 244,
   "arch": 0,
   "fails": 0
  },
@@ -570,7 +570,7 @@
   "fails": 0
  },
  "https://iptv-org.github.io/iptv/regions/ww.m3u": {
-  "ru": 581,
+  "ru": 582,
   "arch": 0,
   "fails": 0
  },
@@ -1581,6 +1581,376 @@
  },
  "https://dearbulut.github.io/iptv/playlists/country/sk.m3u": {
   "ru": 0,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://dearbulut.github.io/iptv/playlists/language/som.m3u": {
+  "ru": 0,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://dearbulut.github.io/iptv/playlists/language/est.m3u": {
+  "ru": 0,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://dearbulut.github.io/iptv/playlists/language/tgl.m3u": {
+  "ru": 0,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://dearbulut.github.io/iptv/playlists/language/div.m3u": {
+  "ru": 1,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://dearbulut.github.io/iptv/playlists/language/ltz.m3u": {
+  "ru": 0,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://dearbulut.github.io/iptv/playlists/language/tuk.m3u": {
+  "ru": 0,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://dearbulut.github.io/iptv/playlists/language/und.m3u": {
+  "ru": 0,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://dearbulut.github.io/iptv/playlists/language/glg.m3u": {
+  "ru": 0,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://dearbulut.github.io/iptv/playlists/language/mlt.m3u": {
+  "ru": 0,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://dearbulut.github.io/iptv/playlists/language/eus.m3u": {
+  "ru": 0,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://dearbulut.github.io/iptv/playlists/language/kin.m3u": {
+  "ru": 0,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://dearbulut.github.io/iptv/playlists/language/cmn.m3u": {
+  "ru": 2,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://dearbulut.github.io/iptv/playlists/language/kaz.m3u": {
+  "ru": 3,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://dearbulut.github.io/iptv/playlists/category/kids.m3u": {
+  "ru": 93,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://dearbulut.github.io/iptv/playlists/language/bel.m3u": {
+  "ru": 2,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://dearbulut.github.io/iptv/playlists/category/religious.m3u": {
+  "ru": 5,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://dearbulut.github.io/iptv/playlists/language/mai.m3u": {
+  "ru": 0,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://dearbulut.github.io/iptv/playlists/category/sports.m3u": {
+  "ru": 39,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://dearbulut.github.io/iptv/playlists/category/business.m3u": {
+  "ru": 1,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://dearbulut.github.io/iptv/playlists/category/family.m3u": {
+  "ru": 4,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://dearbulut.github.io/iptv/playlists/category/series.m3u": {
+  "ru": 23,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://dearbulut.github.io/iptv/playlists/category/shop.m3u": {
+  "ru": 2,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://dearbulut.github.io/iptv/playlists/category/music.m3u": {
+  "ru": 27,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://dearbulut.github.io/iptv/playlists/category/classic.m3u": {
+  "ru": 6,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://dearbulut.github.io/iptv/playlists/language/ukr.m3u": {
+  "ru": 8,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://dearbulut.github.io/iptv/playlists/category/culture.m3u": {
+  "ru": 4,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://dearbulut.github.io/iptv/playlists/category/public.m3u": {
+  "ru": 0,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://dearbulut.github.io/iptv/playlists/category/comedy.m3u": {
+  "ru": 17,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://dearbulut.github.io/iptv/playlists/category/lifestyle.m3u": {
+  "ru": 20,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://dearbulut.github.io/iptv/playlists/category/cooking.m3u": {
+  "ru": 0,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://dearbulut.github.io/iptv/playlists/category/news.m3u": {
+  "ru": 10,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://dearbulut.github.io/iptv/playlists/category/education.m3u": {
+  "ru": 1,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://dearbulut.github.io/iptv/playlists/category/movies.m3u": {
+  "ru": 108,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://dearbulut.github.io/iptv/playlists/category/science.m3u": {
+  "ru": 2,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://dearbulut.github.io/iptv/playlists/category/documentary.m3u": {
+  "ru": 33,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://dearbulut.github.io/iptv/playlists/category/auto.m3u": {
+  "ru": 3,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://dearbulut.github.io/iptv/playlists/category/outdoor.m3u": {
+  "ru": 0,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://dearbulut.github.io/iptv/playlists/category/entertainment.m3u": {
+  "ru": 56,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://dearbulut.github.io/iptv/playlists/category/animation.m3u": {
+  "ru": 22,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://dearbulut.github.io/iptv/playlists/category/travel.m3u": {
+  "ru": 2,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://dearbulut.github.io/iptv/playlists/category/weather.m3u": {
+  "ru": 1,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://dearbulut.github.io/iptv/playlists/category/legislative.m3u": {
+  "ru": 0,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://iptv-org.github.io/iptv/countries/az.m3u": {
+  "ru": 0,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://iptv-org.github.io/iptv/countries/am.m3u": {
+  "ru": 0,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://dearbulut.github.io/iptv/playlists/category/general.m3u": {
+  "ru": 25,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://iptv-org.github.io/iptv/countries/md.m3u": {
+  "ru": 5,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://iptv-org.github.io/iptv/countries/ru.m3u": {
+  "ru": 121,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://dearbulut.github.io/iptv/playlists/category/relax.m3u": {
+  "ru": 1,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://iptv-org.github.io/iptv/countries/lt.m3u": {
+  "ru": 4,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://iptv-org.github.io/iptv/countries/ee.m3u": {
+  "ru": 6,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://iptv-org.github.io/iptv/countries/kz.m3u": {
+  "ru": 2,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://dearbulut.github.io/iptv/playlists/category/interactive.m3u": {
+  "ru": 0,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://iptv-org.github.io/iptv/countries/uz.m3u": {
+  "ru": 1,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://iptv-org.github.io/iptv/countries/ge.m3u": {
+  "ru": 1,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://iptv-org.github.io/iptv/countries/by.m3u": {
+  "ru": 3,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://iptv-org.github.io/iptv/countries/ua.m3u": {
+  "ru": 6,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://iptv-org.github.io/iptv/countries/rs.m3u": {
+  "ru": 2,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://iptv-org.github.io/iptv/countries/lv.m3u": {
+  "ru": 6,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://iptv-org.github.io/iptv/countries/si.m3u": {
+  "ru": 0,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://iptv-org.github.io/iptv/countries/hr.m3u": {
+  "ru": 5,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://iptv-org.github.io/iptv/countries/hu.m3u": {
+  "ru": 21,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://iptv-org.github.io/iptv/countries/de.m3u": {
+  "ru": 5,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://iptv-org.github.io/iptv/countries/gr.m3u": {
+  "ru": 1,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://iptv-org.github.io/iptv/countries/cz.m3u": {
+  "ru": 24,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://iptv-org.github.io/iptv/countries/sk.m3u": {
+  "ru": 12,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://iptv-org.github.io/iptv/countries/bg.m3u": {
+  "ru": 15,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://iptv-org.github.io/iptv/countries/pl.m3u": {
+  "ru": 11,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://iptv-org.github.io/iptv/countries/ro.m3u": {
+  "ru": 25,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://iptv-org.github.io/iptv/countries/tr.m3u": {
+  "ru": 5,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://iptv-org.github.io/iptv/countries/fr.m3u": {
+  "ru": 12,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://iptv-org.github.io/iptv/index.m3u": {
+  "ru": 582,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://iptv-org.github.io/iptv/index.language.m3u": {
+  "ru": 648,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://iptv-org.github.io/iptv/index.category.m3u": {
+  "ru": 635,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://iptv-org.github.io/iptv/index.country.m3u": {
+  "ru": 684,
   "arch": 0,
   "fails": 0
  }
