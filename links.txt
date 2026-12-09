@@ -993,3 +993,4 @@ https://raw.githubusercontent.com/junguler/m3u-radio-music-playlists/master/stre
 https://raw.githubusercontent.com/junguler/m3u-radio-music-playlists/master/radio_map.eu/ru-ryazan.m3u
 https://gitlab.com/litemini/cn-live-m3u/-/raw/main/live-cn.m3u
 https://raw.githubusercontent.com/spookyhost1/yarr-stremio/master/src/iptv/m3u-sources/by.m3u
+https://gist.githubusercontent.com/estacioalmir-coder/ef0a855c39237448fd67ff6c8e60f0f5/raw/879aa6cecbeef893e61ba092ee73163e6221cb4d/Lista.m3u8
