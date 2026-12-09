@@ -5,6 +5,8 @@ http://6blz5c3f.virelloso.top/iptv/BL23R8K282QAY4D2U49CYBDW/15328/index.m3u8
 http://5.188.221.43:8080/play/karusel
 #EXTINF:0 group-title="Федеральные" tvg-name="ТНТ4 +0 (Тамбов)",ТНТ4 +0 (Тамбов)
 http://6blz5c3f.virelloso.top/iptv/BL23R8K282QAY4D2U49CYBDW/15401/index.m3u8
+#EXTINF:-1 tvg-id="Zvezda.ru@HD" tvg-logo="https://i.imgur.com/4PAcpfM.png" group-title="Федеральные" tvg-name="Zvezda",Zvezda HD
+https://tvzvezda.bonus-tv.ru/cdn/tvzvezda/playlist.m3u8
 #EXTINF:0 group-title="Федеральные" tvg-id="tro" tvg-name="БелРос",БелРос
 https://bl.rutube.ru/livestream/46c03b7f1a7255326900f4a60a9b44e0/index.m3u8?s=OuduzD2weaBHOqlMItI9XQ&e=2081939581&scheme=https
 #EXTINF:0 group-title="Федеральные" tvg-logo="https://i.imgur.com/ti4OMBv.png" tvg-name="Первый Республиканский (Донецк) FD",Первый Республиканский (Донецк) FD
@@ -25,6 +27,8 @@ http://185.46.16.239:8000/Fox_Life_HD
 http://185.46.16.239:8000/Fox_HD
 #EXTINF:-1 group-title="Кино и сериалы" tvg-name="НАШЕ НОВОЕ КИНО",НАШЕ НОВОЕ КИНО
 http://185.46.16.239:8000/Nickelodeon
+#EXTINF:-1 tvg-id="FILMBOXPlusFestival.pl@HD" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bfestival.png" group-title="Кино и сериалы" tvg-name="FILMBOX+ Festival",FILMBOX+ Festival HD
+https://nosignal1.antenaplay.ro/hls/fb-festival-hd/index.m3u8
 #EXTINF:0 group-title="Кино и сериалы" tvg-id="IPTVPLAYUZHASTIK.tv" tvg-logo="https://light.tvp.pp.ru/picons/41b389b25e6a29309d30124b61876231007a64eddcc5b12ce37eeac0bed3833d.png" tvg-name="IPTVPLAY УЖАСТИК",IPTVPLAY УЖАСТИК HD
 https://social.tvp.pp.ru/public-playlist/q3sndMn4jxOpMXOiAx_OauuobFGwrYWiWO9SGtLt7nI/3916.m3u8
 #EXTINF:0 group-title="Кино и сериалы" tvg-id="IPTVPLAYFANTASTIKA.tv" tvg-logo="https://light.tvp.pp.ru/picons/082a8fde4f8602f51c96f92ef066399788e4f7a1402fe879b4d0a6ee931832da.png" tvg-name="IPTVPLAY ФАНТАСТИКА",IPTVPLAY ФАНТАСТИКА HD
@@ -657,8 +661,6 @@ https://bl.rutube.ru/livestream/2f052691c75d72b3ed7f3c33ea956a41/index.m3u8?s=YA
 #EXTINF:0 group-title="Детские и мультфильмы" tvg-logo="https://etv.by/tv/efirnoe/logos/r_03e800bd06c1f7b2aeb6.webp" tvg-name="Чип и Дейл",Чип и Дейл
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 YaBrowser/25.2.0.0 Safari/537.36
 http://194.26.229.213/chip-n-dale-rescue-rangers/index.m3u8
-#EXTINF:-1 tvg-id="SonyOneBlacklist.fr@HD" tvg-logo="https://i.imgur.com/uJC8rXr.png" group-title="Кинозалы и марафоны" tvg-name="Sony One Blacklist",Sony One Blacklist
-https://06cb85ad6ccb4a6b97f561e62d16ad3f.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-822-FR-SONYONETHEBLACKLIST-LG_FR/playlist.m3u8
 #EXTINF:0 group-title="Кинозалы и марафоны" tvg-name="BCU Little",BCU Little HD
 http://l7yc3pim.alfalt.fun/iptv/N8XCZUBS8ZU8C6DXVU5MW58Z/19425/index.m3u8
 #EXTINF:0 group-title="Кинозалы и марафоны" tvg-name="Fox Sports 501 Cricket HD AU",Fox Sports 501 Cricket HD AU
@@ -734,6 +736,8 @@ https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=VT
 https://drk6xq0vhn.gpcdn.net/hls/sony_c1kn7tv9qm3lx5w_720/index.m3u8
 #EXTINF:0 group-title="Кинозалы и марафоны" tvg-id="SonyMovies.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Sony_Movies_Logo.svg/500px-Sony_Movies_Logo.svg.png" tvg-name="Sony Movies (United States)",Sony Movies (United States)
 https://a-cdn.klowdtv.com/live1/smc_720p/playlist.m3u8
+#EXTINF:-1 tvg-id="SonyOneBlacklist.fr@HD" tvg-logo="https://i.imgur.com/uJC8rXr.png" group-title="Кинозалы и марафоны" tvg-name="Sony One Blacklist",Sony One Blacklist
+https://06cb85ad6ccb4a6b97f561e62d16ad3f.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-822-FR-SONYONETHEBLACKLIST-LG_FR/playlist.m3u8
 #EXTINF:0 group-title="Кинозалы и марафоны" tvg-logo="https://images.vizio.com/v4/btv/1/1736243040/1/267/150/0.jpg" tvg-name="Sony One Dramon",Sony One Dramon
 https://bcc67e0c22804985b174e9b30ed52079.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-1184-SONYONEDRAMON-MEX-VIZIO/playlist.m3u8?ads.did=%7bADID%7d&ads.us_privacy=%7bUSPRIVACY%7d&ads.lmt=%7bLMT%7d&ads.ifa_type=%7bIFATYPE%7d&vizdartoken=eyJhdWQiOiIxNDkiLCJ3ZnBjaWQiOjQ3NzIzMDY2MzN9
 #EXTINF:-1 tvg-id="SonyOneFavoris.fr@HD" tvg-logo="https://i.imgur.com/RO4AM4b.png" group-title="Кинозалы и марафоны" tvg-name="Sony One Favoris",Sony One Favoris
@@ -854,6 +858,8 @@ https://mhd128.iptv2022.com/p/4Q6rewEYv7mwf7beSKPeJg,1759352425/streaming/eh_tv/
 http://bv.mediacdn.ru/cdn/blagvest/playlist.m3u8
 #EXTINF:0 group-title="Религиозные" tvg-name="12 Спас",12 Спас
 http://31.131.141.195:8000/play/2020/index.m3u8
+#EXTINF:-1 tvg-id="Spas.ru" tvg-chno="7220" tvg-name="Spas" tvg-logo="https://i.imgur.com/yY39nMg.png" tvg-country="RU" tvg-language="rus" group-title="Религиозные" nexus-score="100",Spas
+https://tvspas.mediacdn.ru/cdn/spas/playlist.m3u8
 #EXTINF:0 group-title="Религиозные" tvg-name="Taivas TV7 (Финляндия)",Taivas TV7 (Финляндия)
 http://vod.tv7.fi:1935/tv7-fi/tv7-fi.stream_720p/playlist.m3u8
 #EXTINF:0 group-title="Религиозные" tvg-name="TV ХРАМ",TV ХРАМ
@@ -3039,10 +3045,6 @@ https://river-4-435.rtbcdn.ru/hls-vod/jVh8Hcr93U2AuHP8m_9rgw/1797109010/2698/0x5
 https://o2.anwap.be/ohls/mKZC2_otmR5O-kF94kznqg/1745568666/YArostq-11981_(anwap.org).m3u8
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-logo="https://1rus.ru/content/xr/xk/JasonArgonauts_013_720x406.webp" tvg-name="Ясон и аргонавты (1963)",Ясон и аргонавты (1963)
 https://s5.mvzd.ru/content/f7/m6/Jason_i_Argonavty_1963_BDRip_MVO_DVO_1080p.m3u8
-#EXTINF:-1 tvg-id="FILMBOXPlusFestival.pl@HD" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bfestival.png" group-title="Другие русские" tvg-name="FILMBOX+ Festival",FILMBOX+ Festival HD
-https://nosignal1.antenaplay.ro/hls/fb-festival-hd/index.m3u8
-#EXTINF:-1 tvg-id="Zvezda.ru@HD" tvg-logo="https://i.imgur.com/4PAcpfM.png" group-title="Другие русские" tvg-name="Zvezda",Zvezda HD
-https://tvzvezda.bonus-tv.ru/cdn/tvzvezda/playlist.m3u8
 #EXTINF:0 group-title="Другие русские" tvg-name="Юнит",Юнит HD
 http://prokazov.ottolok.net/iptv/R3A7B6MZZFDCUL/11071/index.m3u8
 #EXTINF:0 group-title="Другие русские" tvg-name="2M Monde Марокко",2M Monde Марокко
@@ -3057,8 +3059,6 @@ http://khkbh.dk:8080/hls/livestream/index.m3u8
 https://live.salto.nl/hls/malive_high.m3u8?hls_ctx=llm8ye86
 #EXTINF:0 group-title="Другие русские" tvg-name="Notele TV Бельгия",Notele TV Бельгия
 https://streaming01.divercom.be/notele_live/_definst_/direct.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="Spas.ru" tvg-chno="7220" tvg-name="Spas" tvg-logo="https://i.imgur.com/yY39nMg.png" tvg-country="RU" tvg-language="rus" group-title="Другие русские" nexus-score="100",Spas
-https://tvspas.mediacdn.ru/cdn/spas/playlist.m3u8
 #EXTINF:0 group-title="Другие русские" tvg-name="Tele Bielingue Швейцария",Tele Bielingue Швейцария
 http://edge14.vedge.infomaniak.com/livecast/ik:telebielinguech/chunklist.m3u8
 #EXTINF:-1 tvg-id="TVManaRusskiy.pt" tvg-chno="6555" tvg-name="TV Mana Russkiy" tvg-logo="https://i.imgur.com/fACHqmY.png" tvg-country="PT" tvg-language="rus" group-title="Другие русские" nexus-score="100",TV Mana Russkiy
