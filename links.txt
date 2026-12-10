@@ -1,3 +1,5 @@
+http://4be66a45fbc3.mylistbest.net/playlists/uplist/240d5b76aeee01bad2b2293e4393e197/playlist.m3u8
+http://467ef6ec80f5.mylistbest.net/playlists/uplist/c059c69ec6f121a56f30675034faa39b/playlist.m3u8
 https://raw.githubusercontent.com/spookyhost1/yarr-stremio/master/src/iptv/m3u-sources/ru.m3u
 https://raw.githubusercontent.com/spookyhost1/yarr-stremio/main/src/iptv/m3u-sources/ru.m3u
 https://dl.dropboxusercontent.com/s/u9a0m18jmdr44tb/playlist_free.m3u8
