@@ -112,8 +112,6 @@ http://rumis.akadatel.com/iptv/DW7LVT93YXVUAB/11070/index.m3u8
 http://rumis.akadatel.com/iptv/DW7LVT93YXVUAB/101/index.m3u8
 #EXTINF:0 group-title="Кинозалы и марафоны" tvg-rec="3" catchup-days="3" tvg-name="Зал Суда",Зал Суда HD
 http://rumis.akadatel.com/iptv/DW7LVT93YXVUAB/7141/index.m3u8
-#EXTINF:0 group-title="Кинозалы и марафоны" tvg-rec="7" catchup-days="7" tvg-name="BCU Action HDR",BCU Action HDR
-http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/11027/index.m3u8
 #EXTINF:0 group-title="Кинозалы и марафоны" tvg-rec="7" catchup-days="7" tvg-name="BCU Мультсериал",BCU Мультсериал
 http://a661c782.ucomist.net/iptv/D7CBL858VDNGLA3MFYQMBGTG/11025/index.m3u8
 #EXTINF:0 group-title="Кинозалы и марафоны" tvg-rec="7" catchup-days="7" tvg-name="StrahTV Назад в 90-e",StrahTV Назад в 90-e
@@ -166,7 +164,7 @@ http://vadim.megogo.xyz/iptv/P5AREPVG62AQYAZFWGCL79YP/2575/index.m3u8
 http://66a7f85a.amazzin.pw/iptv/RSZ4CMSH483GSAY2FW9QY54E/9053/index.m3u8
 #EXTINF:0 tvg-rec="3" group-title="Религиозные" tvg-name="Союзный",Союзный
 #EXTGRP:Беларусь | Беларускія
-http://d61e3de2.ottrast.com/iptv/A4EAHHYHTN8X9QQVW43X8CHA/5062/index.m3u8
+http://magnum.amazzin.pw/iptv/5BX4BGWT6LV8LN/5062/index.m3u8
 #EXTINF:0 group-title="Познавательные и природа" tvg-rec="7" catchup-days="7" tvg-name="Лапки Live",Лапки Live HD
 http://l7yc3pim.alfalt.fun/iptv/N8XCZUBS8ZU8C6DXVU5MW58Z/2028/index.m3u8
 #EXTINF:0 group-title="Познавательные и природа" tvg-rec="7" catchup-days="7" tvg-name="Океан",Океан HD
@@ -177,8 +175,6 @@ http://l7yc3pim.alfalt.fun/iptv/N8XCZUBS8ZU8C6DXVU5MW58Z/917/index.m3u8
 http://l7yc3pim.alfalt.fun/iptv/N8XCZUBS8ZU8C6DXVU5MW58Z/833/index.m3u8
 #EXTINF:0 group-title="Познавательные и природа" tvg-rec="7" catchup-days="7" tvg-name="Поехали",Поехали HD
 http://l7yc3pim.alfalt.fun/iptv/N8XCZUBS8ZU8C6DXVU5MW58Z/135/index.m3u8
-#EXTINF:0 group-title="Познавательные и природа" tvg-rec="3" catchup-days="3" tvg-name="Ратник",Ратник HD
-http://rumis.akadatel.com/iptv/DW7LVT93YXVUAB/2119/index.m3u8
 #EXTINF:0 group-title="Познавательные и природа" tvg-rec="3" catchup-days="3" tvg-name="365 Дней",365 Дней
 http://rumis.akadatel.com/iptv/DW7LVT93YXVUAB/2040/index.m3u8
 #EXTINF:0 group-title="Познавательные и природа" tvg-rec="3" catchup-days="3" tvg-name="National Geographic Wild",National Geographic Wild
