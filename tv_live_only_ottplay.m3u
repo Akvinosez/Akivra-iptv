@@ -3,14 +3,6 @@
 http://185.46.16.239:8000/Match_TV
 #EXTINF:0 group-title="Федеральные" tvg-name="Россия К +0 (Невинномысск)",Россия К +0 (Невинномысск)
 http://6blz5c3f.virelloso.top/iptv/BL23R8K282QAY4D2U49CYBDW/15328/index.m3u8
-#EXTINF:-1 group-title="Федеральные" tvg-name="Карусель",Карусель
-http://5.188.221.43:8080/play/karusel
-#EXTINF:-1 group-title="Федеральные" tvg-name="СТС",СТС
-http://185.46.16.239:8000/STS
-#EXTINF:-1 group-title="Федеральные" tvg-name="Домашний",Домашний
-http://185.46.16.239:8000/Domashniy
-#EXTINF:-1 group-title="Федеральные" tvg-name="ЧЕ!",ЧЕ!
-http://176.113.48.221:8986/82
 #EXTINF:0 group-title="Федеральные" tvg-name="ТНТ4 +0 (Тамбов)",ТНТ4 +0 (Тамбов)
 http://6blz5c3f.virelloso.top/iptv/BL23R8K282QAY4D2U49CYBDW/15401/index.m3u8
 #EXTINF:-1 tvg-id="RussiaK.ru@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Russia-Cultura.svg/960px-Russia-Cultura.svg.png" group-title="Федеральные" tvg-name="Russia-K",Russia-K HD
@@ -23,14 +15,10 @@ http://185.46.16.239:8000/STS
 https://streaming.thestream.cyou/live/38-req_offset_28000000-req_window_0-1k_v5.m3u8
 #EXTINF:0 group-title="Федеральные" tvg-id="tro" tvg-name="БелРос",БелРос
 https://bl.rutube.ru/livestream/46c03b7f1a7255326900f4a60a9b44e0/index.m3u8?s=OuduzD2weaBHOqlMItI9XQ&e=2081939581&scheme=https
-#EXTINF:-1 group-title="Федеральные" tvg-name="Детский мир",Детский мир
-http://tv.ttk.mx:9063
-#EXTINF:-1 group-title="Федеральные" tvg-name="Открытый мир",Открытый мир
-http://tv.ttk.mx:9191
 #EXTINF:0 group-title="Федеральные" tvg-logo="https://i.imgur.com/ti4OMBv.png" tvg-name="Первый Республиканский (Донецк) FD",Первый Республиканский (Донецк) FD
 https://streaming.televizor-24-tochka.ru/live/27-1k_v5.m3u8
 #EXTINF:0 group-title="Федеральные" tvg-name="Россия-РТР",Россия-РТР
-https://streaming.televizor-24-tochka.ru/live/211.m3u8
+https://streaming.thestream.cyou/live/211-req_offset_28000000-req_window_0-1k_v5.m3u8
 #EXTINF:0 group-title="Самара" tvg-name="Самара 24",Самара 24
 http://l7yc3pim.alfalt.fun/iptv/N8XCZUBS8ZU8C6DXVU5MW58Z/31893/index.m3u8
 #EXTINF:-1 tvg-id="gubernia-samara" tvg-logo="https://iptvx.one/picons/gubernia-samara.png" group-title="Самара" tvg-name="Губерния Самара",Губерния Самара
@@ -60,9 +48,7 @@ http://l7yc3pim.alfalt.fun/iptv/N8XCZUBS8ZU8C6DXVU5MW58Z/31914/index.m3u8
 #EXTINF:0 group-title="Кино и сериалы" tvg-name="НАШЕ Music",НАШЕ Music HD
 http://hls-video01.cdnvideo.ru/video01/smil:video01.smil/playlist.m3u8
 #EXTINF:0 group-title="Кино и сериалы" tvg-name="Смотрим",Смотрим HD
-https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-01.smil/playlist.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="2012",2012 [США/2009]
-http://dmi3y-tv.online/hls/film/2012.m3u8
+https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-01.smil/tracks-v5a1/mono.m3u8
 #EXTINF:0 group-title="Кино и сериалы" tvg-logo="https://d1biytugnv36sr.cloudfront.net/resize?width=400&height=200&url=https://static.frequency.com/studio/sony/channels/1184-400x200.png" tvg-name="820 Dramon | Sony One",820 Dramon | Sony One
 https://17be0da4483e4e42bb3575f6979e1b44.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-1184-SONYONEDRAMON-MEX-LG_US/playlist.m3u8
 #EXTINF:0 group-title="Кино и сериалы" tvg-logo="https://d1biytugnv36sr.cloudfront.net/resize?width=400&height=200&url=https://static.frequency.com/studio/sony/channels/1183-400x200.png" tvg-name="834 Escape Perfecto | Sony One",834 Escape Perfecto | Sony One
@@ -87,148 +73,28 @@ http://kino-1.catcast.tv/content/38617/index.m3u8
 https://fox-foxnewsnow-vizio.amagi.tv/playlist.m3u8
 #EXTINF:0 group-title="Кино и сериалы" tvg-id="sony-one-thriller-tv-en" tvg-name="Thriller TV Sony",Thriller TV Sony
 https://d6a5148dead548129263366bc74f0486.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-808-UK-SONYONETHRILLERTV-RAKUTEN_UK/playlist.m3u8?ads.QP_amznbrmid&ads.QP_amznregion&ads.QP_amznslots&ads.QP_app_version&ads.QP_channel_id=808&ads.QP_device_make&ads.QP_device_type=web&ads.QP_device_year&ads.QP_env=prod&ads.QP_market=uk&ads.QP_os_language&ads.QP_pod_type=playerpage_midroll&ads.QP_rtv_content_id=7934&ads.QP_streaming_id=e840047f-4a6b-4f4e-81b5-061ff63280fd&ads.QP_tivo_devcountry&ads.QP_tivo_devmakedate&ads.QP_tivo_mvpd&ads.QP_tivo_platform&ads.QP_tivo_usid&ads.QP_tivo_uxloc&ads.QP_user_type=visitor&ads.app_bundle=&ads.app_name=RakutenTV&ads.app_store_url=rakuten.tv&ads.consent_string&ads.content_categories=IAB1&ads.content_genre=thriller&ads.content_livestream=0&ads.device_id&ads.device_language&ads.device_make&ads.device_model&ads.dnt=1&ads.extra_eids&ads.gam_correlator&ads.gdpr_applies=1&ads.ifa_type&ads.inv_partner_domain=rakuten.tv&ads.ip=51.89.194.151&ads.limit_ad_tracking=1&ads.nonce&ads.placement=1&ads.player_height&ads.player_width&ads.ppid&ads.prodq=1&ads.rating=15&ads.rtv_channel_name=sony-one-thriller-tv-en_uk&ads.rtv_content_language=en
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Tomb Raider. Лара Крофт",Tomb Raider. Лара Крофт [США/2018]
-http://dmi3y-tv.online/hls/film/TOMB_RAIDER_LARA_KROFT.m3u8
 #EXTINF:0 group-title="Кино и сериалы" tvg-id="VB Российские сериалы" tvg-logo="https://raw.githubusercontent.com/itaalo67/epg_picons/refs/heads/main/VB%20%d0%a0%d0%be%d1%81%d1%81%d0%b8%d0%b9%d1%81%d0%ba%d0%b8%d0%b5%20%d1%81%d0%b5%d1%80%d0%b8%d0%b0%d0%bb%d1%8b.png" tvg-name="VB Российские сериалы",VB Российские сериалы
 https://183.giatvcdn.com/ssh101/ssh101/russerials/playlist.m3u8
-#EXTINF:-1 group-title="Кино и сериалы" tvg-name="viju NATURE",viju NATURE
-http://176.113.48.221:8986/59
 #EXTINF:0 group-title="Кино и сериалы" tvg-id="LN_72384889-EEEB-4EEA-93B3-F26FF4E12D6B" tvg-logo="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/72384889-EEEB-4EEA-93B3-F26FF4E12D6B/3-1x1.png" tvg-name="WFXB Myrtle Beach SC (FOX)",WFXB Myrtle Beach SC (FOX)
 https://s11host4.localnow.api.cms.amdvids.com/v1/master/c189661feba961c19bc5fb60b57879ee9b84548a/config14/m2/localnow/641d550ed8c3a230b66a59b6a57c765e066f08d8443406c1adf40ec4e7437527013b58146417/master.m3u8?ads.cdnhost=s11host4.localnow.api.cms.amdvids.com&ads.playbackid=72384889-EEEB-4EEA-93B3-F26FF4E12D6B&ads.n1=rule_id&ads.v1=3DD25AFA-F895-4BAA-9D6D-089AAD5E7187-1781621125&ads.n3=qp_content_id&ads.v3=72384889-EEEB-4EEA-93B3-F26FF4E12D6B&ads.n4=content_name&ads.v4=WFXB%20Myrtle%20Beach%20SC&ads.n21=gpp&ads.v21=&ads.n22=ifa_type&ads.v22=&ads.n23=ua&ads.v23=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F122.0.0.0%20Safari%2F537.36&ads.n24=channel_genre&ads.v24=News&ads.n25=network_name&ads.v25=wfxb-fox&ads.n26=channel_corp&ads.v26=Bahakel%20Communications&ads.n27=app_name&ads.v27=&ads.n28=channel_title&ads.v28=WFXB%20Myrtle%20Beach%20SC&ads.n29=content_provider&ads.v29=wfxb-fox&ads.n30=ip&ads.v30=187.14.239.54&ads.n31=channel_company_id&ads.v31=AMDP500569&ads.n32=content_livestream&ads.v32=1&ads.n33=app_store_url&ads.v33=&ads.n34=device_model&ads.v34=&ads.n35=channel_language&ads.v35=en&ads.n36=us_privacy&ads.v36=1NYY&ads.n37=dnt&ads.v37=&ads.n38=channel_name&ads.v38=WFXB%20Myrtle%20Beach%20SC&ads.n39=gpp_sid&ads.v39=&ads.n40=h&ads.v40=1080&ads.n41=app_bundle&ads.v41=&ads.n42=app_version&ads.v42=0.0.0&ads.n43=channel_id&ads.v43=72384889-EEEB-4EEA-93B3-F26FF4E12D6B&ads.n44=content_producer_name&ads.v44=Bahakel%20Communications&ads.n45=url&ads.v45=https%25253A%25252F%25252Flocalnow.com%25252Fchannels%25252Fcbs-news-chicago-hyperlocal&ads.n46=cust_devicename&ads.v46=desktop_web&ads.n47=did&ads.v47=&ads.n48=pos&ads.v48=midroll&ads.n49=channel_ext_id&ads.v49=&ads.n50=channel_rating&ads.v50=TV-PG&ads.n51=device_make&ads.v51=&ads.n52=content_type&ads.v52=channel&ads.n53=channel_brand_id&ads.v53=AMDB013687&ads.n54=content_custom_1_param&ads.v54=72384889-EEEB-4EEA-93B3-F26FF4E12D6B&ads.n55=content_custom_3_param&ads.v55=channel&ads.n56=device_type&ads.v56=&ads.n57=w&ads.v57=1920&ads.n58=content_custom_2_param&ads.v58=AMDB013687
 #EXTINF:0 group-title="Кино и сериалы" tvg-id="YoungHollywood.us@SD" tvg-logo="https://i.imgur.com/X27MGHd.png" tvg-name="Young Hollywood",Young Hollywood
 https://younghollywood-rakuten-samsung.amagi.tv/playlist.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Агент Джонни Инглиш",Агент Джонни Инглиш [США/2003]
-http://dmi3y-tv.online/hls/film/AGENT_DZHONNI_INGLISH.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Агент Джонни Инглиш: Перезагрузка",Агент Джонни Инглиш: Перезагрузка [США/2011]
-http://dmi3y-tv.online/hls/film/AGENT_DZHONNI_INGLISH_PEREZAGRUZKA.m3u8
 #EXTINF:-1 tvg-id="AISTTV.ru@SD" tvg-logo="https://i.imgur.com/bcw0s4V.png" group-title="Кино и сериалы" tvg-name="Аист ТВ",Аист ТВ
 http://live2-aisttv.cdnvideo.ru/aisttv2/aisttv.sdp/playlist.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Астрал 2",Астрал 2 [США/2013]
-http://dmi3y-tv.online/hls/film/ASTRAL2.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Астрал 3",Астрал 3 [США/2015]
-http://dmi3y-tv.online/hls/film/ASTRAL3.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Астрал 4: Последний ключ",Астрал 4: Последний ключ [США/2018]
-http://dmi3y-tv.online/hls/film/ASTRAL4.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Атака Юрского периода",Атака Юрского периода [США/2012]
-http://dmi3y-tv.online/hls/film/ATAKA_YURSKOGO_PERIODA.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Аферисты Дик и Джейн",Аферисты Дик и Джейн [США/2005]
-http://dmi3y-tv.online/hls/film/AFERISTY_DIK_I_DZHEYN.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Банда Келли",Банда Келли [США/2003]
-http://dmi3y-tv.online/hls/film/BANDA_KELLI.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Батарейки не прилагаются",Батарейки не прилагаются [США/1987]
-http://dmi3y-tv.online/hls/film/BATAREYKI_NE_PRILAGAYUTSYA.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Белоснежка и охотник",Белоснежка и охотник [США/2012]
-http://dmi3y-tv.online/hls/film/BELOSNEZHKA_I_OHOTNIK.m3u8
 #EXTINF:-1 group-title="Кино и сериалы" tvg-name="Бестселлер",Бестселлер
 http://176.113.48.221:8986/44
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Бетховен",Бетховен [США/1992]
-http://dmi3y-tv.online/hls/film/BETHOVEN.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Библиотекарь 2: Возвращение в Копи Царя Соломона",Библиотекарь 2: Возвращение в Копи Царя Соломона [США/2006]
-http://dmi3y-tv.online/hls/film/BIBLIOTEKAR2.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Братья Гримм",Братья Гримм [США/2005]
-http://dmi3y-tv.online/hls/film/BRATYA_GRIMM.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Бросок кобры",Бросок кобры [США/2009]
-http://dmi3y-tv.online/hls/film/BROSOK_KOBRY.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="В земле",В земле [ВЕЛИКОБРИТАНИЯ/2021]
-http://dmi3y-tv.online/hls/film/V_ZEMLE.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="В ночи",В ночи [США/1985]
-http://dmi3y-tv.online/hls/film/V_NOCHI.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="В осаде 2: Темная территория",В осаде 2: Темная территория [США/1995]
-http://dmi3y-tv.online/hls/film/V_OSADE2.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="В осаде",В осаде [США/1992]
-http://dmi3y-tv.online/hls/film/V_OSADE.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Ван Хельсинг",Ван Хельсинг [США/2004]
-http://dmi3y-tv.online/hls/film/VAN_HELSING.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Великолепная семёрка",Великолепная семёрка [США/2016]
-http://dmi3y-tv.online/hls/film/VELIKOLEPNAYA7.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Водный мир",Водный мир [США/1995]
-http://dmi3y-tv.online/hls/film/VODNYI_MIR.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Возвращение в Голубую лагуну",Возвращение в Голубую лагуну [США/1991]
-http://dmi3y-tv.online/hls/film/VOZVRASHENIE_V_GOLUBUYU_LAGUNU.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Война миров Z",Война миров Z [США/2013]
-http://dmi3y-tv.online/hls/film/VOYNA_MIROV_Z.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Время первых",Время первых [РОССИЯ/2017]
-http://dmi3y-tv.online/hls/film/VREMYA_PERVYH.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Гемини",Гемини [США/2019]
-http://dmi3y-tv.online/hls/film/GEMINI.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Гравитация",Гравитация [США/2013]
-http://dmi3y-tv.online/hls/film/GRAVITACIYA.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Девушка в поезде",Девушка в поезде [США/2016]
-http://dmi3y-tv.online/hls/film/DEVUSHKA_V_POEZDE.m3u8
 #EXTINF:-1 group-title="Кино и сериалы" tvg-name="Детектив",Детектив
 http://176.113.48.221:8986/45
 #EXTINF:0 group-title="Кино и сериалы" tvg-name="Детективы каждый день",Детективы каждый день
 https://bl.rutube.ru/livestream/e05401be60a9cc719fa7075b6e77b86d/index.m3u8?s=OBNUpNfy5KYbxPSgKDVv-Q&e=2092824599&scheme=https
 #EXTINF:0 group-title="Кино и сериалы" tvg-logo="https://pic.rutubelist.ru/video/2025-10-02/18/89/188980e103fe58923afd3105465c86a5.jpg?width=500" tvg-name="Детективы КД",Детективы КД
 https://bl.rutube.ru/livestream/e05401be60a9cc719fa7075b6e77b86d/index.m3u8?s=wbVW8VM26OpdW5kxFYEmSQ&e=2069694293&scheme=https
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Джек Ричер 2: Никогда не возвращайся",Джек Ричер 2: Никогда не возвращайся [США/2016]
-http://dmi3y-tv.online/hls/film/DZHEK_RICHER2.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Джек Ричер",Джек Ричер [США/2012]
-http://dmi3y-tv.online/hls/film/DZHEK_RICHER.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Джон Уик 3",Джон Уик 3 [США/2019]
-http://dmi3y-tv.online/hls/film/DJONUIK3.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Дивергент. глава 3: За стеной",Дивергент. глава 3: За стеной [США/2016]
-http://dmi3y-tv.online/hls/film/DIVERGENT3_ZA_STENOY.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Дитя робота",Дитя робота [США/2018]
-http://dmi3y-tv.online/hls/film/DITYA_ROBOTA.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Дитя человеческое",Дитя человеческое [США/2006]
-http://dmi3y-tv.online/hls/film/DITYA_CHELOVECHESKOE.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Дом большой мамочки 2",Дом большой мамочки 2 [США/2006]
-http://dmi3y-tv.online/hls/film/DOM_BOLSHOY_MAMOCHKI2.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Дом большой мамочки",Дом большой мамочки [США/2000]
-http://dmi3y-tv.online/hls/film/DOM_BOLSHOY_MAMOCHKI.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Доспехи бога: В поисках сокровищ",Доспехи бога: В поисках сокровищ [КНР/США/2017]
-http://dmi3y-tv.online/hls/film/DOSPEHIBOGA_V_POISKAH_SOKROVISH.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Дракула",Дракула [США/2014]
-http://dmi3y-tv.online/hls/film/DRAKULA.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Дракулов",Дракулов [РОССИЯ/2021]
-http://dmi3y-tv.online/hls/film/DRAKULOV.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Другой мир. Восстание ликанов",Другой мир. Восстание ликанов [США/2008]
-http://dmi3y-tv.online/hls/film/DRUGOYMIR_VOSSTANIE_LIKANOV.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Его собачье дело",Его собачье дело [США/2016]
-http://dmi3y-tv.online/hls/film/EGO_SOBACHE_DELO.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Женщина в черном 2: Ангел смерти",Женщина в черном 2: Ангел смерти [КАНАДА/2014]
-http://dmi3y-tv.online/hls/film/ZHENSHINA_V_CHERNOM2.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Заклинание",Заклинание [США/2020]
-http://dmi3y-tv.online/hls/film/ZAKLINANIE.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Затура: Космическое приключение",Затура: Космическое приключение [США/2005]
-http://dmi3y-tv.online/hls/film/ZATURA_KOSMICHESKOE_PRIKLYUCHENIE.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Защитники",Защитники [РОССИЯ/2016]
-http://dmi3y-tv.online/hls/film/ZASHITNIKI.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Звонок 2",Звонок 2 [США/2005]
-http://dmi3y-tv.online/hls/film/ZVONOK2.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Зелёный Шершень",Зелёный Шершень [США/2011]
-http://dmi3y-tv.online/hls/film/ZELENY_SHERSHEN.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Зеркала",Зеркала [США/2008]
-http://dmi3y-tv.online/hls/film/ZERKALA.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Злой дух",Злой дух [КАНАДА/2017]
-http://dmi3y-tv.online/hls/film/ZLOY_DUH.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Знакомьтесь: Дэйв",Знакомьтесь: Дэйв [США/2008]
-http://dmi3y-tv.online/hls/film/ZNAKOMTES_DEYV.m3u8
-#EXTINF:-1 group-title="Кино и сериалы" tvg-name="Иллюзион",Иллюзион
-http://185.46.16.239:8000/Russkiy_Illyuzion
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Инкассатор",Инкассатор [США/2009]
-http://dmi3y-tv.online/hls/film/INKASSATOR.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Инопланетянин",Инопланетянин [США/1982]
-http://dmi3y-tv.online/hls/film/INOPLANETYANIN.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Интерстеллар",Интерстеллар [США/2014]
-http://dmi3y-tv.online/hls/film/INTERSTELLAR.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Искусственный разум",Искусственный разум [США/2001]
-http://dmi3y-tv.online/hls/film/ISKUSSTVENNY_RAZUM.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Исчезнувшая",Исчезнувшая [США/2014]
-http://dmi3y-tv.online/hls/film/ISCHEZNUVSHAYA.m3u8
+#EXTINF:-1 group-title="Кино и сериалы" tvg-name="Иллюзион+",Иллюзион+
+http://176.113.48.221:8986/73
 #EXTINF:-1 tvg-id="AntennaKadrKomediya.ru" tvg-name="КАДР Комедия" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-komediya/picon.png" group-title="Кино и сериалы",КАДР Комедия
 https://live.antenna-tv.com/kadr-komediya/index.m3u8
 #EXTINF:-1 tvg-id="AntennaKadrUzhasy.ru" tvg-name="КАДР Ужасы" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-uzhasy/picon.png" group-title="Кино и сериалы",КАДР Ужасы
 https://live.antenna-tv.com/kadr-uzhasy/index.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Капкан",Капкан [США/2019]
-http://dmi3y-tv.online/hls/film/KAPKAN.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Каратэ-пацан",Каратэ-пацан [КНР/США/2010]
-http://dmi3y-tv.online/hls/film/KARATE_PATSAN.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Кинг Конг",Кинг Конг [США/2005]
-http://dmi3y-tv.online/hls/film/KING_KONG.m3u8
-#EXTINF:-1 group-title="Кино и сериалы" tvg-name="КИНЕКО",КИНЕКО
-http://176.113.48.221:8986/115
 #EXTINF:-1 group-title="Кино и сериалы" tvg-name="Кино и Жизнь",Кино и Жизнь
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/09e51eefa939595a4ac67182c6fb3e4e/index.m3u8?s=5Z6XUiXTN5xFPAFfg02tVQ&e=2077359309&scheme=https
@@ -245,278 +111,48 @@ https://bl.rutube.ru/livestream/3b7d1499da9396462bfd17282d758d30/index.m3u8?s=SH
 http://stitch.teletarget.ru/vintera/kinomenu/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MS8xMC8yMDI2IDc6NDk6NDcgUE0maGFzaF92YWx1ZT1qUlgvaDF3a2IvNkM1cWFnK3lqN2tBPT0mdmFsaWRtaW51dGVzPTQ4MA==
 #EXTINF:0 group-title="Кино и сериалы" tvg-name="КиноСезон",КиноСезон
 http://stitch.teletarget.ru/vintera/movieseason/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9Mi8xNS8yMDI2IDExOjQ5OjIxIFBNJmhhc2hfdmFsdWU9NzBLbWM5SUpMWitZVEplblVPVDFHUT09JnZhbGlkbWludXRlcz00ODA=
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Кладбище домашних животных",Кладбище домашних животных [США/2019]
-http://dmi3y-tv.online/hls/film/KLADBISHE_DOMASHNIH_ZHIVOTNYH.m3u8
 #EXTINF:0 group-title="Кино и сериалы" tvg-name="Классика Кино",Классика Кино SD
 http://stitch.teletarget.ru/vintera/movieclassic/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9Mi8xNS8yMDI2IDExOjQ5OjIxIFBNJmhhc2hfdmFsdWU9NzBLbWM5SUpMWitZVEplblVPVDFHUT09JnZhbGlkbWludXRlcz00ODA=
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Когда звонит незнакомец",Когда звонит незнакомец [США/2006]
-http://dmi3y-tv.online/hls/film/KOGDA_ZVONIT_NEZNAKOMETS.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Код апокалипсиса",Код апокалипсиса [РОССИЯ/2007]
-http://dmi3y-tv.online/hls/film/KOD_APOKALIPSISA.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Континуум",Континуум [США/2014]
-http://dmi3y-tv.online/hls/film/KONTINUUM.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Короли улиц",Короли улиц [США/2008]
-http://dmi3y-tv.online/hls/film/KOROLI_ULITS.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Крик 2",Крик 2 [США/1997]
-http://dmi3y-tv.online/hls/film/KRIK2.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Крик 3",Крик 3 [США/1997]
-http://dmi3y-tv.online/hls/film/KRIK3.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Крик",Крик [США/1996]
-http://dmi3y-tv.online/hls/film/KRIK.m3u8
 #EXTINF:0 group-title="Кино и сериалы" tvg-id="movi" tvg-name="Криминальные фильмы",Криминальные фильмы
 https://bl.rutube.ru/livestream/87d8eb5aac1c9edae08717331f2adf3a/index.m3u8?s=inNnEnOQaYR-WjAz0Hc-vA&e=2095982573&scheme=https
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Курьер из Рая",Курьер из Рая [РОССИЯ/2013]
-http://dmi3y-tv.online/hls/film/KURER_IZ_RAYA.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Легенда Зорро",Легенда Зорро [США/2005]
-http://dmi3y-tv.online/hls/film/LEGENDA_ZORRO.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Легион",Легион [США/2010]
-http://dmi3y-tv.online/hls/film/LEGION.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Ледокол",Ледокол [РОССИЯ/2016]
-http://dmi3y-tv.online/hls/film/LEDOKOL.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Лекарство от здоровья",Лекарство от здоровья [США/2017]
-http://dmi3y-tv.online/hls/film/LEKARSTVO_OT_ZDOROVYA.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Лемони Сникет. 33 несчастья",Лемони Сникет. 33 несчастья [США/2004]
-http://dmi3y-tv.online/hls/film/LEMONI_SNIKET_33NESCHASTYA.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Ловец снов",Ловец снов [США/2020]
-http://dmi3y-tv.online/hls/film/LOVETS_SNOV.m3u8
 #EXTINF:0 group-title="Кино и сериалы" tvg-logo="https://pic.rtbcdn.ru/video/2026-10-30/ca/a5/caa5c9301410d6df8f8b27998305f9eb.jpg?width=500" tvg-name="ЛУЧШИЕ КОМЕДИЙНЫЕ ФИЛЬМЫ",ЛУЧШИЕ КОМЕДИЙНЫЕ ФИЛЬМЫ
 https://bl.rutube.ru/livestream/7758ac4d77fac95e187144ee2c8b368d/index.m3u8?s=bc7lIzRmSEzK6u8bhfl1RA&e=2087404289&scheme=https
 #EXTINF:0 group-title="Кино и сериалы" tvg-logo="https://pic.rtbcdn.ru/video/2026-11-13/15/b0/15b058ea525c4699916ba955ac4e7727.jpg?width=500" tvg-name="ЛУЧШИЕ МЕЛОДРАМЫ",ЛУЧШИЕ МЕЛОДРАМЫ
 https://bl.rutube.ru/livestream/73cbe695b3c624629c2ff056e38ead75/index.m3u8?s=7nrm8W0ArTV3VbNAhf3Bfg&e=2095175539&scheme=https
 #EXTINF:0 group-title="Кино и сериалы" tvg-logo="https://pic.rtbcdn.ru/video/2026-10-30/3c/65/3c6546eba5d3e10aff069884cefd2a17.jpg?width=500" tvg-name="ЛУЧШИЕ ФАНТАСТИЧЕСКИЕ ФИЛЬМЫ",ЛУЧШИЕ ФАНТАСТИЧЕСКИЕ ФИЛЬМЫ
 https://bl.rutube.ru/livestream/54de765aeea96a73d23a24b4e2cab07d/index.m3u8?s=uhwmkMiHbWul8lsiCXtZzQ&e=2093635301&scheme=https
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Лучший стрелок",Лучший стрелок [США/1986]
-http://dmi3y-tv.online/hls/film/LUCHSHIY_STRELOK.m3u8
-#EXTINF:-1 group-title="Кино и сериалы" tvg-name="Любимое Кино",Любимое Кино
-http://176.113.48.221:8986/129
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Люди в черном",Люди в черном [США/1997]
-http://dmi3y-tv.online/hls/film/LYUDI_V_CHERNOM.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Матрица",Матрица [США/1999]
-http://dmi3y-tv.online/hls/film/THE_MATRIX.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Метро",Метро [РОССИЯ/2012]
-http://dmi3y-tv.online/hls/film/METRO.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Механик",Механик [США/2010]
-http://dmi3y-tv.online/hls/film/MEHANIK.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Миссия невыполнима 3",Миссия невыполнима 3 [США/2006]
-http://dmi3y-tv.online/hls/film/MISSIYA_NEVYPOLNIMA3.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Миссия невыполнима",Миссия невыполнима [США/1996]
-http://dmi3y-tv.online/hls/film/MISSIYA_NEVYPOLNIMA.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Миссия невыполнима: Племя изгоев",Миссия невыполнима: Племя изгоев [США/2015]
-http://dmi3y-tv.online/hls/film/MISSIYA_NEVYPOLNIMA_PLEMYA_IZGOEV.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Миссия невыполнима: Последствия",Миссия невыполнима: Последствия [США/2018]
-http://dmi3y-tv.online/hls/film/MISSIYA_NEVYPOLNIMA_POSLEDSTVIYA.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Миссия невыполнима: Протокол Фантом",Миссия невыполнима: Протокол Фантом [США/2011]
-http://dmi3y-tv.online/hls/film/MISSIYA_NEVYPOLNIMA_PROTOKOL_FANTOM.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Монстро",Монстро [США/2008]
-http://dmi3y-tv.online/hls/film/MONSTRO.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Морские паразиты",Морские паразиты [США/2019]
-http://dmi3y-tv.online/hls/film/MORSKIE_PARAZITY.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Морской бой",Морской бой [США/2012]
-http://dmi3y-tv.online/hls/film/MORSKOY_BOY.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Моя ужасная няня",Моя ужасная няня [США/2005]
-http://dmi3y-tv.online/hls/film/MOYA_UZHASNAYA_NYANYA.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Мумия возвращается",Мумия возвращается [США/2001]
-http://dmi3y-tv.online/hls/film/MUMIYA_VOZVRASHAETSYA.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Мышиная охота",Мышиная охота [США/1997]
-http://dmi3y-tv.online/hls/film/MYSHINAYA_OHOTA.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="На пятьдесят оттенков темнее",На пятьдесят оттенков темнее [США/2017]
-http://dmi3y-tv.online/hls/film/NA_50_OTTENKOV_TEMNEE.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Наша Russia: Яйца судьбы",Наша Russia: Яйца судьбы [РОССИЯ/2010]
-http://dmi3y-tv.online/hls/film/NASHA_RUSSIA_YAYTSASUDBY.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Невероятный Халк",Невероятный Халк [США/2008]
-http://dmi3y-tv.online/hls/film/NEVEROYATNY_HALK.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Невидимка",Невидимка [США/2000]
-http://dmi3y-tv.online/hls/film/NEVIDIMKA.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Незваные",Незваные [США/2008]
-http://dmi3y-tv.online/hls/film/NEZVANYE.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Никто",Никто [США/2021]
-http://dmi3y-tv.online/hls/film/NIKTO.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Ной",Ной [США/2014]
-http://dmi3y-tv.online/hls/film/NOY.m3u8
 #EXTINF:0 group-title="Кино и сериалы" tvg-id="no_epg_cinema" tvg-logo="https://cdn2-static.ntv.ru/home/promo/24740/5minut_live.jpg" tvg-name="НТВ Сериалы.Пять минут тишины",НТВ Сериалы.Пять минут тишины
 https://cdn-dvr.ntv.ru/5_minut_tishiny/tracks-v1a1/rewind-240.ts.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Обитаемый остров",Обитаемый остров [РОССИЯ/2008]
-http://dmi3y-tv.online/hls/film/OBITAEMY_OSTROV.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Обливион",Обливион [США/2013]
-http://dmi3y-tv.online/hls/film/OBLIVION.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Он - дракон",Он - дракон [РОССИЯ/2015]
-http://dmi3y-tv.online/hls/film/ON_DRAKON.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Особое мнение",Особое мнение [США/2002]
-http://dmi3y-tv.online/hls/film/OSOBOE_MNENIE.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Отчаянный",Отчаянный [США/1995]
-http://dmi3y-tv.online/hls/film/OTCHAYANNY.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Охранник",Охранник [США/2006]
-http://dmi3y-tv.online/hls/film/OHRANNIK.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Парк Юрского периода 2: Затерянный мир",Парк Юрского периода 2: Затерянный мир [США/1997]
-http://dmi3y-tv.online/hls/film/PARK_YURSKOGO_PERIODA2.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Парк Юрского периода 3",Парк Юрского периода 3 [США/2001]
-http://dmi3y-tv.online/hls/film/PARK_YURSKOGO_PERIODA3.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Парк Юрского периода",Парк Юрского периода [США/1993]
-http://dmi3y-tv.online/hls/film/PARK_YURSKOGO_PERIODA.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Патриот",Патриот [США/2000]
-http://dmi3y-tv.online/hls/film/PATRIOT.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Патруль времени",Патруль времени [КИТАЙ/2010]
-http://dmi3y-tv.online/hls/film/PATRUL_VREMENI.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Пес под прикрытием",Пес под прикрытием [США/2019]
-http://dmi3y-tv.online/hls/film/PES_POD_PRIKRYTIEM.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Пипец 2",Пипец 2 [США/2013]
-http://dmi3y-tv.online/hls/film/PIPETS2.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Пол: Секретный материальчик",Пол: Секретный материальчик [США/2011]
-http://dmi3y-tv.online/hls/film/POL_SEKRETNY_MATERIALCHIK.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Полтергейст",Полтергейст [США/2015]
-http://dmi3y-tv.online/hls/film/POLTERGEYST.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Последний киногерой",Последний киногерой [США/1993]
-http://dmi3y-tv.online/hls/film/POSLEDNIY_KINOGEROY.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Последний рубеж",Последний рубеж [США/2013]
-http://dmi3y-tv.online/hls/film/POSLEDNIY_RUBEZH.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Потрошители",Потрошители [США/2009]
-http://dmi3y-tv.online/hls/film/POTROSHITELI.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Предвестники бури",Предвестники бури [США/2004]
-http://dmi3y-tv.online/hls/film/PREDVESTNIKI_BURI.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Привидение",Привидение [США/1990]
-http://dmi3y-tv.online/hls/film/PRIVIDENIE.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Призрак в доспехах",Призрак в доспехах [США/2017]
-http://dmi3y-tv.online/hls/film/PRIZRAK_V_DOSPEHAH.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Призрак дома на холме",Призрак дома на холме [США/1999]
-http://dmi3y-tv.online/hls/film/PRIZRAK_DOMA_NA_HOLME.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Призрачный гонщик",Призрачный гонщик [США/2007]
-http://dmi3y-tv.online/hls/film/PRIZRACHNY_GONSHIK.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Призрачный патруль",Призрачный патруль [США/2013]
-http://dmi3y-tv.online/hls/film/PRIZRACHNY_PATRUL.m3u8
 #EXTINF:0 group-title="Кино и сериалы" tvg-id="movi" tvg-name="Приключенческие фильмы",Приключенческие фильмы
 https://bl.rutube.ru/livestream/202d41c36b5ed9245216f5288be3a235/index.m3u8?s=gUvov79mDAVXpxHgRM1K8A&e=2095982576&scheme=https
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Пришелец",Пришелец [РОССИЯ/2018]
-http://dmi3y-tv.online/hls/film/PRISHELEC.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Пришельцы на чердаке",Пришельцы на чердаке [США/2009]
-http://dmi3y-tv.online/hls/film/PRISHELTSY_NA_CHERDAKE.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Проклятый дом",Проклятый дом [США/2018]
-http://dmi3y-tv.online/hls/film/PROKLYATY_DOM.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Птичка на проводе",Птичка на проводе [США/1990]
-http://dmi3y-tv.online/hls/film/PTICHKA_NA_PROVODE.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Робин Гуд",Робин Гуд [США/2010]
-http://dmi3y-tv.online/hls/film/ROBIN_GUD.m3u8
 #EXTINF:-1 group-title="Кино и сериалы" tvg-name="Роман",Роман
 http://185.46.16.239:8000/Russkiy_roman
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="С меня хватит",С меня хватит [США/2002]
-http://dmi3y-tv.online/hls/film/S_MENYA_HVATIT.m3u8
 #EXTINF:0 group-title="Кино и сериалы" tvg-name="Сангат",Сангат
 https://bl.rutube.ru/livestream/dce1080977de5e89dcbd1dd24d014b4e/index.m3u8?s=LijyWOx0G5EJZ2APVmtqlg&e=2090146997&scheme=https
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Святые из Бундока 2. День всех святых",Святые из Бундока 2. День всех святых [США/2009]
-http://dmi3y-tv.online/hls/film/SVYATYE_IZ_BUNDOKA2.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Сделка с дьяволом",Сделка с дьяволом [США/2006]
-http://dmi3y-tv.online/hls/film/SDELKA_S_DYAVOLOM.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Седьмой сын",Седьмой сын [РОССИЯ/2014]
-http://dmi3y-tv.online/hls/film/7_SYN.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Сингулярность",Сингулярность [США/2017]
-http://dmi3y-tv.online/hls/film/SINGULYARNOST.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Смокинг",Смокинг [США/2002]
-http://dmi3y-tv.online/hls/film/SMOKING.m3u8
 #EXTINF:0 group-title="Кино и сериалы" tvg-name="СМОТРИМ Кино и сериалы",СМОТРИМ Кино и сериалы
-http://dmi3y-tv.online/hls/smotrim/CH_KINO_I_SERIALY.m3u8
+https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-01.smil/playlist.m3u8
 #EXTINF:0 group-title="Кино и сериалы" tvg-name="Смотрим Честный Детектив",Смотрим Честный Детектив
 https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-01.smil/tracks-v5a1/mono.m3u8
 #EXTINF:0 group-title="Кино и сериалы" tvg-name="Советское Кино",Советское Кино SD
 http://stitch.teletarget.ru/vintera/sovietmovie/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MS8xMC8yMDI2IDc6NDk6NDcgUE0maGFzaF92YWx1ZT1qUlgvaDF3a2IvNkM1cWFnK3lqN2tBPT0mdmFsaWRtaW51dGVzPTQ4MA==
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Сокровище Амазонки",Сокровище Амазонки [США/2003]
-http://dmi3y-tv.online/hls/film/SOKROVISHE_AMAZONKI.m3u8
 #EXTINF:0 group-title="Кино и сериалы" tvg-name="Соседка",Соседка
 https://o8.anwap.be/ohls/6Xy5LxJQdCyWNdHTk2fiag/1710493300/Sosedka-38786_(anwap.org).m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Сплит",Сплит [США/2017]
-http://dmi3y-tv.online/hls/film/SPLIT.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Столкновение с бездной",Столкновение с бездной [США/1998]
-http://dmi3y-tv.online/hls/film/STOLKNOVENIE_S_BEZDNOY.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Страшно красив",Страшно красив [США/2011]
-http://dmi3y-tv.online/hls/film/STRASHNO_KRASIV.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Судная ночь 2",Судная ночь 2 [США/2014]
-http://dmi3y-tv.online/hls/film/SUDNAYA_NOCH2.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Судная ночь 3",Судная ночь 3 [США/2016]
-http://dmi3y-tv.online/hls/film/SUDNAYA_NOCH3.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Судная ночь навсегда",Судная ночь навсегда [США/2021]
-http://dmi3y-tv.online/hls/film/SUDNAYA_NOCH_NAVSEGDA.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Супер Такса",Супер Такса [США/2015]
-http://dmi3y-tv.online/hls/film/SUPER_TAKSA.m3u8
 #EXTINF:0 group-title="Кино и сериалы" tvg-id="movi" tvg-name="Твой кинотеатр",Твой кинотеатр
 https://bl.rutube.ru/livestream/300560a65014ec501a25b1f79df9ad90/index.m3u8?s=MuxkhTCH6gBs_G6hYqD_gA&e=2092824599&scheme=https
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Территория",Территория [РОССИЯ/2014]
-http://dmi3y-tv.online/hls/film/TERRITORIYA.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Трансформеры 4: Эпоха истребления",Трансформеры 4: Эпоха истребления [США/2014]
-http://dmi3y-tv.online/hls/film/TRANSFORMERY4.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Третий лишний 2",Третий лишний 2 [США/2015]
-http://dmi3y-tv.online/hls/film/3_LISHNIY2.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Третий лишний",Третий лишний [США/2012]
-http://dmi3y-tv.online/hls/film/3_LISHNIY.m3u8
 #EXTINF:0 group-title="Кино и сериалы" tvg-name="Третьего не дано",Третьего не дано
 https://o1.anwap.be/ohls/yGmNaZksGSoRT02ebC3Log/1710530659/Tretqego_ne_dano-8460_(anwap.org).m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Трудная мишень",Трудная мишень [США/1993]
-http://dmi3y-tv.online/hls/film/TRUDNAYA_MISHEN.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Туннель: Опасно для жизни",Туннель: Опасно для жизни [НОРВЕГИЯ/2019]
-http://dmi3y-tv.online/hls/film/TUNNEL_OPASNO_DLYA_ZHIZNI.m3u8
 #EXTINF:0 group-title="Кино и сериалы" tvg-name="Ты супер !",Ты супер !
 https://cdn-dvr.ntv.ru/Super/tracks-v1a1/rewind-240.ts.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Тысяча слов",Тысяча слов [США/2009]
-http://dmi3y-tv.online/hls/film/1000SLOV.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Убить Билла 2",Убить Билла 2 [США/2004]
-http://dmi3y-tv.online/hls/film/UBIT_BILLA2.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Убить Билла",Убить Билла [США/2003]
-http://dmi3y-tv.online/hls/film/UBIT_BILLA.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Ужас Амитивилля",Ужас Амитивилля [США/2005]
-http://dmi3y-tv.online/hls/film/UZHAS_AMITIVILLYA.m3u8
 #EXTINF:0 group-title="Кино и сериалы" tvg-id="movi" tvg-name="Ужасы",Ужасы
 https://bl.rutube.ru/livestream/1e74326173960505fb60f107e132fe6f/index.m3u8?s=SgnjjM_CYfO5W1bLLHCq3A&e=2095982572&scheme=https
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Ускорение",Ускорение [США/2015]
-http://dmi3y-tv.online/hls/film/USKORENIE.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Факультет",Факультет [США/1998]
-http://dmi3y-tv.online/hls/film/FAKULTET.m3u8
 #EXTINF:0 group-title="Кино и сериалы" tvg-id="movi" tvg-name="Фантастические фильмы",Фантастические фильмы
 https://bl.rutube.ru/livestream/54de765aeea96a73d23a24b4e2cab07d/index.m3u8?s=RpvyaU77rLYQ3fuOgdH8zw&e=2095982574&scheme=https
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Фантом",Фантом [РОССИЯ/США/2011]
-http://dmi3y-tv.online/hls/film/FANTOM.m3u8
 #EXTINF:0 group-title="Кино и сериалы" tvg-id="movi" tvg-name="Фильмач",Фильмач
 https://bl.rutube.ru/livestream/e08e513c4e33f52fce3a975b5cb6932c/index.m3u8?s=B6JMfdTIThtGHG-69CYVJA&e=2092824603&scheme=https
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Форсаж 9",Форсаж 9 [США/2021]
-http://dmi3y-tv.online/hls/film/FORSAZH9.m3u8
 #EXTINF:0 group-title="Кино и сериалы" tvg-id="movi" tvg-name="Фэнтези фильмы",Фэнтези фильмы
 https://bl.rutube.ru/livestream/40fce8bc38735c864c0369228a72e59b/index.m3u8?s=YpUJKXEYy-bGiVXhewkLaQ&e=2095982571&scheme=https&scheme=https
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Халк",Халк [США/2003]
-http://dmi3y-tv.online/hls/film/HALK.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Хранители",Хранители [США/2009]
-http://dmi3y-tv.online/hls/film/HRANITELI.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Хранитель времени",Хранитель времени [США/2011]
-http://dmi3y-tv.online/hls/film/HRANITEL_VREMENI.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Хроники Риддика",Хроники Риддика [США/2004]
-http://dmi3y-tv.online/hls/film/HRONIKI_RIDDIKA.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Хэнкок",Хэнкок [США/2008]
-http://dmi3y-tv.online/hls/film/HENKOK.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Царь скорпионов",Царь скорпионов [США/2002]
-http://dmi3y-tv.online/hls/film/TSAR_SKORPIONOV.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Человек из стали",Человек из стали [США/2013]
-http://dmi3y-tv.online/hls/film/CHELOVEK_IZ_STALI.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Человек на Луне",Человек на Луне [США/2018]
-http://dmi3y-tv.online/hls/film/CHELOVEK_NA_LUNE.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Челюсти 2",Челюсти 2 [США/1978]
-http://dmi3y-tv.online/hls/film/CHELYUSTI2.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Черная дыра",Черная дыра [США/2000]
-http://dmi3y-tv.online/hls/film/CHERNAYA_DYRA.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Черная молния",Черная молния [РОССИЯ/2009]
-http://dmi3y-tv.online/hls/film/CHERNAYA_MOLNIYA.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Четыре пера",Четыре пера [США/2002]
-http://dmi3y-tv.online/hls/film/CHETYRE_PERA.m3u8
 #EXTINF:0 group-title="Кино и сериалы" tvg-name="Шеф",Шеф
 https://cdn-dvr.ntv.ru/Shef/tracks-v1a1/rewind-240.ts.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Штурм Белого дома",Штурм Белого дома [США/2013]
-http://dmi3y-tv.online/hls/film/SHTURM_BELOGO_DOMA.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Я легенда",Я легенда [США/2007]
-http://dmi3y-tv.online/hls/film/YA_LEGENDA.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Ёлки 1914",Ёлки 1914 [РОССИЯ/2014]
-http://dmi3y-tv.online/hls/film/ELKI1914.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Ёлки 3",Ёлки 3 [РОССИЯ/2013]
-http://dmi3y-tv.online/hls/film/ELKI3.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Ёлки 5",Ёлки 5 [РОССИЯ/2016]
-http://dmi3y-tv.online/hls/film/ELKI5.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Ёлки лохматые",Ёлки лохматые [РОССИЯ/2014]
-http://dmi3y-tv.online/hls/film/ELKI_LOHMATYE.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Ёлки новые",Ёлки новые [РОССИЯ/2017]
-http://dmi3y-tv.online/hls/film/ELKI_NOVYE.m3u8
 #EXTINF:0 group-title="Спорт" tvg-name="Eurosport 1 HD NO",Eurosport 1 HD NO
 http://a1925d27.akadatel.com/iptv/YXSRFLNPU5H57N/32023/index.m3u8
 #EXTINF:0 group-title="Спорт" tvg-id="Eurosport1.fr@Hungary" tvg-logo="https://i.imgur.com/olQJgm7.png" tvg-name="Eurosport 1 Hungary",Eurosport 1 Hungary
@@ -527,8 +163,6 @@ https://vavoo.alwaysdata.net/resolver.php?url=https%3A%2F%2Fvavoo.to%2Fvavoo-ipt
 http://whtndhgv.zyntras.top/iptv/AU383KY57S4EVF/31848/index.m3u8
 #EXTINF:0 group-title="Спорт" tvg-id="Eurosport2.fr@Hungary" tvg-logo="https://i.imgur.com/f56dHgR.png" tvg-name="Eurosport 2 Hungary",Eurosport 2 Hungary
 http://88.212.7.14/live/esp2_hun/index.m3u8
-#EXTINF:-1 group-title="Спорт" tvg-name="Бокс ТВ",Бокс ТВ
-http://185.46.16.239:8000/Eurosport_1
 #EXTINF:0 group-title="Спорт" tvg-name="Хоккей ТВ",Хоккей ТВ HD
 http://l7yc3pim.alfalt.fun/iptv/N8XCZUBS8ZU8C6DXVU5MW58Z/10039/index.m3u8
 #EXTINF:0 group-title="Спорт" tvg-logo="https://bonus-betting.ru/wp-content/uploads/2021/10/nhl-logo.png" tvg-name="NHL (Интересные моменты)",NHL (Интересные моменты)
@@ -543,14 +177,12 @@ http://live.overtime26.ru/app/potok/playlist.m3u8
 http://l7yc3pim.alfalt.fun/iptv/N8XCZUBS8ZU8C6DXVU5MW58Z/31459/index.m3u8
 #EXTINF:0 group-title="Спорт" tvg-name="Окко Event 22",Окко Event 22
 http://l7yc3pim.alfalt.fun/iptv/N8XCZUBS8ZU8C6DXVU5MW58Z/31528/index.m3u8
-#EXTINF:-1 group-title="Спорт" tvg-name="Точка отрыва",Точка отрыва
-http://tv.ttk.mx:9151
 #EXTINF:0 group-title="Новости" tvg-name="Россия 24 +0 (Алания)",Россия 24 +0 (Алания)
 http://l7yc3pim.alfalt.fun/iptv/N8XCZUBS8ZU8C6DXVU5MW58Z/15404/index.m3u8
 #EXTINF:0 group-title="Новости" tvg-name="Радио Свобода",Радио Свобода HD
 https://rferl-ingest.akamaized.net/hls/live/2121773/tvmc08-radio/playlist_1080.m3u8
 #EXTINF:0 group-title="Новости" tvg-id="360News.ru@SD" tvg-name="360° Новости",360° Новости
-https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-03-srt.smil/playlist.m3u8
+https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-04-srt.smil/playlist.m3u8
 #EXTINF:-1 group-title="Новости" tvg-name="FREE ДОМ",FREE ДОМ
 https://dash2.antik.sk/live/test_uatv/playlist.m3u8
 #EXTINF:0 group-title="Новости" tvg-id="LN_CD6FBCE3-AAE2-4602-8CBD-7C26B897243C" tvg-logo="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/CD6FBCE3-AAE2-4602-8CBD-7C26B897243C/3-1x1.png" tvg-name="WFXT (FOX) News 25 Boston MA",WFXT (FOX) News 25 Boston MA
@@ -567,36 +199,14 @@ http://stream.novouralsk-news.ru/echotv24/echotv24-576p.m3u8
 https://social.tvp.pp.ru/public-playlist/q3sndMn4jxOpMXOiAx_OauuobFGwrYWiWO9SGtLt7nI/3920.m3u8
 #EXTINF:-1 group-title="Детские и мультфильмы" tvg-name="Мульт",Мульт HD
 http://185.46.16.239:8000/Mir_24
-#EXTINF:0 group-title="Детские и мультфильмы" tvg-name="Босс-молокосос 2",Босс-молокосос 2 [МУЛЬТ/США/2021]
-http://dmi3y-tv.online/hls/multfilm/BOSS_MOLOKOSOS2.m3u8
 #EXTINF:0 group-title="Детские и мультфильмы" tvg-name="КиноМульт",КиноМульт
 http://l7yc3pim.alfalt.fun/iptv/N8XCZUBS8ZU8C6DXVU5MW58Z/20009/index.m3u8
-#EXTINF:0 group-title="Детские и мультфильмы" tvg-name="Королевский корги",Королевский корги [МУЛЬТ/БЕЛЬГИЯ/2019]
-http://dmi3y-tv.online/hls/multfilm/KOROLEVSKIY_KORGI.m3u8
-#EXTINF:0 group-title="Детские и мультфильмы" tvg-name="Мадагаскар",Мадагаскар [МУЛЬТ/США/2005]
-http://dmi3y-tv.online/hls/multfilm/MADAGASKAR.m3u8
 #EXTINF:0 group-title="Детские и мультфильмы" tvg-logo="https://pic.rtbcdn.ru/video/2026-10-07/1b/0b/1b0b3e946ffe7f4c6ba2e73e588712e0.jpg?width=500" tvg-name="МУЛЬТАТАШЕЧКИ",МУЛЬТАТАШЕЧКИ
 https://bl.rutube.ru/livestream/25a96d214a176541fba1d342ac760ee9/index.m3u8?s=dG4WVnSTsODLa_bikdTiEQ&e=2092484367&scheme=https
 #EXTINF:0 group-title="Детские и мультфильмы" tvg-logo="https://pic.rtbcdn.ru/user/6a/0a/6a0a878f1c5c407dbaee949b1f6e8587.jpg" tvg-name="Мультач",Мультач
 https://bl.rutube.ru/livestream/76de13007ff82a001f786f148e9fd39a/index.m3u8?s=FeilP_uE31vB-YABWYMvhQ&e=2089743866&scheme=https
 #EXTINF:0 group-title="Детские и мультфильмы" tvg-name="Мультимейшн",Мультимейшн
 https://bl.rutube.ru/livestream/bc2933d28daf33f5a68257ebc72787cd/index.m3u8?s=h1Q5YvdchTKMhDOjNONLSQ&e=2090147022&scheme=https
-#EXTINF:0 group-title="Детские и мультфильмы" tvg-name="Облачно. возможны осадки в виде фрикаделек",Облачно. возможны осадки в виде фрикаделек [МУЛЬТ/США/2009]
-http://dmi3y-tv.online/hls/multfilm/OBLACHNO.m3u8
-#EXTINF:0 group-title="Детские и мультфильмы" tvg-name="Облачно... 2. Месть ГМО",Облачно... 2. Месть ГМО [МУЛЬТ/США/2013]
-http://dmi3y-tv.online/hls/multfilm/OBLACHNO2.m3u8
-#EXTINF:0 group-title="Детские и мультфильмы" tvg-name="Приключения Тинтина: Тайна Единорога",Приключения Тинтина: Тайна Единорога [МУЛЬТ/США/2011]
-http://dmi3y-tv.online/hls/multfilm/PRIKLYUCHENIYA_TINTINA_TAYNA_EDINOROGA.m3u8
-#EXTINF:0 group-title="Детские и мультфильмы" tvg-name="Рок Дог",Рок Дог [МУЛЬТ/США/2016]
-http://dmi3y-tv.online/hls/multfilm/ROK_DOG.m3u8
-#EXTINF:0 group-title="Детские и мультфильмы" tvg-name="Семейка Крудс: Новоселье",Семейка Крудс: Новоселье [МУЛЬТ/США/2020]
-http://dmi3y-tv.online/hls/multfilm/SEMEYKA_KRUDS_NOVOSELE.m3u8
-#EXTINF:0 group-title="Детские и мультфильмы" tvg-name="Смурфики 2",Смурфики 2 [МУЛЬТ/США/2013]
-http://dmi3y-tv.online/hls/multfilm/SMURFIKI2.m3u8
-#EXTINF:0 group-title="Детские и мультфильмы" tvg-name="Спирит Непокорный",Спирит Непокорный [МУЛЬТ/США/2021]
-http://dmi3y-tv.online/hls/multfilm/SPIRIT_NEPOKORNYI.m3u8
-#EXTINF:0 group-title="Детские и мультфильмы" tvg-name="Три богатыря на дальних берегах",Три богатыря на дальних берегах [МУЛЬТ/РОССИЯ/2012]
-http://dmi3y-tv.online/hls/multfilm/TRIBOGATYRYA_NA_DALNIH_BEREGAH.m3u8
 #EXTINF:0 group-title="Детские и мультфильмы" tvg-id="NickelodeonFlanders.be" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Nickelodeon_2009_logo.svg/960px-Nickelodeon_2009_logo.svg.png" tvg-name="Nickelodeon Flanders",Nickelodeon Flanders
 http://93.92.17.139:9981/stream/channelid/788918401?profile=pass
 #EXTINF:0 group-title="Детские и мультфильмы" tvg-id="NickelodeonJunior.fr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Nickelodeon_Junior.png/960px-Nickelodeon_Junior.png" tvg-name="Nickelodeon Junior",Nickelodeon Junior
@@ -609,15 +219,13 @@ https://kino-1.catcast.tv/content/40427/index.m3u8
 https://cdn.rostelekom-cdn.sbs/live/6mP3MMInozvddVyn.m3u8
 #EXTINF:-1 tvg-id="AntennaFairyTales.ru" tvg-name="ANTENNA Сказки" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/skazki/picon.png" group-title="Детские и мультфильмы",ANTENNA Сказки
 https://live.antenna-tv.com/skazki/index.m3u8
-#EXTINF:0 group-title="Детские и мультфильмы" tvg-id="DisneyChannel.pl" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg" tvg-name="Disney Channel",Disney Channel
-http://93.92.17.139:9981/stream/channelid/2102298310?profile=pass
+#EXTINF:-1 tvg-id="DisneyChannel.bg@SD" tvg-logo="https://i.imgur.com/UxrAiAe.png" group-title="Детские и мультфильмы" tvg-name="Disney Channel (Bulgaria) (576i)",Disney Channel (Bulgaria) (576i)
+http://87.120.179.187:8000/play/a010
 #EXTINF:0 group-title="Детские и мультфильмы" tvg-id="DisneyJunior.cz" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg" tvg-name="Disney Junior",Disney Junior
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 http://88.212.15.50/live/test_disney_junior/playlist.m3u8
 #EXTINF:0 group-title="Детские и мультфильмы" tvg-id="IPTVPLAY10KOROLEVSTVO.tv" tvg-logo="https://light.tvp.pp.ru/picons/e3298fc1c4e3c2e08f084d9cbfbccdc8f9656e75c6f11a8f3b1d9d90da521bf4.png" tvg-name="IPTVPLAY ДЕСЯТОЕ КОРОЛЕВСТВО",IPTVPLAY ДЕСЯТОЕ КОРОЛЕВСТВО
 https://social.tvp.pp.ru/public-playlist/q3sndMn4jxOpMXOiAx_OauuobFGwrYWiWO9SGtLt7nI/3988.m3u8
-#EXTINF:0 group-title="Детские и мультфильмы" tvg-name="Ketnet Junior Бельгия",Ketnet Junior Бельгия
-https://virtch.vrtcdn.be/v1/channel/KETNET_JUNIOR_PROD_HLS/ketnet_junior_prod_hls-hls.m3u8
 #EXTINF:-1 tvg-id="Nicktoons.hu@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d8/Nicktoons_UK_Logo_2014.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36" group-title="Детские и мультфильмы" tvg-name="Nicktoons (Hungary)",Nicktoons (Hungary)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 http://88.212.7.14/live/nicktoons_hungary/index.m3u8
@@ -645,8 +253,6 @@ http://l7yc3pim.alfalt.fun/iptv/N8XCZUBS8ZU8C6DXVU5MW58Z/31718/index.m3u8
 https://cdn-dvr.ntv.ru/Perviy_otdel/tracks-v1a1/rewind-240.ts.m3u8
 #EXTINF:0 group-title="Кинозалы и марафоны" tvg-id="vyzhivanie" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/vyzhivanie/picon.png" tvg-name="ANTENNA Выживание",ANTENNA Выживание
 https://live.antenna-tv.com/vyzhivanie/index.m3u8
-#EXTINF:-1 tvg-id="AntennaCrime.ru" tvg-name="ANTENNA Криминал" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kriminal-film/picon.png" group-title="Кинозалы и марафоны",ANTENNA Криминал
-https://live.antenna-tv.com/kriminal-film/index.m3u8
 #EXTINF:-1 tvg-id="AntennaNewReleases.ru" tvg-name="ANTENNA Новинки" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/novinki/picon.png" group-title="Кинозалы и марафоны",ANTENNA Новинки
 https://live.antenna-tv.com/novinki/index.m3u8
 #EXTINF:0 group-title="Кинозалы и марафоны" tvg-id="epos" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/epos/picon.png" tvg-name="ANTENNA Эпосы и легенды",ANTENNA Эпосы и легенды
@@ -700,8 +306,6 @@ http://a0f4c6f2.cbilant.com/iptv/DM6BHC5K7BAGZQ/6571/index.m3u8
 http://l7yc3pim.alfalt.fun/iptv/N8XCZUBS8ZU8C6DXVU5MW58Z/31715/index.m3u8
 #EXTINF:0 group-title="Кинозалы и марафоны" tvg-name="VF Баня",VF Баня
 http://l7yc3pim.alfalt.fun/iptv/N8XCZUBS8ZU8C6DXVU5MW58Z/18200/index.m3u8
-#EXTINF:0 group-title="Кинозалы и марафоны" tvg-name="VF Вестерн",VF Вестерн
-http://l7yc3pim.alfalt.fun/iptv/N8XCZUBS8ZU8C6DXVU5MW58Z/31553/index.m3u8
 #EXTINF:0 group-title="Кинозалы и марафоны" tvg-name="VF Гарри Поттер",VF Гарри Поттер
 http://l7yc3pim.alfalt.fun/iptv/N8XCZUBS8ZU8C6DXVU5MW58Z/14230/index.m3u8
 #EXTINF:0 group-title="Кинозалы и марафоны" tvg-name="VF Домашний повар",VF Домашний повар
@@ -712,8 +316,6 @@ http://l7yc3pim.alfalt.fun/iptv/N8XCZUBS8ZU8C6DXVU5MW58Z/14163/index.m3u8
 http://l7yc3pim.alfalt.fun/iptv/N8XCZUBS8ZU8C6DXVU5MW58Z/13094/index.m3u8
 #EXTINF:0 group-title="Кинозалы и марафоны" tvg-name="VF Концерты",VF Концерты
 http://l7yc3pim.alfalt.fun/iptv/N8XCZUBS8ZU8C6DXVU5MW58Z/14159/index.m3u8
-#EXTINF:0 group-title="Кинозалы и марафоны" tvg-name="VF Король и Шут",VF Король и Шут
-http://l7yc3pim.alfalt.fun/iptv/N8XCZUBS8ZU8C6DXVU5MW58Z/31555/index.m3u8
 #EXTINF:0 group-title="Кинозалы и марафоны" tvg-name="VF Кухня",VF Кухня
 http://l7yc3pim.alfalt.fun/iptv/N8XCZUBS8ZU8C6DXVU5MW58Z/18199/index.m3u8
 #EXTINF:0 group-title="Кинозалы и марафоны" tvg-name="VF Охота",VF Охота
@@ -772,8 +374,6 @@ https://bl.rutube.ru/livestream/965a025e4ebbaf0957415f80c6de8534/index.m3u8?s=kR
 http://hls-video01.cdnvideo.ru/video01/smil:video01.smil/playlist.m3u8
 #EXTINF:0 group-title="Музыка" tvg-name="Страна FM",Страна FM SD
 http://live.stranafm.cdnvideo.ru/stranafm/stranafm_hd.sdp/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9Ny82LzIwMjUgMTo0OToyMyBQTSZoYXNoX3ZhbHVlPTVDZkpPbWo5L3dvM2tqNnQ5dDQvK3c9PSZ2YWxpZG1pbnV0ZXM9NDgw
-#EXTINF:-1 tvg-id="Spas.ru" tvg-chno="7220" tvg-name="Spas" tvg-logo="https://i.imgur.com/yY39nMg.png" tvg-country="RU" tvg-language="rus" group-title="Религиозные" nexus-score="100",Spas
-https://tvspas.mediacdn.ru/cdn/spas/playlist.m3u8
 #EXTINF:0 group-title="Религиозные" tvg-name="Taivas TV7 (Финляндия)",Taivas TV7 (Финляндия)
 http://vod.tv7.fi:1935/tv7-fi/tv7-fi.stream_720p/playlist.m3u8
 #EXTINF:0 group-title="Религиозные" tvg-name="TV ХРАМ",TV ХРАМ
@@ -857,8 +457,6 @@ https://live-11cinema.cdnvideo.ru/11cinema/11cinema/playlist.m3u8
 http://185.57.68.33/232/mpegts
 #EXTINF:0 group-title="Развлекательные и юмор" tvg-name="Твое ТВ",Твое ТВ HD
 http://84.38.180.145:8080/tvoetv/video.m3u8
-#EXTINF:0 group-title="Развлекательные и юмор" tvg-logo="https://i.imgur.com/IcWtXCZ.png" tvg-name="Ювелирочка",Ювелирочка HD
-https://live-uvelirochka.cdnvideo.ru/uvelirochka/uvelirochka_720p3/playlist.m3u8
 #EXTINF:0 group-title="Развлекательные и юмор" tvg-name="ЯСНАе TV",ЯСНАе TV HD
 https://dl.dropbox.com/scl/fi/38oxgltllynkx89dkh43q/YASNAe_HD.m3u8?rlkey=fkekh8kzpa3hl6q3xi28fk230
 #EXTINF:-1 group-title="Развлекательные и юмор" tvg-name="2x2",2x2
@@ -885,8 +483,6 @@ https://autopilot.catcast.tv/content/41648/index.m3u8
 https://autopilot.catcast.tv/content/34776/index.m3u8
 #EXTINF:0 group-title="Развлекательные и юмор" tvg-id="no_epg_music" tvg-logo="https://i.postimg.cc/3Jg421y4/1.jpg" tvg-name="ТВ ШАНС 3",ТВ ШАНС 3
 https://autopilot.catcast.tv/content/39958/index.m3u8
-#EXTINF:0 group-title="Развлекательные и юмор" tvg-id="no_epg_music" tvg-logo="https://smotret.tv/images/chd-tv-ru-rock.jpg" tvg-name="ТВ ШАНС 4",ТВ ШАНС 4 SD
-https://autopilot.catcast.tv/content/40078/index.m3u8
 #EXTINF:0 group-title="Развлекательные и юмор" tvg-id="tvoetv-humor" tvg-logo="https://epg.iptvx.one/picons/tvoetv-humor.png" tvg-name="ТВОЁ ТВ Юмор",ТВОЁ ТВ Юмор
 http://tvoetv.space:8080/tvoetv_humor/index.m3u8
 #EXTINF:0 group-title="Развлекательные и юмор" tvg-name="ТВОЁ ТВ ЮМОР 2",ТВОЁ ТВ ЮМОР 2
@@ -901,12 +497,12 @@ http://84.38.180.145:8080/tvoetv_humor/index.m3u8
 http://tv.ttk.mx:9098
 #EXTINF:0 group-title="Развлекательные и юмор" tvg-logo="https://iptvx.one/picons/yu.png" tvg-name="Ю ТВ rutube",Ю ТВ rutube
 https://bl.rutube.ru/livestream/5c9327074e25ca86f3111d4085cbbb65/index.m3u8?e=2066519758&s=9cPc1rCGu6M932eqrifRhQ&scheme=https
+#EXTINF:-1 group-title="Развлекательные и юмор" tvg-name="Ювелирочка ТВ",Ювелирочка ТВ
+http://live-uvelirochka.cdnvideo.ru/uvelirochka/uvelirochka_720p3/playlist.m3u8
 #EXTINF:0 group-title="Региональные РФ" tvg-name="Брянская Губерния",Брянская Губерния HD
 http://l7yc3pim.alfalt.fun/iptv/N8XCZUBS8ZU8C6DXVU5MW58Z/20132/index.m3u8
 #EXTINF:0 group-title="Региональные РФ" tvg-name="Губерния 33",Губерния 33
 https://bl.rutube.ru/livestream/52a1592710d8803b0570bfef9d2fbeff/index.m3u8?s=iDliiWDqRSKFWqt7Lm9INQ&e=2081939596&scheme=https
-#EXTINF:0 group-title="Региональные РФ" tvg-name="Сату-Маре Центр",Сату-Маре Центр
-https://digilive.rcs-rds.ro/digilivedge/satu_mare_desktop.stream/index.m3u8
 #EXTINF:0 group-title="Сериалы (VOD)" tvg-logo="https://pic.rtbcdn.ru/video/2026-11-23/7c/20/7c20172c6020584e3d0c515812a0fe10.jpg" tvg-name="1 сезон 12 серия",1 сезон 12 серия
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
 https://river-4-453.rtbcdn.ru/hls-vod/YIO5PdHrgv1JRI6CYOKENA/1797107947/2076/0x5000c500f1e571fe/562f84a7f8cc4d5993bb11598ca75545.mp4.m3u8?i=1920x1080_3634&streams=v1a1
@@ -1484,8 +1080,6 @@ https://river-4-427.rtbcdn.ru/hls-vod/0XqUx_97q2DRkZZfy0Xwxw/1797108490/3308/0x5
 https://river-6-601.rtbcdn.ru/hls-vod/Ozpops1NZZc4qVz3Sg2Atw/1797108496/3392/0x5000c500e876a798/6f35779a27ad46b78170df112d6dd90b.mp4.m3u8?i=1920x1080_6065
 #EXTINF:0 group-title="Сериалы (VOD)" tvg-id="kriminal" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kriminal/picon.png" tvg-name="ANTENNA Криминальная Россия",ANTENNA Криминальная Россия
 https://cdn.rostelekom-cdn.sbs/live/KGJLbz0se9s_q7H2.m3u8
-#EXTINF:0 group-title="Фильмы (VOD)" tvg-id="movi" tvg-name="Властелин колец",Властелин колец
-https://bl.rutube.ru/livestream/6f99d2a36810a41acc8f66af25441ae3/index.m3u8?s=Jk8ag4TttC8bMy1ll8DOQg&e=2092824603&scheme=https
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-id="movi" tvg-name="Звездные войны",Звездные войны
 https://bl.rutube.ru/livestream/dcd36c7833f9431e6e6c902515c6c3ac/index.m3u8?s=9bl6TSNJO3Gc3I54nw6ufw&e=2092824602&scheme=https
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-name="Ирония судьбы или С лёгким паром!",Ирония судьбы или С лёгким паром!
@@ -1503,8 +1097,6 @@ http://fta.hugo.mk:1935/live/tvhugo/stream/2.m3u8
 http://prokazov.ottolok.net/iptv/R3A7B6MZZFDCUL/11071/index.m3u8
 #EXTINF:0 group-title="Другие русские" tvg-name="2M Monde Марокко",2M Monde Марокко
 https://d2qh3gh0k5vp3v.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-n6pess5lwbghr/2M_ES.m3u8
-#EXTINF:0 group-title="Другие русские" tvg-name="Carac 1 Швейцария",Carac 1 Швейцария
-https://edge11.vedge.infomaniak.com/livecast/ik:event/playlist.m3u8
 #EXTINF:0 group-title="Другие русские" tvg-name="Kanal Hovedstaden Дания",Kanal Hovedstaden Дания
 http://khkbh.dk:8080/hls/livestream/index.m3u8
 #EXTINF:0 group-title="Другие русские" tvg-name="MA LIVE Нидерланды",MA LIVE Нидерланды
@@ -1537,8 +1129,6 @@ http://91.205.196.7:8000/play/a032
 https://bl.rutube.ru/livestream/bbf23277dbd0dd0e6a623526d4c3f8c9/index.m3u8?s=_HXROFFfN29hE8Bcf3kvjw&e=2081939591&scheme=https
 #EXTINF:0 group-title="18+" tvg-name="Первый Канал Европа",Первый Канал Европа
 http://dtfcw0dz.vexiumis.top/iptv/QL63XCPSAXD83XW54XEES2PB/12023/index.m3u8
-#EXTINF:0 group-title="18+" tvg-name="Первый Медицинский канал",Первый Медицинский канал
-http://rq3qltxnbx1.a.trbcdn.net/livemaster/8hwxnq4s0v_efir0_tcode1080p/playlist.m3u8
 #EXTINF:0 group-title="18+" tvg-id="prodvizhenie" tvg-logo="https://iptvx.one/picons/prodvizhenie.png" tvg-name="Телеканал «Продвижение»",Телеканал «Продвижение»
 https://bl.rutube.ru/livestream/ff5c11c9a51750f5d33427762abc315c/index.m3u8?s=WHZZBfXapQyglWukVMsSvw&e=2071742700&scheme=https
 #EXTINF:0 group-title="18+" tvg-name="Телеканал Краснодар",Телеканал Краснодар

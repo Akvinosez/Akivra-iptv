@@ -23,8 +23,6 @@ http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/154/index.m3u8
 http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/9148/index.m3u8
 #EXTINF:0 group-title="Кино и сериалы" tvg-rec="7" catchup-days="7" tvg-name="PG РуКино",PG РуКино HD
 http://6blz5c3f.virelloso.top/iptv/BL23R8K282QAY4D2U49CYBDW/11096/index.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-rec="3" catchup-days="3" tvg-name="Viasat Epic Drama",Viasat Epic Drama HD
-http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/1048/index.m3u8
 #EXTINF:0 group-title="Кино и сериалы" tvg-rec="3" catchup-days="3" tvg-name="Блокбастер",Блокбастер HD
 http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/2436/index.m3u8
 #EXTINF:0 group-title="Кино и сериалы" tvg-rec="7" catchup-days="7" tvg-name="Душевное",Душевное HD
@@ -94,8 +92,6 @@ http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/2417/index.m3u8
 #EXTINF:0 tvg-rec="3" group-title="4K / UHD" tvg-name="Окко Футбол",Окко Футбол HD
 #EXTGRP:Спорт
 http://66a7f85a.amazzin.pw/iptv/RSZ4CMSH483GSAY2FW9QY54E/6554/index.m3u8
-#EXTINF:-1  group-title="4K / UHD"  tvg-id="rentv"   tvg-rec="7" tvg-name="РЕН ТВ",РЕН ТВ HD
-http://janina123.ucomist.net/iptv/RB4GVHV8NDC7NCZZXEBQ2DAG/2024/index.m3u8
 #EXTINF:0 group-title="Кинозалы и марафоны" tvg-rec="3" catchup-days="3" tvg-name="Amedia Hit",Amedia Hit HD
 http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/6010/index.m3u8
 #EXTINF:0 group-title="Кинозалы и марафоны" tvg-rec="7" catchup-days="7" tvg-name="BCU Fantastic",BCU Fantastic HD
@@ -112,8 +108,6 @@ http://rumis.akadatel.com/iptv/DW7LVT93YXVUAB/11070/index.m3u8
 http://rumis.akadatel.com/iptv/DW7LVT93YXVUAB/101/index.m3u8
 #EXTINF:0 group-title="Кинозалы и марафоны" tvg-rec="3" catchup-days="3" tvg-name="Зал Суда",Зал Суда HD
 http://rumis.akadatel.com/iptv/DW7LVT93YXVUAB/7141/index.m3u8
-#EXTINF:0 group-title="Кинозалы и марафоны" tvg-rec="7" catchup-days="7" tvg-name="BCU Мультсериал",BCU Мультсериал
-http://a661c782.ucomist.net/iptv/D7CBL858VDNGLA3MFYQMBGTG/11025/index.m3u8
 #EXTINF:0 group-title="Кинозалы и марафоны" tvg-rec="7" catchup-days="7" tvg-name="StrahTV Назад в 90-e",StrahTV Назад в 90-e
 http://rumis.akadatel.com/iptv/DW7LVT93YXVUAB/11067/index.m3u8
 #EXTINF:0 group-title="Кинозалы и марафоны" tvg-rec="7" catchup-days="7" tvg-name="StrahTV Универ ТВ",StrahTV Универ ТВ
@@ -148,8 +142,6 @@ http://rumis.akadatel.com/iptv/DW7LVT93YXVUAB/2579/index.m3u8
 http://rumis.akadatel.com/iptv/DW7LVT93YXVUAB/6001/index.m3u8
 #EXTINF:0 group-title="Кинозалы и марафоны" tvg-rec="3" catchup-days="3" tvg-name="Зал 35 (Триколор)",Зал 35 (Триколор)
 http://rumis.akadatel.com/iptv/DW7LVT93YXVUAB/2575/index.m3u8
-#EXTINF:0 group-title="Кинозалы и марафоны" tvg-rec="3" catchup-days="3" tvg-name="Кинозал 2 (Триколор)",Кинозал 2 (Триколор)
-http://rumis.akadatel.com/iptv/DW7LVT93YXVUAB/2569/index.m3u8
 #EXTINF:0 group-title="Кинозалы и марафоны" tvg-rec="3" catchup-days="3" tvg-name="Кинозал 4 (Триколор)",Кинозал 4 (Триколор)
 http://rumis.akadatel.com/iptv/DW7LVT93YXVUAB/2571/index.m3u8
 #EXTINF:0 group-title="Кинозалы и марафоны" tvg-rec="3" catchup-days="3" tvg-name="Кинозал 5 (Триколор)",Кинозал 5 (Триколор)

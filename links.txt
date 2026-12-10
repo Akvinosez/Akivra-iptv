@@ -999,3 +999,4 @@ https://gist.github.com/Dev-Gaminger010/36540530e38d3309000f6ff7a0c65f5f/raw
 http://m.ipbestuhd.com/get.php?username=Wolfram-wolle&password=3g5uubxci7&type=m3u&output=ts
 https://iptv-org.github.io/iptv/countries/ca.m3u
 https://www.free-codecs.com/tv/us.m3u
+https://iptv-org.github.io/iptv/countries/dz.m3u
