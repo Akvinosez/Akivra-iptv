@@ -17,6 +17,10 @@ http://6blz5c3f.virelloso.top/iptv/BL23R8K282QAY4D2U49CYBDW/15401/index.m3u8
 https://live.smotrim.ru/vgtrk/0/kultura-hd/index.m3u8
 #EXTINF:-1 tvg-id="Zvezda.ru@HD" tvg-logo="https://i.imgur.com/4PAcpfM.png" group-title="Федеральные" tvg-name="Zvezda",Zvezda HD
 https://tvzvezda.bonus-tv.ru/cdn/tvzvezda/playlist.m3u8
+#EXTINF:-1 group-title="Федеральные" tvg-name="STS",STS
+http://185.46.16.239:8000/STS
+#EXTINF:-1 group-title="Федеральные" tvg-name="TNT",TNT
+https://streaming.thestream.cyou/live/38-req_offset_28000000-req_window_0-1k_v5.m3u8
 #EXTINF:0 group-title="Федеральные" tvg-id="tro" tvg-name="БелРос",БелРос
 https://bl.rutube.ru/livestream/46c03b7f1a7255326900f4a60a9b44e0/index.m3u8?s=OuduzD2weaBHOqlMItI9XQ&e=2081939581&scheme=https
 #EXTINF:-1 group-title="Федеральные" tvg-name="Детский мир",Детский мир
@@ -43,8 +47,6 @@ http://185.46.16.239:8000/Fox_Life_HD
 http://185.46.16.239:8000/Fox_HD
 #EXTINF:-1 group-title="Кино и сериалы" tvg-name="НАШЕ НОВОЕ КИНО",НАШЕ НОВОЕ КИНО
 http://185.46.16.239:8000/Nickelodeon
-#EXTINF:-1 tvg-id="AISTTV.ru@SD" tvg-logo="https://i.imgur.com/bcw0s4V.png" group-title="Кино и сериалы" tvg-name="Аист ТВ",Аист ТВ
-http://live2-aisttv.cdnvideo.ru/aisttv2/aisttv.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="FILMBOXPlusFestival.pl@HD" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bfestival.png" group-title="Кино и сериалы" tvg-name="FILMBOX+ Festival",FILMBOX+ Festival HD
 https://nosignal1.antenaplay.ro/hls/fb-festival-hd/index.m3u8
 #EXTINF:0 group-title="Кино и сериалы" tvg-id="IPTVPLAYFANTASTIKA.tv" tvg-logo="https://light.tvp.pp.ru/picons/082a8fde4f8602f51c96f92ef066399788e4f7a1402fe879b4d0a6ee931832da.png" tvg-name="IPTVPLAY ФАНТАСТИКА",IPTVPLAY ФАНТАСТИКА HD
@@ -79,6 +81,8 @@ https://a-cdn.klowdtv.com/live1/cine_720p/playlist.m3u8
 http://185.46.16.239:8000/Cinema
 #EXTINF:-1 group-title="Кино и сериалы" tvg-name="Hollywood",Hollywood
 http://212.42.102.51:802/play/hollywood
+#EXTINF:-1 tvg-id="Kino1.ru" tvg-chno="7026" tvg-name="Kino 1" tvg-logo="https://i.imgur.com/zsCPLs4.png" tvg-country="RU" tvg-language="rus" group-title="Кино и сериалы" nexus-score="100",Kino 1
+http://kino-1.catcast.tv/content/38617/index.m3u8
 #EXTINF:0 group-title="Кино и сериалы" tvg-id="LiveNOWfromFOX.us@SD" tvg-logo="https://i.imgur.com/1JnyzHv.png" tvg-name="LiveNOW from FOX",LiveNOW from FOX
 https://fox-foxnewsnow-vizio.amagi.tv/playlist.m3u8
 #EXTINF:0 group-title="Кино и сериалы" tvg-id="sony-one-thriller-tv-en" tvg-name="Thriller TV Sony",Thriller TV Sony
@@ -97,6 +101,8 @@ https://younghollywood-rakuten-samsung.amagi.tv/playlist.m3u8
 http://dmi3y-tv.online/hls/film/AGENT_DZHONNI_INGLISH.m3u8
 #EXTINF:0 group-title="Кино и сериалы" tvg-name="Агент Джонни Инглиш: Перезагрузка",Агент Джонни Инглиш: Перезагрузка [США/2011]
 http://dmi3y-tv.online/hls/film/AGENT_DZHONNI_INGLISH_PEREZAGRUZKA.m3u8
+#EXTINF:-1 tvg-id="AISTTV.ru@SD" tvg-logo="https://i.imgur.com/bcw0s4V.png" group-title="Кино и сериалы" tvg-name="Аист ТВ",Аист ТВ
+http://live2-aisttv.cdnvideo.ru/aisttv2/aisttv.sdp/playlist.m3u8
 #EXTINF:0 group-title="Кино и сериалы" tvg-name="Астрал 2",Астрал 2 [США/2013]
 http://dmi3y-tv.online/hls/film/ASTRAL2.m3u8
 #EXTINF:0 group-title="Кино и сериалы" tvg-name="Астрал 3",Астрал 3 [США/2015]
@@ -113,6 +119,8 @@ http://dmi3y-tv.online/hls/film/BANDA_KELLI.m3u8
 http://dmi3y-tv.online/hls/film/BATAREYKI_NE_PRILAGAYUTSYA.m3u8
 #EXTINF:0 group-title="Кино и сериалы" tvg-name="Белоснежка и охотник",Белоснежка и охотник [США/2012]
 http://dmi3y-tv.online/hls/film/BELOSNEZHKA_I_OHOTNIK.m3u8
+#EXTINF:-1 group-title="Кино и сериалы" tvg-name="Бестселлер",Бестселлер
+http://176.113.48.221:8986/44
 #EXTINF:0 group-title="Кино и сериалы" tvg-name="Бетховен",Бетховен [США/1992]
 http://dmi3y-tv.online/hls/film/BETHOVEN.m3u8
 #EXTINF:0 group-title="Кино и сериалы" tvg-name="Библиотекарь 2: Возвращение в Копи Царя Соломона",Библиотекарь 2: Возвращение в Копи Царя Соломона [США/2006]
@@ -219,6 +227,8 @@ http://dmi3y-tv.online/hls/film/KAPKAN.m3u8
 http://dmi3y-tv.online/hls/film/KARATE_PATSAN.m3u8
 #EXTINF:0 group-title="Кино и сериалы" tvg-name="Кинг Конг",Кинг Конг [США/2005]
 http://dmi3y-tv.online/hls/film/KING_KONG.m3u8
+#EXTINF:-1 group-title="Кино и сериалы" tvg-name="КИНЕКО",КИНЕКО
+http://176.113.48.221:8986/115
 #EXTINF:-1 group-title="Кино и сериалы" tvg-name="Кино и Жизнь",Кино и Жизнь
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/09e51eefa939595a4ac67182c6fb3e4e/index.m3u8?s=5Z6XUiXTN5xFPAFfg02tVQ&e=2077359309&scheme=https
@@ -533,6 +543,8 @@ http://live.overtime26.ru/app/potok/playlist.m3u8
 http://l7yc3pim.alfalt.fun/iptv/N8XCZUBS8ZU8C6DXVU5MW58Z/31459/index.m3u8
 #EXTINF:0 group-title="Спорт" tvg-name="Окко Event 22",Окко Event 22
 http://l7yc3pim.alfalt.fun/iptv/N8XCZUBS8ZU8C6DXVU5MW58Z/31528/index.m3u8
+#EXTINF:-1 group-title="Спорт" tvg-name="Точка отрыва",Точка отрыва
+http://tv.ttk.mx:9151
 #EXTINF:0 group-title="Новости" tvg-name="Россия 24 +0 (Алания)",Россия 24 +0 (Алания)
 http://l7yc3pim.alfalt.fun/iptv/N8XCZUBS8ZU8C6DXVU5MW58Z/15404/index.m3u8
 #EXTINF:0 group-title="Новости" tvg-name="Радио Свобода",Радио Свобода HD
@@ -736,8 +748,6 @@ https://tvoetv.space/tvoetv/video.m3u8
 https://tvoetv.space/tvoetv/tracks-v1a1/mono.m3u8
 #EXTINF:0 group-title="Музыка" tvg-id="tnt-music" tvg-name="ТНТ Music",ТНТ Music
 http://cdn-01.bonus-tv.ru/tntmusic/playlist.m3u8
-#EXTINF:-1 tvg-id="VIVARussia.ru@SD" tvg-logo="https://i.imgur.com/OFhQQCD.png" group-title="Музыка" tvg-name="VIVA Russia",VIVA Russia
-https://183.giatvcdn.com/ssh101/ssh101/vivarussia/playlist.m3u8
 #EXTINF:0 group-title="Музыка" tvg-name="Первый музыкальный FHD (Бел)",Первый музыкальный FHD (Бел)
 http://hz1.teleport.cc/HLS/HD.m3u8
 #EXTINF:0 group-title="Музыка" tvg-name="МузТВ",МузТВ HD
@@ -752,6 +762,8 @@ https://bl.rutube.ru/livestream/2f3e5c6a66617c063f12d8d5d49248c7/index.m3u8?s=j3
 https://bl.rutube.ru/livestream/b575eaf54bd00d5fb079c55988bc0f24/index.m3u8?s=Y3rGQgPEjKDUs4WEBALHeA&e=2083580143&scheme=https
 #EXTINF:0 group-title="Музыка" tvg-name="Record Супердискотека 90х",Record Супердискотека 90х
 https://bl.rutube.ru/livestream/351f0e84a7db69a73658bbf61debcf62/index.m3u8?s=n9iVxFTq6lpjgO9tszRPwg&e=2069025349&scheme=https
+#EXTINF:-1 tvg-id="VIVARussia.ru@SD" tvg-logo="https://i.imgur.com/OFhQQCD.png" group-title="Музыка" tvg-name="VIVA Russia",VIVA Russia
+https://183.giatvcdn.com/ssh101/ssh101/vivarussia/playlist.m3u8
 #EXTINF:-1 tvg-name="Вести ФМ" tvg-logo="https://cdn-st3.smotrim.ru/vh/pictures/r/371/033/8.png" tvg-country="RU" group-title="Музыка",Вести ФМ
 https://stream.smotrim.ru/hls/vesti_fm/playlist.m3u8?entity=channel&id=199&sign=7a04ce47ac48dd9b7ee0a99025656417
 #EXTINF:0 group-title="Музыка" tvg-name="ММТВ",ММТВ
@@ -795,6 +807,8 @@ https://rt-rtd.rttv.com/live/rtdoc/playlist.m3u8
 http://88.212.15.29/live/test_epic_drama_atk_tv/playlist.m3u8
 #EXTINF:0 group-title="Познавательные и природа" tvg-name="Аква ТВ",Аква ТВ
 http://stitch.teletarget.ru/vintera/aquatv/index.m3u8
+#EXTINF:-1 group-title="Познавательные и природа" tvg-name="Большая азия",Большая азия
+http://tv.ttk.mx:9146
 #EXTINF:-1 group-title="Познавательные и природа" tvg-name="Время",Время
 http://tv.ttk.mx:9080
 #EXTINF:0 group-title="Познавательные и природа" tvg-id="documentalca" tvg-name="Документалка",Документалка
@@ -803,6 +817,8 @@ https://bl.rutube.ru/livestream/eddcc86d1dee0b5def546ea388eb38ea/index.m3u8?s=0D
 http://tv.ttk.mx:9035
 #EXTINF:-1 group-title="Познавательные и природа" tvg-name="Живая планета",Живая планета
 http://185.46.16.239:8000/Zhivaya_Planeta
+#EXTINF:-1 group-title="Познавательные и природа" tvg-name="Загородная жизнь",Загородная жизнь
+http://tv.ttk.mx:9157
 #EXTINF:0 group-title="Познавательные и природа" tvg-id="kadr-istoriya" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-istoriya/picon.png" tvg-name="КАДР История",КАДР История
 https://cdn.rostelekom-cdn.sbs/live/Y6NZxDBnRmUx4fBF.m3u8
 #EXTINF:0 group-title="Познавательные и природа" tvg-logo="http://i122.fastpic.org/big/2023/0903/dd/885ed8503262c3f3db6024c1983246dd.png" tvg-name="Кулинар ТВ",Кулинар ТВ
@@ -831,6 +847,8 @@ http://stitch.teletarget.ru/vintera/terra/index.m3u8
 http://194.143.148.28:8080/Mir24/mpegts
 #EXTINF:0 group-title="Познавательные и природа" tvg-name="Южная Каролина Чарльстон мост Артура Равенела-младшего",Южная Каролина Чарльстон мост Артура Равенела-младшего
 https://s18.us-east-1.skyvdn.com/rtplive/60075/chunklist_w1428217245.m3u8
+#EXTINF:-1 group-title="Развлекательные и юмор" tvg-name="Fashion TV",Fashion TV HD
+http://176.113.48.221:8986/144
 #EXTINF:0 group-title="Развлекательные и юмор" tvg-name="Tviksel Балет Опера",Tviksel Балет Опера HD
 http://6blz5c3f.virelloso.top/iptv/BL23R8K282QAY4D2U49CYBDW/18083/index.m3u8
 #EXTINF:0 group-title="Развлекательные и юмор" tvg-logo="https://i.imgur.com/lzQsVfn.png" tvg-name="Витрина ТВ",Витрина ТВ HD
@@ -887,6 +905,8 @@ https://bl.rutube.ru/livestream/5c9327074e25ca86f3111d4085cbbb65/index.m3u8?e=20
 http://l7yc3pim.alfalt.fun/iptv/N8XCZUBS8ZU8C6DXVU5MW58Z/20132/index.m3u8
 #EXTINF:0 group-title="Региональные РФ" tvg-name="Губерния 33",Губерния 33
 https://bl.rutube.ru/livestream/52a1592710d8803b0570bfef9d2fbeff/index.m3u8?s=iDliiWDqRSKFWqt7Lm9INQ&e=2081939596&scheme=https
+#EXTINF:0 group-title="Региональные РФ" tvg-name="Сату-Маре Центр",Сату-Маре Центр
+https://digilive.rcs-rds.ro/digilivedge/satu_mare_desktop.stream/index.m3u8
 #EXTINF:0 group-title="Сериалы (VOD)" tvg-logo="https://pic.rtbcdn.ru/video/2026-11-23/7c/20/7c20172c6020584e3d0c515812a0fe10.jpg" tvg-name="1 сезон 12 серия",1 сезон 12 серия
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
 https://river-4-453.rtbcdn.ru/hls-vod/YIO5PdHrgv1JRI6CYOKENA/1797107947/2076/0x5000c500f1e571fe/562f84a7f8cc4d5993bb11598ca75545.mp4.m3u8?i=1920x1080_3634&streams=v1a1
@@ -1479,8 +1499,6 @@ https://cdn10.live-tv.cloud/sferarv/sferarv-abr/playlist.m3u8
 https://marionetka.com/get/hronika-ada?original
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-id="Hugo2.mk" tvg-logo="https://i.imgur.com/yb3xjOZ.png" tvg-name="Хуго 2",Хуго 2
 http://fta.hugo.mk:1935/live/tvhugo/stream/2.m3u8
-#EXTINF:-1 group-title="Другие русские" tvg-name="Fashion TV",Fashion TV HD
-http://176.113.48.221:8986/144
 #EXTINF:0 group-title="Другие русские" tvg-name="Юнит",Юнит HD
 http://prokazov.ottolok.net/iptv/R3A7B6MZZFDCUL/11071/index.m3u8
 #EXTINF:0 group-title="Другие русские" tvg-name="2M Monde Марокко",2M Monde Марокко
@@ -1489,36 +1507,18 @@ https://d2qh3gh0k5vp3v.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68
 https://edge11.vedge.infomaniak.com/livecast/ik:event/playlist.m3u8
 #EXTINF:0 group-title="Другие русские" tvg-name="Kanal Hovedstaden Дания",Kanal Hovedstaden Дания
 http://khkbh.dk:8080/hls/livestream/index.m3u8
-#EXTINF:-1 tvg-id="Kino1.ru" tvg-chno="7026" tvg-name="Kino 1" tvg-logo="https://i.imgur.com/zsCPLs4.png" tvg-country="RU" tvg-language="rus" group-title="Другие русские" nexus-score="100",Kino 1
-http://kino-1.catcast.tv/content/38617/index.m3u8
 #EXTINF:0 group-title="Другие русские" tvg-name="MA LIVE Нидерланды",MA LIVE Нидерланды
 https://live.salto.nl/hls/malive_high.m3u8?hls_ctx=llm8ye86
 #EXTINF:0 group-title="Другие русские" tvg-name="Notele TV Бельгия",Notele TV Бельгия
 https://streaming01.divercom.be/notele_live/_definst_/direct.stream/playlist.m3u8
-#EXTINF:-1 group-title="Другие русские" tvg-name="STS",STS
-http://185.46.16.239:8000/STS
 #EXTINF:0 group-title="Другие русские" tvg-name="Tele Bielingue Швейцария",Tele Bielingue Швейцария
 http://edge14.vedge.infomaniak.com/livecast/ik:telebielinguech/chunklist.m3u8
-#EXTINF:-1 group-title="Другие русские" tvg-name="TNT",TNT
-https://streaming.thestream.cyou/live/38-req_offset_28000000-req_window_0-1k_v5.m3u8
 #EXTINF:-1 tvg-id="TVManaRusskiy.pt" tvg-chno="6555" tvg-name="TV Mana Russkiy" tvg-logo="https://i.imgur.com/fACHqmY.png" tvg-country="PT" tvg-language="rus" group-title="Другие русские" nexus-score="100",TV Mana Russkiy
 https://w1.manasat.com/tvmana-leste/smil:tvmana-leste.smil/playlist.m3u8
 #EXTINF:0 group-title="Другие русские" tvg-name="Австрия 4",Австрия 4
 http://stream1.panocloud.com/KlagenfurtNeuerPlatz/KlagenfurtNeuerPlatz.stream/playlist.m3u8
-#EXTINF:-1 group-title="Другие русские" tvg-name="Бестселлер",Бестселлер
-http://176.113.48.221:8986/44
-#EXTINF:-1 group-title="Другие русские" tvg-name="Большая азия",Большая азия
-http://tv.ttk.mx:9146
-#EXTINF:-1 group-title="Другие русские" tvg-name="Загородная жизнь",Загородная жизнь
-http://tv.ttk.mx:9157
-#EXTINF:-1 group-title="Другие русские" tvg-name="КИНЕКО",КИНЕКО
-http://176.113.48.221:8986/115
 #EXTINF:0 group-title="Другие русские" tvg-id="Ключайка" tvg-logo="https://pic.rutubelist.ru/video/2025-12-19/56/cf/56cf3398388a803e6595c3c5dceb4fd8.jpg?width=500" tvg-name="Ключайка",Ключайка
 https://bl.rutube.ru/livestream/ed497bdb28846536f3928849f8f7e469/index.m3u8?s=8hKIWF5Ng40B0-kW7qvWBA&e=2070122249&scheme=https
-#EXTINF:0 group-title="Другие русские" tvg-name="Сату-Маре Центр",Сату-Маре Центр
-https://digilive.rcs-rds.ro/digilivedge/satu_mare_desktop.stream/index.m3u8
-#EXTINF:-1 group-title="Другие русские" tvg-name="Точка отрыва",Точка отрыва
-http://tv.ttk.mx:9151
 #EXTINF:0 group-title="Другие русские" tvg-name="Хамдан",Хамдан
 http://prokazov.ottolok.net/iptv/R3A7B6MZZFDCUL/2066/index.m3u8
 #EXTINF:0 group-title="18+" tvg-logo="http://epg.one/img2/6228.png" tvg-name="BCU Charm",BCU Charm HD
