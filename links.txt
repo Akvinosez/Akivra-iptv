@@ -1,3 +1,5 @@
+https://dl.dropbox.com/s/u9a0m18jmdr44tb/playlist_free.m3u8
+https://dl.dropbox.com/s/7zya35s45voqc4b/BroTV.m3u
 http://4be66a45fbc3.mylistbest.net/playlists/uplist/240d5b76aeee01bad2b2293e4393e197/playlist.m3u8
 http://467ef6ec80f5.mylistbest.net/playlists/uplist/c059c69ec6f121a56f30675034faa39b/playlist.m3u8
 https://raw.githubusercontent.com/spookyhost1/yarr-stremio/master/src/iptv/m3u-sources/ru.m3u
@@ -165,15 +167,12 @@ https://m3u.su/ruz
 https://m3u.su/kz
 https://m3u.su/az
 https://m3u.su/tuz
-https://m3u.su/d
-https://m3u.su/dh
 https://m3u.su/d1
 https://m3u.su/d4
 https://m3u.su/d5
 https://m3u.su/dz
 https://m3u.su/ds
 https://m3u.su/dr
-https://m3u.su/dst
 https://m3u.su/so
 https://m3u.su/so2
 https://m3u.su/ss
