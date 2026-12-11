@@ -3,9 +3,8 @@
 iptv_playlist_24_7
 IPTV_VIPdz
 iptv_aggregator
-akivra_iptv_bot
 IPTV_ANIMETOMOVIE_RU
-strimkitop
+akivra_iptv_bot
 AtlantaVPN
 darkbitVPN
 iptv_aggregator_bot
@@ -16,6 +15,7 @@ OttPlayerTvBot
 samaraznakomstvoo
 skysmart_ans_bot
 strbypass
+strimkitop
 VPNprankbot
 whitenetvpn_bot
 znakomstwasamara

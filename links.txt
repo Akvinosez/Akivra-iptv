@@ -1,3 +1,5 @@
+https://testingcf.jsdelivr.net/gh/YueChan/Live@main/IPTV.m3u
+https://live.fanmingming.cn/tv/m3u/ipv6.m3u
 https://dl.dropbox.com/s/u9a0m18jmdr44tb/playlist_free.m3u8
 https://dl.dropbox.com/s/7zya35s45voqc4b/BroTV.m3u
 http://4be66a45fbc3.mylistbest.net/playlists/uplist/240d5b76aeee01bad2b2293e4393e197/playlist.m3u8
@@ -1000,3 +1002,13 @@ http://m.ipbestuhd.com/get.php?username=Wolfram-wolle&password=3g5uubxci7&type=m
 https://iptv-org.github.io/iptv/countries/ca.m3u
 https://www.free-codecs.com/tv/us.m3u
 https://iptv-org.github.io/iptv/countries/dz.m3u
+https://raw.githubusercontent.com/YanG-1989/m3u/main/Gather.m3u
+https://iptv-org.github.io/iptv/countries/tw.m3u
+https://epg.pw/test_channels_hong_kong.m3u
+https://raw.githubusercontent.com/zbefine/iptv/main/iptv.m3u
+https://raw.githubusercontent.com/BigBigGrandG/IPTV-URL/release/Gather.m3u
+https://epg.pw/test_channels_macau.m3u
+https://epg.pw/test_channels_taiwan.m3u
+https://epg.pw/test_channels_malaysia.m3u
+https://epg.pw/test_channels_singapore.m3u
+https://epg.pw/test_channels.m3u
