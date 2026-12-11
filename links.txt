@@ -1,3 +1,9 @@
+https://raw.githubusercontent.com/sumingyd/Telecom-Shandong-IPTV-List/main/Unicom-Shandong.m3u
+https://raw.githubusercontent.com/skddyj/iptv/main/IPTV.m3u
+https://raw.githubusercontent.com/skddyj/iptv/master/IPTV.m3u
+https://raw.githubusercontent.com/sumingyd/Telecom-Shandong-IPTV-List/master/Unicom-Shandong.m3u
+https://raw.githubusercontent.com/hououinkami/AppleTV/main/Source/China_v6.m3u
+https://raw.githubusercontent.com/hououinkami/AppleTV/master/Source/China_v6.m3u
 https://testingcf.jsdelivr.net/gh/YueChan/Live@main/IPTV.m3u
 https://live.fanmingming.cn/tv/m3u/ipv6.m3u
 https://dl.dropbox.com/s/u9a0m18jmdr44tb/playlist_free.m3u8
