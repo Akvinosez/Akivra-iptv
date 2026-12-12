@@ -1041,3 +1041,6 @@ http://superxlatino.com:8880/get.php?username=xwxjgkzxaq&password=3ed55mH6XAtJ&t
 https://gist.github.com/ant-m13/e474ca6682aeb421a0decf3d7e9dcd25/raw
 https://gist.github.com/kingleone017/babb45448515db84433f0dea7d207b1a/raw
 https://gist.github.com/vilumets/6df393ef3e3a16d757e32d70f6df8234/raw
+https://gist.githubusercontent.com/chimex290/4b132c4c1f8f84f8e1233447a9081245/raw/500446751834ffe4be220fdf423e1f6616b9ef1c/Movies_playlist.m3u
+https://raw.githubusercontent.com/Metruee/IPTV4self/main/output/cn.m3u
+https://raw.githubusercontent.com/Metruee/IPTV4self/main/output/iptv.m3u
