@@ -1,4 +1,5 @@
 {
  "http://hls-video01.cdnvideo.ru/video01/smil:video01.smil/playlist.m3u8": 1,
- "http://khkbh.dk:8080/hls/livestream/index.m3u8": 1
+ "http://khkbh.dk:8080/hls/livestream/index.m3u8": 1,
+ "http://s55766.cdn.ngenix.net/s55766-media-origin/rline_high/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTAvNC8yMDI1IDI6NDk6MzYgUE0maGFzaF92YWx1ZT12Q1hScElvWmtORUJNNU91R1k1alNnPT0mdmFsaWRtaW51dGVzPTQ4MA==": 3
 }
