@@ -3,9 +3,10 @@
 iptv270
 iptv_playlist_24_7
 IPTV_VIPdz
-iptv_aggregator
-IPTV_ANIMETOMOVIE_RU
 akivra_iptv_bot
+iptv_aggregator
+free_tv_update
+IPTV_ANIMETOMOVIE_RU
 AtlantaVPN
 darkbitVPN
 iptv_aggregator_bot

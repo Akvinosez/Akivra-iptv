@@ -885,21 +885,14 @@ https://stream8.cinerama.uz/1407/tracks-v1a1/mono.m3u8
 https://stream8.cinerama.uz/1421/tracks-v1a1/mono.m3u8
 https://stream8.cinerama.uz/1413/tracks-v1a1/mono.m3u8
 https://apptrailers.itunes.apple.com/itunes-assets/PurpleVideo221/v4/f9/42/54/f9425468-ac6a-1d81-b671-dbe6e4be6f6f/P1554861001_default.m3u8
-https://apptrailers.itunes.apple.com/itunes-assets/PurpleVideo221/v4/55/69/45/556945e2-64ba-08ce-f053-3195d85033d1/P1560294545_default.m3u8
-https://github.com/Free-TV/IPTV/blob/master/playlists/playlist_russia.m3u8
 https://pastebin.com/raw/aKEP8Rgh
-https://pastebin.com/raw/HRkaYW6j
 https://pastebin.com/raw/vaw6K4mq
 https://pastebin.com/raw/8PPJaZgi
 https://gist.github.com/mekhovov/c918d292c5f7267d31f4/raw
 https://live.hacks.tools/iptv/languages/ukr.m3u
-https://dash2.antik.sk/live/test_one_plus_one_int_tizen/playlist.m3u8
-https://dash2.antik.sk/live/1plus1_marathon/playlist.m3u8
-https://tv.alterna.ar/web/live.m3u8
 https://smart-iptv.ru/kaz.m3u
 https://kharkovgroup.github.io/iptv/cinema.m3u
 https://gist.github.com/kiramishima/c08e929e0bb5ff8ac4e119d5208ba4f6/raw
-https://www.apsattv.com/ssungusa.m3u
 https://www.apsattv.com/distro.m3u
 https://www.apsattv.com/xumo.m3u
 https://www.apsattv.com/lg.m3u
@@ -1045,3 +1038,5 @@ http://starlatino.tv:8880/get.php?username=mm77ww@55&password=tGAaVCK3adMC&type=
 http://superxlatino.com:8880/get.php?username=Joanto&password=m7na2Wy4jNhv&type=m3u_plus
 https://iptv-org.github.io/iptv/categories/public.m3u
 https://iptv-org.github.io/iptv/countries/uk.m3u
+http://superxlatino.com:8880/get.php?username=cristina88382819@&password=EG6LMFNfTaGJ&type=m3u_plus
+http://superxlatino.com:8880/get.php?username=xwxjgkzxaq&password=3ed55mH6XAtJ&type=m3u_plus
