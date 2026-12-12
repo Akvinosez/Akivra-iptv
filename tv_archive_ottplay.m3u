@@ -1,10 +1,22 @@
 #EXTM3U url-tvg="http://epg.one/epg2.xml.gz" tvg-shift=0
+#EXTINF:0 tvg-rec="7" group-title="Федеральные" tvg-name="Первый канал",Первый канал
+#EXTGRP:новости
+http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/127/index.m3u8
 #EXTINF:0 group-title="Федеральные" tvg-rec="3" catchup-days="3" tvg-name="СПАС",СПАС
 http://6blz5c3f.virelloso.top/iptv/BL23R8K282QAY4D2U49CYBDW/983/index.m3u8
+#EXTINF:0 tvg-rec="7" group-title="Федеральные" tvg-name="Домашний",Домашний
+#EXTGRP:другие
+http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/514/index.m3u8
 #EXTINF:0 group-title="Федеральные" tvg-rec="3" catchup-days="3" tvg-name="Пятница",Пятница HD
 http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/5031/index.m3u8
+#EXTINF:0 tvg-rec="7" group-title="Федеральные" tvg-name="Звезда Плюс",Звезда Плюс
+#EXTGRP:другие
+http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/10059/index.m3u8
 #EXTINF:0 group-title="Федеральные" tvg-rec="7" catchup-days="7" tvg-name="Мир",Мир
 http://6blz5c3f.virelloso.top/iptv/BL23R8K282QAY4D2U49CYBDW/113/index.m3u8
+#EXTINF:0 tvg-rec="7" group-title="Федеральные" tvg-name="Мир Сериала",Мир Сериала
+#EXTGRP:кино
+http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/856/index.m3u8
 #EXTINF:0 group-title="Федеральные" tvg-rec="7" catchup-days="7" tvg-name="Ю",Ю SD
 http://6blz5c3f.virelloso.top/iptv/BL23R8K282QAY4D2U49CYBDW/534/index.m3u8
 #EXTINF:0 group-title="Федеральные" tvg-rec="7" catchup-days="7" tvg-name="Вместе-РФ",Вместе-РФ orig
@@ -22,6 +34,12 @@ http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/154/index.m3u8
 #EXTINF:0 tvg-rec="7" group-title="Кино и сериалы" tvg-name="Viju TV1000 Новелла",Viju TV1000 Новелла HD
 #EXTGRP:кино
 http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/2002/index.m3u8
+#EXTINF:0 tvg-rec="7" group-title="Кино и сериалы" tvg-name="Amedia Premium",Amedia Premium HD
+#EXTGRP:HD
+http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/229/index.m3u8
+#EXTINF:0 tvg-rec="7" group-title="Кино и сериалы" tvg-name="Amedia 2",Amedia 2 HD
+#EXTGRP:HD
+http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/2046/index.m3u8
 #EXTINF:0 group-title="Кино и сериалы" tvg-rec="7" catchup-days="7" tvg-name="НСТ",НСТ orig
 http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/9148/index.m3u8
 #EXTINF:0 group-title="Кино и сериалы" tvg-rec="7" catchup-days="7" tvg-name="PG РуКино",PG РуКино HD
@@ -66,12 +84,36 @@ http://6blz5c3f.virelloso.top/iptv/BL23R8K282QAY4D2U49CYBDW/1001/index.m3u8
 http://dtfcw0dz.vexiumis.top/iptv/QL63XCPSAXD83XW54XEES2PB/745/index.m3u8
 #EXTINF:0 group-title="Кино и сериалы" tvg-rec="7" catchup-days="7" tvg-name="Русский бестселлер",Русский бестселлер
 http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/905/index.m3u8
+#EXTINF:0 tvg-rec="7" group-title="Спорт" tvg-name="Матч! Премьер",Матч! Премьер HD
+#EXTGRP:HD
+http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/220/index.m3u8
 #EXTINF:0 group-title="Спорт" tvg-rec="3" catchup-days="3" tvg-name="Матч! Футбол 1",Матч! Футбол 1 HD
 http://l7yc3pim.alfalt.fun/iptv/N8XCZUBS8ZU8C6DXVU5MW58Z/2407/index.m3u8
+#EXTINF:0 tvg-rec="7" group-title="Спорт" tvg-name="Матч! Футбол 2",Матч! Футбол 2 HD
+#EXTGRP:HD
+http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/211/index.m3u8
+#EXTINF:0 tvg-rec="7" group-title="Спорт" tvg-name="Матч! Футбол 3",Матч! Футбол 3 HD
+#EXTGRP:HD
+http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/206/index.m3u8
+#EXTINF:0 tvg-rec="7" group-title="Спорт" tvg-name="Матч! Арена",Матч! Арена HD
+#EXTGRP:HD
+http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/207/index.m3u8
 #EXTINF:0 group-title="Спорт" tvg-rec="3" catchup-days="3" tvg-name="Матч! Игра",Матч! Игра HD
 http://l7yc3pim.alfalt.fun/iptv/N8XCZUBS8ZU8C6DXVU5MW58Z/2406/index.m3u8
 #EXTINF:0 group-title="Спорт" tvg-rec="7" catchup-days="7" tvg-name="МАТЧ! Страна",МАТЧ! Страна
 http://l7yc3pim.alfalt.fun/iptv/N8XCZUBS8ZU8C6DXVU5MW58Z/107/index.m3u8
+#EXTINF:0 tvg-rec="7" group-title="Спорт" tvg-name="Матч! Боец",Матч! Боец
+#EXTGRP:спорт
+http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/150/index.m3u8
+#EXTINF:0 tvg-rec="7" group-title="Спорт" tvg-name="Eurosport 1",Eurosport 1 HD
+#EXTGRP:HD
+http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/228/index.m3u8
+#EXTINF:0 tvg-rec="7" group-title="Спорт" tvg-name="Eurosport 2",Eurosport 2 HD
+#EXTGRP:HD
+http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/234/index.m3u8
+#EXTINF:0 tvg-rec="7" group-title="Спорт" tvg-name="KHL",KHL HD
+#EXTGRP:HD
+http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/215/index.m3u8
 #EXTINF:0 group-title="Спорт" tvg-rec="3" catchup-days="3" tvg-name="KHL Prime",KHL Prime HD
 http://rumis.akadatel.com/iptv/DW7LVT93YXVUAB/9003/index.m3u8
 #EXTINF:0 group-title="Спорт" tvg-rec="3" catchup-days="3" tvg-name="Setanta Baltic 1",Setanta Baltic 1 HD orig
@@ -91,12 +133,24 @@ http://6blz5c3f.virelloso.top/iptv/BL23R8K282QAY4D2U49CYBDW/828/index.m3u8
 http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/2030/index.m3u8
 #EXTINF:0 group-title="Новости" tvg-rec="3" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" tvg-name="КРАСНАЯ ЛИНИЯ",КРАСНАЯ ЛИНИЯ
 #EXTVLCOPT:http-user-agent=WINK
-http://s55766.cdn.ngenix.net/s55766-media-origin/rline_high/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTAvNC8yMDI1IDI6NDk6MzYgUE0maGFzaF92YWx1ZT12Q1hScElvWmtORUJNNU91R1k1alNnPT0mdmFsaWRtaW51dGVzPTQ4MA==
+https://s55766.cdn.ngenix.net/s55766-media-origin/rline_high/index.m3u8
 #EXTINF:0 group-title="Новости" tvg-id="krasnaya-linia" tvg-rec="3" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" tvg-name="Красная линия 360",Красная линия 360
 #EXTVLCOPT:http-user-agent=WINK
 https://s55766.cdn.ngenix.net/s55766-media-origin/rline_low/index.m3u8
+#EXTINF:0 tvg-rec="7" group-title="Детские и мультфильмы" tvg-name="Мультимузыка",Мультимузыка
+#EXTGRP:детские
+http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/749/index.m3u8
+#EXTINF:0 tvg-rec="7" group-title="Детские и мультфильмы" tvg-name="Tiji TV",Tiji TV
+#EXTGRP:Детские
+http://49cf4bfb.ucomist.net/iptv/PZZHZCVZBL7P7GEXLZNAC9NS/108/index.m3u8
+#EXTINF:0 tvg-rec="7" group-title="Детские и мультфильмы" tvg-name="Gulli Girl",Gulli Girl
+#EXTGRP:Детские
+http://49cf4bfb.ucomist.net/iptv/PZZHZCVZBL7P7GEXLZNAC9NS/109/index.m3u8
 #EXTINF:0 group-title="Детские и мультфильмы" tvg-rec="7" catchup-days="7" tvg-name="Детский",Детский HD
 http://rumis.akadatel.com/iptv/DW7LVT93YXVUAB/9191/index.m3u8
+#EXTINF:0 tvg-rec="7" group-title="Детские и мультфильмы" tvg-name="NickToons",NickToons
+#EXTGRP:детские
+http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/849/index.m3u8
 #EXTINF:0 group-title="4K / UHD" tvg-rec="3" catchup-days="3" tvg-name="Россия 1",Россия 1 UHD
 http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/2409/index.m3u8
 #EXTINF:0 group-title="4K / UHD" tvg-rec="3" catchup-days="3" tvg-name="ТНТ",ТНТ UHD
@@ -167,6 +221,9 @@ http://vadim.megogo.xyz/iptv/P5AREPVG62AQYAZFWGCL79YP/2574/index.m3u8
 http://vadim.megogo.xyz/iptv/P5AREPVG62AQYAZFWGCL79YP/2575/index.m3u8
 #EXTINF:0 group-title="Музыка" tvg-rec="7" catchup-days="7" tvg-name="Bridge Фрэш",Bridge Фрэш HD
 http://66a7f85a.amazzin.pw/iptv/RSZ4CMSH483GSAY2FW9QY54E/9053/index.m3u8
+#EXTINF:0 tvg-rec="7" group-title="Музыка" tvg-name="Mezzo",Mezzo
+#EXTGRP:Музыка
+http://49cf4bfb.ucomist.net/iptv/PZZHZCVZBL7P7GEXLZNAC9NS/707/index.m3u8
 #EXTINF:0 tvg-rec="7" group-title="Религиозные" tvg-name="Союз",Союз
 #EXTGRP:другие
 http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/2016/index.m3u8
@@ -238,17 +295,27 @@ http://rumis.akadatel.com/iptv/DW7LVT93YXVUAB/9328/index.m3u8
 http://sgebmqzq.lunexas.top/iptv/9GB8GBVRVC2TSZ/5012/index.m3u8
 #EXTINF:0 group-title="18+" tvg-rec="3" catchup-days="3" tvg-name="Penthouse Gold",Penthouse Gold HD
 http://sgebmqzq.lunexas.top/iptv/9GB8GBVRVC2TSZ/5011/index.m3u8
-#EXTINF:0 group-title="18+" tvg-rec="3" catchup-days="3" tvg-name="Penthouse Passion",Penthouse Passion HD
-http://sgebmqzq.lunexas.top/iptv/9GB8GBVRVC2TSZ/5010/index.m3u8
-#EXTINF:0 group-title="18+" tvg-rec="3" catchup-days="3" tvg-name="Redlight",Redlight HD
-http://sgebmqzq.lunexas.top/iptv/9GB8GBVRVC2TSZ/242/index.m3u8
-#EXTINF:0 group-title="18+" tvg-rec="7" catchup-days="7" tvg-name="StrahTV Ох-Ах",StrahTV Ох-Ах HD
-http://sgebmqzq.lunexas.top/iptv/9GB8GBVRVC2TSZ/11068/index.m3u8
-#EXTINF:0 group-title="18+" tvg-rec="1" catchup-days="1" tvg-logo="http://epg.one/img2/2528.png" tvg-name="Vivid Red",Vivid Red HD
-http://sgebmqzq.lunexas.top/iptv/9GB8GBVRVC2TSZ/2162/index.m3u8
-#EXTINF:0 group-title="18+" tvg-rec="3" catchup-days="3" tvg-name="Playboy TV",Playboy TV
-http://sgebmqzq.lunexas.top/iptv/9GB8GBVRVC2TSZ/527/index.m3u8
-#EXTINF:-1 tvg-rec="3" group-title="18+" tvg-name="Private TV",Private TV
-http://sgebmqzq.lunexas.top/iptv/9GB8GBVRVC2TSZ/243/index.m3u8
-#EXTINF:0 group-title="18+" tvg-rec="3" catchup-days="3" tvg-name="Русская Ночь",Русская Ночь
-http://sgebmqzq.lunexas.top/iptv/9GB8GBVRVC2TSZ/147/index.m3u8
+#EXTINF:0 tvg-rec="3" group-title="18+" tvg-name="Penthouse Passion",Penthouse Passion HD
+#EXTGRP:Взрослые
+http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/5010/index.m3u8
+#EXTINF:0 tvg-rec="3" group-title="18+" tvg-name="Penthouse Reality TV",Penthouse Reality TV HD
+#EXTGRP:Взрослые
+http://49cf4bfb.ucomist.net/iptv/PZZHZCVZBL7P7GEXLZNAC9NS/5012/index.m3u8
+#EXTINF:0 tvg-rec="3" group-title="18+" tvg-name="RedLight",RedLight HD
+#EXTGRP:Взрослые
+http://49cf4bfb.ucomist.net/iptv/PZZHZCVZBL7P7GEXLZNAC9NS/242/index.m3u8
+#EXTINF:0 tvg-rec="7" group-title="18+" tvg-name="StrahTV Ох-Ах",StrahTV Ох-Ах HD
+#EXTGRP:Взрослые
+http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/11068/index.m3u8
+#EXTINF:0 tvg-rec="3" group-title="18+" tvg-name="Playboy TV",Playboy TV
+#EXTGRP:Взрослые
+http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/527/index.m3u8
+#EXTINF:0 tvg-rec="3" group-title="18+" tvg-name="Private TV",Private TV
+#EXTGRP:Взрослые
+http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/243/index.m3u8
+#EXTINF:0 tvg-rec="1" group-title="18+" tvg-name="Vivid Red",Vivid Red
+#EXTGRP:Взрослые
+http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/2162/index.m3u8
+#EXTINF:0 tvg-rec="3" group-title="18+" tvg-name="Русская Ночь",Русская Ночь
+#EXTGRP:Взрослые
+http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/147/index.m3u8
