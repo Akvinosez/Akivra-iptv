@@ -1,0 +1,3734 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<script>
+(function(){
+  function isNewer(rem, loc){
+    var a = String(rem || "").split(".");
+    var b = String(loc || "").split(".");
+    var n = Math.max(a.length, b.length);
+    for (var i = 0; i < n; i++) {
+      var x = parseInt(a[i] || "0", 10) || 0;
+      var y = parseInt(b[i] || "0", 10) || 0;
+      if (x > y) return true;
+      if (x < y) return false;
+    }
+    return false;
+  }
+  try {
+    var pending = localStorage.getItem("akivra_ota_pending");
+    if (pending) {
+      localStorage.removeItem("akivra_ota_pending");
+      localStorage.removeItem("akivra_ota_cache");
+      var prev = localStorage.getItem("akivra_ota_prev");
+      if (prev) { localStorage.setItem("akivra_ota_cache", prev); localStorage.removeItem("akivra_ota_prev"); }
+    }
+    var raw = localStorage.getItem("akivra_ota_cache");
+    if (raw) {
+      var obj = JSON.parse(raw);
+      if (obj && obj.version && obj.html && isNewer(obj.version, "7.2.0") && obj.html.indexOf("__AKIVRA_APP_VER") !== -1) {
+        window.__AKIVRA_ABORT_BOOT = true;
+        localStorage.setItem("akivra_ota_pending", String(obj.version));
+        setTimeout(function(){
+          if (!window.__AKIVRA_BOOT_OK) {
+            try {
+              localStorage.removeItem("akivra_ota_cache");
+              localStorage.removeItem("akivra_ota_pending");
+              location.reload();
+            } catch(e){}
+          } else {
+            try { localStorage.removeItem("akivra_ota_pending"); } catch(e){}
+          }
+        }, 12000);
+        document.open();
+        document.write(obj.html);
+        document.close();
+        return;
+      }
+    }
+  } catch(e){}
+})();
+</script>
+<script type="text/javascript" src="$WEBAPIS/webapis/webapis.js"></script>
+<script>
+window.AKIVRA_API_BASE = "https://akivra-iptv-bot.2009dima200909.workers.dev";
+window.AKIVRA_LOCAL_VER = "7.2.0";
+(function(){
+  function isNewerVer(rem, loc){
+    var a = String(rem || "").split(".");
+    var b = String(loc || "").split(".");
+    var n = Math.max(a.length, b.length);
+    for (var i = 0; i < n; i++) {
+      var x = parseInt(a[i] || "0", 10) || 0;
+      var y = parseInt(b[i] || "0", 10) || 0;
+      if (x > y) return true;
+      if (x < y) return false;
+    }
+    return false;
+  }
+  window.__AKIVRA_IS_NEWER = isNewerVer;
+  function sayOta(msg, cls){
+    var tries = 0;
+    var go = function(){
+      if (typeof window.showToast === "function") { window.showToast(msg, cls || "ok"); }
+      else if (tries++ < 15) { setTimeout(go, 800); }
+    };
+    setTimeout(go, 1200);
+  }
+  window.checkOtaUpdate = function(manual){
+    if (window.__AKIVRA_ABORT_BOOT) return;
+    if (manual && typeof window.showToast === "function") window.showToast("🔄 Проверяю обновления...", "ok");
+    var bust = "?t=" + Date.now();
+    function tryOta(u, fb){
+      try{
+        fetch(u).then(function(r){ return r.ok ? r.json() : Promise.reject(new Error("http")); })
+          .then(function(b){
+            if (b && b.version && isNewerVer(b.version, window.AKIVRA_LOCAL_VER) && b.html && b.html.indexOf("AKIVRA TV") !== -1 && b.html.indexOf("__AKIVRA_APP_VER") !== -1) {
+              try { var prevC = localStorage.getItem("akivra_ota_cache"); if (prevC) localStorage.setItem("akivra_ota_prev", prevC); } catch(e){}
+              localStorage.setItem("akivra_ota_cache", JSON.stringify({ version: b.version, html: b.html, sha256: b.sha256 || "" }));
+              window.__AKIVRA_OTA_LABEL = "Готово v" + b.version + " (перезапустите)";
+              sayOta("🚀 Обновление v" + b.version + " скачано — перезапустите приложение", "ok");
+            } else if (b && b.version) {
+              try {
+                var cr = localStorage.getItem("akivra_ota_cache");
+                if (cr) { var co = JSON.parse(cr); if (!co || !isNewerVer(co.version, window.AKIVRA_LOCAL_VER)) localStorage.removeItem("akivra_ota_cache"); }
+              } catch(e){}
+              window.__AKIVRA_OTA_LABEL = "v" + window.AKIVRA_LOCAL_VER + " · Обновлений нет";
+              sayOta("✅ Akivra TV v" + window.AKIVRA_LOCAL_VER + " — обновлений нет", "ok");
+            }
+          }).catch(function(){
+            if (fb) { tryOta(fb, ""); }
+            else {
+              window.__AKIVRA_OTA_LABEL = "Нет связи с сервером";
+              if (manual) sayOta("⚠️ Не удалось проверить обновления (нет связи)", "warn");
+            }
+          });
+      }catch(e){}
+    }
+    tryOta(window.AKIVRA_API_BASE + "/api/tv/ota-bundle" + bust, "https://raw.githubusercontent.com/Akvinosez/Akivra-iptv/main/akivra_tv_ota.json" + bust);
+  };
+  window.checkOtaUpdate(false);
+})();
+</script>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=1920, initial-scale=1.0, user-scalable=no"/>
+<title>Akivra TV ULTRA — Smart TV Player</title>
+<script src="https://cdn.jsdelivr.net/npm/hls.js@1.5.17/dist/hls.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/mpegts.js@1.7.3/dist/mpegts.min.js"></script>
+<style>
+:root{
+  --bg:#060912;
+  --panel:rgba(12,18,32,0.93);
+  --card:rgba(255,255,255,0.06);
+  --card-focus:rgba(59,130,246,0.3);
+  --accent:#3b82f6;
+  --accent2:#22c55e;
+  --warn:#f59e0b;
+  --err:#ef4444;
+  --text:#f8fafc;
+  --muted:#94a3b8;
+  --border:rgba(255,255,255,0.12);
+}
+*{box-sizing:border-box;margin:0;padding:0;user-select:none;}
+html,body{width:100vw;height:100vh;overflow:hidden;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;}
+
+#videoStage{position:fixed;top:0;right:0;bottom:0;left:0;background:#000;z-index:1;cursor:pointer;}
+#htmlVideo{width:100%;height:100%;object-fit:contain;background:#000;}
+#avObject{position:fixed;top:0;right:0;bottom:0;left:0;width:100%;height:100%;z-index:1;display:none;}
+
+#splash{position:fixed;top:0;right:0;bottom:0;left:0;z-index:60;background:radial-gradient(circle at 30% 20%,#162447,#060912 70%);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;transition:opacity .35s;}
+#splash.hide{display:none !important;opacity:0 !important;pointer-events:none !important;}
+html.akivra-booted #splash{display:none !important;opacity:0 !important;visibility:hidden !important;pointer-events:none !important;}
+.logo-mark{font-size:48px;font-weight:800;letter-spacing:-1px;background:linear-gradient(135deg,#60a5fa,#34d399);-webkit-background-clip:text;-webkit-text-fill-color:transparent;}
+.splash-sub{font-size:20px;color:var(--muted);}
+
+#toastBar{position:fixed;top:28px;right:36px;z-index:55;display:flex;flex-direction:column;align-items:flex-end;gap:10px;pointer-events:none;}
+.toast{background:rgba(15,23,42,0.95);border:1px solid rgba(96,165,250,0.45);border-radius:14px;padding:12px 20px;font-size:17px;font-weight:600;box-shadow:0 12px 32px rgba(0,0,0,0.55);backdrop-filter:blur(12px);max-width:640px;}
+.toast.ok{border-color:rgba(34,197,94,0.6);color:#bbf7d0;}
+.toast.warn{border-color:rgba(245,158,11,0.65);color:#fde68a;}
+.toast.err{border-color:rgba(239,68,68,0.65);color:#fecaca;}
+
+#bufBadge{position:fixed;top:50%;left:50%;transform:translate(-50%,-50%);z-index:45;background:rgba(6,9,18,0.86);border:1px solid var(--border);border-radius:18px;padding:18px 28px;display:none;align-items:center;gap:14px;font-size:20px;font-weight:600;}
+#bufBadge.show{display:flex;}
+.spin{width:26px;height:26px;border:3px solid rgba(255,255,255,0.2);border-top-color:#60a5fa;border-radius:50%;animation:sp .8s linear infinite;}
+@keyframes sp{to{transform:rotate(360deg);}}
+
+#browser{position:fixed;top:0;right:0;bottom:0;left:0;z-index:20;display:flex;background:linear-gradient(90deg,rgba(6,9,18,0.96) 0%,rgba(6,9,18,0.88) 58%,rgba(6,9,18,0.18) 100%);transition:opacity .22s,transform .22s;}
+#browser.hidden{opacity:0;pointer-events:none;transform:translateX(-24px);}
+
+.col-cats{width:310px;height:100%;border-right:1px solid var(--border);padding:22px 16px;display:flex;flex-direction:column;gap:8px;overflow-y:auto;}
+.brand-row{display:flex;align-items:center;justify-content:space-between;padding:4px 10px 12px;}
+.brand-title{font-size:23px;font-weight:800;letter-spacing:-0.5px;}
+.engine-pill{font-size:12px;font-weight:700;padding:4px 10px;border-radius:999px;background:rgba(59,130,246,0.22);border:1px solid rgba(96,165,250,0.5);color:#93c5fd;}
+
+.cat-item{padding:12px 15px;border-radius:12px;font-size:17px;font-weight:600;color:#cbd5e1;display:flex;justify-content:space-between;align-items:center;border:2px solid transparent;cursor:pointer;transition:all .12s;}
+.cat-item.active{background:rgba(255,255,255,0.09);color:#fff;}
+.cat-item.focused{background:var(--card-focus);border-color:#60a5fa;color:#fff;transform:scale(1.02);}
+.cat-cnt{font-size:13px;color:var(--muted);}
+
+.col-chans{width:590px;height:100%;padding:22px 20px;display:flex;flex-direction:column;gap:10px;overflow:hidden;}
+.ch-header{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:0 4px 8px;border-bottom:1px solid var(--border);}
+.ch-header h2{font-size:22px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+.ch-clock{font-size:19px;color:#93c5fd;font-weight:700;flex-shrink:0;}
+
+.search-row{display:flex;gap:8px;}
+#searchInp{flex:1;background:rgba(255,255,255,0.08);border:1px solid var(--border);border-radius:12px;padding:10px 14px;color:#fff;font-size:16px;outline:none;user-select:text;}
+#searchInp:focus{border-color:#60a5fa;background:rgba(59,130,246,0.14);}
+.search-clr{background:rgba(255,255,255,0.1);border:1px solid var(--border);color:#fff;border-radius:12px;padding:0 14px;font-size:15px;cursor:pointer;}
+
+.recents-row{display:flex;gap:6px;overflow-x:auto;padding-bottom:2px;}
+.rec-chip{background:rgba(59,130,246,0.16);border:1px solid rgba(96,165,250,0.35);color:#bfdbfe;border-radius:999px;padding:5px 12px;font-size:13px;font-weight:600;white-space:nowrap;cursor:pointer;}
+.rec-chip:hover{background:rgba(59,130,246,0.35);}
+
+#chList{flex:1;overflow-y:auto;display:flex;flex-direction:column;gap:8px;padding-right:6px;}
+
+.ch-item{display:flex;align-items:center;gap:14px;padding:11px 15px;border-radius:14px;background:var(--card);border:2px solid transparent;cursor:pointer;transition:all .12s;}
+.ch-item.playing{background:rgba(34,197,94,0.14);border-color:rgba(34,197,94,0.45);}
+.ch-item.focused{background:var(--card-focus);border-color:#60a5fa;transform:scale(1.012);}
+.ch-num{width:34px;font-size:14px;color:var(--muted);font-weight:700;text-align:right;flex-shrink:0;}
+.ch-logo{width:42px;height:42px;border-radius:10px;background:rgba(255,255,255,0.08);object-fit:contain;padding:4px;flex-shrink:0;}
+.ch-meta{flex:1;min-width:0;}
+.ch-name{font-size:18px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+.ch-epg{font-size:13px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:2px;}
+.ch-prog{height:3px;background:rgba(255,255,255,0.12);border-radius:4px;margin-top:5px;overflow:hidden;}
+.ch-prog-fill{height:100%;background:linear-gradient(90deg,#3b82f6,#34d399);}
+.ch-badges{display:flex;gap:6px;flex-shrink:0;}
+.badge{font-size:11px;font-weight:700;padding:4px 7px;border-radius:8px;background:rgba(255,255,255,0.1);color:#e2e8f0;}
+.badge.arch{background:rgba(59,130,246,0.25);color:#93c5fd;}
+.badge.res{background:rgba(34,197,94,0.22);color:#86efac;}
+.badge.pool{background:rgba(245,158,11,0.25);color:#fde68a;}
+
+#osd{position:fixed;left:42px;right:42px;bottom:30px;z-index:30;background:var(--panel);border:1px solid var(--border);border-radius:22px;padding:20px 26px;backdrop-filter:blur(18px);box-shadow:0 20px 60px rgba(0,0,0,0.65);transition:opacity .25s,transform .25s;}
+#osd.hidden{opacity:0;pointer-events:none;transform:translateY(24px);}
+.osd-top{display:flex;align-items:center;gap:18px;}
+.osd-logo{width:60px;height:60px;border-radius:14px;background:rgba(255,255,255,0.08);object-fit:contain;padding:6px;}
+.osd-main{flex:1;min-width:0;}
+.osd-title-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;}
+.osd-title{font-size:26px;font-weight:800;}
+.osd-pill{font-size:13px;font-weight:700;padding:5px 11px;border-radius:999px;background:rgba(255,255,255,0.1);}
+.osd-pill.live{background:rgba(239,68,68,0.28);color:#fca5a5;}
+.osd-pill.arch{background:rgba(59,130,246,0.28);color:#93c5fd;}
+.osd-pill.shield{background:rgba(34,197,94,0.22);color:#86efac;}
+.osd-epg{font-size:17px;color:#cbd5e1;margin-top:5px;}
+.osd-bar{height:5px;background:rgba(255,255,255,0.14);border-radius:99px;margin-top:9px;overflow:hidden;}
+.osd-bar-fill{height:100%;background:linear-gradient(90deg,#3b82f6,#34d399);width:35%;transition:width .4s;}
+.osd-hints{display:flex;gap:10px;margin-top:14px;flex-wrap:wrap;align-items:center;}
+.key-dot{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:6px;vertical-align:middle;}
+.osd-btn{background:rgba(255,255,255,0.09);border:1px solid rgba(255,255,255,0.16);color:#f8fafc;border-radius:10px;padding:7px 12px;font-size:14px;font-weight:600;cursor:pointer;display:inline-flex;align-items:center;transition:background .15s;}
+.osd-btn:hover{background:rgba(59,130,246,0.35);border-color:#60a5fa;}
+
+#subModal{position:fixed;top:0;right:0;bottom:0;left:0;z-index:40;background:rgba(0,0,0,0.68);display:none;align-items:center;justify-content:center;backdrop-filter:blur(8px);}
+#subModal.open{display:flex;}
+.sub-box{width:700px;max-height:82vh;background:var(--panel);border:1px solid var(--border);border-radius:22px;padding:24px;display:flex;flex-direction:column;gap:10px;}
+.sub-title{font-size:22px;font-weight:800;margin-bottom:4px;display:flex;justify-content:space-between;align-items:center;}
+#subList{overflow-y:auto;display:flex;flex-direction:column;gap:8px;padding-right:4px;}
+.sub-opt{padding:13px 16px;border-radius:14px;background:var(--card);border:2px solid transparent;font-size:17px;font-weight:600;display:flex;justify-content:space-between;align-items:center;gap:12px;cursor:pointer;}
+.sub-opt.focused,.sub-opt:hover{background:var(--card-focus);border-color:#60a5fa;color:#fff;}
+
+::-webkit-scrollbar{width:6px;height:5px;}
+::-webkit-scrollbar-thumb{background:rgba(255,255,255,0.2);border-radius:6px;}
+
+#guideModal{position:fixed;top:0;right:0;bottom:0;left:0;background:rgba(5,9,18,.94);z-index:85;display:none;flex-direction:column;padding:24px 30px;backdrop-filter:blur(10px);}
+#guideModal.open{display:flex;}
+.guide-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:14px;gap:12px;}
+.guide-title{font-size:24px;font-weight:800;color:#fff;}
+.guide-hint{font-size:13px;color:#94a3b8;}
+.guide-body{flex:1;overflow-y:auto;display:flex;flex-direction:column;gap:8px;padding-right:6px;}
+.guide-row{display:grid;grid-template-columns:230px 1fr;gap:12px;background:rgba(15,23,42,.85);border:2px solid rgba(148,163,184,.16);border-radius:14px;padding:10px 14px;align-items:center;cursor:pointer;transition:border-color .15s,background .15s;}
+.guide-row.focus,.guide-row:hover{border-color:#38bdf8;background:rgba(30,41,59,.96);}
+.guide-ch{font-weight:700;font-size:16px;color:#f8fafc;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+.guide-ch small{display:block;font-weight:500;font-size:12px;color:#64748b;}
+.guide-slots{display:grid;grid-template-columns:1.35fr 1fr 1fr;gap:10px;}
+.guide-slot{background:rgba(2,6,23,.65);border-radius:10px;padding:8px 10px;border:1px solid rgba(148,163,184,.12);min-width:0;}
+.guide-slot.live{border-color:rgba(56,189,248,.45);background:rgba(14,165,233,.12);}
+.guide-slot-t{font-size:11px;color:#94a3b8;font-weight:600;}
+.guide-slot-n{font-size:14px;color:#f1f5f9;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:2px;}
+.guide-prog{height:4px;background:rgba(148,163,184,.2);border-radius:99px;overflow:hidden;margin-top:6px;}
+.guide-prog > i{display:block;height:100%;background:linear-gradient(90deg,#38bdf8,#22c55e);}
+
+body.oled-mode, body.oled-mode #browser, body.oled-mode .col-cats, body.oled-mode .col-chans, body.oled-mode #guideModal { background:#000 !important; }
+body.oled-mode .ch-card, body.oled-mode .cat-item, body.oled-mode .guide-row { background:#050507 !important; border-color:rgba(255,255,255,.12) !important; }
+
+#dvrModal{position:fixed;top:0;right:0;bottom:0;left:0;background:rgba(5,9,18,.94);z-index:88;display:none;flex-direction:column;padding:24px 30px;backdrop-filter:blur(10px);}
+#dvrModal.open{display:flex;}
+.dvr-list{flex:1;overflow-y:auto;display:flex;flex-direction:column;gap:8px;}
+.dvr-row{display:flex;align-items:center;justify-content:space-between;gap:12px;background:rgba(15,23,42,.88);border:1px solid rgba(148,163,184,.2);border-radius:12px;padding:12px 16px;}
+.dvr-row.rec{border-color:rgba(239,68,68,.65);background:rgba(127,29,29,.22);}
+
+.engine-pill{margin-right:6px;}
+.osd-btn{margin-right:6px;margin-bottom:4px;}
+
+/* === AKIVRA TV ULTRA v5.0 CINEMA-TV REDESIGN (Tizen 4.0+ / D-pad First) === */
+#browser{background:linear-gradient(90deg,rgba(7,10,18,0.97) 0%,rgba(9,13,24,0.94) 55%,rgba(7,10,18,0.82) 100%) !important;padding-bottom:48px !important;}
+.col-cats{width:290px !important;min-width:290px !important;background:rgba(5,8,15,0.92) !important;border-right:1px solid rgba(148,163,184,0.14) !important;padding:22px 14px 14px 18px !important;}
+.brand-row{margin-bottom:18px !important;}
+.brand-title{font-size:24px !important;letter-spacing:1.2px !important;}
+.cat-item{font-size:18px !important;padding:13px 16px !important;border-radius:12px !important;margin-bottom:4px !important;}
+.cat-item.focused{background:linear-gradient(90deg,#2563eb,#1d4ed8) !important;color:#fff !important;box-shadow:0 6px 20px rgba(37,99,235,0.45) !important;border:2px solid #93c5fd !important;}
+.col-chans{width:540px !important;min-width:540px !important;max-width:540px !important;padding:22px 18px 14px 18px !important;border-right:1px solid rgba(148,163,184,0.12) !important;}
+.ch-header{margin-bottom:14px !important;padding-bottom:10px !important;border-bottom:1px solid rgba(148,163,184,0.14) !important;}
+#curCatTitle{font-size:26px !important;font-weight:800 !important;color:#f8fafc !important;white-space:nowrap !important;overflow:hidden !important;text-overflow:ellipsis !important;}
+.ch-clock{font-size:26px !important;font-weight:800 !important;color:#93c5fd !important;letter-spacing:1px !important;}
+.search-row{display:none !important;}
+.search-row.open{display:flex !important;margin-bottom:12px !important;}
+.recents-row{display:none !important;}
+.ch-item{padding:13px 16px !important;border-radius:14px !important;margin-bottom:8px !important;background:rgba(15,23,42,0.68) !important;border:2px solid transparent !important;}
+.ch-item.focused{background:rgba(30,58,138,0.55) !important;border-color:#38bdf8 !important;box-shadow:0 8px 24px rgba(14,165,233,0.28) !important;}
+.ch-name{font-size:20px !important;font-weight:700 !important;color:#f8fafc !important;}
+.ch-epg{font-size:15px !important;color:#94a3b8 !important;margin-top:3px !important;}
+.col-preview{flex:1;display:flex;flex-direction:column;justify-content:space-between;padding:28px 34px 20px 30px;overflow:hidden;min-width:0;}
+.pv-card{background:rgba(10,16,30,0.82);border:1px solid rgba(148,163,184,0.18);border-radius:18px;padding:22px 26px;}
+.pv-ch{font-size:32px;font-weight:900;color:#fff;line-height:1.15;margin-bottom:6px;}
+.pv-meta{font-size:15px;color:#93c5fd;margin-bottom:16px;}
+.pv-now-lbl{font-size:12px;text-transform:uppercase;letter-spacing:1.2px;color:#38bdf8;font-weight:800;margin-bottom:4px;}
+.pv-now-title{font-size:22px;font-weight:700;color:#f8fafc;line-height:1.3;}
+.pv-now-time{font-size:15px;color:#94a3b8;margin-top:4px;}
+.pv-bar{height:6px;background:rgba(148,163,184,0.2);border-radius:99px;overflow:hidden;margin:12px 0 18px 0;}
+.pv-bar > i{display:block;height:100%;background:linear-gradient(90deg,#38bdf8,#22c55e);}
+.pv-next-lbl{font-size:12px;text-transform:uppercase;letter-spacing:1.2px;color:#94a3b8;font-weight:800;margin-bottom:8px;}
+.pv-next-row{font-size:16px;color:#cbd5e1;padding:6px 0;border-top:1px solid rgba(148,163,184,0.1);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+.pv-next-row b{color:#60a5fa;margin-right:8px;font-weight:700;}
+.pv-legend{background:rgba(10,16,30,0.72);border:1px solid rgba(148,163,184,0.14);border-radius:14px;padding:14px 18px;font-size:15px;color:#cbd5e1;line-height:1.7;}
+.pv-legend b{color:#fff;background:rgba(59,130,246,0.28);border:1px solid rgba(96,165,250,0.45);border-radius:6px;padding:1px 7px;margin-right:5px;font-size:13px;}
+#remoteBar{position:fixed;left:0;right:0;bottom:0;height:46px;z-index:25;background:rgba(4,7,14,0.95);border-top:1px solid rgba(148,163,184,0.18);display:flex;align-items:center;justify-content:center;font-size:15px;color:#cbd5e1;padding:0 24px;}
+#remoteBar.hide{display:none;}
+#remoteBar b{color:#fff;background:rgba(37,99,235,0.35);border:1px solid rgba(96,165,250,0.45);border-radius:6px;padding:2px 8px;margin:0 4px 0 14px;font-size:13px;}
+#osd{background:linear-gradient(0deg,rgba(4,7,14,0.96) 0%,rgba(7,11,22,0.88) 70%,rgba(7,11,22,0) 100%) !important;padding:26px 40px 24px 40px !important;}
+.osd-hints{display:none !important;}
+.osd-cinema-hint{margin-top:12px;font-size:16px;color:#cbd5e1;display:flex;align-items:center;flex-wrap:wrap;}
+.osd-cinema-hint b{color:#fff;background:rgba(37,99,235,0.38);border:1px solid rgba(96,165,250,0.5);border-radius:6px;padding:2px 9px;margin:0 6px 0 14px;font-size:14px;}
+.osd-cinema-hint b:first-child{margin-left:0;}
+.sub-box{width:560px !important;max-width:92vw !important;background:#0b1220 !important;border:2px solid rgba(56,189,248,0.45) !important;border-radius:20px !important;padding:22px 24px !important;}
+.sub-title{font-size:22px !important;margin-bottom:14px !important;}
+.sub-item{font-size:18px !important;padding:13px 16px !important;border-radius:12px !important;margin-bottom:6px !important;}
+.sub-item.focused{background:linear-gradient(90deg,#2563eb,#1d4ed8) !important;border-color:#93c5fd !important;color:#fff !important;}
+
+/* === AKIVRA TV v6.0 ZEN — APPLE TV / CINEMA MINIMALISM (Tizen 4.0+ Safe) === */
+#browser{background:linear-gradient(90deg,rgba(4,6,11,0.97) 0%,rgba(6,9,16,0.92) 60%,rgba(4,6,11,0.72) 100%) !important;padding-bottom:38px !important;}
+.col-cats{width:270px !important;min-width:270px !important;background:rgba(4,6,11,0.94) !important;border-right:1px solid rgba(255,255,255,0.08) !important;padding:28px 14px 16px 22px !important;}
+.brand-row{margin-bottom:22px !important;padding:0 8px 10px !important;}
+.brand-title{font-size:21px !important;font-weight:800 !important;letter-spacing:2.4px !important;color:rgba(255,255,255,0.92) !important;}
+#engineBadge{display:none !important;}
+.cat-item{font-size:17px !important;font-weight:600 !important;padding:12px 16px !important;border-radius:12px !important;margin-bottom:3px !important;color:rgba(255,255,255,0.68) !important;border:2px solid transparent !important;background:transparent !important;}
+.cat-item.active{background:rgba(255,255,255,0.08) !important;color:#fff !important;}
+.cat-item.focused{background:rgba(255,255,255,0.16) !important;color:#fff !important;border:2px solid #ffffff !important;box-shadow:0 8px 26px rgba(0,0,0,0.45) !important;transform:scale(1.015) !important;}
+.cat-cnt{font-size:13px !important;color:rgba(255,255,255,0.42) !important;}
+.col-chans{width:540px !important;min-width:540px !important;max-width:540px !important;padding:28px 20px 16px 20px !important;border-right:1px solid rgba(255,255,255,0.07) !important;}
+.ch-header{margin-bottom:16px !important;padding-bottom:12px !important;border-bottom:1px solid rgba(255,255,255,0.08) !important;}
+#curCatTitle{font-size:26px !important;font-weight:800 !important;color:#fff !important;letter-spacing:-0.3px !important;}
+.ch-clock{font-size:24px !important;font-weight:600 !important;color:rgba(255,255,255,0.75) !important;letter-spacing:0.5px !important;}
+.ch-item{padding:13px 16px !important;border-radius:14px !important;margin-bottom:6px !important;background:rgba(255,255,255,0.03) !important;border:2px solid transparent !important;}
+.ch-item.playing{background:rgba(255,255,255,0.07) !important;border-color:rgba(52,211,153,0.45) !important;}
+.ch-item.focused{background:rgba(255,255,255,0.15) !important;border-color:#ffffff !important;box-shadow:0 10px 28px rgba(0,0,0,0.5) !important;transform:scale(1.012) !important;}
+.ch-num{display:none !important;}
+.ch-logo{width:40px !important;height:40px !important;border-radius:10px !important;background:rgba(255,255,255,0.06) !important;padding:4px !important;}
+.ch-name{font-size:19px !important;font-weight:700 !important;color:#fff !important;}
+.ch-epg{font-size:14px !important;color:rgba(255,255,255,0.58) !important;margin-top:2px !important;}
+.ch-prog{height:2px !important;background:rgba(255,255,255,0.12) !important;margin-top:6px !important;}
+.ch-prog-fill{background:#ffffff !important;}
+.ch-badges .badge.res, .ch-badges .badge.pool{display:none !important;}
+.ch-badges .badge.arch{background:rgba(255,255,255,0.1) !important;color:rgba(255,255,255,0.78) !important;font-size:11px !important;padding:3px 8px !important;border-radius:99px !important;}
+.col-preview{justify-content:center !important;padding:34px 44px 34px 36px !important;}
+.pv-card{background:rgba(10,14,24,0.76) !important;border:1px solid rgba(255,255,255,0.1) !important;border-radius:22px !important;padding:28px 32px !important;box-shadow:0 24px 60px rgba(0,0,0,0.5) !important;}
+.pv-ch{font-size:34px !important;font-weight:800 !important;letter-spacing:-0.5px !important;color:#fff !important;margin-bottom:6px !important;}
+.pv-meta{font-size:15px !important;color:rgba(255,255,255,0.55) !important;margin-bottom:22px !important;}
+.pv-now-lbl{font-size:11px !important;letter-spacing:1.6px !important;color:rgba(255,255,255,0.48) !important;margin-bottom:6px !important;}
+.pv-now-title{font-size:23px !important;font-weight:700 !important;color:#fff !important;}
+.pv-now-time{font-size:15px !important;color:rgba(255,255,255,0.6) !important;margin-top:4px !important;}
+.pv-bar{height:4px !important;background:rgba(255,255,255,0.14) !important;margin:14px 0 22px 0 !important;}
+.pv-bar > i{background:#ffffff !important;}
+.pv-next-lbl{font-size:11px !important;letter-spacing:1.6px !important;color:rgba(255,255,255,0.42) !important;margin-bottom:10px !important;}
+.pv-next-row{font-size:16px !important;color:rgba(255,255,255,0.78) !important;padding:8px 0 !important;border-top:1px solid rgba(255,255,255,0.07) !important;}
+.pv-next-row b{color:rgba(255,255,255,0.52) !important;font-weight:600 !important;margin-right:10px !important;}
+.pv-legend{display:none !important;}
+#remoteBar{height:38px !important;background:rgba(4,6,11,0.92) !important;border-top:1px solid rgba(255,255,255,0.07) !important;font-size:14px !important;color:rgba(255,255,255,0.6) !important;}
+#remoteBar b{background:rgba(255,255,255,0.12) !important;border:1px solid rgba(255,255,255,0.2) !important;color:#fff !important;padding:1px 7px !important;margin:0 4px 0 12px !important;font-size:12px !important;}
+#osd{left:56px !important;right:56px !important;bottom:34px !important;background:rgba(8,11,19,0.9) !important;border:1px solid rgba(255,255,255,0.12) !important;border-radius:20px !important;padding:22px 28px !important;}
+#osdMirror, #osdHost, #osdMs{display:none !important;}
+.osd-title{font-size:28px !important;font-weight:800 !important;letter-spacing:-0.4px !important;}
+.osd-epg{font-size:18px !important;color:rgba(255,255,255,0.78) !important;margin-top:6px !important;}
+.osd-bar{height:4px !important;background:rgba(255,255,255,0.15) !important;margin-top:12px !important;}
+.osd-bar-fill{background:#ffffff !important;}
+.osd-cinema-hint{margin-top:14px !important;font-size:14px !important;color:rgba(255,255,255,0.55) !important;}
+.osd-cinema-hint b{background:rgba(255,255,255,0.12) !important;border:1px solid rgba(255,255,255,0.2) !important;color:#fff !important;padding:1px 8px !important;font-size:12px !important;}
+.sub-box{width:520px !important;background:rgba(10,14,24,0.96) !important;border:1px solid rgba(255,255,255,0.16) !important;border-radius:22px !important;padding:24px 26px !important;}
+.sub-opt{padding:14px 18px !important;border-radius:13px !important;background:rgba(255,255,255,0.04) !important;border:2px solid transparent !important;font-size:18px !important;}
+.sub-opt.focused,.sub-opt:hover{background:rgba(255,255,255,0.16) !important;border-color:#ffffff !important;color:#fff !important;}
+
+
+/* === AKIVRA TV v6.1 PURE — ULTIMATE SINGLE-DRAWER MINIMALISM === */
+#browser{background:linear-gradient(90deg,rgba(4,6,10,0.92) 0%,rgba(4,6,10,0.78) 28%,rgba(4,6,10,0) 52%) !important;padding-bottom:0 !important;}
+.col-preview, #remoteBar, .osd-cinema-hint{display:none !important;}
+.col-cats{width:380px !important;min-width:380px !important;max-width:380px !important;background:rgba(6,8,14,0.88) !important;border-right:1px solid rgba(255,255,255,0.08) !important;padding:34px 20px 24px 26px !important;display:none !important;}
+#browser.show-cats .col-cats{display:flex !important;}
+.col-chans{width:460px !important;min-width:460px !important;max-width:460px !important;background:rgba(6,8,14,0.86) !important;border-right:1px solid rgba(255,255,255,0.08) !important;padding:34px 22px 24px 26px !important;display:flex !important;}
+#browser.show-cats .col-chans{display:none !important;}
+.brand-row{margin-bottom:24px !important;padding:0 6px 12px !important;border-bottom:1px solid rgba(255,255,255,0.08) !important;}
+.brand-title{font-size:20px !important;font-weight:800 !important;letter-spacing:3px !important;color:rgba(255,255,255,0.85) !important;}
+.ch-header{margin-bottom:18px !important;padding-bottom:14px !important;}
+#curCatTitle{font-size:24px !important;font-weight:800 !important;color:#fff !important;}
+.ch-clock{font-size:20px !important;font-weight:500 !important;color:rgba(255,255,255,0.55) !important;}
+.ch-item{padding:12px 14px !important;border-radius:14px !important;margin-bottom:5px !important;background:transparent !important;border:2px solid transparent !important;}
+.ch-item.playing{background:rgba(255,255,255,0.07) !important;border-color:rgba(255,255,255,0.22) !important;}
+.ch-item.focused{background:rgba(255,255,255,0.16) !important;border-color:#ffffff !important;box-shadow:0 8px 24px rgba(0,0,0,0.45) !important;}
+.ch-logo{width:38px !important;height:38px !important;border-radius:9px !important;background:rgba(255,255,255,0.06) !important;}
+.ch-name{font-size:19px !important;font-weight:700 !important;}
+.ch-epg{font-size:13px !important;color:rgba(255,255,255,0.55) !important;}
+.ch-badges .badge.arch{background:transparent !important;color:rgba(255,255,255,0.45) !important;font-size:13px !important;padding:0 2px !important;}
+.ch-badges .badge.q4k{background:rgba(250,204,21,0.18) !important;color:#fde047 !important;font-size:11px !important;padding:2px 6px !important;border-radius:6px !important;}
+.ch-badges .badge.qhd{background:rgba(255,255,255,0.08) !important;color:rgba(255,255,255,0.62) !important;font-size:11px !important;padding:2px 6px !important;border-radius:6px !important;}
+#osd{left:48px !important;right:auto !important;width:620px !important;max-width:80vw !important;bottom:38px !important;background:rgba(6,8,14,0.86) !important;border:1px solid rgba(255,255,255,0.12) !important;border-radius:18px !important;padding:18px 24px !important;}
+.osd-logo{width:46px !important;height:46px !important;border-radius:11px !important;}
+.osd-title{font-size:24px !important;font-weight:800 !important;}
+.osd-pill{font-size:11px !important;padding:3px 9px !important;}
+.osd-epg{font-size:16px !important;color:rgba(255,255,255,0.72) !important;margin-top:4px !important;}
+.osd-bar{height:3px !important;margin-top:10px !important;}
+.sub-box{width:460px !important;background:rgba(8,11,18,0.95) !important;border:1px solid rgba(255,255,255,0.14) !important;border-radius:20px !important;padding:22px 24px !important;}
+.sub-opt{padding:13px 16px !important;font-size:18px !important;}
+
+
+/* === AKIVRA TV v6.2 HUMAN — CLEAR, INFORMATIVE & EFFORTLESS === */
+.col-subhint{font-size:13px;color:rgba(255,255,255,0.48);margin:-10px 0 14px 2px;letter-spacing:0.2px;}
+.col-subhint b{color:rgba(255,255,255,0.85);font-weight:700;}
+.osd-next{font-size:14px;color:rgba(255,255,255,0.52);margin-top:5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+.ch-empty{padding:36px 16px;text-align:center;color:rgba(255,255,255,0.58);font-size:16px;line-height:1.55;}
+.ch-fav-star{color:#fbbf24;margin-right:6px;font-size:15px;}
+#welcomeModal{display:none;position:fixed;top:0;right:0;bottom:0;left:0;z-index:130;background:rgba(4,6,11,0.88);align-items:center;justify-content:center;padding:24px;}
+#welcomeModal.open{display:flex;}
+.wel-box{width:640px;max-width:92vw;background:rgba(12,16,26,0.97);border:1px solid rgba(255,255,255,0.16);border-radius:24px;padding:30px 34px;box-shadow:0 24px 70px rgba(0,0,0,0.75);}
+.wel-title{font-size:28px;font-weight:800;color:#fff;margin-bottom:6px;}
+.wel-sub{font-size:16px;color:rgba(255,255,255,0.62);margin-bottom:22px;}
+.wel-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:24px;}
+.wel-item{background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.08);border-radius:14px;padding:14px 16px;}
+.wel-key{font-size:16px;font-weight:800;color:#fff;margin-bottom:4px;}
+.wel-desc{font-size:14px;color:rgba(255,255,255,0.65);line-height:1.35;}
+.wel-btn{width:100%;padding:14px;border-radius:14px;background:#ffffff;color:#05070c;font-size:18px;font-weight:800;border:none;cursor:pointer;}
+
+
+/* === AKIVRA TV v6.3 MAX — LIVE STOP/RESUME OVERLAY === */
+#pauseOverlay{display:none;position:fixed;top:0;right:0;bottom:0;left:0;z-index:35;background:rgba(4,6,11,0.78);align-items:center;justify-content:center;cursor:pointer;}
+#pauseOverlay.open{display:flex;}
+.pause-card{background:rgba(12,16,26,0.95);border:1px solid rgba(255,255,255,0.16);border-radius:24px;padding:30px 42px;text-align:center;box-shadow:0 24px 64px rgba(0,0,0,0.7);max-width:84vw;}
+.pause-ico{font-size:48px;line-height:1;margin-bottom:12px;}
+.pause-title{font-size:28px;font-weight:800;color:#fff;margin-bottom:6px;}
+.pause-sub{font-size:17px;color:rgba(255,255,255,0.68);margin-bottom:18px;}
+.pause-hint{display:inline-block;background:#ffffff;color:#05070c;font-size:16px;font-weight:800;padding:10px 24px;border-radius:99px;}
+
+</style>
+
+
+
+
+
+</head>
+<body>
+
+<div id="videoStage" onclick="onStageClick()">
+  <video id="htmlVideo" playsinline autoplay></video>
+  <object id="avObject" type="application/avplayer"></object>
+</div>
+
+<div id="splash">
+  <div class="logo-mark">AKIVRA TV ULTRA</div>
+  <div class="splash-sub" id="splashMsg">Загрузка плейлиста, телегида и резервных серверов...</div>
+</div>
+
+<div id="toastBar"></div>
+<div id="welcomeModal" onclick="closeWelcomeModal()">
+  <div class="wel-box" onclick="event.stopPropagation()">
+    <div class="wel-title">Добро пожаловать в Akivra TV</div>
+    <div class="wel-sub">Всё управление — всего 4 кнопки на вашем пульте:</div>
+    <div class="wel-grid">
+      <div class="wel-item"><div class="wel-key">▲ / ▼ — Каналы</div><div class="wel-desc">Переключайте каналы во время просмотра или листайте список</div></div>
+      <div class="wel-item"><div class="wel-key">OK — Список и запуск</div><div class="wel-desc">Открывает список каналов и включает выбранный</div></div>
+      <div class="wel-item"><div class="wel-key">◀ Влево — Категории</div><div class="wel-desc">Фильмы, спорт, новости, детские и ваши ⭐ Избранные</div></div>
+      <div class="wel-item"><div class="wel-key">▶ Вправо — Меню</div><div class="wel-desc">Поиск, архив передач, ⭐ В избранное и настройки</div></div>
+    </div>
+    <button class="wel-btn" onclick="closeWelcomeModal()">Нажмите OK — Понятно</button>
+  </div>
+</div>
+
+
+
+<div id="pinModal" style="display:none;position:fixed;top:0;right:0;bottom:0;left:0;background:rgba(4,7,14,.9);z-index:125;align-items:center;justify-content:center;padding:20px;" onclick="if(event.target===this)closePinModal()">
+  <div style="background:#11192a;border:1px solid rgba(245,158,11,.55);border-radius:20px;padding:26px 30px;max-width:400px;width:100%;text-align:center;box-shadow:0 20px 60px rgba(0,0,0,.75);">
+    <div style="font-size:20px;font-weight:800;margin-bottom:8px;">🔒 Родительский контроль</div>
+    <div id="pinModalSub" style="font-size:14px;color:#94a3b8;margin-bottom:14px;">Введите 4-значный PIN с пульта (0–9):</div>
+    <div id="pinDots" style="font-size:40px;font-weight:900;letter-spacing:14px;color:#fcd34d;background:#090e1a;border:1px solid #2b3b5a;border-radius:14px;padding:14px;margin-bottom:16px;">○ ○ ○ ○</div>
+    <button class="engine-pill" style="cursor:pointer;padding:9px 22px;font-size:14px;" onclick="closePinModal()">Отмена</button>
+  </div>
+</div>
+
+<div id="numHud" style="display:none;position:fixed;top:34px;left:42px;z-index:95;background:rgba(10,16,30,.94);border:2px solid #3b82f6;border-radius:16px;padding:14px 24px;min-width:160px;box-shadow:0 16px 40px rgba(0,0,0,.65);">
+  <div id="numHudDigits" style="font-size:44px;font-weight:900;letter-spacing:4px;color:#60a5fa;line-height:1.05;">—</div>
+  <div id="numHudPreview" style="font-size:15px;color:#cbd5e1;margin-top:4px;white-space:nowrap;max-width:360px;overflow:hidden;text-overflow:ellipsis;"></div>
+</div>
+
+<div id="diagHud" style="display:none;position:fixed;top:32px;left:36px;z-index:90;background:rgba(8,13,24,.92);border:1px solid rgba(96,165,250,.45);border-radius:14px;padding:14px 18px;min-width:330px;max-width:520px;font-size:14px;line-height:1.55;color:#e2e8f0;box-shadow:0 14px 36px rgba(0,0,0,.65);backdrop-filter:blur(10px);">
+  <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;border-bottom:1px solid rgba(255,255,255,.12);padding-bottom:6px;">
+    <b style="color:#60a5fa;">📊 Диагностика потока (Info)</b>
+    <span id="diagVerSpan" style="font-size:12px;color:#94a3b8;">Akivra TV v6.8.0</span>
+  </div>
+  <div id="diagHudBody">—</div>
+</div>
+
+
+<div id="pairModal" style="display:none;position:fixed;top:0;right:0;bottom:0;left:0;background:rgba(4,7,14,.88);z-index:120;align-items:center;justify-content:center;padding:20px;" onclick="if(event.target===this)closePairModal()">
+  <div style="background:#11192a;border:1px solid rgba(59,130,246,.45);border-radius:20px;padding:28px 32px;max-width:460px;width:100%;text-align:center;box-shadow:0 20px 60px rgba(0,0,0,.7);">
+    <div style="font-size:20px;font-weight:800;margin-bottom:8px;">🔐 Привязка приватных плейлистов</div>
+    <div style="font-size:14px;color:#94a3b8;margin-bottom:18px;line-height:1.45;">Откройте Telegram Mini App → вкладка <b>⭐ Избранное</b> → <b>Привязать ТВ</b> и введите этот код:</div>
+    <div id="pairCodeBox" style="font-size:48px;font-weight:900;letter-spacing:10px;color:#60a5fa;background:#090e1a;border:1px solid #243554;border-radius:14px;padding:16px;margin-bottom:14px;">------</div>
+    <div id="pairStatusTxt" style="font-size:13px;color:#86efac;margin-bottom:18px;">Генерирую одноразовый код...</div>
+    <button class="engine-pill" style="cursor:pointer;padding:10px 24px;font-size:14px;" onclick="closePairModal()">Закрыть</button>
+  </div>
+</div>
+
+
+<div id="pauseOverlay" onclick="resumeFromStop()">
+  <div class="pause-card" onclick="event.stopPropagation();resumeFromStop();">
+    <div class="pause-ico">⏸</div>
+    <div class="pause-title" id="pauseChName">Эфир остановлен</div>
+    <div class="pause-sub" id="pauseSubTxt">Поток на паузе — экран и трафик отдыхают</div>
+    <div class="pause-hint">Нажмите OK или ▶, чтобы включить обратно</div>
+  </div>
+</div>
+<div id="bufBadge">
+  <div class="spin"></div>
+  <span id="bufText">Подключение к потоку...</span>
+</div>
+
+<div id="browser" onclick="if(event.target===this && window.__akivraHasPlaying && window.__akivraHasPlaying()){setBrowserOpen(false);showOsd(3500);}">
+  <div class="col-cats">
+    <div class="brand-row">
+      <div class="brand-title">AKIVRA TV</div>
+      <span class="engine-pill" id="engineBadge">HTML5</span>
+    </div>
+    <div class="col-subhint"><b>▲▼</b> выбор &nbsp;·&nbsp; <b>OK</b> открыть категорию</div>
+    <div id="catList"></div>
+  </div>
+  <div class="col-chans">
+    <div class="ch-header">
+      <h2 id="curCatTitle">Все каналы</h2>
+      <div class="ch-clock" id="clockEl">--:--</div>
+      <div style="display:none;"><button id="dvrLibBtn"></button><button id="profBtn"></button><button id="scaleBtn"></button><button id="oledBtn"></button><button id="aiPickBtn"></button><button id="pairBtn"></button></div>
+    </div>
+    <div class="col-subhint"><b>◀</b> Категории &nbsp;·&nbsp; <b>OK</b> смотреть &nbsp;·&nbsp; <b>▶</b> Меню и Поиск</div>
+    <div class="search-row">
+      <input id="searchInp" type="text" placeholder="🔍 Поиск канала или передачи (▼ — к результатам, Назад — выход)..." oninput="onSearchInput()" onkeydown="onSearchKeyDown(event)"/>
+      <button class="search-clr" onclick="clearSearch()">✕</button>
+    </div>
+    <div id="recentsRow" class="recents-row" style="display:none;"></div>
+    <div id="chList"></div>
+  </div>
+  <div class="col-preview" id="previewPane">
+    <div class="pv-card">
+      <div class="pv-ch" id="pvChName">Выберите канал</div>
+      <div class="pv-meta" id="pvChMeta">Нажмите OK для запуска</div>
+      <div class="pv-now-lbl">СЕЙЧАС В ЭФИРЕ</div>
+      <div class="pv-now-title" id="pvNowTitle">—</div>
+      <div class="pv-now-time" id="pvNowTime"></div>
+      <div class="pv-bar"><i id="pvNowBar" style="width:0%"></i></div>
+      <div class="pv-next-lbl">ДАЛЕЕ ПО ПРОГРАММЕ</div>
+      <div id="pvNextList"></div>
+    </div>
+    <div class="pv-legend">
+      <div><b>◀ ▶</b> Переход между категориями, каналами и ⚙ Меню</div>
+      <div><b>OK</b> Включить канал &nbsp;·&nbsp; <b>▶ на канале</b> ⚙ Меню (ИИ, Архив, Запись, Настройки)</div>
+      <div><b>0–9</b> Номер канала &nbsp;·&nbsp; <b>Guide</b> Телегид &nbsp;·&nbsp; <b>Назад</b> Скрыть меню</div>
+    </div>
+  </div>
+</div>
+<div id="remoteBar">
+  <b>◀</b> Категории <b>▲▼</b> Выбор <b>OK</b> Смотреть <b>▶</b> Меню <b>Назад</b> Скрыть
+</div>
+
+<div id="osd" class="hidden">
+  <div class="osd-top">
+    <img id="osdLogo" class="osd-logo" src="" alt="" onerror="this.style.visibility='hidden'"/>
+    <div class="osd-main">
+      <div class="osd-title-row">
+        <div class="osd-title" id="osdName">—</div>
+        <span class="osd-pill live" id="osdMode">🔴 LIVE</span>
+        <span class="osd-pill shield" id="osdMirror">🛡 Сервер 1/1</span>
+        <span class="osd-pill" id="osdHost">—</span>
+        <span class="osd-pill" id="osdMs" style="display:none;">⚡ — мс</span>
+      </div>
+      <div class="osd-epg" id="osdEpg">Телепрограмма загружается...</div>
+      <div class="osd-next" id="osdNext"></div>
+      <div class="osd-bar"><div class="osd-bar-fill" id="osdProg"></div></div>
+    </div>
+  </div>
+  <div class="osd-cinema-hint"><b>OK</b> Каналы <b>▲▼</b> Переключить <b>▶</b> Меню <b>Назад</b> Скрыть</div>
+  <div class="osd-hints">
+    <button class="osd-btn" onclick="event.stopPropagation();setBrowserOpen(true);renderCategories();renderChannels();">📺 Каналы</button>
+    <button class="osd-btn" onclick="event.stopPropagation();zapChannel(-1);">⏮ Пред.</button>
+    <button class="osd-btn" onclick="event.stopPropagation();zapPrevChannel();">↩ Назад (P)</button>
+    <button class="osd-btn" onclick="event.stopPropagation();zapChannel(1);">⏭ След.</button>
+    <button class="osd-btn" onclick="event.stopPropagation();autoFailover('Ручная смена сервера');"><span class="key-dot" style="background:#ef4444"></span>Сервер (R)</button>
+    <button class="osd-btn" onclick="event.stopPropagation();openArchiveMenu();"><span class="key-dot" style="background:#22c55e"></span>Архив EPG (A)</button>
+    <button class="osd-btn" id="archBack5Btn" style="display:none;" onclick="event.stopPropagation();shiftArchiveSec(-300);">⏪ -5м</button>
+    <button class="osd-btn" id="archFwd5Btn" style="display:none;" onclick="event.stopPropagation();shiftArchiveSec(300);">⏩ +5м</button>
+    <button class="osd-btn" onclick="event.stopPropagation();jumpToFavs();"><span class="key-dot" style="background:#eab308"></span>Мои (F)</button>
+    <button class="osd-btn" onclick="event.stopPropagation();openMirrorsMenu();"><span class="key-dot" style="background:#3b82f6"></span>Зеркала (I)</button>
+    <button class="osd-btn" id="aspectBtn" onclick="event.stopPropagation();cycleAspect();">📐 16:9</button>
+    <button class="osd-btn" id="sleepBtn" onclick="event.stopPropagation();cycleSleep();">🌙 Сон</button>
+    <button class="osd-btn" id="pauseBtn" onclick="event.stopPropagation();togglePause();">⏸ Пауза</button>
+    <button class="osd-btn" id="restartBtn" onclick="event.stopPropagation();restartCurrentProgram();">⏮ С начала</button>
+    <button class="osd-btn" id="audioBtn" onclick="event.stopPropagation();cycleAudioTrack();">🎧 Дорожка</button>
+    <button class="osd-btn" id="subBtn" onclick="event.stopPropagation();cycleSubtitleTrack();">💬 Субтитры</button>
+    <button class="osd-btn" id="aacBtn" onclick="event.stopPropagation();toggleAudioFixMode();">🔊 Фикс AAC</button>
+    <button class="osd-btn" id="recBtn" onclick="event.stopPropagation();toggleDvrRecord();">🔴 Запись</button>
+    <button class="osd-btn" id="guideBtn" onclick="event.stopPropagation();openGuideModal();">📅 Гид (G)</button>
+    <button class="osd-btn" id="muteBtn" onclick="event.stopPropagation();toggleMute();">🔊 Звук</button>
+    <button class="osd-btn" onclick="event.stopPropagation();openAiPicksMenu();">✨ Подбор</button>
+    <button class="osd-btn" onclick="event.stopPropagation();askAiExplain();">✨ О чём?</button>
+    <button class="osd-btn" onclick="event.stopPropagation();toggleDiagHud();">📊 HUD</button>
+    <button class="osd-btn" id="vodBack30Btn" style="display:none;" onclick="event.stopPropagation();seekVodSec(-30);">⏪ -30с</button>
+    <button class="osd-btn" id="vodFwd30Btn" style="display:none;" onclick="event.stopPropagation();seekVodSec(30);">⏩ +30с</button>
+    <button class="osd-btn" id="pipBtn" style="display:none;" onclick="event.stopPropagation();togglePipMode();">🖼 PiP</button>
+    <button class="osd-btn" onclick="event.stopPropagation();toggleBrowserFullscreen();">⛶ Экран</button>
+  </div>
+</div>
+
+<div id="subModal" onclick="if(event.target===this)closeSubModal()">
+  <div class="sub-box">
+    <div class="sub-title"><span id="subTitle">Выбор</span><button class="osd-btn" onclick="closeSubModal()">✕</button></div>
+    <div id="subList"></div>
+  </div>
+</div>
+
+
+<div id="guideModal" onclick="event.stopPropagation()">
+  <div class="guide-head">
+    <div>
+      <div class="guide-title">📅 Телегид — Сейчас и далее</div>
+      <div class="guide-hint">▲/▼ выбор канала · OK включить · Return/Esc закрыть</div>
+    </div>
+    <button class="osd-btn" onclick="closeGuideModal()">✕ Закрыть</button>
+  </div>
+  <div class="guide-body" id="guideBody"></div>
+</div>
+
+<div id="dvrModal" onclick="event.stopPropagation()">
+  <div class="guide-head">
+    <div>
+      <div class="guide-title">📼 Мои записи DVR (мини-ПК 24/7)</div>
+      <div class="guide-hint" id="dvrModeHint">Доступно дома по LAN и из любой точки мира через Tuna</div>
+    </div>
+    <button class="osd-btn" onclick="closeDvrModal()">✕ Закрыть</button>
+  </div>
+  <div class="dvr-list" id="dvrList"></div>
+</div>
+<script>
+window.__AKIVRA_SET_SPLASH = function(txt) {
+  try {
+    var el = document.getElementById("splashMsg");
+    if (el) el.textContent = String(txt);
+  } catch(e){}
+};
+window.onerror = function(msg, src, line) {
+  window.__AKIVRA_ERR_SHOWN = true;
+  window.__AKIVRA_SET_SPLASH("Ошибка JS (стр." + line + "): " + msg + " | " + (navigator.userAgent || "").slice(0, 75));
+};
+window.addEventListener("unhandledrejection", function(ev) {
+  var r = ev && ev.reason ? (ev.reason.message || String(ev.reason)) : "unknown";
+  window.__AKIVRA_SET_SPLASH("Ошибка Promise: " + r);
+});
+setTimeout(function() {
+  if (!window.__AKIVRA_BOOT_STARTED && !window.__AKIVRA_ERR_SHOWN) {
+    window.__AKIVRA_SET_SPLASH("Движок ТВ не принял скрипт | UA: " + (navigator.userAgent || ""));
+  }
+}, 2500);
+</script>
+<script>
+(function(){
+  if (window.__AKIVRA_ABORT_BOOT) return;
+
+
+// === TIZEN UNIVERSAL COMPATIBILITY LAYER (Chrome 56+ / Tizen 4.0+) ===
+if (!String.prototype.padStart) {
+  String.prototype.padStart = function(len, ch) {
+    var s = String(this);
+    ch = String(typeof ch === "undefined" ? " " : ch);
+    while (s.length < len) s = ch + s;
+    return s;
+  };
+}
+function fetchWithTimeout(url, opts, ms) {
+  ms = ms || 6000;
+  opts = opts || {};
+  if (typeof AbortController !== "undefined") {
+    var ctrl = new AbortController();
+    var tid = setTimeout(function(){ try { ctrl.abort(); } catch(e){} }, ms);
+    var merged = Object.assign({}, opts, { signal: ctrl.signal });
+    return fetch(url, merged).then(
+      function(r){ clearTimeout(tid); return r; },
+      function(err){ clearTimeout(tid); throw err; }
+    );
+  }
+  return Promise.race([
+    fetch(url, opts),
+    new Promise(function(_, rej){ setTimeout(function(){ rej(new Error("timeout")); }, ms); })
+  ]);
+}
+window.onerror = function(msg, src, line) {
+  try {
+    var el = document.getElementById("splashMsg");
+    if (el) el.textContent = "Ошибка JS (стр." + line + "): " + msg;
+  } catch(e){}
+};
+
+const API_BASE = window.AKIVRA_API_BASE || location.origin;
+const GH_RAW = "https://raw.githubusercontent.com/Akvinosez/Akivra-iptv/main/";
+const IS_TIZEN = Boolean(window.webapis && window.webapis.avplay);
+
+let DATA = { channels: [], categories: [], epgNow: {}, epgPrograms: {}, reserveMap: {}, homeProxy: "" };
+let FILTERED = [];
+let FOCUS_COL = 1;
+let CAT_IDX = 0;
+let CH_IDX = 0;
+let ACTIVE_CAT = "ALL";
+let SEARCH_Q = "";
+let PLAYING_CH = null;
+let PREV_CH = null;
+let CUR_MIRRORS = [];
+let CUR_MIRROR_IDX = 0;
+let ARCHIVE_START_SEC = 0; // 0 = LIVE, >0 = exact Unix timestamp start
+let ARCHIVE_LABEL = "";
+let BROWSER_OPEN = true;
+let SUB_MODE = "";
+let SUB_ITEMS = [];
+let SUB_IDX = 0;
+
+let hlsInst = null;
+let mpegtsInst = null;
+let stallTimer = null;
+let promoteTimer = null;
+let osdTimer = null;
+let sleepTimer = null;
+let sleepMins = 0;
+const ASPECTS = [
+  { id: "smart", name: "📐 Авто-заполнение", fit: "contain", av: "PLAYER_DISPLAY_MODE_LETTER_BOX" },
+  { id: "cover", name: "📐 Всегда заполнять", fit: "cover", av: "PLAYER_DISPLAY_MODE_CROPPED_FULL" },
+  { id: "fill", name: "📐 Растянуть", fit: "fill", av: "PLAYER_DISPLAY_MODE_FULL_SCREEN" },
+  { id: "orig", name: "📐 Оригинал", fit: "contain", av: "PLAYER_DISPLAY_MODE_LETTER_BOX" }
+];
+let aspectIdx = 0;
+try {
+  const savedAsp = parseInt(localStorage.getItem("akivra_aspect_idx") || "0", 10);
+  if (!isNaN(savedAsp) && savedAsp >= 0 && savedAsp < ASPECTS.length) aspectIdx = savedAsp;
+} catch(e){}
+
+function applySmartAspectForStream(){
+  const a = ASPECTS[aspectIdx] || ASPECTS[0];
+  let targetFit = a.fit;
+  let targetAv = a.av;
+  if (a.id === "smart") {
+    let w = 0, h = 0;
+    if (IS_TIZEN) {
+      try {
+        const info = webapis.avplay.getCurrentStreamInfo() || [];
+        const vid = info.find(x => x.type === "VIDEO");
+        if (vid && vid.extra_info) {
+          const ex = JSON.parse(vid.extra_info);
+          w = Number(ex.Width || ex.width || 0);
+          h = Number(ex.Height || ex.height || 0);
+        }
+      } catch(e){}
+    } else {
+      const v = document.getElementById("htmlVideo");
+      if (v) { w = Number(v.videoWidth || 0); h = Number(v.videoHeight || 0); }
+    }
+    if (w > 0 && h > 0) {
+      const ratio = w / h;
+      // Если видео не 16:9 (например, 4:3, 576p, старые SD или широкоформат) -> заполняем весь экран без искажения!
+      if (ratio < 1.65 || ratio > 1.88) {
+        targetFit = "cover";
+        targetAv = "PLAYER_DISPLAY_MODE_CROPPED_FULL";
+      } else {
+        targetFit = "contain";
+        targetAv = "PLAYER_DISPLAY_MODE_LETTER_BOX";
+      }
+    }
+  }
+  const v = document.getElementById("htmlVideo");
+  if (v) v.style.objectFit = targetFit;
+  if (IS_TIZEN) {
+    try { webapis.avplay.setDisplayMethod(targetAv); } catch(e){}
+  }
+}
+let lastRemoteTs = 0;
+let isSwitching = false;
+let promotedPairs = new Set();
+let zapDebounceTimer = null;
+let playStartTs = 0;
+let lastStartMs = 0;
+let isOfflinePaused = false;
+let DOMAIN_FAILS = {};
+let DOMAIN_BAN_UNTIL = {};
+let DOMAIN_ARCH_PROTO = {};
+let ARCH_PROTO_LIST = ["catchup", "flussonic", "shift", "ngenix"];
+let ARCH_PROTO_IDX = 0;
+try { DOMAIN_BAN_UNTIL = JSON.parse(localStorage.getItem("akivra_dom_ban") || "{}"); } catch(e){}
+try { DOMAIN_ARCH_PROTO = JSON.parse(localStorage.getItem("akivra_arch_proto") || "{}"); } catch(e){}
+
+function isDomainBanned(host){
+  if (!host) return false;
+  const until = Number(DOMAIN_BAN_UNTIL[host] || 0);
+  if (until > Date.now()) return true;
+  if (until) { delete DOMAIN_BAN_UNTIL[host]; }
+  return false;
+}
+function recordDomainFail(host){
+  if (!host) return;
+  DOMAIN_FAILS[host] = (DOMAIN_FAILS[host] || 0) + 1;
+  if (DOMAIN_FAILS[host] >= 4) {
+    DOMAIN_BAN_UNTIL[host] = Date.now() + 2 * 60 * 1000;
+    DOMAIN_FAILS[host] = 0;
+    try { localStorage.setItem("akivra_dom_ban", JSON.stringify(DOMAIN_BAN_UNTIL)); } catch(e){}
+    /* silent background quarantine */
+  }
+}
+function recordDomainOk(host){
+  if (!host) return;
+  DOMAIN_FAILS[host] = 0;
+  if (playStartTs) {
+    lastStartMs = Date.now() - playStartTs;
+    playStartTs = 0;
+    const msEl = document.getElementById("osdMs");
+    if (msEl) { msEl.textContent = "⚡ " + lastStartMs + " мс"; msEl.style.display = "inline-block"; }
+  }
+  if (ARCHIVE_START_SEC > 0 && ARCH_PROTO_LIST[ARCH_PROTO_IDX]) {
+    DOMAIN_ARCH_PROTO[host] = ARCH_PROTO_LIST[ARCH_PROTO_IDX];
+    try { localStorage.setItem("akivra_arch_proto", JSON.stringify(DOMAIN_ARCH_PROTO)); } catch(e){}
+  }
+}
+
+const MIRROR_HEALTH_KEY = "akivra_mirror_health_v1";
+const MIRROR_HEALTH_TTL_MS = 6 * 3600 * 1000;
+function loadMirrorHealth(){
+  try {
+    const raw = localStorage.getItem(MIRROR_HEALTH_KEY);
+    if (!raw) return {};
+    const obj = JSON.parse(raw);
+    const now = Date.now();
+    const out = {};
+    for (const k in obj) {
+      if (obj[k] && (now - (obj[k].ts || 0)) < MIRROR_HEALTH_TTL_MS) out[k] = obj[k];
+    }
+    return out;
+  } catch(e){ return {}; }
+}
+let MIRROR_HEALTH = loadMirrorHealth();
+function saveMirrorHealth(){
+  try {
+    const keys = Object.keys(MIRROR_HEALTH);
+    if (keys.length > 250) {
+      keys.sort((a,b) => (MIRROR_HEALTH[a].ts||0) - (MIRROR_HEALTH[b].ts||0));
+      for (let i = 0; i < keys.length - 200; i++) delete MIRROR_HEALTH[keys[i]];
+    }
+    localStorage.setItem(MIRROR_HEALTH_KEY, JSON.stringify(MIRROR_HEALTH));
+  } catch(e){}
+}
+function getMirrorScore(url){
+  const rec = MIRROR_HEALTH[url];
+  if (!rec) return 0;
+  if (Date.now() - (rec.ts || 0) > MIRROR_HEALTH_TTL_MS) return 0;
+  return Number(rec.score || 0);
+}
+function recordMirrorFail(url){
+  if (!url) return;
+  const cur = MIRROR_HEALTH[url] || { score: 0, ts: 0 };
+  cur.score = Math.max(-20, (cur.score || 0) - 5);
+  cur.ts = Date.now();
+  MIRROR_HEALTH[url] = cur;
+  saveMirrorHealth();
+}
+function recordMirrorOk(url){
+  if (!url) return;
+  const cur = MIRROR_HEALTH[url] || { score: 0, ts: 0 };
+  cur.score = Math.min(10, Math.max(2, (cur.score || 0) + 3));
+  cur.ts = Date.now();
+  MIRROR_HEALTH[url] = cur;
+  saveMirrorHealth();
+}
+
+function clearDomainQuarantine(){
+  DOMAIN_FAILS = {};
+  DOMAIN_BAN_UNTIL = {};
+  try { localStorage.removeItem("akivra_dom_ban"); } catch(e){}
+  showToast("🧹 Карантин серверов очищен!", "ok");
+  if (SUB_MODE === "mirrors") openMirrorsMenu();
+}
+function isHevcLike(m){
+  const s = (String(m.name || "") + " " + String(m.url || "") + " " + String(m.vcodec || "")).toLowerCase();
+  return s.includes("hevc") || s.includes("h265") || s.includes("4k") || s.includes("uhd");
+}
+function shiftArchiveSec(deltaSec){
+  if (!PLAYING_CH) return;
+  const nowSec = Math.floor(Date.now() / 1000);
+  let nextSec = (ARCHIVE_START_SEC > 0 ? ARCHIVE_START_SEC : nowSec) + deltaSec;
+  if (nextSec >= nowSec - 30) {
+    ARCHIVE_START_SEC = 0;
+    ARCHIVE_LABEL = "";
+    showToast("🔴 Возврат в прямой эфир", "ok");
+  } else {
+    ARCHIVE_START_SEC = nextSec;
+    ARCHIVE_LABEL = fmtDayTime(nextSec);
+    showToast((deltaSec < 0 ? "⏪ " : "⏩ ") + fmtTime(nextSec), "ok");
+  }
+  playCurrentMirror();
+  showOsd(4500);
+}
+window.addEventListener("offline", ()=>{
+  isOfflinePaused = true;
+  clearTimers();
+  setBuf(true, "📡 Пропал Wi-Fi — ожидание сети...");
+});
+window.addEventListener("online", ()=>{
+  if (isOfflinePaused && PLAYING_CH) {
+    isOfflinePaused = false;
+    showToast("🟢 Wi-Fi восстановлен — продолжаю эфир", "ok");
+    playCurrentMirror();
+  }
+});
+
+function esc(s){return String(s||"").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");}
+function hostOf(u){try{return new URL(u).hostname;}catch(e){return "";}}
+const CANON_ALIASES = {"1канал": "первыйканал", "1tv": "первыйканал", "1тв": "первыйканал", "орт": "первыйканал", "perviykanal": "первыйканал", "pervyjkanal": "первыйканал", "channelone": "первыйканал", "firstchannel": "первыйканал", "ртр": "россия1", "rossiya1": "россия1", "russia1": "россия1", "россия": "россия1", "россияк": "россиякультура", "культура": "россиякультура", "rossiyak": "россиякультура", "rossiyakultura": "россиякультура", "russiakultura": "россиякультура", "rossiya24": "россия24", "russia24": "россия24", "ntv": "нтв", "sts": "стс", "ctc": "стс", "ctclove": "стсlove", "стславе": "стсlove", "stskids": "стсkids", "tnt": "тнт", "tnt4": "тнт4", "rentv": "рентв", "ren": "рентв", "твц": "твцентр", "tvc": "твцентр", "tvts": "твцентр", "tvcenter": "твцентр", "5канал": "пятыйканал", "5tv": "пятыйканал", "5тв": "пятыйканал", "pyatiykanal": "пятыйканал", "matchtv": "матчтв", "матч": "матчтв", "matchpremier": "матчпремьер", "matcharena": "матчарена", "matchigra": "матчигра", "matchstrana": "матчстрана", "matchboets": "матчбоец", "matchboec": "матчбоец", "boec": "матчбоец", "matchfutbol1": "матчфутбол1", "matchfutbol2": "матчфутбол2", "matchfutbol3": "матчфутбол3", "khl": "кхл", "khlprime": "кхлprime", "кхлпрайм": "кхлprime", "eurosport1": "евроспорт1", "eurosport2": "евроспорт2", "avtoplus": "автоплюс", "autoplus": "автоплюс", "tv3": "тв3", "domashniy": "домашний", "domashny": "домашний", "domashnij": "домашний", "pyatnitsa": "пятница", "friday": "пятница", "zvezda": "звезда", "mir": "мир", "mir24": "мир24", "karusel": "карусель", "carousel": "карусель", "muztv": "музтв", "rutv": "rutv", "otr": "отр", "spas": "спас", "che": "че", "yu": "ю", "solntse": "солнце", "subbota": "суббота", "2х2": "2x2", "rbc": "рбк", "rbctv": "рбк", "рбктв": "рбк", "moskva24": "москва24", "moscow24": "москва24", "izvestiya": "известия", "iz": "известия", "euronewsru": "euronews", "rtd": "rtdoc", "санктпетербургтв": "санктпетербург", "телеканалсанктпетербург": "санктпетербург", "spb": "санктпетербург", "твспб": "санктпетербург", "360подмосковье": "360", "360новости": "360", "подмосковье360": "360", "губерния": "губерниясамара", "самарагуберния": "губерниясамара", "samara24": "самара24", "тнвтатарстан": "тнв", "tnv": "тнв", "bst": "бст", "kuban24": "кубань24", "don24": "дон24", "enisey": "енисей", "kinopremiera": "кинопремьера", "kinohit": "кинохит", "kinosemya": "киносемья", "kinosvidanie": "киносвидание", "kinomiks": "киномикс", "kinomix": "киномикс", "kinokomediya": "кинокомедия", "kinoseriya": "киносерия", "kinouzhas": "киноужас", "domkino": "домкино", "domkinopremium": "домкинопремиум", "mosfilm": "мосфильм", "мосфильмзолотаяколлекция": "мосфильм", "russkiyroman": "русскийроман", "russkiybestseller": "русскийбестселлер", "russkiydetektiv": "русскийдетектив", "russkiyillyuzion": "русскийиллюзион", "tv1000": "vijutv1000", "тв1000": "vijutv1000", "tv1000action": "vijutv1000action", "tv1000russkoekino": "vijutv1000русское", "тв1000русскоекино": "vijutv1000русское", "moyaplaneta": "мояпланета", "nauka": "наука20", "nauka20": "наука20", "наука": "наука20", "zhivayaplaneta": "живаяпланета", "istoriya": "история", "tehno24": "техно24", "t24": "техно24", "т24": "техно24", "ohotairibalka": "охотаирыбалка", "okhotairybalka": "охотаирыбалка", "natgeo": "nationalgeographic", "discovery": "discoverychannel", "kuhnyatv": "кухнятв", "bober": "бобер", "mult": "мульт", "multimuzika": "мультимузыка", "multilandiya": "мультиландия", "tntmusic": "тнтmusic", "тнтмьюзик": "тнтmusic", "shansontv": "шансонтв", "lyaminor": "ляминор", "zhara": "жара", "muzykapervogo": "музыкапервого"};
+function canonKey(name){
+  let s = String(name||"").toLowerCase().replace(/ё/g,"е");
+  s = s.replace(/\[резерв\]/gi," ").replace(/\b(?:full\s*hd|fhd|uhd|4k|hd|sd|hq|orig|original|50fps|60fps|hevc|h265)\b/gi," ");
+  const k = s.replace(/[^a-zа-я0-9]+/gi,"");
+  return CANON_ALIASES[k] || k;
+}
+function normEpgKey(name){
+  let s = String(name||"").toLowerCase().replace(/ё/g,"е");
+  s = s.replace(/\b(?:full\s*hd|fhd|uhd|4k|hd|sd|hq|orig|original|50fps|60fps|hevc)\b/gi," ");
+  return s.replace(/[^a-zа-я0-9]+/gi," ").replace(/\s+/g," ").trim();
+}
+const EN_RU = {"q":"й","w":"ц","e":"у","r":"к","t":"е","y":"н","u":"г","i":"ш","o":"щ","p":"з","[":"х","]":"ъ","a":"ф","s":"ы","d":"в","f":"а","g":"п","h":"р","j":"о","k":"л","l":"д",";":"ж","'":"э","z":"я","x":"ч","c":"с","v":"м","b":"и","n":"т","m":"ь",",":"б",".":"ю"};
+function fixLayout(s){ return String(s||"").toLowerCase().split("").map(c => EN_RU[c] || c).join(""); }
+
+function fmtTime(sec){
+  const d = new Date(sec * 1000);
+  return String(d.getHours()).padStart(2,"0") + ":" + String(d.getMinutes()).padStart(2,"0");
+}
+function fmtDayTime(sec){
+  const d = new Date(sec * 1000);
+  const now = new Date();
+  const day = d.getDate() === now.getDate() ? "Сегодня" : (String(d.getDate()).padStart(2,"0") + "." + String(d.getMonth()+1).padStart(2,"0"));
+  return day + " " + fmtTime(sec);
+}
+
+function getChannelPrograms(chName){
+  const progs = DATA.epgPrograms || {};
+  const k1 = normEpgKey(chName);
+  const k2 = canonKey(chName);
+  return progs[k1] || progs[k2] || progs[chName] || [];
+}
+
+function getTvAuthKey(){
+  try {
+    var qk = (typeof URLSearchParams !== "undefined") ? (new URLSearchParams(location.search).get("k") || "") : "";
+    return qk || localStorage.getItem("akivra_priv_key") || "";
+  } catch(e) { return ""; }
+}
+function tvAuthHeaders(extra){
+  var h = {};
+  if (extra) {
+    for (var k in extra) { if (Object.prototype.hasOwnProperty.call(extra, k)) h[k] = extra[k]; }
+  }
+  var key = getTvAuthKey();
+  if (key) h["X-Akivra-Key"] = key;
+  return h;
+}
+function getCurrentEpg(chName){
+  const arr = getChannelPrograms(chName);
+  const now = Math.floor(Date.now() / 1000);
+  if (arr.length) {
+    for (let i = 0; i < arr.length; i++) {
+      const p = arr[i];
+      const ps = Array.isArray(p) ? Number(p[0] || 0) : Number(p.s || p.start || 0);
+      const pe = Array.isArray(p) ? Number(p[1] || 0) : Number(p.e || p.stop || 0);
+      const pt = Array.isArray(p) ? String(p[2] || "") : String(p.t || p.title || "");
+      if (ps > 0 && ps <= now && pe > now) {
+        const pct = Math.max(2, Math.min(100, Math.round(((now - ps) / Math.max(1, pe - ps)) * 100)));
+        return { title: pt, t: pt, s: ps, e: pe, time: fmtTime(ps) + "–" + fmtTime(pe), pct };
+      }
+    }
+  }
+  const fallback = DATA.epgNow[canonKey(chName)] || DATA.epgNow[chName];
+  if (fallback) {
+    if (typeof fallback === "string") return { title: fallback, t: fallback, s: 0, e: 0, time: "", pct: 40 };
+    return {
+      title: fallback.title || fallback.t || "",
+      t: fallback.t || fallback.title || "",
+      s: Number(fallback.s || fallback.start || 0),
+      e: Number(fallback.e || fallback.stop || 0),
+      time: fallback.time || "",
+      pct: Number(fallback.pct || 40)
+    };
+  }
+  return null;
+}
+
+function showToast(msg, cls=""){
+  const bar = document.getElementById("toastBar");
+  const el = document.createElement("div");
+  el.className = "toast " + cls;
+  el.textContent = msg;
+  bar.appendChild(el);
+  setTimeout(()=>{ el.style.opacity="0"; el.style.transition="opacity .3s"; setTimeout(()=>el.remove(), 320); }, 4200);
+}
+
+function setBuf(show, text="Подключение к потоку..."){
+  document.getElementById("bufText").textContent = text;
+  document.getElementById("bufBadge").classList.toggle("show", Boolean(show));
+}
+
+function updateClock(){
+  const d = new Date();
+  document.getElementById("clockEl").textContent = String(d.getHours()).padStart(2,"0") + ":" + String(d.getMinutes()).padStart(2,"0");
+}
+setInterval(updateClock, 15000);
+updateClock();
+
+/* === RECENTS / HISTORY === */
+function loadRecents(){
+  try { return JSON.parse(localStorage.getItem(profileStorageKey("akivra_tv_recents")) || "[]"); } catch(e){ return []; }
+}
+function saveRecent(ch){
+  if (!ch || !ch.name) return;
+  const list = loadRecents().filter(x => x !== ch.name);
+  list.unshift(ch.name);
+  try { localStorage.setItem(profileStorageKey("akivra_tv_recents"), JSON.stringify(list.slice(0, 8))); } catch(e){}
+  renderRecents();
+}
+function renderRecents(){
+  const row = document.getElementById("recentsRow");
+  const list = loadRecents();
+  if (!list.length) { row.style.display = "none"; return; }
+  row.style.display = "flex";
+  row.innerHTML = list.map((name, i) => '<button class="rec-chip" onclick="playByName(\'' + esc(name).replace(/'/g,"\\'") + '\')">⏱ ' + esc(name) + '</button>').join("");
+}
+function playByName(name){
+  const found = DATA.channels.find(c => c.group !== "🛡 Резерв" && c.name === name);
+  if (found) startChannel(found, 0, "");
+}
+
+/* === DUAL-ENGINE VIDEO LAYER + SELF-LEARNING PROMOTION === */
+let PLAY_GEN = 0;
+let reconnectTimer = null;
+let proxyFallbackTried = false;
+let PROXY_SHIELD_MODE = "auto";
+try {
+  const savedShield = localStorage.getItem("akivra_proxy_shield");
+  if (savedShield === "auto" || savedShield === "always" || savedShield === "off") PROXY_SHIELD_MODE = savedShield;
+} catch(e){}
+function cycleProxyShield(){
+  const order = ["auto", "always", "off"];
+  const labels = { auto: "Авто (резерв)", always: "Всегда через ПК", off: "Выкл (напрямую)" };
+  PROXY_SHIELD_MODE = order[(order.indexOf(PROXY_SHIELD_MODE) + 1) % order.length];
+  try { localStorage.setItem("akivra_proxy_shield", PROXY_SHIELD_MODE); } catch(e){}
+  showToast("🛡 Стабилизатор потока: " + labels[PROXY_SHIELD_MODE], "ok");
+  if (PLAYING_CH) playCurrentMirror(false);
+}
+function clearTimers(){
+  if (stallTimer) { clearTimeout(stallTimer); stallTimer = null; }
+  if (promoteTimer) { clearTimeout(promoteTimer); promoteTimer = null; }
+  if (reconnectTimer) { clearTimeout(reconnectTimer); reconnectTimer = null; }
+}
+
+let IS_PAUSED = false;
+function setTvScreenSaver(allowSleep){
+  if (!IS_TIZEN) return;
+  try {
+    if (window.webapis && webapis.appcommon) {
+      webapis.appcommon.setScreenSaver(
+        allowSleep ? webapis.appcommon.AppCommonScreenSaverState.SCREEN_SAVER_ON
+                   : webapis.appcommon.AppCommonScreenSaverState.SCREEN_SAVER_OFF
+      );
+    }
+  } catch(e){}
+}
+
+function stopPlaybackClean(){
+  PLAY_GEN++;
+  flushWatchStats();
+  clearTimers();
+  IS_PAUSED = false;
+  const pb = document.getElementById("pauseBtn");
+  if (pb) pb.textContent = "⏸ Пауза";
+  setTvScreenSaver(true);
+  if (IS_TIZEN) {
+    try {
+      const st = webapis.avplay.getState();
+      if (st === "PLAYING" || st === "PAUSED" || st === "READY") webapis.avplay.stop();
+      if (st !== "NONE") webapis.avplay.close();
+    } catch(e) {}
+  }
+  if (hlsInst) { try { hlsInst.destroy(); } catch(e){} hlsInst = null; }
+  if (mpegtsInst) { try { mpegtsInst.destroy(); } catch(e){} mpegtsInst = null; }
+  const v = document.getElementById("htmlVideo");
+  try { v.pause(); v.removeAttribute("src"); v.load(); } catch(e){}
+}
+
+function buildArchiveUrl(ch, baseUrl, startSec, protoOverride = ""){
+  if (!startSec || startSec <= 0) return baseUrl;
+  const nowSec = Math.floor(Date.now() / 1000);
+  const offsetSec = Math.max(60, nowSec - startSec);
+  const low = baseUrl.toLowerCase();
+  const h = hostOf(baseUrl);
+  const proto = protoOverride || DOMAIN_ARCH_PROTO[h] || (low.includes("ngenix.net") ? "ngenix" : (ch && ch.catchupSource ? "catchup" : (/\/(index|mono|video|playlist)\.m3u8/i.test(low) ? "flussonic" : "shift")));
+  if (proto === "catchup" && ch && ch.catchupSource) {
+    let cs = ch.catchupSource
+      .replace(/\$\{start\}|\{utc\}|\$\{timestamp\}/g, String(startSec))
+      .replace(/\$\{end\}|\{utcend\}/g, String(nowSec))
+      .replace(/\$\{duration\}/g, "3600")
+      .replace(/\$\{offset\}/g, String(offsetSec));
+    if (/^https?:\/\//i.test(cs)) return cs;
+    try { return new URL(cs, baseUrl).href; } catch(e){}
+  }
+  if (proto === "ngenix") {
+    const sepW = baseUrl.includes("?") ? "&" : "?";
+    return baseUrl + sepW + "offset=-" + offsetSec;
+  }
+  if (proto === "flussonic" && /\/(index|mono|video|playlist)\.m3u8/i.test(low)) {
+    return baseUrl.replace(/\/(index|mono|video|playlist)\.m3u8/i, "/$1-" + startSec + "-3600.m3u8");
+  }
+  const sep = baseUrl.includes("?") ? "&" : "?";
+  return baseUrl + sep + "utc=" + startSec + "&lutc=" + nowSec;
+}
+
+function buildMirrorQueue(ch){
+  const list = [{ url: ch.url, host: hostOf(ch.url), archive: Boolean(ch.archive), name: ch.name, vcodec: ch.vcodec || "", primary: true }];
+  const ck = canonKey(ch.name);
+  const pool = DATA.reserveMap[ck] || [];
+  const seen = new Set([ch.url]);
+  for (const m of pool) {
+    if (!m || !m.url || seen.has(m.url)) continue;
+    seen.add(m.url);
+    list.push({ url: m.url, host: hostOf(m.url), archive: Boolean(m.has_archive), name: m.name || ch.name, vcodec: m.vcodec || "", primary: false });
+  }
+  // 1) Обходим забаненные домены за 0 сек! 2) В Chrome избегаем HEVC, на Samsung TV — наоборот
+  list.sort((a, b) => {
+    const aBan = isDomainBanned(a.host) ? 1 : 0;
+    const bBan = isDomainBanned(b.host) ? 1 : 0;
+    if (aBan !== bBan) return aBan - bBan;
+    if (!IS_TIZEN) {
+      const aH = isHevcLike(a) ? 1 : 0;
+      const bH = isHevcLike(b) ? 1 : 0;
+      if (aH !== bH) return aH - bH;
+    }
+    const aScore = getMirrorScore(a.url);
+    const bScore = getMirrorScore(b.url);
+    if (aScore !== bScore) return bScore - aScore;
+    return (b.primary ? 1 : 0) - (a.primary ? 1 : 0);
+  });
+  return list;
+}
+
+function reportDeadUrl(ch, url, reason){
+  try {
+    fetch(API_BASE + "/api/tv/report-dead", {
+      method: "POST",
+      headers: tvAuthHeaders({ "Content-Type": "application/json" }),
+      body: JSON.stringify({ channel: ch.name, url: url, reason: reason || "fail", k: getTvAuthKey() })
+    }).catch(()=>{});
+  } catch(e){}
+}
+
+function scheduleSelfLearningPromote(){
+  try { if (CUR_MIRRORS[CUR_MIRROR_IDX]) recordMirrorOk(CUR_MIRRORS[CUR_MIRROR_IDX].url); } catch(e){}
+  if (!PLAYING_CH || CUR_MIRROR_IDX <= 0 || PLAYING_CH.fromReservePool) return;
+  const primary = CUR_MIRRORS[0];
+  const active = CUR_MIRRORS[CUR_MIRROR_IDX];
+  if (!primary || !active || primary.url === active.url) return;
+  const pairKey = PLAYING_CH.name + "|" + active.url;
+  if (promotedPairs.has(pairKey)) return;
+  if (promoteTimer) clearTimeout(promoteTimer);
+  // Если резервный сервер стабильно играет 15 секунд -> закрепляем его основным в tv_all_ottplay.m3u!
+  promoteTimer = setTimeout(()=>{
+    promotedPairs.add(pairKey);
+    fetch(API_BASE + "/api/tv/promote-mirror", {
+      method: "POST",
+      headers: tvAuthHeaders({ "Content-Type": "application/json" }),
+      body: JSON.stringify({ channel: PLAYING_CH.name, oldUrl: primary.url, newUrl: active.url, k: getTvAuthKey() })
+    }).then(r => r.json()).then(d => {
+      if (d && d.ok) showToast("🧠 Самообучение: " + (active.host || "резерв") + " закреплён основным для «" + PLAYING_CH.name + "»!", "ok");
+    }).catch(()=>{});
+  }, 15000);
+}
+
+function autoFailover(reason){
+  if (!PLAYING_CH || isSwitching || IS_PAUSED || LIVE_STOPPED || isOfflinePaused) return;
+  const bad = CUR_MIRRORS[CUR_MIRROR_IDX];
+  const playedMs = streamPlayingSinceTs ? (Date.now() - streamPlayingSinceTs) : 0;
+  // Каскадный подбор протокола архива перед сменой сервера
+  if (ARCHIVE_START_SEC > 0 && ARCH_PROTO_IDX + 1 < ARCH_PROTO_LIST.length && reason !== "Ручная смена сервера") {
+    ARCH_PROTO_IDX++;
+    showToast("⏪ Пробую формат архива: " + ARCH_PROTO_LIST[ARCH_PROTO_IDX], "warn");
+    playCurrentMirror(false);
+    return;
+  }
+  ARCH_PROTO_IDX = 0;
+  if (bad && reason !== "Ручная смена сервера") {
+    // Не баним домен и не шлём reportDead, если канал уже стабильно играл >15 сек (обычный сброс сессии IPTV)
+    if (playedMs < 15000) {
+      recordDomainFail(bad.host);
+      recordMirrorFail(bad.url);
+    }
+    if (playedMs < 10000) {
+      reportDeadUrl(PLAYING_CH, bad.url);
+    }
+  }
+  if (CUR_MIRROR_IDX + 1 < CUR_MIRRORS.length) {
+    CUR_MIRROR_IDX++;
+    sameMirrorRetries = 0;
+    showToast("🔄 Подключаю запасной источник (" + (CUR_MIRROR_IDX+1) + "/" + CUR_MIRRORS.length + ")...", "warn");
+    playCurrentMirror(false);
+  } else if (!proxyFallbackTried && PROXY_SHIELD_MODE !== "off" && DATA && (RESOLVED_PROXY_BASE || DATA.homeProxy)) {
+    // Последний козырь перед паузой: пробрасываем основной источник через домашний мини-ПК (fanout + авто-реконнект)
+    proxyFallbackTried = true;
+    CUR_MIRROR_IDX = 0;
+    sameMirrorRetries = 0;
+    showToast("🛡 Включаю стабилизатор через домашний ПК...", "ok");
+    playCurrentMirror(true);
+  } else {
+    // Никогда не выкидываем зрителя с канала: мягкое восстановление с экспоненциальной паузой 5 -> 10 -> 20 -> 30 сек
+    allMirrorsRetryCount++;
+    const delays = [5000, 10000, 20000, 30000];
+    const waitMs = delays[Math.min(allMirrorsRetryCount - 1, delays.length - 1)];
+    const waitSec = Math.round(waitMs / 1000);
+    if (allMirrorsRetryCount >= 2) {
+      // На 2-м круге мягко очищаем локальный карантин доменов этого канала, чтобы серверы получили второй шанс
+      for (let i = 0; i < CUR_MIRRORS.length; i++) {
+        if (CUR_MIRRORS[i] && CUR_MIRRORS[i].host) {
+          delete DOMAIN_BAN_UNTIL[CUR_MIRRORS[i].host];
+          DOMAIN_FAILS[CUR_MIRRORS[i].host] = 0;
+        }
+      }
+    }
+    setBuf(true, "⏳ Восстановление эфира через " + waitSec + " с (попытка " + allMirrorsRetryCount + ")...");
+    showToast("⏳ Источник перегружен — автоповтор через " + waitSec + " с", "warn");
+    if (allMirrorsRetryTimer) clearTimeout(allMirrorsRetryTimer);
+    allMirrorsRetryTimer = setTimeout(function(){
+      if (!PLAYING_CH || isSwitching || IS_PAUSED || LIVE_STOPPED || isOfflinePaused) return;
+      CUR_MIRROR_IDX = 0;
+      sameMirrorRetries = 0;
+      proxyFallbackTried = false;
+      playCurrentMirror(false);
+    }, waitMs);
+  }
+}
+
+let lastPlayTickTs = 0;
+let streamPlayingSinceTs = 0;
+let sameMirrorRetries = 0;
+let allMirrorsRetryCount = 0;
+let allMirrorsRetryTimer = null;
+
+function markStreamAlive(){
+  const now = Date.now();
+  lastPlayTickTs = now;
+  if (!streamPlayingSinceTs) streamPlayingSinceTs = now;
+  if (now - streamPlayingSinceTs > 25000) {
+    sameMirrorRetries = 0;
+    allMirrorsRetryCount = 0;
+  }
+}
+
+function handleStreamDrop(reason){
+  if (!PLAYING_CH || isSwitching || IS_PAUSED || LIVE_STOPPED || isOfflinePaused) return;
+  const playedMs = streamPlayingSinceTs ? (Date.now() - streamPlayingSinceTs) : 0;
+  // Умный самовосстанавливающийся реконнект: если канал уже играл >12 сек или зеркало одно — до 2 мягких переподключений с паузой 1.5с / 3.5с
+  if (ARCHIVE_START_SEC === 0 && (playedMs > 12000 || CUR_MIRRORS.length <= 1) && sameMirrorRetries < 2) {
+    sameMirrorRetries++;
+    const waitMs = sameMirrorRetries === 1 ? 1500 : 3500;
+    setBuf(true, "🔄 Восстановление потока...");
+    if (sameMirrorRetries === 1) showToast("🔄 Переподключение к каналу...", "warn");
+    if (reconnectTimer) clearTimeout(reconnectTimer);
+    const savedGen = PLAY_GEN;
+    reconnectTimer = setTimeout(function(){
+      if (savedGen !== PLAY_GEN || !PLAYING_CH || isSwitching || IS_PAUSED || LIVE_STOPPED || isOfflinePaused) return;
+      playCurrentMirror(proxyFallbackTried);
+    }, waitMs);
+    return;
+  }
+  autoFailover(reason);
+}
+
+// Сторожевой таймер «тихого зависания» Samsung AVPlay (22 сек — не срывает при коротком буфере)
+setInterval(function(){
+  if (!PLAYING_CH || isSwitching || IS_PAUSED || LIVE_STOPPED || isOfflinePaused) return;
+  if (lastPlayTickTs > 0 && (Date.now() - lastPlayTickTs) > 22000) {
+    lastPlayTickTs = 0;
+    handleStreamDrop("Зависание потока");
+  }
+}, 5000);
+
+function startStallWatchdog(sec){
+  if (!sec) sec = 16;
+  if (stallTimer) clearTimeout(stallTimer);
+  const savedGen = PLAY_GEN;
+  stallTimer = setTimeout(function(){
+    if (savedGen !== PLAY_GEN) return;
+    handleStreamDrop("Таймаут потока");
+  }, sec * 1000);
+}
+
+
+// === ULTRA v4.5: Anti-Rebuffer, Audio Fix AAC, Profiles, Scale, OLED, Local SSE ===
+let AUDIO_FIX_AAC = false;
+let REBUF_TS = [];
+let LOCAL_SSE = null;
+
+function recordRebufferEvent(){
+  if (!PLAYING_CH || isSwitching || IS_PAUSED || LIVE_STOPPED || isOfflinePaused) return;
+  const now = Date.now();
+  // Игнорируем первые 8 секунд после старта канала
+  if (now - playStartTs < 8000) return;
+  REBUF_TS.push(now);
+  REBUF_TS = REBUF_TS.filter(t => now - t < 60000);
+  if (REBUF_TS.length >= 3) {
+    REBUF_TS = [];
+    const curM = CUR_MIRRORS[CUR_MIRROR_IDX];
+    if (curM && curM.url) {
+      recordMirrorFail(curM.url);
+      reportDeadUrl(PLAYING_CH, curM.url, "rebuffer");
+    }
+    showToast("⚡ Тихое переключение зеркала (частая буферизация)...", "warn");
+    autoFailover("Частая буферизация");
+  }
+}
+
+function toggleAudioFixMode(){
+  if (!DATA || !DATA.homeProxy) {
+    showToast("🔊 Фикс AAC требует запущенный домашний прокси (v7)", "warn");
+    return;
+  }
+  AUDIO_FIX_AAC = !AUDIO_FIX_AAC;
+  const b = document.getElementById("aacBtn");
+  if (b) b.textContent = AUDIO_FIX_AAC ? "🔊 AAC: ВКЛ" : "🔊 Фикс AAC";
+  showToast(AUDIO_FIX_AAC ? "🔊 Перекодировка звука в AAC включена (Home Proxy)" : "🔊 Обычный прямой звук восстановлен", "ok");
+  if (PLAYING_CH) playCurrentMirror();
+}
+
+const PROFILES = [
+  { id: "main", label: "👤 Основной" },
+  { id: "family", label: "👨‍👩‍👧 Семья" },
+  { id: "guest", label: "🧑 Гость" }
+];
+let ACTIVE_PROFILE = localStorage.getItem("akivra_active_profile") || "main";
+function profileStorageKey(base){
+  return (!ACTIVE_PROFILE || ACTIVE_PROFILE === "main") ? base : (base + "_" + ACTIVE_PROFILE);
+}
+function loadLocalFavs(){
+  try {
+    const pKey = (!ACTIVE_PROFILE || ACTIVE_PROFILE === "main") ? "akivra_favs_v1" : ("akivra_favs_" + ACTIVE_PROFILE);
+    const arr = JSON.parse(localStorage.getItem(pKey) || "[]");
+    return new Set(Array.isArray(arr) ? arr : []);
+  } catch(e){ return new Set(); }
+}
+let FAVS = loadLocalFavs();
+function saveLocalFavs(){
+  try {
+    const pKey = (!ACTIVE_PROFILE || ACTIVE_PROFILE === "main") ? "akivra_favs_v1" : ("akivra_favs_" + ACTIVE_PROFILE);
+    localStorage.setItem(pKey, JSON.stringify(Array.from(FAVS)));
+  } catch(e){}
+}
+function isLocalFav(ch){
+  if (!ch || !ch.name) return false;
+  return FAVS.has(canonKey(ch.name)) || FAVS.has(ch.name);
+}
+function toggleLocalFav(ch){
+  if (!ch || !ch.name) return;
+  const ck = canonKey(ch.name);
+  if (FAVS.has(ck) || FAVS.has(ch.name)) {
+    FAVS.delete(ck); FAVS.delete(ch.name);
+    saveLocalFavs();
+    showToast("Убрано из ⭐ Избранного: " + ch.name, "ok");
+  } else {
+    FAVS.add(ck);
+    saveLocalFavs();
+    showToast("⭐ Добавлено в Избранное: " + ch.name, "ok");
+  }
+  renderCategories();
+  applyFilter();
+  renderChannels();
+}
+function openWelcomeModal(){
+  const m = document.getElementById("welcomeModal");
+  if (m) m.classList.add("open");
+}
+function closeWelcomeModal(){
+  const m = document.getElementById("welcomeModal");
+  if (m) m.classList.remove("open");
+  try { localStorage.setItem("akivra_welcome_v6_seen", "1"); } catch(e){}
+}
+
+function applyProfileUi(){
+  const p = PROFILES.find(x => x.id === ACTIVE_PROFILE) || PROFILES[0];
+  const b = document.getElementById("profBtn");
+  if (b) b.textContent = p.label;
+}
+function cycleProfile(){
+  const idx = PROFILES.findIndex(x => x.id === ACTIVE_PROFILE);
+  const nxt = PROFILES[(idx + 1) % PROFILES.length];
+  ACTIVE_PROFILE = nxt.id;
+  try { localStorage.setItem("akivra_active_profile", ACTIVE_PROFILE); } catch(e){}
+  applyProfileUi();
+  try {
+    const pKey = ACTIVE_PROFILE === "main" ? "akivra_favs_v1" : ("akivra_favs_" + ACTIVE_PROFILE);
+    const savedFavs = JSON.parse(localStorage.getItem(pKey) || "[]");
+    if (Array.isArray(savedFavs)) {
+      FAVS = new Set(savedFavs);
+    }
+  } catch(e){}
+  try { flushWatchStats(); WATCH_STATS = loadWatchStats(); } catch(e){}
+  renderCategories();
+  renderRecents();
+  applyFilter();
+  renderChannels();
+  showToast("Профиль переключён: " + nxt.label, "ok");
+}
+
+const UI_SCALES = [90, 100, 115, 130];
+let UI_SCALE = parseInt(localStorage.getItem("akivra_ui_scale") || "100", 10);
+if (UI_SCALES.indexOf(UI_SCALE) === -1) UI_SCALE = 100;
+function applyUiScale(){
+  try { document.documentElement.style.zoom = (UI_SCALE / 100); } catch(e){}
+  const b = document.getElementById("scaleBtn");
+  if (b) b.textContent = "A+ " + UI_SCALE + "%";
+}
+function cycleUiScale(){
+  UI_SCALE = UI_SCALES[(UI_SCALES.indexOf(UI_SCALE) + 1) % UI_SCALES.length];
+  try { localStorage.setItem("akivra_ui_scale", String(UI_SCALE)); } catch(e){}
+  applyUiScale();
+  showToast("Масштаб интерфейса: " + UI_SCALE + "%", "ok");
+}
+
+let OLED_MODE = localStorage.getItem("akivra_oled_mode") === "1";
+function applyOledMode(){
+  document.body.classList.toggle("oled-mode", OLED_MODE);
+  const b = document.getElementById("oledBtn");
+  if (b) b.textContent = OLED_MODE ? "🌑 OLED: ВКЛ" : "🌑 OLED";
+}
+function toggleOledMode(){
+  OLED_MODE = !OLED_MODE;
+  try { localStorage.setItem("akivra_oled_mode", OLED_MODE ? "1" : "0"); } catch(e){}
+  applyOledMode();
+  showToast(OLED_MODE ? "🌑 Режим «Чистый OLED» включён" : "🌑 Стандартная тема восстановлена", "ok");
+}
+
+
+let RESOLVED_PROXY_BASE = "";
+let PROXY_IS_LAN = false;
+let ACTIVE_REC_ID = "";
+
+async function resolveBestProxyBase(){
+  let savedLan = "";
+  try { savedLan = localStorage.getItem("akivra_lan_proxy") || ""; } catch(e){}
+  const lan = ((DATA && DATA.homeProxyLan) ? String(DATA.homeProxyLan) : savedLan).replace(/\/+$/, "");
+  const pub = (DATA && DATA.homeProxy) ? String(DATA.homeProxy).replace(/\/+$/, "") : "";
+  if (lan) {
+    try { localStorage.setItem("akivra_lan_proxy", lan); } catch(e){}
+    try {
+      const r = await fetchWithTimeout(lan + "/health", {}, 550);
+      if (r.ok) {
+        RESOLVED_PROXY_BASE = lan;
+        PROXY_IS_LAN = true;
+        return lan;
+      }
+    } catch(e){}
+  }
+  RESOLVED_PROXY_BASE = pub;
+  PROXY_IS_LAN = false;
+  return pub;
+}
+
+async function toggleDvrRecord(){
+  if (!PLAYING_CH || !CUR_MIRRORS.length) return;
+  const btn = document.getElementById("recBtn");
+  if (ACTIVE_REC_ID) {
+    try {
+      const r = await fetchWithTimeout(API_BASE + "/api/tv/dvr/stop", {
+        method: "POST",
+        headers: tvAuthHeaders({ "Content-Type": "application/json" }),
+        body: JSON.stringify({ id: ACTIVE_REC_ID, k: getTvAuthKey() })
+      }, 5000);
+      if (r.ok) {
+        ACTIVE_REC_ID = "";
+        if (btn) btn.textContent = "🔴 Запись";
+        showToast("⏹ Запись DVR остановлена и сохранена на мини-ПК", "ok");
+        return;
+      }
+    } catch(e){}
+  }
+  const m = CUR_MIRRORS[CUR_MIRROR_IDX];
+  const cur = getCurrentEpg(PLAYING_CH.name);
+  showToast("🔴 Запускаю запись на мини-ПК...", "ok");
+  try {
+    const r = await fetchWithTimeout(API_BASE + "/api/tv/dvr/start", {
+      method: "POST",
+      headers: tvAuthHeaders({ "Content-Type": "application/json" }),
+      body: JSON.stringify({ channel: PLAYING_CH.name, url: m.url, title: cur ? (cur.t || cur.title) : PLAYING_CH.name, durationMin: 120, k: getTvAuthKey() })
+    }, 5000);
+    const d = await r.json();
+    if (d && d.ok) {
+      ACTIVE_REC_ID = d.id || "rec";
+      if (btn) btn.textContent = "⏹ Стоп REC";
+      showToast("🔴 Идёт запись: " + PLAYING_CH.name + " (до 2 ч)", "ok");
+    } else {
+      showToast("⚠️ DVR: " + (d.error || "мини-ПК недоступен"), "warn");
+    }
+  } catch(e) {
+    showToast("⚠️ Не удалось связаться с мини-ПК для записи", "warn");
+  }
+}
+
+async function openDvrModal(){
+  const modal = document.getElementById("dvrModal");
+  const listEl = document.getElementById("dvrList");
+  const hintEl = document.getElementById("dvrModeHint");
+  if (!modal || !listEl) return;
+  modal.classList.add("open");
+  if (hintEl) hintEl.textContent = PROXY_IS_LAN ? "⚡ Подключено по домашней LAN (гигабитный режим)" : "🌍 Подключено удалённо через Tuna (работает из любой сети)";
+  listEl.innerHTML = '<div style="color:#94a3b8;padding:12px;">Загружаю список записей с мини-ПК...</div>';
+  try {
+    const r = await fetchWithTimeout(API_BASE + "/api/tv/dvr/list", { headers: tvAuthHeaders() }, 5000);
+    const d = await r.json();
+    if (!d || !d.ok) {
+      listEl.innerHTML = '<div style="color:#fca5a5;padding:12px;">⚠️ ' + esc((d && d.error) || "Мини-ПК не отвечает") + '</div>';
+      return;
+    }
+    const rows = [];
+    for (const a of (d.active || [])) {
+      rows.push('<div class="dvr-row rec"><div><b>🔴 ИДЁТ ЗАПИСЬ: ' + esc(a.channel) + '</b><div style="font-size:12px;color:#cbd5e1;">' + esc(a.title || a.id) + '</div></div><button class="osd-btn" onclick="stopDvrById(' + JSON.stringify(a.id).replace(/"/g, "&quot;") + ')">⏹ Остановить</button></div>');
+    }
+    for (const f of (d.files || [])) {
+      const playUrl = (PROXY_IS_LAN && f.lanPlayUrl) ? f.lanPlayUrl : f.playUrl;
+      rows.push('<div class="dvr-row"><div><b>📼 ' + esc(f.id.replace(/\.ts$/,"")) + '</b><div style="font-size:12px;color:#94a3b8;">' + esc(String(f.sizeMb || 0)) + ' МБ</div></div><div style="display:flex;gap:8px;"><button class="osd-btn" onclick="playDvrUrl(' + JSON.stringify(playUrl || "").replace(/"/g, "&quot;") + ',' + JSON.stringify(f.id).replace(/"/g, "&quot;") + ')">▶ Смотреть</button><button class="osd-btn" onclick="deleteDvrById(' + JSON.stringify(f.id).replace(/"/g, "&quot;") + ')">🗑</button></div></div>');
+    }
+    listEl.innerHTML = rows.length ? rows.join("") : '<div style="color:#94a3b8;padding:12px;">Записей пока нет. Нажмите «🔴 Запись» на любом канале или напишите боту «Запиши ...».</div>';
+  } catch(e) {
+    listEl.innerHTML = '<div style="color:#fca5a5;padding:12px;">⚠️ Сервер DVR (Cloudflare/мини-ПК) не ответил за 5 сек. Проверьте, запущен ли Home Proxy на мини-ПК.</div>';
+  }
+}
+function closeDvrModal(){
+  const modal = document.getElementById("dvrModal");
+  if (modal) modal.classList.remove("open");
+}
+function playDvrUrl(u, name){
+  if (!u) return;
+  closeDvrModal();
+  setBrowserOpen(false);
+  PLAYING_CH = { name: "📼 " + name.replace(/\.ts$/, ""), url: u, group: "DVR", archive: false };
+  CUR_MIRRORS = [{ url: u, host: PROXY_IS_LAN ? "LAN-DVR" : "Tuna-DVR", archive: false, name: PLAYING_CH.name, primary: true }];
+  CUR_MIRROR_IDX = 0;
+  ARCHIVE_START_SEC = 0;
+  ARCHIVE_LABEL = "Запись DVR";
+  playCurrentMirror();
+}
+async function stopDvrById(id){
+  await fetch(API_BASE + "/api/tv/dvr/stop", { method: "POST", headers: tvAuthHeaders({ "Content-Type": "application/json" }), body: JSON.stringify({ id: id, k: getTvAuthKey() }) }).catch(()=>{});
+  if (ACTIVE_REC_ID === id) { ACTIVE_REC_ID = ""; const b = document.getElementById("recBtn"); if (b) b.textContent = "🔴 Запись"; }
+  openDvrModal();
+}
+async function deleteDvrById(id){
+  await fetch(API_BASE + "/api/tv/dvr/delete", { method: "POST", headers: tvAuthHeaders({ "Content-Type": "application/json" }), body: JSON.stringify({ id: id, k: getTvAuthKey() }) }).catch(()=>{});
+  openDvrModal();
+}
+
+function connectLocalSseRemote(){
+  if (LOCAL_SSE) { try { LOCAL_SSE.close(); } catch(e){} LOCAL_SSE = null; }
+  if (!DATA || (!RESOLVED_PROXY_BASE && !DATA.homeProxy && !DATA.homeProxyLan) || typeof EventSource === "undefined") return;
+  try {
+    const base = String(RESOLVED_PROXY_BASE || DATA.homeProxy || "").replace(/\/+$/, ""); if (!base) return;
+    const es = new EventSource(base + "/events");
+    es.onmessage = function(ev){
+      try {
+        const cmd = JSON.parse(ev.data || "{}");
+        if (cmd && cmd.ts && cmd.ts > lastRemoteTs) {
+          applyRemoteCommand(cmd);
+        }
+      } catch(e){}
+    };
+    es.onerror = function(){
+      try { es.close(); } catch(e){}
+      LOCAL_SSE = null;
+    };
+    LOCAL_SSE = es;
+  } catch(e){}
+}
+
+function playCurrentMirror(useProxyFallback){
+  LIVE_STOPPED = false; setPauseOverlay(false);
+  if (!PLAYING_CH || !CUR_MIRRORS.length) return;
+  isSwitching = true;
+  REBUF_TS = [];
+  lastPlayTickTs = 0;
+  streamPlayingSinceTs = 0;
+  if (allMirrorsRetryTimer) { clearTimeout(allMirrorsRetryTimer); allMirrorsRetryTimer = null; }
+  const m = CUR_MIRRORS[CUR_MIRROR_IDX];
+  playStartTs = Date.now();
+  const rawUrl = buildArchiveUrl(PLAYING_CH, m.url, ARCHIVE_START_SEC, ARCHIVE_START_SEC > 0 ? ARCH_PROTO_LIST[ARCH_PROTO_IDX] : "");
+  const wantProxy = Boolean(AUDIO_FIX_AAC || useProxyFallback || (PROXY_SHIELD_MODE === "always" && ARCHIVE_START_SEC === 0));
+  updateOsd();
+  setBuf(true, (AUDIO_FIX_AAC ? "🔊 AAC: " : (wantProxy ? "🛡 ПК-щит: " : (ARCHIVE_START_SEC ? "Архив: " : ""))) + (m.host || "Подключение..."));
+
+  stopPlaybackClean();
+  const myGen = PLAY_GEN;
+  setTimeout(async ()=>{
+    if (myGen !== PLAY_GEN) return;
+    let finalUrl = rawUrl;
+    if (wantProxy && DATA && (RESOLVED_PROXY_BASE || DATA.homeProxy)) {
+      try {
+        let q = "u=" + encodeURIComponent(rawUrl) + "&fanout=1" + (AUDIO_FIX_AAC ? "&transcode_audio=1" : "");
+        if (ARCHIVE_START_SEC === 0 && CUR_MIRRORS.length > 1) {
+          let bAdded = 0;
+          for (let bi = 0; bi < CUR_MIRRORS.length && bAdded < 5; bi++) {
+            const bu = CUR_MIRRORS[bi] && CUR_MIRRORS[bi].url;
+            if (bu && bu !== rawUrl) {
+              q += "&b=" + encodeURIComponent(bu);
+              bAdded++;
+            }
+          }
+        }
+        const pr = await fetchWithTimeout(API_BASE + "/api/tv/proxy-url?" + q, { headers: tvAuthHeaders() }, 4000);
+        if (pr.ok) {
+          const pj = await pr.json();
+          if (pj && pj.ok) {
+            if (PROXY_IS_LAN && pj.lanProxyUrl) finalUrl = pj.lanProxyUrl;
+            else if (pj.proxyUrl) finalUrl = pj.proxyUrl;
+          }
+        }
+      } catch(e){
+        if (AUDIO_FIX_AAC) showToast("⚠️ Фикс AAC недоступен (нет связи с прокси) — играю напрямую", "warn");
+      }
+    }
+    if (myGen !== PLAY_GEN) return;
+    isSwitching = false;
+    startStallWatchdog(16);
+    if (IS_TIZEN) playWithAvPlay(finalUrl, myGen);
+    else playWithHtml5(finalUrl, myGen);
+  }, 350);
+}
+
+function playWithAvPlay(url, myGen){
+  document.getElementById("htmlVideo").style.display = "none";
+  document.getElementById("avObject").style.display = "block";
+  try {
+    webapis.avplay.open(url);
+    try {
+      const ua = url.toLowerCase().includes("ngenix.net") ? "WINK" : "Mozilla/5.0 (SmartHub; SMART-TV; U; Linux/SmartTV)";
+      webapis.avplay.setStreamingProperty("USER_AGENT", ua);
+      webapis.avplay.setStreamingProperty("ADAPTIVE_INFO", "STARTBITRATE=AVERAGE|FIXED_MAX_RESOLUTION=3840x2160");
+      webapis.avplay.setTimeoutForBuffering(18);
+      try { webapis.avplay.setBufferingParam("PLAYER_BUFFER_FOR_PLAY", "PLAYER_BUFFER_SIZE_IN_SECOND", 3); } catch(eb1){}
+      try { webapis.avplay.setBufferingParam("PLAYER_BUFFER_FOR_RESUME", "PLAYER_BUFFER_SIZE_IN_SECOND", 5); } catch(eb2){}
+    } catch(e) {}
+    setTvScreenSaver(false);
+    webapis.avplay.setDisplayRect(0, 0, 1920, 1080);
+    webapis.avplay.setDisplayMethod(ASPECTS[aspectIdx].av);
+    webapis.avplay.setListener({
+      onbufferingstart: function(){ if (myGen !== PLAY_GEN) return; setBuf(true, "Буферизация..."); startStallWatchdog(18); recordRebufferEvent(); },
+      onbufferingcomplete: function(){ if (myGen !== PLAY_GEN) return; if (stallTimer) clearTimeout(stallTimer); setBuf(false); markStreamAlive(); applySmartAspectForStream(); setTimeout(applySmartAspectForStream, 1200); recordDomainOk((CUR_MIRRORS[CUR_MIRROR_IDX]||{}).host); scheduleSelfLearningPromote(); },
+      oncurrentplaytime: function(){ if (myGen !== PLAY_GEN) return; if (stallTimer) clearTimeout(stallTimer); setBuf(false); markStreamAlive(); },
+      onstreamcompleted: function(){
+        if (myGen !== PLAY_GEN) return;
+        if (ARCHIVE_START_SEC > 0) {
+          ARCHIVE_START_SEC += 3600;
+          if (ARCHIVE_START_SEC >= Math.floor(Date.now()/1000) - 60) { ARCHIVE_START_SEC = 0; ARCHIVE_LABEL = ""; }
+          showToast("⏩ Стык архива → следующий блок", "ok");
+          playCurrentMirror(false);
+        } else {
+          handleStreamDrop("Обрыв потока");
+        }
+      },
+      onerror: function(err){ if (myGen !== PLAY_GEN) return; handleStreamDrop("Ошибка потока (" + err + ")"); }
+    });
+    webapis.avplay.prepareAsync(
+      function(){ if (myGen !== PLAY_GEN) return; webapis.avplay.play(); },
+      function(){ if (myGen !== PLAY_GEN) return; handleStreamDrop("Не удалось открыть поток"); }
+    );
+  } catch(e) {
+    if (myGen === PLAY_GEN) handleStreamDrop("Сбой AVPlay");
+  }
+}
+
+async function playWithHtml5(url, myGen){
+  const v = document.getElementById("htmlVideo");
+  v.style.display = "block";
+  v.style.objectFit = ASPECTS[aspectIdx].fit;
+  document.getElementById("avObject").style.display = "none";
+  let playUrl = url;
+  if (!url.includes("/proxy?")) {
+    try {
+      const sr = await fetch(API_BASE + "/api/tv/play-url?u=" + encodeURIComponent(url));
+      if (sr.ok) {
+        const sd = await sr.json();
+        if (sd && sd.playUrl) playUrl = sd.playUrl;
+      }
+    } catch(e){}
+  }
+  if (myGen !== PLAY_GEN) return;
+
+  v.ontimeupdate = ()=>{ if (myGen === PLAY_GEN && !v.paused) markStreamAlive(); }; v.onplaying = ()=>{ if (myGen !== PLAY_GEN) return; if (stallTimer) clearTimeout(stallTimer); setBuf(false); markStreamAlive(); applySmartAspectForStream(); recordDomainOk((CUR_MIRRORS[CUR_MIRROR_IDX]||{}).host); scheduleSelfLearningPromote(); if (PLAYING_CH && isVodChannel(PLAYING_CH) && !PLAYING_CH._vodResumed) { PLAYING_CH._vodResumed = true; const rs = getVodPos(PLAYING_CH); if (rs > 15 && v.duration && rs < v.duration - 20) { v.currentTime = rs; showToast("▶ Продолжаю с " + Math.floor(rs/60) + ":" + String(rs%60).padStart(2,"0"), "ok"); } } };
+  v.onerror = ()=>{ if (myGen === PLAY_GEN) handleStreamDrop("Ошибка видео"); };
+
+  const low = url.toLowerCase();
+  const isM3u8 = low.includes(".m3u8") || low.includes("m3u8");
+  if (isM3u8 && window.Hls && Hls.isSupported()) {
+    hlsInst = new Hls({ maxBufferLength: 18, maxMaxBufferLength: 36, enableWorker: true });
+    hlsInst.loadSource(playUrl);
+    hlsInst.attachMedia(v);
+    hlsInst.on(Hls.Events.MANIFEST_PARSED, ()=>{ v.play().catch(()=>{}); });
+    hlsInst.on(Hls.Events.ERROR, (ev, data)=>{ if (myGen === PLAY_GEN && data && data.fatal) handleStreamDrop("HTTP/HLS ошибка"); });
+  } else if (!isM3u8 && window.mpegts && mpegts.isSupported()) {
+    mpegtsInst = mpegts.createPlayer({ type: "mpegts", isLive: ARCHIVE_START_SEC === 0, url: playUrl });
+    mpegtsInst.attachMediaElement(v);
+    mpegtsInst.load();
+    mpegtsInst.play();
+    mpegtsInst.on(mpegts.Events.ERROR, ()=>{ if (myGen === PLAY_GEN) handleStreamDrop("Ошибка MPEG-TS"); });
+  } else {
+    v.src = playUrl;
+    v.play().catch(()=>{});
+  }
+}
+
+function startChannel(ch, startSec = 0, archLabel = ""){
+  flushWatchStats();
+  WATCH_SESSION_CH = ch.name;
+  WATCH_SESSION_START = Date.now();
+  if (PLAYING_CH && PLAYING_CH.name !== ch.name) PREV_CH = PLAYING_CH;
+  PLAYING_CH = ch;
+  ARCHIVE_START_SEC = startSec;
+  ARCHIVE_LABEL = archLabel;
+  ARCH_PROTO_IDX = 0;
+  sameMirrorRetries = 0;
+  allMirrorsRetryCount = 0;
+  proxyFallbackTried = false;
+  REBUF_TS = [];
+  CUR_MIRRORS = buildMirrorQueue(ch);
+  CUR_MIRROR_IDX = 0;
+  saveRecent(ch);
+  try { localStorage.setItem("akivra_last_ch", ch.name); } catch(e){}
+  setBrowserOpen(false);
+  showOsd(3800);
+  playCurrentMirror(false);
+  renderChannels();
+  pushTvLiveState(true);
+}
+
+/* === UI RENDERING & SMART SEARCH === */
+function setBrowserOpen(open){
+  try { var rb = document.getElementById("remoteBar"); if (rb) rb.classList.toggle("hide", !open); } catch(e){}
+  BROWSER_OPEN = open;
+  document.getElementById("browser").classList.toggle("hidden", !open);
+  if (open) document.getElementById("osd").classList.add("hidden");
+}
+
+function showOsd(ms = 5500){
+  if (BROWSER_OPEN) return;
+  updateOsd();
+  const o = document.getElementById("osd");
+  o.classList.remove("hidden");
+  if (osdTimer) clearTimeout(osdTimer);
+  if (ms > 0) osdTimer = setTimeout(()=> o.classList.add("hidden"), ms);
+}
+
+function updateOsd(){
+  if (!PLAYING_CH) return;
+  const logo = document.getElementById("osdLogo");
+  if (PLAYING_CH.logo) { logo.src = PLAYING_CH.logo; logo.style.visibility = "visible"; }
+  else { logo.style.visibility = "hidden"; }
+  document.getElementById("osdName").textContent = PLAYING_CH.name;
+  const modeEl = document.getElementById("osdMode");
+  if (ARCHIVE_START_SEC > 0) {
+    modeEl.textContent = "⏪ " + (ARCHIVE_LABEL || fmtDayTime(ARCHIVE_START_SEC));
+    modeEl.className = "osd-pill arch";
+  } else {
+    modeEl.textContent = "🔴 LIVE";
+    modeEl.className = "osd-pill live";
+  }
+  const b5 = document.getElementById("archBack5Btn"); const f5 = document.getElementById("archFwd5Btn");
+  if (b5) b5.style.display = ARCHIVE_START_SEC > 0 ? "inline-flex" : "none";
+  if (f5) f5.style.display = ARCHIVE_START_SEC > 0 ? "inline-flex" : "none";
+  const isVod = isVodChannel(PLAYING_CH);
+  const vb = document.getElementById("vodBack30Btn"); const vf = document.getElementById("vodFwd30Btn");
+  if (vb) vb.style.display = isVod ? "inline-flex" : "none";
+  if (vf) vf.style.display = isVod ? "inline-flex" : "none";
+  const pipB = document.getElementById("pipBtn");
+  if (pipB) pipB.style.display = (!IS_TIZEN && document.pictureInPictureEnabled) ? "inline-flex" : "none";
+  const m = CUR_MIRRORS[CUR_MIRROR_IDX] || {};
+  document.getElementById("osdMirror").textContent = "🛡 Сервер " + (CUR_MIRROR_IDX + 1) + "/" + Math.max(1, CUR_MIRRORS.length);
+  document.getElementById("osdHost").textContent = m.host || "—";
+  const epg = getCurrentEpg(PLAYING_CH.name);
+  document.getElementById("osdEpg").textContent = ARCHIVE_LABEL
+    ? ("Архив: " + ARCHIVE_LABEL)
+    : (epg ? (epg.title + (epg.time ? " (" + epg.time + ")" : "")) : (PLAYING_CH.group || "Эфир"));
+  document.getElementById("osdProg").style.width = (epg && epg.pct ? epg.pct : 40) + "%";
+  const nxtEl = document.getElementById("osdNext");
+  if (nxtEl) {
+    if (ARCHIVE_LABEL) {
+      nxtEl.textContent = "";
+    } else {
+      const progs = getChannelPrograms(PLAYING_CH.name) || [];
+      const nowSec = Math.floor(Date.now() / 1000);
+      const up = progs.find(p => (Array.isArray(p) ? p[0] : p.s) > nowSec);
+      if (up) {
+        const us = Array.isArray(up) ? up[0] : up.s;
+        const ut = Array.isArray(up) ? up[2] : (up.t || "");
+        nxtEl.textContent = "Далее в " + fmtTime(us) + ": " + ut;
+      } else {
+        nxtEl.textContent = "";
+      }
+    }
+  }
+}
+
+/* === ULTRA v4.1: AUTO-RANKING, PARENTAL PIN, PiP, VOD RESUME === */
+let WATCH_SESSION_CH = "";
+let WATCH_SESSION_START = 0;
+let PIN_UNLOCKED = false;
+let PIN_INPUT = "";
+let PIN_PENDING_CAT_IDX = -1;
+
+function loadWatchStats(){
+  try { return JSON.parse(localStorage.getItem(profileStorageKey("akivra_watch_stats")) || "{}"); } catch(e){ return {}; }
+}
+function flushWatchStats(){
+  if (!WATCH_SESSION_CH || !WATCH_SESSION_START) return;
+  const elapsed = Math.floor((Date.now() - WATCH_SESSION_START) / 1000);
+  if (elapsed >= 15 && elapsed <= 14400) {
+    const st = loadWatchStats();
+    const ck = canonKey(WATCH_SESSION_CH);
+    if (ck) {
+      const cur = st[ck] || { name: WATCH_SESSION_CH, sec: 0, lastTs: 0 };
+      cur.sec = (cur.sec || 0) + elapsed;
+      cur.name = WATCH_SESSION_CH;
+      cur.lastTs = Date.now();
+      st[ck] = cur;
+      try { localStorage.setItem(profileStorageKey("akivra_watch_stats"), JSON.stringify(st)); } catch(e){}
+    }
+  }
+  WATCH_SESSION_START = Date.now();
+}
+window.addEventListener("beforeunload", flushWatchStats);
+
+function getTopWatchedChannels(){
+  const st = loadWatchStats();
+  const ranked = Object.entries(st).sort((a, b) => (b[1].sec || 0) - (a[1].sec || 0)).slice(0, 20);
+  const out = [];
+  const seen = new Set();
+  for (const [ck] of ranked) {
+    const found = DATA.channels.find(c => c.group !== "🛡 Резерв" && canonKey(c.name) === ck);
+    if (found && !seen.has(ck)) { seen.add(ck); out.push(found); }
+  }
+  return out;
+}
+
+function isVodChannel(ch){
+  if (!ch) return false;
+  const u = String(ch.url || "").toLowerCase();
+  const g = String(ch.group || "").toLowerCase();
+  return /\.(mp4|mkv|avi|mov)(\?|$)/i.test(u) || /(?:^|\s)(?:vod|фильмы|кинозал|сериалы)(?:\s|$)/i.test(g);
+}
+function saveVodPos(ch, sec){
+  if (!ch || !sec || sec < 15) return;
+  try {
+    const map = JSON.parse(localStorage.getItem("akivra_vod_pos") || "{}");
+    map[canonKey(ch.name)] = { sec: Math.floor(sec), ts: Date.now() };
+    localStorage.setItem("akivra_vod_pos", JSON.stringify(map));
+  } catch(e){}
+}
+function getVodPos(ch){
+  if (!ch) return 0;
+  try {
+    const map = JSON.parse(localStorage.getItem("akivra_vod_pos") || "{}");
+    return Number((map[canonKey(ch.name)] || {}).sec || 0);
+  } catch(e){ return 0; }
+}
+function seekVodSec(delta){
+  if (!PLAYING_CH) return;
+  if (IS_TIZEN) {
+    try {
+      if (delta > 0) webapis.avplay.jumpForward(delta * 1000);
+      else webapis.avplay.jumpBackward(Math.abs(delta) * 1000);
+      showToast((delta > 0 ? "⏩ +" : "⏪ ") + delta + "с", "ok");
+    } catch(e){}
+  } else {
+    const v = document.getElementById("htmlVideo");
+    if (v && isFinite(v.currentTime)) {
+      v.currentTime = Math.max(0, v.currentTime + delta);
+      showToast((delta > 0 ? "⏩ +" : "⏪ ") + delta + "с", "ok");
+    }
+  }
+}
+setInterval(() => {
+  if (!PLAYING_CH || !isVodChannel(PLAYING_CH) || IS_PAUSED) return;
+  if (IS_TIZEN) {
+    try {
+      const ms = webapis.avplay.getCurrentTime();
+      if (ms > 15000) saveVodPos(PLAYING_CH, ms / 1000);
+    } catch(e){}
+  } else {
+    const v = document.getElementById("htmlVideo");
+    if (v && v.currentTime > 15) saveVodPos(PLAYING_CH, v.currentTime);
+  }
+}, 10000);
+
+async function togglePipMode(){
+  if (IS_TIZEN || !document.pictureInPictureEnabled) return;
+  const v = document.getElementById("htmlVideo");
+  try {
+    if (document.pictureInPictureElement) {
+      await document.exitPictureInPicture();
+      showToast("🖼 PiP выключен");
+    } else if (v && v.readyState >= 1) {
+      await v.requestPictureInPicture();
+      showToast("🖼 Картинка в картинке", "ok");
+    }
+  } catch(e){ showToast("⚠️ PiP недоступен для этого потока", "warn"); }
+}
+
+function getUiPrefs(){
+  return (DATA && DATA.uiPrefs) ? DATA.uiPrefs : { hiddenCats: [], pinnedCats: [], lockedCats: [], pinCode: "" };
+}
+function isCatLocked(catName){
+  const p = getUiPrefs();
+  if (!p.pinCode || PIN_UNLOCKED) return false;
+  if (Array.isArray(p.lockedCats) && p.lockedCats.includes(catName)) return true;
+  return /18\+|взросл|xxx|эротик/i.test(String(catName || ""));
+}
+function openPinModal(catIdx, catName){
+  PIN_PENDING_CAT_IDX = catIdx;
+  PIN_INPUT = "";
+  document.getElementById("pinModalSub").textContent = "Категория «" + catName + "» защищена PIN-кодом (0–9):";
+  renderPinDots();
+  document.getElementById("pinModal").style.display = "flex";
+}
+function closePinModal(){
+  PIN_PENDING_CAT_IDX = -1;
+  PIN_INPUT = "";
+  const m = document.getElementById("pinModal");
+  if (m) m.style.display = "none";
+}
+function renderPinDots(){
+  const arr = [];
+  for (let i = 0; i < 4; i++) arr.push(i < PIN_INPUT.length ? "●" : "○");
+  document.getElementById("pinDots").textContent = arr.join(" ");
+}
+function handlePinDigit(d){
+  if (PIN_INPUT.length >= 4) return;
+  PIN_INPUT += String(d);
+  renderPinDots();
+  if (PIN_INPUT.length === 4) {
+    const expected = String(getUiPrefs().pinCode || "");
+    if (PIN_INPUT === expected) {
+      PIN_UNLOCKED = true;
+      const targetIdx = PIN_PENDING_CAT_IDX;
+      closePinModal();
+      showToast("🔓 Доступ открыт на текущую сессию", "ok");
+      if (targetIdx >= 0) pickCat(targetIdx, true);
+    } else {
+      PIN_INPUT = "";
+      renderPinDots();
+      showToast("❌ Неверный PIN-код", "err");
+    }
+  }
+}
+
+function getVisibleOrderedCats(){
+  const safeCats = Array.isArray(DATA.categories) ? DATA.categories : Object.entries(DATA.categories || {});
+  const prefs = getUiPrefs();
+  const hidden = new Set(prefs.hiddenCats || []);
+  const pinned = prefs.pinnedCats || [];
+  const vis = safeCats.filter(([c]) => !hidden.has(c));
+  vis.sort((a, b) => {
+    const pa = pinned.indexOf(a[0]);
+    const pb = pinned.indexOf(b[0]);
+    if (pa >= 0 && pb >= 0) return pa - pb;
+    if (pa >= 0) return -1;
+    if (pb >= 0) return 1;
+    return 0;
+  });
+  return vis;
+}
+
+function getCatKeys(){
+  const vis = getVisibleOrderedCats();
+  const topList = getTopWatchedChannels();
+  const favCnt = DATA.channels.filter(c => c.group !== "🛡 Резерв" && isLocalFav(c)).length;
+  const base = [];
+  if (favCnt) base.push(["LOCAL_FAVS", "⭐ Избранное"]);
+  base.push(["ALL", "Все каналы"], ["NOW_EPG", "🔥 Сейчас в эфире"]);
+  if (topList.length) base.push(["TOP_WATCHED", "⏱ Часто смотрю"]);
+  return [...base, ...vis.map(([c])=>[c, (isCatLocked(c) ? "🔒 " : "") + c])];
+}
+
+function renderCategories(){
+  try { var br = document.getElementById("browser"); if (br) br.classList.toggle("show-cats", FOCUS_COL === 0); } catch(e){}
+  const vis = getVisibleOrderedCats();
+  const topList = getTopWatchedChannels();
+  const nowCnt = DATA.channels.filter(c => c.group !== "🛡 Резерв" && getCurrentEpg(c.name)).length;
+  const favCnt = DATA.channels.filter(c => c.group !== "🛡 Резерв" && isLocalFav(c)).length;
+  const cats = [];
+  if (favCnt) cats.push(["LOCAL_FAVS", "⭐ Избранное", favCnt]);
+  cats.push(
+    ["ALL", "Все каналы", DATA.channels.filter(c => c.group !== "🛡 Резерв").length],
+    ["NOW_EPG", "🔥 Сейчас в эфире", nowCnt]
+  );
+  if (topList.length) cats.push(["TOP_WATCHED", "⏱ Часто смотрю", topList.length]);
+  vis.forEach(([c, n]) => cats.push([c, (isCatLocked(c) ? "🔒 " : "") + c, n]));
+  const el = document.getElementById("catList");
+  el.innerHTML = cats.map(([k, lbl, cnt], i)=>{
+    const cls = "cat-item" + (ACTIVE_CAT === k ? " active" : "") + (FOCUS_COL === 0 && CAT_IDX === i ? " focused" : "");
+    return '<div class="' + cls + '" onclick="pickCat(' + i + ')"><span>' + esc(lbl) + '</span><span class="cat-cnt">' + cnt + '</span></div>';
+  }).join("");
+  const foc = el.querySelector(".focused");
+  if (foc) foc.scrollIntoView({ block: "nearest" });
+}
+
+function applyFilter(){
+  const qRaw = (SEARCH_Q || "").trim().toLowerCase();
+  if (!qRaw && Array.isArray(DATA.channels)) { for (let i = 0; i < DATA.channels.length; i++) DATA.channels[i]._epgMatch = ""; }
+  if (qRaw) {
+    const qAlt = fixLayout(qRaw);
+    const base = DATA.channels.filter(c => c.group !== "🛡 Резерв");
+    const matched = base.filter(c => {
+      const nl = c.name.toLowerCase();
+      const gl = (c.group || "").toLowerCase();
+      c._epgMatch = "";
+      const epg = getCurrentEpg(c.name);
+      const el = epg ? epg.title.toLowerCase() : "";
+      if (nl.includes(qRaw) || nl.includes(qAlt) || gl.includes(qRaw) || el.includes(qRaw) || el.includes(qAlt)) return true;
+      if (qRaw.length >= 3) {
+        const progs = getChannelPrograms(c.name) || [];
+        for (let pi = 0; pi < progs.length; pi++) {
+          const pp = progs[pi];
+          const pTitle = Array.isArray(pp) ? String(pp[2] || "") : String(pp.t || pp.title || "");
+          const pStart = Array.isArray(pp) ? Number(pp[0] || 0) : Number(pp.s || pp.start || 0);
+          const pt = pTitle.toLowerCase();
+          if (pt.includes(qRaw) || pt.includes(qAlt)) {
+            c._epgMatch = (pStart ? (fmtDayTime(pStart) + " · ") : "") + pTitle;
+            return true;
+          }
+        }
+      }
+      return false;
+    });
+    // Дополнительно ищем в reserve_pool.json редкие каналы, которых нет в основном списке!
+    const existingKeys = new Set(matched.map(c => canonKey(c.name)));
+    const qKey = canonKey(qRaw);
+    const qKeyAlt = canonKey(qAlt);
+    if (qKey.length >= 3) {
+      let extraCnt = 0;
+      for (const [rk, arr] of Object.entries(DATA.reserveMap || {})) {
+        if (extraCnt >= 15) break;
+        if ((rk.includes(qKey) || (qKeyAlt.length >= 3 && rk.includes(qKeyAlt))) && !existingKeys.has(rk) && Array.isArray(arr) && arr.length) {
+          existingKeys.add(rk);
+          matched.push({
+            name: (arr[0].name || rk.toUpperCase()) + " [Резерв]",
+            group: "📦 Из резервной базы",
+            url: arr[0].url,
+            logo: "",
+            archive: Boolean(arr[0].has_archive),
+            fromReservePool: true
+          });
+          extraCnt++;
+        }
+      }
+    }
+    FILTERED = matched;
+    document.getElementById("curCatTitle").textContent = "🔍 Найдено: " + FILTERED.length;
+    CH_IDX = 0;
+    return;
+  }
+  const cats = getCatKeys();
+  document.getElementById("curCatTitle").textContent = (cats[CAT_IDX] && cats[CAT_IDX][1]) || "Все каналы";
+  const hiddenSet = new Set(getUiPrefs().hiddenCats || []);
+  if (ACTIVE_CAT === "LOCAL_FAVS") {
+    FILTERED = DATA.channels.filter(c => c.group !== "🛡 Резерв" && isLocalFav(c));
+  } else if (ACTIVE_CAT === "ALL") {
+    FILTERED = DATA.channels.filter(c => c.group !== "🛡 Резерв" && !hiddenSet.has(c.group) && !isCatLocked(c.group));
+  } else if (ACTIVE_CAT === "NOW_EPG") {
+    FILTERED = DATA.channels.filter(c => c.group !== "🛡 Резерв" && !hiddenSet.has(c.group) && !isCatLocked(c.group) && getCurrentEpg(c.name));
+  } else if (ACTIVE_CAT === "TOP_WATCHED") {
+    FILTERED = getTopWatchedChannels();
+  } else {
+    FILTERED = DATA.channels.filter(c => c.group === ACTIVE_CAT);
+  }
+  CH_IDX = 0;
+}
+
+function onSearchInput(){
+  SEARCH_Q = document.getElementById("searchInp").value || "";
+  applyFilter();
+  renderChannels();
+}
+function closeSearchBar(){
+  const inp = document.getElementById("searchInp");
+  if (inp) { inp.value = ""; try { inp.blur(); } catch(e){} }
+  const sr = document.querySelector(".search-row");
+  if (sr) sr.classList.remove("open");
+  SEARCH_Q = "";
+  FOCUS_COL = 1;
+  applyFilter();
+  renderCategories();
+  renderChannels();
+}
+function clearSearch(){
+  closeSearchBar();
+}
+function onSearchKeyDown(e){
+  const k = e.keyCode;
+  const inp = document.getElementById("searchInp");
+  // Samsung TV Return (10009), Esc (27), Samsung Virtual Keyboard Cancel (65385) -> выход из поиска
+  if (k === 10009 || k === 27 || k === 65385) {
+    e.preventDefault();
+    e.stopPropagation();
+    closeSearchBar();
+    showToast("Поиск закрыт", "ok");
+    return;
+  }
+  // Вниз (40), OK/Enter (13), Samsung Virtual Keyboard Done (65376) -> перейти к найденным каналам
+  if (k === 40 || k === 13 || k === 65376) {
+    e.preventDefault();
+    e.stopPropagation();
+    if (inp) { try { inp.blur(); } catch(err){} }
+    FOCUS_COL = 1;
+    CH_IDX = 0;
+    renderCategories();
+    renderChannels();
+    if (FILTERED.length) showToast("🔍 Найдено: " + FILTERED.length + " — выбирайте ▲/▼ и OK (Назад — выход)", "ok");
+    else showToast("Ничего не найдено — нажмите Назад для выхода", "warn");
+    return;
+  }
+  e.stopPropagation();
+}
+
+function pickCat(i, bypassPin = false){
+  const cats = getCatKeys();
+  const nextIdx = Math.max(0, Math.min(i, cats.length - 1));
+  const nextKey = cats[nextIdx][0];
+  if (!bypassPin && isCatLocked(nextKey)) {
+    openPinModal(nextIdx, nextKey);
+    return;
+  }
+  CAT_IDX = nextIdx;
+  ACTIVE_CAT = nextKey;
+  SEARCH_Q = "";
+  document.getElementById("searchInp").value = "";
+  applyFilter();
+  FOCUS_COL = 1;
+  renderCategories();
+  renderChannels();
+}
+
+function renderChannels(){
+  try { var br = document.getElementById("browser"); if (br) br.classList.toggle("show-cats", FOCUS_COL === 0); } catch(e){}
+  updatePreviewPane();
+  const el = document.getElementById("chList");
+  const start = Math.max(0, CH_IDX - 6);
+  const slice = FILTERED.slice(start, start + 20);
+  if (!slice.length) { el.innerHTML = '<div class="ch-empty">Каналы не найдены.<br/>Нажмите <b>Назад</b> или <b>◀</b>, чтобы вернуться.</div>'; return; }
+  el.innerHTML = slice.map((c, j)=>{
+    const realIdx = start + j;
+    const isPlay = PLAYING_CH && PLAYING_CH.url === c.url && PLAYING_CH.name === c.name;
+    const isFoc = FOCUS_COL === 1 && CH_IDX === realIdx;
+    const epg = getCurrentEpg(c.name);
+    const epgTxt = epg ? (epg.title + (epg.time ? " · " + epg.time : "")) : (c.group || "");
+    const resCnt = (DATA.reserveMap[canonKey(c.name)] || []).length;
+    return '<div class="ch-item' + (isPlay ? " playing" : "") + (isFoc ? " focused" : "") + '" onclick="clickChannel(' + realIdx + ')">'
+      + '<div class="ch-num">' + (realIdx + 1) + '</div>'
+      + (c.logo ? '<img class="ch-logo" loading="lazy" decoding="async" src="' + esc(c.logo) + '" onerror="this.style.visibility=\'hidden\'"/>' : '<div class="ch-logo"></div>')
+      + '<div class="ch-meta"><div class="ch-name">' + (isLocalFav(c) ? '<span class="ch-fav-star">★</span>' : '') + esc(c.name) + '</div><div class="ch-epg">' + esc(epgTxt) + '</div>' + (c._epgMatch ? '<div class="ch-epg" style="color:#38bdf8;font-weight:600;">🔎 ' + esc(c._epgMatch) + '</div>' : '')
+      + (epg ? '<div class="ch-prog"><div class="ch-prog-fill" style="width:' + epg.pct + '%"></div></div>' : '')
+      + '</div><div class="ch-badges">'
+      + (c.fromReservePool ? '<span class="badge pool">📦 База</span>' : '')
+      + (c.quality === "4K" ? '<span class="badge q4k">4K</span>' : (c.quality === "HD" ? '<span class="badge qhd">HD</span>' : ''))
+      + (c.archive ? '<span class="badge arch">⏪</span>' : '')
+      + (resCnt ? '<span class="badge res">🛡+' + resCnt + '</span>' : '')
+      + '</div></div>';
+  }).join("");
+}
+
+function clickChannel(idx){
+  CH_IDX = idx;
+  if (FILTERED[idx]) startChannel(FILTERED[idx], 0, "");
+}
+
+/* === FULL EPG ARCHIVE PICKER & MIRROR SWITCHER === */
+/* === ULTRA v4.2: 1-CLICK AI DISCOVERY & SPOILER-FREE EXPLAIN === */
+function openSimilarChannelsMenu(failedCh){
+  if (!failedCh) return;
+  const fk = canonKey(failedCh.name);
+  const sameGroup = DATA.channels.filter(c =>
+    c.group === failedCh.group && c.group !== "🛡 Резерв" && canonKey(c.name) !== fk && !isDomainBanned(hostOf(c.url))
+  );
+  const picks = sameGroup.slice(0, 6);
+  if (!picks.length) return;
+  SUB_MODE = "ai_picks";
+  SUB_ITEMS = picks.map(c => {
+    const epg = getCurrentEpg(c.name);
+    return {
+      label: "📺 " + c.name + (epg && epg.title ? (" — " + epg.title) : ""),
+      meta: (c.archive ? "⏪ Архив · " : "") + (hostOf(c.url) || c.group),
+      channelName: c.name
+    };
+  });
+  SUB_IDX = 0;
+  FOCUS_COL = 2;
+  renderSubModal("🔄 Похожие рабочие каналы (" + (failedCh.group || "Эфир") + ")");
+}
+
+async function openAiPicksMenu(){
+  showToast("✨ ИИ анализирует текущий эфир...", "ok");
+  const topNames = getTopWatchedChannels().slice(0, 8).map(c => c.name);
+  let picks = [];
+  let isFallback = false;
+  try {
+    const r = await fetchWithTimeout(API_BASE + "/api/tv/ai-recommend", {
+      method: "POST",
+      headers: tvAuthHeaders({ "Content-Type": "application/json" }),
+      body: JSON.stringify({ topChannels: topNames, k: getTvAuthKey() })
+    }, 9000);
+    if (r.ok) {
+      const d = await r.json();
+      if (d && Array.isArray(d.picks)) {
+        picks = d.picks;
+        isFallback = Boolean(d.fallback);
+      }
+    }
+  } catch(e){}
+  if (!picks.length) {
+    // Локальный офлайн-фолбэк по EPG
+    const liveChs = DATA.channels.filter(c => c.group !== "🛡 Резерв" && getCurrentEpg(c.name)).slice(0, 6);
+    picks = liveChs.map(c => ({ channel: c.name, program: (getCurrentEpg(c.name)||{}).title || "", reason: c.group || "Сейчас в эфире" }));
+    isFallback = true;
+  }
+  if (!picks.length) { showToast("⚠️ Нет данных EPG для подборки", "warn"); return; }
+  SUB_MODE = "ai_picks";
+  SUB_ITEMS = picks.map(p => ({
+    label: "📺 " + p.channel + (p.program ? (" — " + p.program) : ""),
+    meta: p.reason || "Сейчас в эфире",
+    channelName: p.channel
+  }));
+  SUB_IDX = 0;
+  FOCUS_COL = 2;
+  renderSubModal(isFallback ? "🔥 Сейчас в эфире (EPG)" : "✨ ИИ советует посмотреть сейчас");
+}
+
+async function askAiExplain(){
+  if (!PLAYING_CH) return;
+  const epg = getCurrentEpg(PLAYING_CH.name);
+  const progTitle = ARCHIVE_LABEL || (epg && epg.title) || "";
+  if (!progTitle) { showToast("ℹ️ Нет названия передачи в EPG", "warn"); return; }
+  showToast("✨ ИИ готовит краткое описание...", "ok");
+  try {
+    const r = await fetch(API_BASE + "/api/tv/ai-explain", {
+      method: "POST",
+      headers: tvAuthHeaders({ "Content-Type": "application/json" }),
+      body: JSON.stringify({ channel: PLAYING_CH.name, program: progTitle, k: getTvAuthKey() })
+    });
+    const d = await r.json();
+    if (d && d.ok && d.summary) {
+      showToast("✨ " + d.summary, "ok");
+    } else {
+      showToast("⚠️ " + (d && d.error ? d.error : "Описание недоступно"), "warn");
+    }
+  } catch(e) {
+    showToast("⚠️ Нет связи с сервером ИИ", "warn");
+  }
+}
+
+function openArchiveMenu(){
+  if (!PLAYING_CH) return;
+  SUB_MODE = "archive";
+  const now = Math.floor(Date.now() / 1000);
+  const progs = getChannelPrograms(PLAYING_CH.name).filter(p => p[0] <= now).slice(-28).reverse();
+  SUB_ITEMS = [{ label: "🔴 Прямой эфир (LIVE)", meta: "Сейчас", startSec: 0, archLabel: "" }];
+  if (progs.length) {
+    for (const p of progs) {
+      const isNow = p[0] <= now && p[1] > now;
+      SUB_ITEMS.push({
+        label: (isNow ? "▶ " : "⏪ ") + p[2],
+        meta: fmtDayTime(p[0]),
+        startSec: p[0],
+        archLabel: fmtTime(p[0]) + " " + p[2]
+      });
+    }
+  } else {
+    for (const mins of [10, 30, 60, 120, 240]) {
+      SUB_ITEMS.push({ label: "⏪ " + mins + " минут назад", meta: fmtTime(now - mins*60), startSec: now - mins*60, archLabel: "-" + mins + "м" });
+    }
+  }
+  SUB_IDX = 0;
+  FOCUS_COL = 2;
+  renderSubModal("⏪ Телепрограмма архива: " + PLAYING_CH.name);
+}
+
+function openMirrorsMenu(){
+  if (!PLAYING_CH) return;
+  SUB_MODE = "mirrors";
+  const banCnt = Object.keys(DOMAIN_BAN_UNTIL).filter(h => isDomainBanned(h)).length;
+  SUB_ITEMS = CUR_MIRRORS.map((m, i)=>({
+    label: (i === CUR_MIRROR_IDX ? "✅ " : (isDomainBanned(m.host) ? "🚫 " : "")) + "Сервер #" + (i+1) + " — " + (m.host || "stream"),
+    meta: (m.archive ? "⏪ Архив" : "LIVE") + (m.primary ? " · Основной" : " · Резерв"),
+    mirrorIdx: i
+  }));
+  if (banCnt > 0) {
+    SUB_ITEMS.push({ label: "🧹 Сбросить карантин серверов (" + banCnt + ")", meta: "Разблокировать", clearBan: true });
+  }
+  SUB_IDX = CUR_MIRROR_IDX;
+  FOCUS_COL = 2;
+  renderSubModal("🛡 Серверы канала: " + PLAYING_CH.name);
+}
+
+function renderSubModal(title){
+  document.getElementById("subTitle").textContent = title;
+  document.getElementById("subList").innerHTML = SUB_ITEMS.map((it, i)=>
+    '<div class="sub-opt' + (SUB_IDX === i ? " focused" : "") + '" onclick="confirmSub(' + i + ')"><span>' + esc(it.label) + '</span><span style="font-size:14px;color:var(--muted);flex-shrink:0;">' + esc(it.meta || "") + '</span></div>'
+  ).join("");
+  document.getElementById("subModal").classList.add("open");
+  const foc = document.querySelector("#subList .focused");
+  if (foc) foc.scrollIntoView({ block: "nearest" });
+}
+
+function closeSubModal(){
+  SUB_MODE = "";
+  FOCUS_COL = 1;
+  document.getElementById("subModal").classList.remove("open");
+}
+
+
+function updatePreviewPane(){
+  try {
+    const ch = (FILTERED && FILTERED[CH_IDX]) || PLAYING_CH;
+    if (!ch) return;
+    const elName = document.getElementById("pvChName");
+    const elMeta = document.getElementById("pvChMeta");
+    const elNowT = document.getElementById("pvNowTitle");
+    const elNowTm = document.getElementById("pvNowTime");
+    const elBar = document.getElementById("pvNowBar");
+    const elNext = document.getElementById("pvNextList");
+    if (!elName) return;
+    elName.textContent = ch.name;
+    const resCnt = (DATA.reserveMap[canonKey(ch.name)] || []).length;
+    elMeta.textContent = (ch.group || "ТВ") + (ch.archive ? "  ·  ⏪ Архив 48ч" : "") + (resCnt ? ("  ·  🛡 Зеркал: " + (resCnt + 1)) : "");
+    const epg = getCurrentEpg(ch.name);
+    if (epg) {
+      elNowT.textContent = epg.title || "Прямой эфир";
+      elNowTm.textContent = epg.time || "";
+      elBar.style.width = (epg.pct || 0) + "%";
+    } else {
+      elNowT.textContent = "Прямой эфир";
+      elNowTm.textContent = "Нет телепрограммы";
+      elBar.style.width = "0%";
+    }
+    const progs = getChannelPrograms(ch.name) || [];
+    const nowSec = Math.floor(Date.now() / 1000);
+    const upcoming = progs.filter(p => (Array.isArray(p) ? p[0] : p.s) > nowSec).slice(0, 3);
+    if (upcoming.length) {
+      elNext.innerHTML = upcoming.map(p => {
+        const ps = Array.isArray(p) ? p[0] : p.s;
+        const pt = Array.isArray(p) ? p[2] : (p.t || "");
+        return '<div class="pv-next-row"><b>' + fmtTime(ps) + '</b>' + esc(pt) + '</div>';
+      }).join("");
+    } else {
+      elNext.innerHTML = '<div class="pv-next-row" style="color:#64748b;">Расписание на ближайшее время отсутствует</div>';
+    }
+  } catch(e){}
+}
+
+function openQuickMenu(){
+  const targetCh = PLAYING_CH || (FILTERED && FILTERED[CH_IDX]) || null;
+  const items = [];
+  items.push({ label: "🔍 Поиск", meta: "", act: "search" });
+  if (targetCh) {
+    if (PLAYING_CH) items.push({ label: (IS_PAUSED || LIVE_STOPPED) ? "▶ Продолжить эфир" : "⏸ Пауза / Стоп", meta: PLAYING_CH.name, act: "pause_toggle" });
+    items.push({ label: isLocalFav(targetCh) ? "★ Убрать из избранного" : "⭐ В избранное", meta: targetCh.name, act: "toggle_fav" });
+    items.push({ label: "⏪ Архив передач", meta: "За 48 часов", act: "archive" });
+    items.push({ label: "🛡 Другой источник", meta: "Если тормозит", act: "mirrors" });
+  }
+  items.push({ label: "✨ Что посмотреть?", meta: "ИИ", act: "ai_picks" });
+  items.push({ label: "⚙ Ещё ▸", meta: "Гид · Запись · Звук · Настройки", act: "settings_sub" });
+
+  SUB_MODE = "quick_menu";
+  SUB_ITEMS = items;
+  SUB_IDX = 0;
+  FOCUS_COL = 2;
+  renderSubModal("Меню");
+}
+
+function openSettingsSubMenu(){
+  const items = [];
+  items.push({ label: "📅 Телегид", meta: "Сетка программ", act: "guide" });
+  if (PLAYING_CH) items.push({ label: "⏮ С начала передачи", meta: "Архив", act: "restart" });
+  if (PLAYING_CH) {
+    items.push({ label: "✨ О чём эта передача?", meta: "Описание ИИ", act: "ai_explain" });
+    items.push({ label: ACTIVE_REC_ID ? "⏹ Остановить запись" : "🔴 Записать передачу", meta: "На мини-ПК", act: "dvr_rec" });
+    items.push({ label: "🎧 Аудиодорожка", meta: "Сменить язык", act: "audio" });
+    items.push({ label: "💬 Субтитры", meta: "Вкл / Выкл", act: "subtitles" });
+    items.push({ label: AUDIO_FIX_AAC ? "🔊 Починить звук: ВКЛ" : "🔊 Починить звук", meta: "Если тишина", act: "aac" });
+    const shLbl = PROXY_SHIELD_MODE === "always" ? "Всегда (ПК)" : (PROXY_SHIELD_MODE === "off" ? "Выкл" : "Авто");
+    items.push({ label: "🛡 Стабилизатор: " + shLbl, meta: "Защита от обрывов", act: "proxy_shield" });
+    items.push({ label: "📐 Экран: " + ASPECTS[aspectIdx].name.replace("📐 ", ""), meta: "Авто-заполнение / Заполнить / Растянуть / Оригинал", act: "aspect" });
+    items.push({ label: "🌙 Таймер сна" + (sleepMins ? (" (" + sleepMins + " мин)") : ""), meta: "15 / 30 / 60 / 90 мин", act: "sleep" });
+    items.push({ label: "📊 Диагностика потока", meta: "Кодек и сервер", act: "diag" });
+  }
+  items.push({ label: "📼 Мои записи DVR", meta: "Сохранённое", act: "dvr_list" });
+  const curP = PROFILES.find(x => x.id === ACTIVE_PROFILE) || PROFILES[0];
+  items.push({ label: "👤 Профиль: " + curP.label, meta: "Сменить", act: "profile" });
+  items.push({ label: "A+ Масштаб: " + UI_SCALE + "%", meta: "Размер текста", act: "scale" });
+  items.push({ label: OLED_MODE ? "🌑 OLED: ВКЛ" : "🌑 Чистый чёрный OLED", meta: "Тема", act: "oled" });
+  items.push({ label: "🔐 Приватные плейлисты", meta: "Код Telegram", act: "pair" });
+  const otaMeta = window.__AKIVRA_OTA_LABEL || ("v" + (window.AKIVRA_LOCAL_VER || "7.2.0"));
+  items.push({ label: "🔄 Проверить обновления", meta: otaMeta, act: "check_ota" });
+  items.push({ label: "❓ Как пользоваться пультом", meta: "Подсказка", act: "help_welcome" });
+
+  SUB_MODE = "quick_menu";
+  SUB_ITEMS = items;
+  SUB_IDX = 0;
+  FOCUS_COL = 2;
+  renderSubModal("Настройки и прочее");
+}
+
+function confirmSub(idx){
+  const it = SUB_ITEMS[idx];
+  if (!it) return;
+  const mode = SUB_MODE;
+  closeSubModal();
+  if (mode === "archive") {
+    ARCHIVE_START_SEC = it.startSec;
+    ARCHIVE_LABEL = it.archLabel;
+    showToast(it.startSec ? ("⏪ Архив: " + it.archLabel) : "🔴 Возврат в прямой эфир", "ok");
+    playCurrentMirror();
+    showOsd(5000);
+  } else if (mode === "mirrors") {
+    if (it.clearBan) { clearDomainQuarantine(); return; }
+    CUR_MIRROR_IDX = it.mirrorIdx;
+    showToast("🛡 Переключено на сервер #" + (it.mirrorIdx + 1), "ok");
+    playCurrentMirror();
+    showOsd(5000);
+  } else if (mode === "quick_menu") {
+    const a = it.act;
+    if (a === "archive") openArchiveMenu();
+    else if (a === "restart") restartCurrentProgram();
+    else if (a === "mirrors") openMirrorsMenu();
+    else if (a === "ai_explain") askAiExplain();
+    else if (a === "ai_picks") openAiPicksMenu();
+    else if (a === "guide") openGuideModal();
+    else if (a === "dvr_rec") toggleDvrRecord();
+    else if (a === "dvr_list") openDvrModal();
+    else if (a === "search") {
+      setBrowserOpen(true);
+      const sr = document.querySelector(".search-row");
+      if (sr) sr.classList.add("open");
+      const inp = document.getElementById("searchInp");
+      if (inp) inp.focus();
+    }
+    else if (a === "audio") cycleAudioTrack();
+    else if (a === "subtitles") cycleSubtitleTrack();
+    else if (a === "aac") toggleAudioFixMode();
+    else if (a === "proxy_shield") cycleProxyShield();
+    else if (a === "aspect") cycleAspect();
+    else if (a === "sleep") cycleSleep();
+    else if (a === "diag") toggleDiagHud();
+    else if (a === "profile") cycleProfile();
+    else if (a === "scale") cycleUiScale();
+    else if (a === "oled") toggleOledMode();
+    else if (a === "pause_toggle") togglePause();
+    else if (a === "toggle_fav") { const tch = PLAYING_CH || (FILTERED && FILTERED[CH_IDX]); if (tch) toggleLocalFav(tch); }
+    else if (a === "help_welcome") openWelcomeModal();
+    else if (a === "settings_sub") openSettingsSubMenu();
+    else if (a === "pair") openPairModal();
+    else if (a === "check_ota") { if (typeof window.checkOtaUpdate === "function") window.checkOtaUpdate(true); else showToast("ℹ️ Проверка OTA доступна на Samsung TV", "warn"); }
+  } else if (mode === "ai_picks" && it.channelName) {
+    const tk = canonKey(it.channelName);
+    const found = DATA.channels.find(c => c.group !== "🛡 Резерв" && canonKey(c.name) === tk)
+      || DATA.channels.find(c => c.name.toLowerCase().includes(it.channelName.toLowerCase()));
+    if (found) startChannel(found, 0, "");
+  }
+}
+
+/* === EXTRA CONTROLS: ASPECT, SLEEP, PRE-CH, MOUSE === */
+let TIZEN_MUTED = false;
+function toggleMute(){
+  let muted = false;
+  if (IS_TIZEN && window.tizen && tizen.tvaudiocontrol) {
+    try {
+      muted = !tizen.tvaudiocontrol.isMute();
+      tizen.tvaudiocontrol.setMute(muted);
+      TIZEN_MUTED = muted;
+    } catch(e) {
+      TIZEN_MUTED = !TIZEN_MUTED;
+      muted = TIZEN_MUTED;
+    }
+  } else {
+    const v = document.getElementById("htmlVideo");
+    v.muted = !v.muted;
+    muted = v.muted;
+  }
+  document.getElementById("muteBtn").textContent = muted ? "🔇 Без звука" : "🔊 Звук";
+  showToast(muted ? "🔇 Звук выключен" : "🔊 Звук включён");
+}
+
+let LIVE_STOPPED = false;
+function setPauseOverlay(show, reasonTxt){
+  const ov = document.getElementById("pauseOverlay");
+  if (!ov) return;
+  if (show && PLAYING_CH) {
+    const nm = document.getElementById("pauseChName");
+    const sb = document.getElementById("pauseSubTxt");
+    if (nm) nm.textContent = PLAYING_CH.name;
+    if (sb) sb.textContent = reasonTxt || (ARCHIVE_START_SEC > 0 || isVodChannel(PLAYING_CH) ? "Пауза — место просмотра сохранено" : "Эфир остановлен — нажмите OK или ▶, чтобы вернуться");
+    ov.classList.add("open");
+  } else {
+    ov.classList.remove("open");
+  }
+}
+function resumeFromStop(){
+  if (!PLAYING_CH) return;
+  if (LIVE_STOPPED) {
+    LIVE_STOPPED = false;
+    IS_PAUSED = false;
+    setPauseOverlay(false);
+    showToast("▶ Включаю " + PLAYING_CH.name + "...", "ok");
+    playCurrentMirror();
+    return;
+  }
+  if (IS_PAUSED) togglePause();
+}
+function stopLiveToPause(reasonTxt){
+  if (!PLAYING_CH) return;
+  stopPlaybackClean();
+  IS_PAUSED = true;
+  LIVE_STOPPED = true;
+  setTvScreenSaver(true);
+  setBrowserOpen(false);
+  setPauseOverlay(true, reasonTxt);
+  const pb = document.getElementById("pauseBtn");
+  if (pb) pb.textContent = "▶ Продолжить";
+  showToast("⏸ Эфир остановлен — нажмите OK или ▶, чтобы включить обратно", "ok");
+}
+function togglePause(forceStop){
+  if (!PLAYING_CH) return;
+  // Если живой канал был остановлен -> мгновенно включаем обратно!
+  if (LIVE_STOPPED && !forceStop) {
+    resumeFromStop();
+    return;
+  }
+  const isSeekable = (ARCHIVE_START_SEC > 0) || isVodChannel(PLAYING_CH);
+  // На каналах БЕЗ архива (или при явной кнопке Стоп) -> чисто останавливаем поток и показываем карточку, чтобы при возврате не вис буфер!
+  if (!isSeekable || forceStop) {
+    if (IS_PAUSED && !forceStop) {
+      resumeFromStop();
+    } else {
+      stopLiveToPause();
+    }
+    return;
+  }
+  // На архиве / VOD / DVR -> настоящая пауза с сохранением места
+  if (IS_TIZEN) {
+    try {
+      const st = webapis.avplay.getState();
+      if (st === "PLAYING") {
+        webapis.avplay.pause();
+        IS_PAUSED = true;
+        setTvScreenSaver(true);
+        setPauseOverlay(true);
+      } else if (st === "PAUSED") {
+        webapis.avplay.play();
+        IS_PAUSED = false;
+        setTvScreenSaver(false);
+        setPauseOverlay(false);
+      } else {
+        resumeFromStop();
+        return;
+      }
+    } catch(e){
+      resumeFromStop();
+      return;
+    }
+  } else {
+    const v = document.getElementById("htmlVideo");
+    if (v.paused) { v.play().catch(()=>{}); IS_PAUSED = false; setPauseOverlay(false); }
+    else { v.pause(); IS_PAUSED = true; setPauseOverlay(true); }
+  }
+  const pb = document.getElementById("pauseBtn");
+  if (pb) pb.textContent = IS_PAUSED ? "▶ Продолжить" : "⏸ Пауза";
+  showToast(IS_PAUSED ? "⏸ Пауза" : "▶ Воспроизведение", "ok");
+}
+
+// === Авто-стоп при бездействии (4 часа) с предупреждением за 60 сек ===
+let lastUserActivityTs = Date.now();
+let idleWarned = false;
+function touchUserActivity(){
+  lastUserActivityTs = Date.now();
+  idleWarned = false;
+}
+setInterval(function(){
+  if (!PLAYING_CH || IS_PAUSED || LIVE_STOPPED || isOfflinePaused) return;
+  const idleMs = Date.now() - lastUserActivityTs;
+  if (idleMs > 4 * 3600 * 1000) {
+    stopLiveToPause("Авто-стоп: 4 часа без действий (нажмите OK, чтобы продолжить)");
+  } else if (!idleWarned && idleMs > (4 * 3600 * 1000 - 60000)) {
+    idleWarned = true;
+    showToast("💤 Вы ещё смотрите? Нажмите любую кнопку (авто-стоп через 1 мин)", "warn");
+  }
+}, 30000);
+
+let CUR_AUDIO_TRACK = 0;
+
+let subTrackIdx = -1;
+function cycleSubtitleTrack(){
+  if (!PLAYING_CH) return;
+  if (IS_TIZEN) {
+    try {
+      const tracks = webapis.avplay.getTotalTrackInfo() || [];
+      const subs = tracks.filter(t => String(t.type || "").toUpperCase() === "TEXT");
+      if (!subs.length) { showToast("💬 На этом канале нет дорожек субтитров", "warn"); return; }
+      subTrackIdx = (subTrackIdx + 1) % (subs.length + 1);
+      if (subTrackIdx === subs.length) {
+        try { webapis.avplay.setSilentSubtitle(true); } catch(e){}
+        const b = document.getElementById("subBtn");
+        if (b) b.textContent = "💬 Субтитры: Выкл";
+        showToast("💬 Субтитры выключены", "ok");
+      } else {
+        try { webapis.avplay.setSilentSubtitle(false); } catch(e){}
+        webapis.avplay.setSelectTrack("TEXT", subs[subTrackIdx].index);
+        let lang = "#" + (subTrackIdx + 1);
+        try { const ei = JSON.parse(subs[subTrackIdx].extra_info || "{}"); if (ei.track_lang) lang = ei.track_lang.toUpperCase(); } catch(e){}
+        const b = document.getElementById("subBtn");
+        if (b) b.textContent = "💬 Суб: " + lang;
+        showToast("💬 Субтитры: " + lang, "ok");
+      }
+      return;
+    } catch(e) {
+      showToast("💬 Субтитры недоступны для этого потока", "warn");
+      return;
+    }
+  }
+  const v = document.getElementById("htmlVideo");
+  const tracks = v && v.textTracks ? Array.from(v.textTracks) : [];
+  if (!tracks.length) { showToast("💬 На этом канале нет субтитров", "warn"); return; }
+  subTrackIdx = (subTrackIdx + 1) % (tracks.length + 1);
+  tracks.forEach((t, i) => { t.mode = (i === subTrackIdx) ? "showing" : "disabled"; });
+  const b = document.getElementById("subBtn");
+  if (subTrackIdx === tracks.length) {
+    if (b) b.textContent = "💬 Субтитры: Выкл";
+    showToast("💬 Субтитры выключены", "ok");
+  } else {
+    const lbl = tracks[subTrackIdx].language || tracks[subTrackIdx].label || ("#" + (subTrackIdx + 1));
+    if (b) b.textContent = "💬 Суб: " + lbl;
+    showToast("💬 Субтитры: " + lbl, "ok");
+  }
+}
+
+function restartCurrentProgram(){
+  if (!PLAYING_CH) return;
+  const cur = getCurrentEpg(PLAYING_CH.name);
+  if (!cur || !cur.s) {
+    showToast("⏮ Нет данных EPG о начале текущей передачи", "warn");
+    return;
+  }
+  const hasArch = Boolean(PLAYING_CH.archive) || (CUR_MIRRORS && CUR_MIRRORS.some(m => m.archive));
+  if (!hasArch) {
+    showToast("⏮ У этого канала нет архива (Timeshift)", "warn");
+    return;
+  }
+  showToast("⏮ Запускаю передачу с начала: " + cur.t, "ok");
+  startChannel(PLAYING_CH, cur.s, "С начала: " + cur.t);
+}
+
+let GUIDE_OPEN = false;
+let GUIDE_ITEMS = [];
+let GUIDE_IDX = 0;
+function openGuideModal(){
+  const modal = document.getElementById("guideModal");
+  if (!modal) return;
+  GUIDE_ITEMS = (FILTERED && FILTERED.length ? FILTERED : DATA.channels).slice(0, 60);
+  GUIDE_IDX = 0;
+  if (PLAYING_CH) {
+    const fi = GUIDE_ITEMS.findIndex(c => c.name === PLAYING_CH.name);
+    if (fi >= 0) GUIDE_IDX = fi;
+  }
+  GUIDE_OPEN = true;
+  modal.classList.add("open");
+  renderGuideModal();
+}
+function closeGuideModal(){
+  GUIDE_OPEN = false;
+  const modal = document.getElementById("guideModal");
+  if (modal) modal.classList.remove("open");
+}
+function renderGuideModal(){
+  const body = document.getElementById("guideBody");
+  if (!body) return;
+  const nowSec = Math.floor(Date.now() / 1000);
+  body.innerHTML = GUIDE_ITEMS.map((ch, idx) => {
+    const progs = getChannelPrograms(ch.name) || [];
+    const normP = (p) => !p ? null : (Array.isArray(p) ? { s: p[0], e: p[1], t: p[2] } : p);
+    const curIdx = progs.findIndex(p => { const np = normP(p); return np && np.s <= nowSec && np.e > nowSec; });
+    const cur = curIdx >= 0 ? normP(progs[curIdx]) : null;
+    const nxt1 = curIdx >= 0 && progs[curIdx + 1] ? normP(progs[curIdx + 1]) : null;
+    const nxt2 = curIdx >= 0 && progs[curIdx + 2] ? normP(progs[curIdx + 2]) : null;
+    const pct = cur && cur.e > cur.s ? Math.max(0, Math.min(100, Math.round(((nowSec - cur.s) / (cur.e - cur.s)) * 100))) : 0;
+    const slotHtml = (p, isLive) => {
+      if (!p) return '<div class="guide-slot"><div class="guide-slot-t">—</div><div class="guide-slot-n" style="color:#64748b;">Нет программы</div></div>';
+      return '<div class="guide-slot' + (isLive ? ' live' : '') + '">'
+        + '<div class="guide-slot-t">' + fmtTime(p.s) + ' – ' + fmtTime(p.e) + (isLive ? ' · LIVE' : '') + '</div>'
+        + '<div class="guide-slot-n">' + esc(p.t || "Передача") + '</div>'
+        + (isLive ? '<div class="guide-prog"><i style="width:' + pct + '%"></i></div>' : '')
+        + '</div>';
+    };
+    return '<div class="guide-row' + (idx === GUIDE_IDX ? ' focus' : '') + '" data-gidx="' + idx + '" onclick="selectGuideRow(' + idx + ')">'
+      + '<div class="guide-ch">' + esc(ch.name) + '<small>' + esc(ch.group || "") + (ch.archive ? ' · ⏪ Архив' : '') + '</small></div>'
+      + '<div class="guide-slots">' + slotHtml(cur, true) + slotHtml(nxt1, false) + slotHtml(nxt2, false) + '</div>'
+      + '</div>';
+  }).join("");
+  const activeEl = body.querySelector(".guide-row.focus");
+  if (activeEl) activeEl.scrollIntoView({ block: "nearest" });
+}
+function selectGuideRow(idx){
+  const ch = GUIDE_ITEMS[idx];
+  closeGuideModal();
+  if (ch) startChannel(ch, 0, "");
+}
+
+function cycleAudioTrack(){
+  if (!PLAYING_CH) return;
+  if (IS_TIZEN) {
+    try {
+      const tracks = (webapis.avplay.getTotalTrackInfo() || []).filter(t => t.type === "AUDIO");
+      if (tracks.length < 2) { showToast("🎧 Только 1 звуковая дорожка"); return; }
+      CUR_AUDIO_TRACK = (CUR_AUDIO_TRACK + 1) % tracks.length;
+      const tr = tracks[CUR_AUDIO_TRACK];
+      webapis.avplay.setSelectTrack("AUDIO", tr.index);
+      let lang = "Дорожка " + (CUR_AUDIO_TRACK + 1);
+      try { const ex = JSON.parse(tr.extra_info || "{}"); if (ex.language) lang = ex.language.toUpperCase(); } catch(e){}
+      showToast("🎧 Звук: " + lang + " (" + (CUR_AUDIO_TRACK + 1) + "/" + tracks.length + ")", "ok");
+      updateDiagHud();
+      return;
+    } catch(e){}
+  }
+  if (hlsInst && hlsInst.audioTracks && hlsInst.audioTracks.length > 1) {
+    const n = hlsInst.audioTracks.length;
+    const next = (hlsInst.audioTrack + 1) % n;
+    hlsInst.audioTrack = next;
+    const t = hlsInst.audioTracks[next];
+    showToast("🎧 Звук: " + (t.name || t.lang || ("Дорожка " + (next + 1))), "ok");
+    updateDiagHud();
+  } else {
+    showToast("🎧 Других звуковых дорожек нет");
+  }
+}
+
+let DIAG_OPEN = false;
+function toggleDiagHud(force){
+  DIAG_OPEN = (typeof force === "boolean") ? force : !DIAG_OPEN;
+  document.getElementById("diagHud").style.display = DIAG_OPEN ? "block" : "none";
+  if (DIAG_OPEN) updateDiagHud();
+}
+
+function updateDiagHud(){
+  if (!DIAG_OPEN) return;
+  const box = document.getElementById("diagHudBody");
+  if (!PLAYING_CH) { box.textContent = "Эфир не запущен"; return; }
+  let resTxt = "—";
+  let codecTxt = "—";
+  if (IS_TIZEN) {
+    try {
+      const info = webapis.avplay.getCurrentStreamInfo() || [];
+      const vid = info.find(x => x.type === "VIDEO");
+      if (vid && vid.extra_info) {
+        const ex = JSON.parse(vid.extra_info);
+        if (ex.Width && ex.Height) resTxt = ex.Width + "×" + ex.Height;
+        if (ex.fourCC) codecTxt = ex.fourCC;
+      }
+    } catch(e){}
+  } else {
+    const v = document.getElementById("htmlVideo");
+    if (v && v.videoWidth) resTxt = v.videoWidth + "×" + v.videoHeight;
+  }
+  const dv = document.getElementById("diagVerSpan"); if (dv) dv.textContent = "Akivra TV v" + (window.AKIVRA_LOCAL_VER || "7.2.0");
+  const curM = CUR_MIRRORS[CUR_MIRROR_IDX] || {};
+  box.innerHTML =
+    "<div><b>Канал:</b> " + esc(PLAYING_CH.name) + "</div>"
+    + "<div><b>Движок:</b> " + (IS_TIZEN ? "Samsung AVPlay (HW)" : "Web HLS/MPEG-TS") + "</div>"
+    + "<div><b>Видео:</b> " + esc(resTxt) + (codecTxt !== "—" ? (" (" + esc(codecTxt) + ")") : "") + "</div>"
+    + "<div><b>Режим:</b> " + (ARCHIVE_START_SEC > 0 ? ("⏪ Архив " + esc(ARCHIVE_LABEL)) : "🔴 LIVE") + "</div>"
+    + "<div><b>Сервер:</b> " + esc(curM.host || hostOf(PLAYING_CH.url)) + " (зеркало " + (CUR_MIRROR_IDX + 1) + "/" + Math.max(1, CUR_MIRRORS.length) + ")</div>"
+    + "<div><b>Устройство:</b> " + esc(DEVICE_NAME) + " (" + esc(DEVICE_ID) + ")</div>";
+}
+
+let NUM_BUF = "";
+let NUM_TIMER = null;
+function handleNumericKey(digit){
+  if (NUM_BUF.length >= 4) NUM_BUF = "";
+  NUM_BUF += String(digit);
+  const idx = parseInt(NUM_BUF, 10) - 1;
+  const ch = FILTERED[idx];
+  document.getElementById("numHudDigits").textContent = "#" + NUM_BUF;
+  document.getElementById("numHudPreview").textContent = ch ? ch.name : "Канал не найден";
+  document.getElementById("numHud").style.display = "block";
+  if (NUM_TIMER) clearTimeout(NUM_TIMER);
+  NUM_TIMER = setTimeout(commitNumericChannel, 1300);
+}
+function commitNumericChannel(){
+  if (NUM_TIMER) { clearTimeout(NUM_TIMER); NUM_TIMER = null; }
+  const idx = parseInt(NUM_BUF, 10) - 1;
+  NUM_BUF = "";
+  document.getElementById("numHud").style.display = "none";
+  if (idx >= 0 && FILTERED[idx]) {
+    CH_IDX = idx;
+    startChannel(FILTERED[idx], 0, "");
+  }
+}
+function cycleAspect(){
+  aspectIdx = (aspectIdx + 1) % ASPECTS.length;
+  try { localStorage.setItem("akivra_aspect_idx", String(aspectIdx)); } catch(e){}
+  const a = ASPECTS[aspectIdx];
+  const ab = document.getElementById("aspectBtn");
+  if (ab) ab.textContent = a.name;
+  applySmartAspectForStream();
+  showToast("Формат экрана: " + a.name, "ok");
+}
+let sleepWarnTimer = null;
+function cycleSleep(exactMins){
+  const steps = [0, 15, 30, 60, 90];
+  if (typeof exactMins === "number" && !isNaN(exactMins)) {
+    sleepMins = Math.max(0, Math.min(240, Math.round(exactMins)));
+  } else {
+    const idx = steps.indexOf(sleepMins);
+    sleepMins = steps[(idx >= 0 ? idx + 1 : 1) % steps.length];
+  }
+  if (sleepTimer) { clearTimeout(sleepTimer); sleepTimer = null; }
+  if (sleepWarnTimer) { clearTimeout(sleepWarnTimer); sleepWarnTimer = null; }
+  const btn = document.getElementById("sleepBtn");
+  if (btn) btn.textContent = sleepMins ? ("🌙 " + sleepMins + "м") : "🌙 Сон";
+  if (sleepMins > 0) {
+    showToast("🌙 Таймер сна: выключение через " + sleepMins + " мин", "ok");
+    if (sleepMins >= 2) {
+      sleepWarnTimer = setTimeout(()=>{ showToast("🌙 Выключение через 1 минуту — нажмите 🌙 Сон для отмены", "warn"); }, (sleepMins - 1) * 60000);
+    }
+    sleepTimer = setTimeout(()=>{
+      sleepMins = 0;
+      if (btn) btn.textContent = "🌙 Сон";
+      stopPlaybackClean();
+      setTvScreenSaver(true);
+      setBrowserOpen(true);
+      showToast("🌙 Таймер сна сработал — эфир остановлен", "warn");
+    }, sleepMins * 60000);
+  } else {
+    showToast("🌙 Таймер сна отключён");
+  }
+}
+function zapChannel(step){
+  if (!FILTERED.length) return;
+  CH_IDX = (CH_IDX + step + FILTERED.length) % FILTERED.length;
+  const ch = FILTERED[CH_IDX];
+  if (PLAYING_CH && PLAYING_CH.name !== ch.name) PREV_CH = PLAYING_CH;
+  PLAYING_CH = ch;
+  ARCHIVE_START_SEC = 0;
+  ARCHIVE_LABEL = "";
+  ARCH_PROTO_IDX = 0;
+  sameMirrorRetries = 0;
+  allMirrorsRetryCount = 0;
+  proxyFallbackTried = false;
+  REBUF_TS = [];
+  CUR_MIRRORS = buildMirrorQueue(ch);
+  CUR_MIRROR_IDX = 0;
+  showOsd(5000);
+  if (zapDebounceTimer) clearTimeout(zapDebounceTimer);
+  zapDebounceTimer = setTimeout(()=>{
+    saveRecent(ch);
+    playCurrentMirror();
+    renderChannels();
+  }, 350);
+}
+function zapPrevChannel(){
+  if (PREV_CH) startChannel(PREV_CH, 0, "");
+  else showToast("Нет предыдущего канала");
+}
+function jumpToFavs(){
+  const cats = getCatKeys();
+  let favIdx = cats.findIndex(x => x[0] === "LOCAL_FAVS");
+  if (favIdx < 0) favIdx = cats.findIndex(x => x[0] === "❤️ Мои каналы");
+  if (favIdx >= 0) { setBrowserOpen(true); pickCat(favIdx); showToast("❤️ Мои каналы", "ok"); }
+  else showToast("Добавьте каналы в Избранное (кнопка ❤️ или /syncfav)", "warn");
+}
+function onStageClick(){
+  if (SUB_MODE) { closeSubModal(); return; }
+  if (!BROWSER_OPEN) { setBrowserOpen(true); renderCategories(); renderChannels(); }
+  else if (PLAYING_CH) { setBrowserOpen(false); showOsd(4000); }
+}
+function toggleBrowserFullscreen(){
+  try {
+    if (!document.fullscreenElement) document.documentElement.requestFullscreen();
+    else document.exitFullscreen();
+  } catch(e){}
+}
+let lastMouseMoveTs = 0;
+document.addEventListener("mousemove", ()=>{
+  if (BROWSER_OPEN || SUB_MODE || !PLAYING_CH) return;
+  const now = Date.now();
+  if (now - lastMouseMoveTs > 400) { lastMouseMoveTs = now; showOsd(4500); }
+});
+
+/* === SAMSUNG TV REMOTE & KEYBOARD NAVIGATION === */
+let tizenKeysBound = false;
+function registerTizenKeys(){
+  if (tizenKeysBound) return;
+  tizenKeysBound = true;
+  if (window.tizen && window.tizen.tvinputdevice) {
+    ["0","1","2","3","4","5","6","7","8","9","ChannelUp","ChannelDown","ColorF0Red","ColorF1Green","ColorF2Yellow","ColorF3Blue","MediaPlay","MediaPause","MediaPlayPause","MediaStop","MediaRewind","MediaFastForward","Info","Guide","Caption"].forEach(k => {
+      try { tizen.tvinputdevice.registerKey(k); } catch(e){}
+    });
+  }
+}
+
+document.addEventListener("keydown", (e)=>{
+  const k = e.keyCode;
+  touchUserActivity();
+  const welEl = document.getElementById("welcomeModal");
+  if (welEl && welEl.classList.contains("open")) {
+    if (k === 13 || k === 10009 || k === 27 || k === 8 || k === 32) { e.preventDefault(); closeWelcomeModal(); }
+    return;
+  }
+  // Цифры 0-9: либо PIN-код родительского контроля, либо прямой ввод номера канала
+  if (k >= 48 && k <= 57 && document.activeElement !== document.getElementById("searchInp")) {
+    e.preventDefault();
+    const dvrM = document.getElementById("dvrModal");
+    if (dvrM && dvrM.classList.contains("open")) { closeDvrModal(); return; }
+    const dvrM2 = document.getElementById("dvrModal");
+    if (dvrM2 && dvrM2.classList.contains("open")) { closeDvrModal(); return; }
+    const pinM = document.getElementById("pinModal");
+    if (pinM && pinM.style.display === "flex") { handlePinDigit(k - 48); return; }
+    if (k === 48 && !NUM_BUF && !BROWSER_OPEN && PLAYING_CH && PREV_CH) { zapPrevChannel(); return; }
+    handleNumericKey(k - 48);
+    return;
+  }
+  if (k === 86) { e.preventDefault(); togglePipMode(); return; } // V -> PiP
+  if (k === 87) { e.preventDefault(); openAiPicksMenu(); return; } // W -> AI Picks
+  const dvrModalEl = document.getElementById("dvrModal");
+  if (dvrModalEl && dvrModalEl.classList.contains("open")) {
+    const btns = Array.prototype.slice.call(dvrModalEl.querySelectorAll("button.osd-btn"));
+    if (k === 10009 || k === 27 || k === 8) { e.preventDefault(); closeDvrModal(); return; }
+    if (btns.length) {
+      if (typeof window._dvrBtnIdx !== "number" || window._dvrBtnIdx >= btns.length) window._dvrBtnIdx = 0;
+      if (k === 38 || k === 37) { e.preventDefault(); window._dvrBtnIdx = (window._dvrBtnIdx - 1 + btns.length) % btns.length; btns[window._dvrBtnIdx].focus(); return; }
+      if (k === 40 || k === 39) { e.preventDefault(); window._dvrBtnIdx = (window._dvrBtnIdx + 1) % btns.length; btns[window._dvrBtnIdx].focus(); return; }
+      if (k === 13) { e.preventDefault(); btns[window._dvrBtnIdx].click(); return; }
+    }
+    return;
+  }
+  if (GUIDE_OPEN) {
+    if (k === 38) { e.preventDefault(); GUIDE_IDX = Math.max(0, GUIDE_IDX - 1); renderGuideModal(); return; }
+    if (k === 40) { e.preventDefault(); GUIDE_IDX = Math.min(GUIDE_ITEMS.length - 1, GUIDE_IDX + 1); renderGuideModal(); return; }
+    if (k === 13) { e.preventDefault(); selectGuideRow(GUIDE_IDX); return; }
+    if (k === 27 || k === 10009 || k === 8 || k === 71 || k === 458) { e.preventDefault(); closeGuideModal(); return; }
+    return;
+  }
+  if (k === 71 || k === 458) { e.preventDefault(); openGuideModal(); return; } // G / Guide -> TV Guide
+  if (k === 67 || k === 10221) { e.preventDefault(); cycleSubtitleTrack(); return; } // C / Caption -> Subtitles
+  if (k === 69 && PLAYING_CH) { e.preventDefault(); askAiExplain(); return; } // E -> AI Explain
+  if (k === 13 && NUM_BUF) { e.preventDefault(); commitNumericChannel(); return; }
+  if (k === 413) { e.preventDefault(); togglePause(true); return; }
+  if (k === 415 || k === 19 || k === 10252 || (k === 32 && !BROWSER_OPEN)) { e.preventDefault(); togglePause(false); return; }
+  if (k === 457 || k === 72) { e.preventDefault(); toggleDiagHud(); return; } // Info / H -> Diagnostics HUD
+  if (k === 84) { e.preventDefault(); cycleAudioTrack(); return; } // T -> Audio Track
+
+  if (k === 10009 || k === 27 || k === 8) {
+    e.preventDefault();
+    const pinM = document.getElementById("pinModal");
+    if (pinM && pinM.style.display === "flex") { closePinModal(); return; }
+    const pm = document.getElementById("pairModal");
+    if (pm && pm.style.display === "flex") { closePairModal(); return; }
+    if (DIAG_OPEN) { toggleDiagHud(false); return; }
+    if (SUB_MODE) { closeSubModal(); return; }
+    const srOpen = document.querySelector(".search-row.open");
+    if (srOpen || SEARCH_Q) { closeSearchBar(); return; }
+    if (BROWSER_OPEN && PLAYING_CH) { setBrowserOpen(false); showOsd(3500); return; }
+    if (!BROWSER_OPEN) { setBrowserOpen(true); renderCategories(); renderChannels(); return; }
+    // Двойное нажатие Return в главном меню на Samsung TV -> чистый выход из приложения
+    if (IS_TIZEN && window.tizen && tizen.application) {
+      const now = Date.now();
+      if (window._lastExitPress && now - window._lastExitPress < 2500) {
+        stopPlaybackClean();
+        try { tizen.application.getCurrentApplication().exit(); } catch(err){}
+      } else {
+        window._lastExitPress = now;
+        showToast("Нажмите «Назад» ещё раз для выхода из Akivra TV", "warn");
+      }
+    }
+    return;
+  }
+  if (k === 83) { e.preventDefault(); setBrowserOpen(true); document.getElementById("searchInp").focus(); return; } // S -> Search
+  if (k === 80) { e.preventDefault(); zapPrevChannel(); return; } // P -> PRE-CH
+  if (k === 77) { e.preventDefault(); toggleMute(); return; } // M -> Mute
+  if (k === 403 || k === 82) { e.preventDefault(); autoFailover("Ручная смена сервера"); return; }
+  if (k === 404 || k === 65) { e.preventDefault(); openArchiveMenu(); return; }
+  if (k === 405 || k === 70) { e.preventDefault(); jumpToFavs(); return; }
+  if (k === 406 || k === 73) { e.preventDefault(); openMirrorsMenu(); return; }
+
+  if (!BROWSER_OPEN && !SUB_MODE && (k === 427 || k === 38 || k === 428 || k === 40)) {
+    e.preventDefault();
+    zapChannel((k === 427 || k === 38) ? -1 : 1);
+    return;
+  }
+  if (SUB_MODE) {
+    if (k === 38) { SUB_IDX = (SUB_IDX - 1 + SUB_ITEMS.length) % SUB_ITEMS.length; renderSubModal(document.getElementById("subTitle").textContent); }
+    else if (k === 40) { SUB_IDX = (SUB_IDX + 1) % SUB_ITEMS.length; renderSubModal(document.getElementById("subTitle").textContent); }
+    else if (k === 13) { confirmSub(SUB_IDX); }
+    return;
+  }
+  if (!BROWSER_OPEN) {
+    if (ARCHIVE_START_SEC > 0 && (k === 37 || k === 412)) { e.preventDefault(); shiftArchiveSec(-300); return; }
+    if (ARCHIVE_START_SEC > 0 && (k === 39 || k === 417)) { e.preventDefault(); shiftArchiveSec(300); return; }
+    if (k === 39) { e.preventDefault(); openQuickMenu(); return; }
+    if (k === 13 && (LIVE_STOPPED || IS_PAUSED)) { e.preventDefault(); resumeFromStop(); return; }
+    if (k === 13 || k === 37) { setBrowserOpen(true); renderCategories(); renderChannels(); return; }
+    showOsd(5000);
+    return;
+  }
+  if (k === 37) { FOCUS_COL = 0; renderCategories(); renderChannels(); }
+  else if (k === 39) {
+    if (FOCUS_COL === 0) { FOCUS_COL = 1; renderCategories(); renderChannels(); }
+    else { e.preventDefault(); openQuickMenu(); }
+  }
+  else if (k === 38) {
+    e.preventDefault();
+    if (FOCUS_COL === 0) { const cats = getCatKeys(); CAT_IDX = (CAT_IDX - 1 + cats.length) % cats.length; renderCategories(); }
+    else if (FILTERED.length) { CH_IDX = (CH_IDX - 1 + FILTERED.length) % FILTERED.length; renderChannels(); }
+  } else if (k === 40) {
+    e.preventDefault();
+    if (FOCUS_COL === 0) { const cats = getCatKeys(); CAT_IDX = (CAT_IDX + 1) % cats.length; renderCategories(); }
+    else if (FILTERED.length) { CH_IDX = (CH_IDX + 1) % FILTERED.length; renderChannels(); }
+  } else if (k === 13) {
+    e.preventDefault();
+    if (FOCUS_COL === 0) pickCat(CAT_IDX);
+    else if (FILTERED[CH_IDX]) startChannel(FILTERED[CH_IDX], 0, "");
+  }
+});
+
+/* === TV -> PHONE LIVE TELEMETRY, MULTI-DEVICE TURBO REMOTE & PAIRING (v3.2) === */
+const DEVICE_ID = (() => {
+  try {
+    let id = localStorage.getItem("akivra_dev_id");
+    if (!id) {
+      id = (IS_TIZEN ? "tv_" : "web_") + Math.random().toString(36).slice(2, 7);
+      localStorage.setItem("akivra_dev_id", id);
+    }
+    return id;
+  } catch(e) { return IS_TIZEN ? "tv_main" : "web_main"; }
+})();
+const DEVICE_NAME = IS_TIZEN ? "Samsung TV" : "Web Browser";
+let remotePollStarted = false;
+let remoteBurstUntil = 0;
+let lastStatePushTs = 0;
+let pairPollTimer = null;
+
+let lastPushedStateSig = "";
+function pushTvLiveState(force = false){
+  if (document.hidden && !force) return;
+  const now = Date.now();
+  if (!force && now - lastStatePushTs < 4000) return;
+  const curUrl = PLAYING_CH ? ((CUR_MIRRORS[CUR_MIRROR_IDX] && CUR_MIRRORS[CUR_MIRROR_IDX].url) || PLAYING_CH.url || "") : "";
+  const v = document.getElementById("htmlVideo");
+  const asp = (typeof ASPECTS !== "undefined" && ASPECTS[aspectIdx]) ? ASPECTS[aspectIdx].name : "Авто";
+  const payload = {
+    deviceId: DEVICE_ID,
+    deviceName: DEVICE_NAME,
+    channel: PLAYING_CH ? PLAYING_CH.name : "",
+    group: PLAYING_CH ? (PLAYING_CH.group || "") : "",
+    mirrorIdx: PLAYING_CH ? (CUR_MIRROR_IDX + 1) : 0,
+    mirrorTotal: PLAYING_CH ? Math.max(1, CUR_MIRRORS.length) : 0,
+    host: curUrl ? hostOf(curUrl) : "",
+    isArchive: Boolean(PLAYING_CH && ARCHIVE_START_SEC > 0),
+    archiveTitle: PLAYING_CH ? (ARCHIVE_LABEL || "") : "",
+    muted: Boolean(v && v.muted),
+    aspect: asp,
+    sleepMins: typeof sleepMins !== "undefined" ? sleepMins : 0,
+    engine: IS_TIZEN ? "Samsung AVPlay" : "Web HLS/TS",
+    ts: now
+  };
+  const sig = payload.channel + "|" + payload.mirrorIdx + "|" + (payload.isArchive ? 1 : 0) + "|" + (payload.muted ? 1 : 0) + "|" + payload.aspect + "|" + payload.sleepMins;
+  if (!force && sig === lastPushedStateSig && (now - lastStatePushTs) < 280000) return;
+  lastStatePushTs = now;
+  lastPushedStateSig = sig;
+  fetch(API_BASE + "/api/tv/state", {
+    method: "POST",
+    headers: tvAuthHeaders({ "Content-Type": "application/json" }),
+    body: JSON.stringify(payload)
+  }).catch(()=>{});
+}
+
+async function pollRemoteCmd(){
+  if (document.hidden) return;
+  try {
+    const r = await fetch(API_BASE + "/api/tv/remote");
+    if (!r.ok) return;
+    const cmd = await r.json();
+    if (cmd && cmd.ts && cmd.ts > lastRemoteTs) applyRemoteCommand(cmd);
+  } catch(e){}
+}
+function applyRemoteCommand(cmd){
+  try {
+    if (!cmd || !cmd.ts || cmd.ts <= lastRemoteTs) return;
+    if (cmd.targetDevice && cmd.targetDevice !== "all" && cmd.targetDevice !== DEVICE_ID) return;
+    lastRemoteTs = cmd.ts;
+    // Турбо-режим пульта: 30 секунд ускоренного опроса (раз в 1 сек) после любой команды
+    remoteBurstUntil = Date.now() + 30000;
+    const act = String(cmd.action || (cmd.channel ? "play" : "")).toLowerCase();
+    if (act === "play" && cmd.channel) {
+      const targetKey = canonKey(cmd.channel);
+      const found = DATA.channels.find(c => c.group !== "🛡 Резерв" && canonKey(c.name) === targetKey)
+        || DATA.channels.find(c => c.name.toLowerCase().includes(String(cmd.channel).toLowerCase()));
+      if (found) {
+        let startSec = Number(cmd.startSec || 0);
+        let lbl = String(cmd.archLabel || "");
+        if (!startSec && Number(cmd.offsetMin || 0) > 0) {
+          startSec = Math.floor(Date.now()/1000) - Number(cmd.offsetMin) * 60;
+          lbl = lbl || ("Архив −" + Number(cmd.offsetMin) + "м");
+        }
+        showToast("📱 С пульта: " + found.name + (lbl ? " (" + lbl + ")" : ""), "ok");
+        startChannel(found, startSec, lbl);
+      }
+    } else if (act === "ch_up") {
+      zapChannel(1);
+    } else if (act === "ch_down") {
+      zapChannel(-1);
+    } else if (act === "prev_ch") {
+      zapPrevChannel();
+    } else if (act === "mirror_next") {
+      if (PLAYING_CH && CUR_MIRRORS.length > 1) {
+        CUR_MIRROR_IDX = (CUR_MIRROR_IDX + 1) % CUR_MIRRORS.length;
+        showToast("⚡ Пульт: зеркало " + (CUR_MIRROR_IDX + 1) + "/" + CUR_MIRRORS.length, "ok");
+        playCurrentMirror();
+        pushTvLiveState(true);
+      } else {
+        showToast("⚡ Других зеркал нет", "warn");
+      }
+    } else if (act === "archive_step") {
+      if (!PLAYING_CH) return;
+      const dm = Number(cmd.deltaMin || 0);
+      if (dm === 0) {
+        showToast("🔴 Пульт: возврат в LIVE", "ok");
+        startChannel(PLAYING_CH, 0, "");
+      } else {
+        shiftArchiveSec(dm * 60);
+      }
+      pushTvLiveState(true);
+    } else if (act === "pause") {
+      togglePause(true);
+      pushTvLiveState(true);
+    } else if (act === "resume") {
+      resumeFromStop();
+      pushTvLiveState(true);
+    } else if (act === "mute") {
+      toggleMute();
+      pushTvLiveState(true);
+    } else if (act === "aspect") {
+      cycleAspect();
+      pushTvLiveState(true);
+    } else if (act === "sleep") {
+      cycleSleep(typeof cmd.mins === "number" ? cmd.mins : undefined);
+      pushTvLiveState(true);
+    } else if (act === "restart") {
+      restartCurrentProgram();
+      pushTvLiveState(true);
+    } else if (act === "subtitles") {
+      cycleSubtitleTrack();
+    } else if (act === "guide") {
+      if (GUIDE_OPEN) closeGuideModal(); else openGuideModal();
+    } else if (act === "reload") {
+      showToast("🔄 Пульт: обновляю плейлист...", "ok");
+      boot();
+    } else if (act === "toast" && cmd.text) {
+      showToast("💬 " + String(cmd.text).slice(0, 120), "ok");
+    }
+  } catch(e){}
+}
+
+let visibilityBound = false;
+function startAdaptiveRemoteLoop(){
+  if (remotePollStarted) return;
+  remotePollStarted = true;
+  remoteBurstUntil = Date.now() + 15000;
+  if (!visibilityBound) {
+    visibilityBound = true;
+    document.addEventListener("visibilitychange", () => {
+      if (!document.hidden) {
+        remoteBurstUntil = Date.now() + 10000;
+        pushTvLiveState(true);
+      }
+    });
+  }
+  const tick = async () => {
+    await pollRemoteCmd();
+    const delay = document.hidden ? 15000 : (Date.now() < remoteBurstUntil ? 1000 : 5000);
+    setTimeout(tick, delay);
+  };
+  setTimeout(tick, 1200);
+  setInterval(()=>pushTvLiveState(false), 300000);
+  pushTvLiveState(true);
+}
+
+async function openPairModal(){
+  const modal = document.getElementById("pairModal");
+  const codeBox = document.getElementById("pairCodeBox");
+  const stTxt = document.getElementById("pairStatusTxt");
+  modal.style.display = "flex";
+  codeBox.textContent = "....";
+  stTxt.textContent = "Запрашиваю одноразовый 6-значный код...";
+  if (pairPollTimer) { clearInterval(pairPollTimer); pairPollTimer = null; }
+  try {
+    const r = await fetchWithTimeout(API_BASE + "/api/tv/pair-start", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ deviceId: DEVICE_ID }) });
+    const d = await r.json();
+    if (!d.ok || !d.code) throw new Error("fail");
+    codeBox.textContent = d.code;
+    stTxt.textContent = "Код действует 3 минуты. Жду подтверждения из Telegram...";
+    pairPollTimer = setInterval(async () => {
+      try {
+        const pr = await fetch(API_BASE + "/api/tv/pair-poll?code=" + encodeURIComponent(d.code) + "&deviceId=" + encodeURIComponent(DEVICE_ID));
+        const pd = await pr.json();
+        if (pd.ok && pd.status === "approved" && pd.key) {
+          clearInterval(pairPollTimer);
+          pairPollTimer = null;
+          try { localStorage.setItem("akivra_priv_key", pd.key); } catch(e){}
+          stTxt.textContent = "✅ Привязано! Перезагружаю приватные каналы...";
+          showToast("🔐 Приватные плейлисты привязаны!", "ok");
+          setTimeout(()=>{ closePairModal(); boot(); }, 1000);
+        }
+      } catch(e){}
+    }, 2500);
+  } catch(e) {
+    codeBox.textContent = "ERR";
+    stTxt.textContent = "Нет связи с сервером Cloudflare";
+  }
+}
+
+function closePairModal(){
+  const modal = document.getElementById("pairModal");
+  if (modal) modal.style.display = "none";
+  if (pairPollTimer) { clearInterval(pairPollTimer); pairPollTimer = null; }
+}
+
+
+/* === AKIVRA TV v6.7 CLEAN CATALOG — 9 SIMPLE CATEGORIES, SMART SORT & DUPLICATE MERGE === */
+const CLEAN_CAT_ORDER = [
+  "📺 Основные",
+  "🎬 Кино и сериалы",
+  "⚽ Спорт",
+  "🧸 Детские",
+  "🌍 Познавательные",
+  "🎭 Развлечения",
+  "📰 Новости",
+  "🎵 Музыка",
+  "🗺 Регионы и мир",
+  "🔞 18+"
+];
+
+const CORE_PRIORITY = [
+  "первыйканал", "россия1", "матчтв", "матч", "нтв", "пятыйканал", "5канал",
+  "россияк", "россиякультура", "россия24", "карусель", "отр", "твц", "рентв",
+  "спас", "стс", "домашний", "тв3", "пятница", "звезда", "мир", "тнт",
+  "музтв", "че", "ю", "2x2", "2х2", "стславе", "стсlove", "солнце", "тнт4",
+  "суббота", "самара24", "губерния", "губерниясамара", "самарагис", "ктвлуч"
+];
+
+const TOP_BRANDS_BY_CAT = {
+  "🎬 Кино и сериалы": ["кинопремьера", "кинохит", "киносемья", "киносвидание", "киномикс", "кинокомедия", "киносерия", "amedia", "viju", "домкино", "мосфильм", "русскийроман", "русскийбестселлер", "русскийдетектив", "нст", "cinema", "bcu", "киноужас", "мужскоекино"],
+  "⚽ Спорт": ["матчпремьер", "матчфутбол", "матчарена", "матчигра", "матчбоец", "матчстрана", "khl", "кхл", "eurosport", "евроспорт", "setanta", "ufc", "viasatsport", "вижуспорт"],
+  "🧸 Детские": ["карусель", "мульт", "солнце", "о", "мультиландия", "детскиймир", "вгостяхусказки", "стсkids", "cartoonnetwork", "nickelodeon", "disney", "tiJi", "мультимузыка"],
+  "🌍 Познавательные": ["discovery", "nationalgeographic", "animalplanet", "мояпланета", "наука", "история", "365дней", "viasat", "живаяпланета", "охотаирыбалка", "автоплюс", "дикий", "телепутешествия", "rtg"],
+  "🎭 Развлечения": ["тнт4", "2x2", "2х2", "квнтв", "сарафан", "анекдоттв", "суббота", "ю", "че"],
+  "📰 Новости": ["россия24", "москва24", "известия", "рбк", "мир24", "euronews", "360новости"],
+  "🎵 Музыка": ["музтв", "rutv", "тнтmusic", "bridge", "europaplus", "жара", "mtv", "1hdmusic", "музыкапервого"]
+};
+
+function detectQualityTag(rawName){
+  const s = String(rawName || "");
+  if (/\b(4k|uhd|2160p?)\b/i.test(s)) return "4K";
+  if (/\b(full\s*hd|fhd|hd|1080p?)\b/i.test(s)) return "HD";
+  return "";
+}
+
+function isForeignVariant(rawName){
+  return /(?:\s|\()(RO|TR|IL|PL|DE|BG|FR|ES|IT|UK|NL|CZ|SK|HU|GR|PT|AR|IN)(?:\)|\s|$)/i.test(String(rawName || ""));
+}
+
+function cleanDisplayName(rawName){
+  let s = String(rawName || "").trim();
+  s = s.replace(/\[резерв\]/gi, " ");
+  s = s.replace(/[ⓈᴴᴰⒻ]+/g, " ");
+  s = s.replace(/\(\s*(?:\+0|\-0|\+\d+|\-\d+|orig|original|hq|sd|hd|fhd|hevc|h265)\s*\)/gi, " ");
+  s = s.replace(/\b(?:full\s*hd|fhd|uhd|4k|hd|sd|fd|hq|orig|original|50fps|60fps|hevc|h265|v2|v3|hdr)\b/gi, " ");
+  s = s.replace(/\s+(?:50|60)(?=\s|$)/g, " ");
+  s = s.replace(/\s{2,}/g, " ").replace(/^[\s\-·:]+|[\s\-·:]+$/g, "");
+  return s || String(rawName || "Канал").trim();
+}
+
+function isRealAdultChannel(name, rawGroup){
+  const n = String(name || "").toLowerCase();
+  return /(18\+|xxx|adult|erotic|extasy|brazzers|playboy|hustler|penthouse|dorcel|redlight|vivid|nuart|private|pinko|babestation|jasmin|visit-x|superone|barely\s*legal|exxxotica|o-la-la|о-ля-ля|шалун|русская\s*ночь|ночной\s*клуб|эротик|клубничк|порно|секс|sex)/i.test(n);
+}
+
+function mapToCleanCategory(ch){
+  const rawG = String(ch.rawGroup || ch.group || "").trim();
+  const rawN = String(ch.rawName || ch.name || "").trim();
+  const gl = rawG.toLowerCase();
+  const nl = rawN.toLowerCase();
+  const ck = canonKey(rawN);
+
+  if (rawG === "🛡 Резерв") return "🛡 Резерв";
+  if (isRealAdultChannel(rawN, rawG)) return "🔞 18+";
+
+  // 1. Основные (федеральные + Самара)
+  if (/федерал|основн|самар/i.test(gl) || CORE_PRIORITY.indexOf(ck) >= 0 || /самара|губерния|ктв-луч/i.test(nl)) {
+    // Но Матч! Премьер / Футбол оставляем в Спорте, Карусель можно оставить в Основных
+    if (/матч!\s*(премьер|футбол|арена|игра|боец|страна)/i.test(nl)) return "⚽ Спорт";
+    return "📺 Основные";
+  }
+  const hasTok = function(s, rx){ return rx.test(" " + s + " "); };
+  // 2. Спорт (включая киберспорт и спасённые из Веб-камер)
+  if (/спорт|киберспорт|футбол|хоккей|теннис|бойц|единоборств/i.test(gl) || hasTok(nl, /(^|[^a-zа-яё0-9])(спорт|sport|eurosport|khl|кхл|футбол|football|ufc|бокс|box|хоккей|setanta|матч!?)($|[^a-zа-яё0-9])/i)) {
+    return "⚽ Спорт";
+  }
+  // 3. Детские (включая мультфильмы и аниме)
+  if (/детск|мульт|аним/i.test(gl) || hasTok(nl, /(^|[^a-zа-яё0-9])(мульт[а-яё]*|cartoon|nickelodeon|disney|детск[а-яё]*|сказк[а-яё]*|tiji|gulli|anime|аниме|kids|baby|карусель|солнце)($|[^a-zа-яё0-9])/i)) {
+    return "🧸 Детские";
+  }
+  // 4. Кино и сериалы (включая кинозалы, марафоны, советское, VOD и 4K-кино)
+  if (/кино|сериал|фильм|vod|4k|uhd/i.test(gl) || hasTok(nl, /(^|[^a-zа-яё0-9])(кино[а-яё]*|cinema|film|фильм[а-яё]*|amedia|viju|hbo|hollywood|мосфильм|bcu|fox|sony|paramount|тв1000|tv1000|сериал[а-яё]*|боевик|комеди[а-яё]*|детектив|триллер|ужас[а-яё]*|фантастик[а-яё]*)($|[^a-zа-яё0-9])/i)) {
+    return "🎬 Кино и сериалы";
+  }
+  // 5. Новости
+  if (/новост|информ/i.test(gl) || hasTok(nl, /(^|[^a-zа-яё0-9])(новости|news|euronews|рбк|известия|дождь|россия\s*24|москва\s*24|мир\s*24)($|[^a-zа-яё0-9])/i)) {
+    return "📰 Новости";
+  }
+  // 6. Музыка
+  if (/музык|радио|music/i.test(gl) || hasTok(nl, /(^|[^a-zа-яё0-9])(music|музык[а-яё]*|муз|mtv|bridge|ru\.tv|жара|шансон|europa\s*plus|хит|радио|radio)($|[^a-zа-яё0-9])/i)) {
+    return "🎵 Музыка";
+  }
+  // 7. Познавательные (природа, наука, история, хобби, путешествия, релакс)
+  if (/познавател|природ|наук|истор|хобби|авто|путешеств|релакс|документ/i.test(gl) || hasTok(nl, /(^|[^a-zа-яё0-9])(discovery|national\s*geographic|nat\s*geo|animal\s*planet|планет[а-яё]*|наук[а-яё]*|истор[а-яё]*|viasat|охота|рыбалк[а-яё]*|авто|космос|nasa|природ[а-яё]*|365\s*дней|relax)($|[^a-zа-яё0-9])/i)) {
+    return "🌍 Познавательные";
+  }
+  // 8. Развлечения (юмор, квн, тв-шоу)
+  if (/развлекат|юмор/i.test(gl) || hasTok(nl, /(^|[^a-zа-яё0-9])(юмор|квн|анекдот[а-яё]*|сарафан|2x2|2х2|квартал|камеди|comedy)($|[^a-zа-яё0-9])/i)) {
+    return "🎭 Развлечения";
+  }
+  // 9. Всё остальное (Региональные, СНГ, Религия, Веб-камеры, Другие) -> Регионы и мир
+  return "🗺 Регионы и мир";
+}
+
+function rankChannelInCat(ch){
+  const ck = canonKey(ch.rawName || ch.name);
+  const cat = ch.group;
+  let score = 0;
+  if (cat === "📺 Основные") {
+    const idx = CORE_PRIORITY.indexOf(ck);
+    if (idx >= 0) score += 10000 - idx * 100;
+  } else {
+    const brands = TOP_BRANDS_BY_CAT[cat] || [];
+    for (let i = 0; i < brands.length; i++) {
+      if (ck.indexOf(brands[i]) !== -1) { score += 5000 - i * 80; break; }
+    }
+  }
+  if (!isForeignVariant(ch.rawName || ch.name)) score += 1200;
+  if (ch.archive) score += 400;
+  if (ch.quality === "4K") score += 180;
+  else if (ch.quality === "HD") score += 120;
+  if (ch.logo) score += 40;
+  return score;
+}
+
+function normalizeCatalog(data){
+  if (!data || !Array.isArray(data.channels)) return data;
+  if (!data.reserveMap || typeof data.reserveMap !== "object") data.reserveMap = {};
+  const byKey = new Map();
+  const ordered = [];
+
+  for (let i = 0; i < data.channels.length; i++) {
+    const src = data.channels[i];
+    if (!src || !src.url || src.group === "🛡 Резерв") continue;
+    const rawName = src.rawName || src.name || "Канал";
+    const rawGroup = src.rawGroup || src.group || "";
+    const quality = src.quality || detectQualityTag(rawName);
+    const cleanName = cleanDisplayName(rawName);
+    const cleanGroup = mapToCleanCategory({ rawName: rawName, rawGroup: rawGroup, name: cleanName, group: rawGroup });
+    const ck = canonKey(cleanName) || canonKey(rawName);
+    const foreign = isForeignVariant(rawName);
+
+    // Дедупликация по каноническому имени (не склеиваем русскую версию с иностранной RO/TR/IL)
+    const mergeKey = cleanGroup + "|" + ck + (foreign ? "|for" : "");
+    const existing = byKey.get(mergeKey);
+    if (existing) {
+      // Переносим дубль в reserveMap как дополнительное зеркало для стабильности!
+      if (src.url !== existing.url) {
+        const pool = data.reserveMap[ck] || [];
+        if (!pool.some(m => m && m.url === src.url)) {
+          pool.push({ url: src.url, name: rawName, has_archive: Boolean(src.archive), vcodec: src.vcodec || "" });
+          data.reserveMap[ck] = pool;
+        }
+      }
+      // Если у дубля лучше качество или есть архив/лого — обогащаем основной канал
+      if (!existing.logo && src.logo) existing.logo = src.logo;
+      if (!existing.archive && src.archive) {
+        existing.archive = true;
+        if (src.catchupSource) existing.catchupSource = src.catchupSource;
+      }
+      if ((quality === "4K" && existing.quality !== "4K") || (quality === "HD" && !existing.quality)) {
+        existing.quality = quality;
+      }
+      continue;
+    }
+
+    const item = Object.assign({}, src, {
+      name: cleanName,
+      rawName: rawName,
+      group: cleanGroup,
+      rawGroup: rawGroup,
+      quality: quality
+    });
+    byKey.set(mergeKey, item);
+    ordered.push(item);
+  }
+
+  // Сортируем каналы: сначала по порядку категорий, внутри категории — лучшие и самые известные сверху
+  ordered.sort(function(a, b){
+    const ca = CLEAN_CAT_ORDER.indexOf(a.group);
+    const cb = CLEAN_CAT_ORDER.indexOf(b.group);
+    if (ca !== cb) return (ca < 0 ? 99 : ca) - (cb < 0 ? 99 : cb);
+    const ra = rankChannelInCat(a);
+    const rb = rankChannelInCat(b);
+    if (ra !== rb) return rb - ra;
+    return String(a.name || "").localeCompare(String(b.name || ""), "ru");
+  });
+
+  const catCounts = new Map();
+  for (let j = 0; j < ordered.length; j++) {
+    const g = ordered[j].group;
+    catCounts.set(g, (catCounts.get(g) || 0) + 1);
+  }
+  const cleanCats = [];
+  for (let k = 0; k < CLEAN_CAT_ORDER.length; k++) {
+    const cname = CLEAN_CAT_ORDER[k];
+    const cnt = catCounts.get(cname) || 0;
+    if (cnt > 0) cleanCats.push([cname, cnt]);
+  }
+  data.channels = ordered;
+  data.categories = cleanCats;
+  return data;
+}
+
+/* === DIRECT GITHUB FALLBACK PARSER === */
+function parseM3uClient(txt){
+  const lines = String(txt || "").split(/\r?\n/);
+  const channels = [];
+  const catMap = new Map();
+  let i = 0;
+  while (i < lines.length) {
+    const ln = (lines[i] || "").trim();
+    if (ln.toUpperCase().startsWith("#EXTINF")) {
+      let u = "";
+      i++;
+      while (i < lines.length) {
+        const cur = (lines[i] || "").trim();
+        if (!cur) { i++; continue; }
+        if (cur.startsWith("#")) { if (cur.toUpperCase().startsWith("#EXTINF")) { i--; break; } i++; continue; }
+        u = cur; break;
+      }
+      if (u && /^https?:\/\//i.test(u)) {
+        const attr = (k)=>{ const m = ln.match(new RegExp(k + '="([^"]*)"', "i")); return m ? m[1].trim() : ""; };
+        const comma = ln.lastIndexOf(",");
+        const name = comma >= 0 ? ln.slice(comma + 1).trim() : "Канал";
+        const group = attr("group-title") || "Другие";
+        const logo = attr("tvg-logo");
+        const cs = attr("catchup-source");
+        const rec = attr("tvg-rec") || attr("catchup-days");
+        const arch = Boolean(cs || /catchup=/i.test(ln) || (rec && rec !== "0") || u.toLowerCase().includes("ngenix.net"));
+        channels.push({ name, group, url: u, logo, archive: arch, catchupSource: cs });
+        catMap.set(group, (catMap.get(group) || 0) + 1);
+      }
+    }
+    i++;
+  }
+  return { channels, categories: [...catMap.entries()] };
+}
+
+async function fetchDirectGithubBootstrap(){
+  if (window.__AKIVRA_SET_SPLASH) window.__AKIVRA_SET_SPLASH("2/3: Прямая загрузка плейлиста с GitHub...");
+  const m3uR = await fetchWithTimeout(GH_RAW + "tv_all_ottplay.m3u", {}, 12000);
+  if (!m3uR || !m3uR.ok) throw new Error("GitHub M3U HTTP " + (m3uR ? m3uR.status : 0));
+  const epgR = await fetchWithTimeout(GH_RAW + "epg_now.json", {}, 6000).catch(()=>null);
+  const parsed = parseM3uClient(await m3uR.text());
+  let epgPrograms = {};
+  if (epgR && epgR.ok) {
+    try { const ej = await epgR.json(); epgPrograms = ej.programs || {}; } catch(e){}
+  }
+  return { channels: parsed.channels, categories: parsed.categories, epgNow: {}, epgPrograms, reserveMap: {}, homeProxy: "" };
+}
+
+const BOOT_CACHE_KEY = "akivra_boot_cache_v2";
+function saveBootCache(d){
+  try {
+    if (!d || !Array.isArray(d.channels) || !d.channels.length) return;
+    const slim = {
+      ts: Date.now(),
+      channels: d.channels.slice(0, 700),
+      categories: d.categories || [],
+      reserveMap: d.reserveMap || {},
+      uiPrefs: d.uiPrefs || null
+    };
+    localStorage.setItem(BOOT_CACHE_KEY, JSON.stringify(slim));
+  } catch(e){}
+}
+function loadBootCache(){
+  try {
+    const raw = localStorage.getItem(BOOT_CACHE_KEY);
+    if (!raw) return null;
+    const obj = JSON.parse(raw);
+    if (!obj || !Array.isArray(obj.channels) || !obj.channels.length) return null;
+    if (Date.now() - (obj.ts || 0) > 24 * 3600 * 1000) return null;
+    return obj;
+  } catch(e){ return null; }
+}
+async function fetchLocalLanBootstrap(){
+  let lan = "";
+  try { lan = (localStorage.getItem("akivra_lan_proxy") || "").replace(/\/+$/, ""); } catch(e){}
+  if (!lan) throw new Error("no_lan");
+  if (window.__AKIVRA_SET_SPLASH) window.__AKIVRA_SET_SPLASH("2/3: Локальный кэш мини-ПК (LAN)...");
+  const r = await fetchWithTimeout(lan + "/local/bootstrap", {}, 2200);
+  if (!r || !r.ok) throw new Error("LAN HTTP " + (r ? r.status : 0));
+  const d = await r.json();
+  if (!d || !d.ok || !d.m3u) throw new Error("LAN empty");
+  const parsed = parseM3uClient(d.m3u);
+  const epgProgs = (d.epg && d.epg.programs) ? d.epg.programs : {};
+  return {
+    channels: parsed.channels,
+    categories: parsed.categories,
+    epgNow: {},
+    epgPrograms: epgProgs,
+    reserveMap: d.reserves || {},
+    homeProxy: "",
+    homeProxyLan: d.lanUrl || lan
+  };
+}
+function mergeReserveMaps(baseMap, extraMap){
+  var out = {};
+  var sources = [baseMap || {}, extraMap || {}];
+  for (var si = 0; si < sources.length; si++) {
+    var src = sources[si];
+    var keys = Object.keys(src);
+    for (var ki = 0; ki < keys.length; ki++) {
+      var k = keys[ki];
+      var arr = src[k];
+      if (!Array.isArray(arr) || !arr.length) continue;
+      if (!out[k]) out[k] = [];
+      for (var j = 0; j < arr.length; j++) {
+        var item = arr[j];
+        var u = typeof item === "string" ? item : (item && item.url ? item.url : "");
+        if (!u) continue;
+        var dup = false;
+        for (var e = 0; e < out[k].length; e++) {
+          var eu = typeof out[k][e] === "string" ? out[k][e] : (out[k][e] && out[k][e].url ? out[k][e].url : "");
+          if (eu === u) { dup = true; break; }
+        }
+        if (!dup && out[k].length < 10) out[k].push(item);
+      }
+    }
+  }
+  return out;
+}
+async function fetchLiveBootstrap(){
+  let loadedVia = "Cloudflare";
+  let fresh = null;
+  if (window.__AKIVRA_SET_SPLASH) window.__AKIVRA_SET_SPLASH("1/3: Подключение к серверу Akivra...");
+  try {
+    const pKey = getTvAuthKey();
+    if (pKey) { try { localStorage.setItem("akivra_priv_key", pKey); } catch(e){} }
+    const r = await fetchWithTimeout(API_BASE + "/api/tv/bootstrap" + (pKey ? ("?k=" + encodeURIComponent(pKey)) : ""), { headers: tvAuthHeaders() }, 3500);
+    if (!r.ok) throw new Error("HTTP " + r.status);
+    fresh = await r.json();
+    if (fresh && fresh.homeProxyLan) {
+      try { localStorage.setItem("akivra_lan_proxy", String(fresh.homeProxyLan)); } catch(e){}
+    }
+  } catch(e) {
+    try {
+      loadedVia = "Самара LAN";
+      fresh = await fetchLocalLanBootstrap();
+    } catch(eLan) {
+      loadedVia = "GitHub Direct";
+      fresh = await fetchDirectGithubBootstrap();
+    }
+  }
+  fresh.channels = Array.isArray(fresh.channels) ? fresh.channels : [];
+  fresh.categories = Array.isArray(fresh.categories) ? fresh.categories : Object.entries(fresh.categories || {});
+  fresh.epgNow = fresh.epgNow || {};
+  fresh.epgPrograms = fresh.epgPrograms || {};
+  fresh.reserveMap = fresh.reserveMap || {};
+  normalizeCatalog(fresh);
+  saveBootCache(fresh);
+  return { fresh, loadedVia };
+}
+function cleanDuplicateOtaDom(){
+  try {
+    document.documentElement.classList.add("akivra-booted");
+    ["splash","browser","videoStage","osd","bufBadge","toastBar","remoteBar"].forEach(function(id){
+      var list = document.querySelectorAll("#" + id);
+      if (list && list.length > 1) {
+        for (var i = 1; i < list.length; i++) {
+          try { list[i].parentNode.removeChild(list[i]); } catch(e){}
+        }
+      }
+    });
+    var splashes = document.querySelectorAll("#splash");
+    for (var s = 0; s < splashes.length; s++) {
+      splashes[s].classList.add("hide");
+      splashes[s].style.display = "none";
+    }
+  } catch(e){}
+}
+async function boot(){
+  if (window.__AKIVRA_ABORT_BOOT) return;
+  window.__AKIVRA_BOOT_STARTED = true;
+  if (window.__AKIVRA_SET_SPLASH) window.__AKIVRA_SET_SPLASH("Инициализация Akivra TV v" + (window.AKIVRA_LOCAL_VER || "7.2.0") + "...");
+  registerTizenKeys();
+  applyProfileUi();
+  applyUiScale();
+  applyOledMode();
+  document.getElementById("engineBadge").textContent = IS_TIZEN ? "Samsung AVPlay" : "Web HLS/TS";
+  let loadedVia = "Cloudflare";
+  const cached = loadBootCache();
+  if (cached) {
+    DATA = normalizeCatalog({ channels: cached.channels, categories: cached.categories, epgNow: {}, epgPrograms: {}, reserveMap: cached.reserveMap || {}, uiPrefs: cached.uiPrefs || null });
+    loadedVia = "Мгновенный кэш";
+    applyFilter();
+    renderCategories();
+    renderRecents();
+    renderChannels();
+    cleanDuplicateOtaDom(); setTimeout(cleanDuplicateOtaDom, 300); setTimeout(cleanDuplicateOtaDom, 1200); setTimeout(cleanDuplicateOtaDom, 3000);
+    showToast("⚡ Akivra TV v" + (window.AKIVRA_LOCAL_VER || "7.2.0") + " (мгновенный старт): " + FILTERED.length + " каналов", "ok");
+    fetchLiveBootstrap().then(({ fresh, loadedVia: bgVia }) => {
+      var prevRes = DATA && DATA.reserveMap ? DATA.reserveMap : {};
+      fresh.reserveMap = mergeReserveMaps(fresh.reserveMap || {}, prevRes);
+      DATA = fresh;
+      applyFilter();
+      renderCategories();
+      renderRecents();
+      renderChannels();
+      if (PLAYING_CH) updateOsd();
+      if (bgVia === "Cloudflare") startAdaptiveRemoteLoop();
+    }).catch(()=>{});
+  } else {
+    try {
+      const res = await fetchLiveBootstrap();
+      DATA = res.fresh;
+      loadedVia = res.loadedVia;
+    } catch(e2) {
+      document.getElementById("splashMsg").textContent = "Ошибка сети (" + (e2 && e2.message ? e2.message : String(e2)) + "). Повтор через 5 сек...";
+      setTimeout(boot, 5000);
+      return;
+    }
+    applyFilter();
+    renderCategories();
+    renderRecents();
+    renderChannels();
+    cleanDuplicateOtaDom(); setTimeout(cleanDuplicateOtaDom, 300); setTimeout(cleanDuplicateOtaDom, 1200); setTimeout(cleanDuplicateOtaDom, 3000);
+    showToast("📺 Akivra TV v" + (window.AKIVRA_LOCAL_VER || "7.2.0") + " (" + loadedVia + "): " + FILTERED.length + " каналов", "ok");
+  }
+  try { if (!localStorage.getItem("akivra_welcome_v6_seen")) openWelcomeModal(); } catch(e){}
+  if (loadedVia === "Cloudflare") startAdaptiveRemoteLoop();
+  resolveBestProxyBase().then(() => connectLocalSseRemote()).catch(()=>{});
+  try {
+    const qCh = new URLSearchParams(location.search).get("ch")
+      || (location.hash.startsWith("#ch=") ? decodeURIComponent(location.hash.slice(4)) : "");
+    const targetName = qCh || localStorage.getItem("akivra_last_ch") || "";
+    if (targetName && !PLAYING_CH) {
+      const tk = canonKey(targetName);
+      const found = DATA.channels.find(c => c.group !== "🛡 Резерв" && canonKey(c.name) === tk)
+        || DATA.channels.find(c => c.name.toLowerCase().includes(targetName.toLowerCase()));
+      if (found) startChannel(found, 0, "");
+    }
+  } catch(e){}
+
+  // Фоновая подгрузка и умное слияние резервных серверов (с передачей ключа ТВ для приватных зеркал)
+  (async()=>{
+    try {
+      const pKey = getTvAuthKey();
+      const useCf = (loadedVia === "Cloudflare" || loadedVia === "Мгновенный кэш");
+      const rUrl = useCf
+        ? (API_BASE + "/api/tv/reserves" + (pKey ? ("?k=" + encodeURIComponent(pKey)) : ""))
+        : (GH_RAW + "reserve_pool.json");
+      const rr = await fetch(rUrl, useCf ? { headers: tvAuthHeaders() } : {});
+      if (rr && rr.ok) {
+        const rawRp = await rr.json();
+        DATA.reserveMap = mergeReserveMaps(DATA.reserveMap || {}, rawRp || {});
+        renderChannels();
+      }
+    } catch(e){}
+  })();
+}
+boot();
+
+  /* Export UI callbacks to window without polluting global const/let lexical scope */
+  window.askAiExplain = askAiExplain;
+  window.autoFailover = autoFailover;
+  window.clearSearch = clearSearch;
+  window.clickChannel = clickChannel;
+  window.closeDvrModal = closeDvrModal;
+  window.closeGuideModal = closeGuideModal;
+  window.closePairModal = closePairModal;
+  window.closePinModal = closePinModal;
+  window.closeSubModal = closeSubModal;
+  window.closeWelcomeModal = closeWelcomeModal;
+  window.confirmSub = confirmSub;
+  window.cycleAspect = cycleAspect;
+  window.cycleAudioTrack = cycleAudioTrack;
+  window.cycleSleep = cycleSleep;
+  window.cycleSubtitleTrack = cycleSubtitleTrack;
+  window.deleteDvrById = deleteDvrById;
+  window.jumpToFavs = jumpToFavs;
+  window.onSearchInput = onSearchInput;
+  window.onSearchKeyDown = onSearchKeyDown;
+  window.onStageClick = onStageClick;
+  window.openAiPicksMenu = openAiPicksMenu;
+  window.openArchiveMenu = openArchiveMenu;
+  window.openGuideModal = openGuideModal;
+  window.openMirrorsMenu = openMirrorsMenu;
+  window.pickCat = pickCat;
+  window.playByName = playByName;
+  window.playDvrUrl = playDvrUrl;
+  window.renderCategories = renderCategories;
+  window.renderChannels = renderChannels;
+  window.restartCurrentProgram = restartCurrentProgram;
+  window.resumeFromStop = resumeFromStop;
+  window.seekVodSec = seekVodSec;
+  window.selectGuideRow = selectGuideRow;
+  window.setBrowserOpen = setBrowserOpen;
+  window.shiftArchiveSec = shiftArchiveSec;
+  window.showOsd = showOsd;
+  window.stopDvrById = stopDvrById;
+  window.toggleAudioFixMode = toggleAudioFixMode;
+  window.toggleBrowserFullscreen = toggleBrowserFullscreen;
+  window.toggleDiagHud = toggleDiagHud;
+  window.toggleDvrRecord = toggleDvrRecord;
+  window.toggleMute = toggleMute;
+  window.togglePause = togglePause;
+  window.togglePipMode = togglePipMode;
+  window.zapChannel = zapChannel;
+  window.zapPrevChannel = zapPrevChannel;
+  window.__akivraHasPlaying = function(){ return Boolean(PLAYING_CH); };
+  window.__AKIVRA_APP_VER = "7.2.0";
+  window.__AKIVRA_BOOT_OK = true;
+})();
+</script>
+</body>
+</html>

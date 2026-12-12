@@ -1,0 +1,415 @@
+{
+  "limits": {
+    "max_sources": 64,
+    "max_candidates": 15000,
+    "max_expand_fetches": 200,
+    "expand_concurrency": 16,
+    "max_probes": 800,
+    "probe_concurrency": 24,
+    "min_score": 55,
+    "max_mirrors_per_key": 8,
+    "max_mirrors_per_host": 2,
+    "max_channels_per_playlist": 400,
+    "circuit_breaker_ratio": 0.6,
+    "ffprobe_timeout_sec": 6,
+    "anti_stub_check": true,
+    "reject_vod_endlist": true
+  },
+  "sources": [
+    {
+      "id": "iptv-org-ru",
+      "type": "raw_m3u",
+      "group": "core",
+      "enabled": true,
+      "trust": 5,
+      "url": "https://iptv-org.github.io/iptv/countries/ru.m3u"
+    },
+    {
+      "id": "free-tv-ru",
+      "type": "raw_m3u",
+      "group": "core",
+      "enabled": true,
+      "trust": 5,
+      "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_russia.m3u8"
+    },
+    {
+      "id": "iptv-org-rus-lang",
+      "type": "raw_m3u",
+      "group": "core",
+      "enabled": true,
+      "trust": 5,
+      "url": "https://iptv-org.github.io/iptv/languages/rus.m3u"
+    },
+    {
+      "id": "iptv-org-by",
+      "type": "raw_m3u",
+      "group": "core",
+      "enabled": true,
+      "trust": 4,
+      "url": "https://iptv-org.github.io/iptv/countries/by.m3u"
+    },
+    {
+      "id": "iptv-org-kz",
+      "type": "raw_m3u",
+      "group": "core",
+      "enabled": true,
+      "trust": 4,
+      "url": "https://iptv-org.github.io/iptv/countries/kz.m3u"
+    },
+    {
+      "id": "iptv-org-am",
+      "type": "raw_m3u",
+      "group": "core",
+      "enabled": true,
+      "trust": 3,
+      "url": "https://iptv-org.github.io/iptv/countries/am.m3u"
+    },
+    {
+      "id": "iptv-org-ge",
+      "type": "raw_m3u",
+      "group": "core",
+      "enabled": true,
+      "trust": 3,
+      "url": "https://iptv-org.github.io/iptv/countries/ge.m3u"
+    },
+    {
+      "id": "iptv-org-uz",
+      "type": "raw_m3u",
+      "group": "core",
+      "enabled": true,
+      "trust": 3,
+      "url": "https://iptv-org.github.io/iptv/countries/uz.m3u"
+    },
+    {
+      "id": "free-tv-by",
+      "type": "raw_m3u",
+      "group": "core",
+      "enabled": true,
+      "trust": 4,
+      "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_belarus.m3u8"
+    },
+    {
+      "id": "free-tv-kz",
+      "type": "raw_m3u",
+      "group": "core",
+      "enabled": true,
+      "trust": 4,
+      "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_kazakhstan.m3u8"
+    },
+    {
+      "id": "iptv-org-cat-movies",
+      "type": "raw_m3u",
+      "group": "core",
+      "enabled": true,
+      "trust": 4,
+      "url": "https://iptv-org.github.io/iptv/categories/movies.m3u"
+    },
+    {
+      "id": "iptv-org-cat-sports",
+      "type": "raw_m3u",
+      "group": "core",
+      "enabled": true,
+      "trust": 4,
+      "url": "https://iptv-org.github.io/iptv/categories/sports.m3u"
+    },
+    {
+      "id": "iptv-org-cat-doc",
+      "type": "raw_m3u",
+      "group": "core",
+      "enabled": true,
+      "trust": 4,
+      "url": "https://iptv-org.github.io/iptv/categories/documentary.m3u"
+    },
+    {
+      "id": "iptv-org-cat-kids",
+      "type": "raw_m3u",
+      "group": "core",
+      "enabled": true,
+      "trust": 4,
+      "url": "https://iptv-org.github.io/iptv/categories/kids.m3u"
+    },
+    {
+      "id": "iptv-org-cat-music",
+      "type": "raw_m3u",
+      "group": "core",
+      "enabled": true,
+      "trust": 4,
+      "url": "https://iptv-org.github.io/iptv/categories/music.m3u"
+    },
+    {
+      "id": "forge-gh-repos-ru",
+      "type": "github_repos",
+      "group": "forges",
+      "enabled": true,
+      "trust": 4,
+      "max_age_days": 120,
+      "max_repos": 12,
+      "require": "cyrillic",
+      "query": "iptv russia m3u OR iptv ru playlist"
+    },
+    {
+      "id": "forge-gh-repos-free",
+      "type": "github_repos",
+      "group": "forges",
+      "enabled": true,
+      "trust": 4,
+      "max_age_days": 120,
+      "max_repos": 10,
+      "require": "cyrillic",
+      "query": "free tv russia m3u8 OR russian channels m3u"
+    },
+    {
+      "id": "forge-gitlab-ru",
+      "type": "gitlab_search",
+      "group": "forges",
+      "enabled": true,
+      "trust": 4,
+      "max_age_days": 180,
+      "max_repos": 10,
+      "require": "cyrillic",
+      "query": "iptv ru"
+    },
+    {
+      "id": "forge-gitlab-m3u",
+      "type": "gitlab_search",
+      "group": "forges",
+      "enabled": true,
+      "trust": 3,
+      "max_age_days": 180,
+      "max_repos": 10,
+      "require": "cyrillic",
+      "query": "iptv m3u"
+    },
+    {
+      "id": "forge-codeberg-iptv",
+      "type": "codeberg_search",
+      "group": "forges",
+      "enabled": true,
+      "trust": 4,
+      "max_age_days": 240,
+      "max_repos": 10,
+      "query": "iptv"
+    },
+    {
+      "id": "own-private-repo",
+      "type": "personal_repo",
+      "group": "core",
+      "enabled": false,
+      "trust": 9,
+      "visibility": "private",
+      "path": "playlists",
+      "repo": "Akvinosez/akivra-private-lists"
+    },
+    {
+      "id": "own-local-export",
+      "type": "personal_file",
+      "group": "seeds",
+      "enabled": false,
+      "trust": 9,
+      "visibility": "private",
+      "path": "C:/actions-runner/private_lists.m3u"
+    },
+    {
+      "id": "seed-000",
+      "type": "github_code",
+      "group": "seeds",
+      "enabled": true,
+      "trust": 4,
+      "max_age_days": 180,
+      "query": "(\"Удар\" OR \"Бокс ТВ\") \"#EXTM3U\" size:<350000",
+      "fallback_single": [
+        "Удар",
+        "Бокс ТВ"
+      ]
+    },
+    {
+      "id": "seed-002",
+      "type": "github_code",
+      "group": "seeds",
+      "enabled": true,
+      "trust": 4,
+      "max_age_days": 180,
+      "query": "(\"Футбол\" OR \"Авто Плюс\") \"#EXTM3U\" size:<350000",
+      "fallback_single": [
+        "Футбол",
+        "Авто Плюс"
+      ]
+    },
+    {
+      "id": "seed-004",
+      "type": "github_code",
+      "group": "seeds",
+      "enabled": true,
+      "trust": 4,
+      "max_age_days": 180,
+      "query": "(\"Драйв\" OR \"Конный мир\") \"#EXTM3U\" size:<350000",
+      "fallback_single": [
+        "Драйв",
+        "Конный мир"
+      ]
+    },
+    {
+      "id": "seed-006",
+      "type": "github_code",
+      "group": "seeds",
+      "enabled": true,
+      "trust": 4,
+      "max_age_days": 180,
+      "query": "(\"Моя планета\" OR \"Наука 2.0\") \"#EXTM3U\" size:<350000",
+      "fallback_single": [
+        "Моя планета",
+        "Наука 2.0"
+      ]
+    },
+    {
+      "id": "seed-008",
+      "type": "github_code",
+      "group": "seeds",
+      "enabled": true,
+      "trust": 4,
+      "max_age_days": 180,
+      "query": "(\"Живая планета\" OR \"История\") \"#EXTM3U\" size:<350000",
+      "fallback_single": [
+        "Живая планета",
+        "История"
+      ]
+    },
+    {
+      "id": "seed-010",
+      "type": "github_code",
+      "group": "seeds",
+      "enabled": true,
+      "trust": 4,
+      "max_age_days": 180,
+      "query": "(\"Техно 24\" OR \"Т24\") \"#EXTM3U\" size:<350000",
+      "fallback_single": [
+        "Техно 24",
+        "Т24"
+      ]
+    },
+    {
+      "id": "seed-012",
+      "type": "github_code",
+      "group": "seeds",
+      "enabled": true,
+      "trust": 4,
+      "max_age_days": 180,
+      "query": "(\"Охота и рыбалка\" OR \"Дикий\") \"#EXTM3U\" size:<350000",
+      "fallback_single": [
+        "Охота и рыбалка",
+        "Дикий"
+      ]
+    },
+    {
+      "id": "seed-014",
+      "type": "github_code",
+      "group": "seeds",
+      "enabled": true,
+      "trust": 4,
+      "max_age_days": 180,
+      "query": "(\"Диалоги о рыбалке\" OR \"Приключения\") \"#EXTM3U\" size:<350000",
+      "fallback_single": [
+        "Диалоги о рыбалке",
+        "Приключения"
+      ]
+    },
+    {
+      "id": "seed-016",
+      "type": "github_code",
+      "group": "seeds",
+      "enabled": true,
+      "trust": 4,
+      "max_age_days": 180,
+      "query": "(\"Зоопарк\" OR \"В мире животных\") \"#EXTM3U\" size:<350000",
+      "fallback_single": [
+        "Зоопарк",
+        "В мире животных"
+      ]
+    },
+    {
+      "id": "seed-018",
+      "type": "github_code",
+      "group": "seeds",
+      "enabled": true,
+      "trust": 4,
+      "max_age_days": 180,
+      "query": "(\"Усадьба\" OR \"Бобёр\") \"#EXTM3U\" size:<350000",
+      "fallback_single": [
+        "Усадьба",
+        "Бобёр"
+      ]
+    },
+    {
+      "id": "seed-020",
+      "type": "github_code",
+      "group": "seeds",
+      "enabled": true,
+      "trust": 4,
+      "max_age_days": 180,
+      "query": "(\"Еда\" OR \"Кухня ТВ\") \"#EXTM3U\" size:<350000",
+      "fallback_single": [
+        "Еда",
+        "Кухня ТВ"
+      ]
+    },
+    {
+      "id": "seed-022",
+      "type": "github_code",
+      "group": "seeds",
+      "enabled": true,
+      "trust": 4,
+      "max_age_days": 180,
+      "query": "(\"Телекафе\" OR \"viju Explore\") \"#EXTM3U\" size:<350000",
+      "fallback_single": [
+        "Телекафе",
+        "viju Explore"
+      ]
+    },
+    {
+      "id": "seed-024",
+      "type": "github_code",
+      "group": "seeds",
+      "enabled": true,
+      "trust": 4,
+      "max_age_days": 180,
+      "query": "(\"viju History\" OR \"viju Nature\") \"#EXTM3U\" size:<350000",
+      "fallback_single": [
+        "viju History",
+        "viju Nature"
+      ]
+    },
+    {
+      "id": "seed-026",
+      "type": "github_code",
+      "group": "seeds",
+      "enabled": true,
+      "trust": 4,
+      "max_age_days": 180,
+      "query": "(\"National Geographic\" OR \"Discovery Channel\") \"#EXTM3U\" size:<350000",
+      "fallback_single": [
+        "National Geographic",
+        "Discovery Channel"
+      ]
+    },
+    {
+      "id": "seed-tvgid-ru",
+      "type": "github_code",
+      "group": "seeds",
+      "enabled": true,
+      "trust": 5,
+      "max_age_days": 240,
+      "require": "tvg_id_ru",
+      "query": "\"tvg-id\" \"#EXTM3U\" size:<350000"
+    },
+    {
+      "id": "seed-catchup-ru",
+      "type": "github_code",
+      "group": "seeds",
+      "enabled": true,
+      "trust": 5,
+      "max_age_days": 180,
+      "require": "cyrillic",
+      "query": "(\"catchup=\" OR \"tvg-rec=\") \"#EXTM3U\" size:<350000"
+    }
+  ]
+}

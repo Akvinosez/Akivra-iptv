@@ -1,0 +1,78 @@
+{
+  "limits": {
+    "max_sources": 40,
+    "max_candidates": 6000,
+    "max_expand_fetches": 120,
+    "expand_concurrency": 12,
+    "max_probes": 300,
+    "probe_concurrency": 16,
+    "min_score": 55,
+    "max_mirrors_per_key": 6,
+    "max_mirrors_per_host": 2,
+    "max_channels_per_playlist": 80,
+    "circuit_breaker_ratio": 0.6,
+    "ffprobe_timeout_sec": 6,
+    "anti_stub_check": true
+  },
+  "sources": [
+    {
+      "id": "iptv-org-ru",
+      "type": "raw_m3u",
+      "group": "core",
+      "enabled": true,
+      "trust": 5,
+      "url": "https://iptv-org.github.io/iptv/countries/ru.m3u"
+    },
+    {
+      "id": "free-tv-ru",
+      "type": "raw_m3u",
+      "group": "core",
+      "enabled": true,
+      "trust": 5,
+      "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_russia.m3u8"
+    },
+    {
+      "id": "iptv-org-rus-lang",
+      "type": "raw_m3u",
+      "group": "core",
+      "enabled": true,
+      "trust": 5,
+      "url": "https://iptv-org.github.io/iptv/languages/rus.m3u"
+    },
+    {
+      "id": "iptv-org-by",
+      "type": "raw_m3u",
+      "group": "core",
+      "enabled": true,
+      "trust": 4,
+      "url": "https://iptv-org.github.io/iptv/countries/by.m3u"
+    },
+    {
+      "id": "iptv-org-kz",
+      "type": "raw_m3u",
+      "group": "core",
+      "enabled": true,
+      "trust": 4,
+      "url": "https://iptv-org.github.io/iptv/countries/kz.m3u"
+    },
+    {
+      "id": "own-private-repo",
+      "type": "personal_repo",
+      "group": "core",
+      "enabled": false,
+      "trust": 9,
+      "visibility": "private",
+      "path": "playlists",
+      "repo": "Akvinosez/akivra-private-lists"
+    },
+    {
+      "id": "own-local-export",
+      "type": "personal_file",
+      "group": "seeds",
+      "enabled": false,
+      "trust": 9,
+      "visibility": "private",
+      "path": "C:/actions-runner/private_lists.m3u"
+    }
+  ]
+}
