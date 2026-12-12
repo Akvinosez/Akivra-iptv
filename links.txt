@@ -1044,3 +1044,4 @@ https://gist.github.com/vilumets/6df393ef3e3a16d757e32d70f6df8234/raw
 https://gist.githubusercontent.com/chimex290/4b132c4c1f8f84f8e1233447a9081245/raw/500446751834ffe4be220fdf423e1f6616b9ef1c/Movies_playlist.m3u
 https://raw.githubusercontent.com/Metruee/IPTV4self/main/output/cn.m3u
 https://raw.githubusercontent.com/Metruee/IPTV4self/main/output/iptv.m3u
+https://gist.githubusercontent.com/Sk2025365/b10df213b4ec461695a5814f19c88250/raw/456bef4de954953b1f7a79b8527bf812f7fe3103/mv.m3u
