@@ -1,0 +1,122 @@
+name: Akivra Discovery MAX v4
+
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Тестовый прогон (не коммитить и не пушить в KV)"
+        type: boolean
+        default: true
+      group:
+        description: "Группа источников (all / core / forges / seeds)"
+        type: choice
+        default: "all"
+        options:
+          - all
+          - core
+          - forges
+          - seeds
+      use_samara_runner:
+        description: "Запустить на домашнем мини-ПК в Самаре (self-hosted, samara)"
+        type: boolean
+        default: false
+
+concurrency:
+  group: akivra-discovery
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  discover:
+    runs-on: ${{ inputs.use_samara_runner && fromJSON('["self-hosted", "samara"]') || 'ubuntu-latest' }}
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Ensure FFmpeg/FFprobe on Linux cloud runner
+        if: runner.os == 'Linux'
+        run: |
+          if ! command -v ffprobe >/dev/null 2>&1; then
+            sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          fi
+
+      - name: Restore discovery state
+        uses: actions/cache@v4
+        with:
+          path: discovery/state
+          key: discovery-state-${{ runner.os }}-${{ github.run_id }}
+          restore-keys: |
+            discovery-state-${{ runner.os }}-
+            discovery-state-
+
+      - name: Run Discovery unit tests
+        run: python -m unittest discover -s discovery -p "test_*.py" -v
+
+      - name: Pull TV telemetry (dead + alive)
+        env:
+          TG_BOT_TOKEN: ${{ secrets.TG_BOT_TOKEN }}
+        run: python discovery/pull_telemetry.py
+        continue-on-error: true
+
+      - name: Rotate Russian seed queries
+        run: python discovery/gen_queries.py
+
+      - name: Collect open sources (Catalogs + GitHub + GitLab + Codeberg)
+        env:
+          GH_PAT_DISCOVERY: ${{ secrets.GH_PAT_DISCOVERY }}
+          DISCOVERY_GROUP: ${{ inputs.group || 'all' }}
+        run: python discovery/collect.py
+
+      - name: Extract, Expand, Normalize, Validate
+        run: |
+          python discovery/extract.py
+          python discovery/expand.py
+          python discovery/normalize.py
+          python discovery/validate.py
+
+      - name: Build pools, Extra M3U + Circuit Breaker
+        env:
+          TG_BOT_TOKEN: ${{ secrets.TG_BOT_TOKEN }}
+          TG_CHAT_ID: ${{ secrets.TG_CHAT_ID }}
+        run: python discovery/build.py
+
+      - name: Push private pool & new channels to KV
+        if: inputs.dry_run != true
+        env:
+          TG_BOT_TOKEN: ${{ secrets.TG_BOT_TOKEN }}
+        run: python discovery/push_private.py
+
+      - name: Commit public reserve_pool.json & discovered extra M3U
+        if: inputs.dry_run != true
+        run: |
+          git config user.name "akivra-discovery"
+          git config user.email "bot@users.noreply.github.com"
+          git add reserve_pool.json discovery_report.json
+          if [ -f public_discovered_extra.m3u ]; then
+            git add public_discovered_extra.m3u
+          fi
+          if ! git diff --cached --quiet; then
+            git commit -m "discovery: refresh reserve_pool.json & public_discovered_extra.m3u"
+            git pull --rebase --autostash origin main || true
+            git push
+          fi
+
+      - name: Redact public artifacts
+        if: always()
+        run: python discovery/redact.py
+
+      - name: Upload public artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: discovery-public
+          path: discovery/artifact
+          retention-days: 3
