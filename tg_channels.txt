@@ -3,8 +3,9 @@
 iptv270
 iptv_playlist_24_7
 IPTV_VIPdz
-iptv_aggregator
+tvBrezGranic
 strimkitop
+iptv_aggregator
 free_tv_update
 IPTV_ANIMETOMOVIE_RU
 akivra_iptv_bot
@@ -14,6 +15,7 @@ iptv_aggregator_bot
 iptv_m3u_playlist
 leomatchbot
 loopuh_kakoyta
+N1anonchat_bot
 online_sport_tv
 OttPlayerTvBot
 samaraznakomstvoo

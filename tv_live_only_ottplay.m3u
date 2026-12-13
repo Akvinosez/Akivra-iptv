@@ -180,6 +180,9 @@ http://88.212.15.50/live/test_disney_junior/playlist.m3u8
 https://social.tvp.pp.ru/public-playlist/q3sndMn4jxOpMXOiAx_OauuobFGwrYWiWO9SGtLt7nI/3988.m3u8
 #EXTINF:0 group-title="Детские и мультфильмы" tvg-logo="https://pic.rtbcdn.ru/user/3c/0b/3c0babf7d93dab49051fd17c08b634b1.jpg?size=s" tvg-name="Анимач",Анимач
 https://bl.rutube.ru/livestream/b3019a8983105f5e33f038246f860c32/index.m3u8?s=jXdYsBZsvuYTEB_LH1zrYA&e=2090766555&scheme=https
+#EXTINF:-1 group-title="Детские и мультфильмы" tvg-name="Ключайка",Ключайка
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.0
+https://bl.rutube.ru/livestream/ed497bdb28846536f3928849f8f7e469/index.m3u8?s=UAWcLzKcj-C-G5UY5TNmyQ&e=2069889347&scheme=https
 #EXTINF:0 group-title="Детские и мультфильмы" tvg-logo="https://pic.rtbcdn.ru/video/2026-11-12/e5/1a/e51a530646961cedc666380276b3e6d3.jpg?width=500" tvg-name="РЕТРО АНИМЕ",РЕТРО АНИМЕ
 https://bl.rutube.ru/livestream/5cc3ad508ccf825b275c2815ba05d2f7/index.m3u8?s=yDFQpHfM6TUJZujmv5mu8g&e=2095679017&scheme=https
 #EXTINF:0 group-title="Детские и мультфильмы" tvg-name="Смайлик ТВ",Смайлик ТВ SD
@@ -371,6 +374,8 @@ https://30a-tv.com/feeds/720p/63.m3u8
 https://stream.nasatv.com.mk/hls/nasatv_live.m3u8
 #EXTINF:0 group-title="Развлекательные и юмор" tvg-name="Новогодние сваты",Новогодние сваты
 https://o7.anwap.be/ohls/xeTNu_Tc4heAlG9fVvUJgw/1710719103/Novogodnie_svaty-444_(anwap.org).m3u8
+#EXTINF:-1 group-title="Развлекательные и юмор" tvg-name="Продвижение",Продвижение
+http://prodvizhenie.bonus-tv.ru/cdn/prodvizhenie/playlist.m3u8
 #EXTINF:0 group-title="Развлекательные и юмор" tvg-id="no_epg_music" tvg-logo="https://i.postimg.cc/3Jg421y4/1.jpg" tvg-name="ТВ ШАНС 1",ТВ ШАНС 1
 https://autopilot.catcast.tv/content/41648/index.m3u8
 #EXTINF:0 group-title="Развлекательные и юмор" tvg-id="tvoetv-humor" tvg-logo="https://epg.iptvx.one/picons/tvoetv-humor.png" tvg-name="ТВОЁ ТВ Юмор",ТВОЁ ТВ Юмор
@@ -387,6 +392,11 @@ https://bl.rutube.ru/livestream/5c9327074e25ca86f3111d4085cbbb65/index.m3u8?e=20
 http://live-uvelirochka.cdnvideo.ru/uvelirochka/uvelirochka_720p3/playlist.m3u8
 #EXTINF:0 group-title="Региональные РФ" tvg-name="Брянская Губерния",Брянская Губерния HD
 http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/20132/index.m3u8
+#EXTINF:0 tvg-rec="0" group-title="Региональные РФ" tvg-name="Евразия HD (Орск)",Евразия HD (Орск)
+#EXTGRP:другие
+https://infochh.trkeurasia.ru/hlsinfoch/infochhd.m3u8
+#EXTINF:-1 group-title="Региональные РФ" tvg-logo="https://logotype.download/tv/12186.png" tvg-name="ТРК 555",ТРК 555 HD
+http://trk555.tv:8888/live
 #EXTINF:0 group-title="Региональные РФ" tvg-name="Губерния 33",Губерния 33
 https://bl.rutube.ru/livestream/52a1592710d8803b0570bfef9d2fbeff/index.m3u8?s=iDliiWDqRSKFWqt7Lm9INQ&e=2081939596&scheme=https
 #EXTINF:-1 group-title="Региональные РФ" tvg-logo="https://i.postimg.cc/L8X5NW5Z/unnamed.jpg" tvg-name="Тивиком",Тивиком
@@ -419,11 +429,6 @@ https://marionetka.com/get/ironiya-sudqby-ili-s-legkim-parom-?original
 https://marionetka.com/get/kommunalka?original
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-name="Хроника «Ада»",Хроника «Ада»
 https://marionetka.com/get/hronika-ada?original
-#EXTINF:0 tvg-rec="0" group-title="Другие русские" tvg-name="Евразия HD (Орск)",Евразия HD (Орск)
-#EXTGRP:другие
-https://infochh.trkeurasia.ru/hlsinfoch/infochhd.m3u8
-#EXTINF:-1 group-title="Другие русские" tvg-logo="https://logotype.download/tv/12186.png" tvg-name="ТРК 555",ТРК 555 HD
-http://trk555.tv:8888/live
 #EXTINF:0 group-title="Другие русские" tvg-name="2M Monde Марокко",2M Monde Марокко
 https://d2qh3gh0k5vp3v.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-n6pess5lwbghr/2M_ES.m3u8
 #EXTINF:0 group-title="Другие русские" tvg-name="MA LIVE Нидерланды",MA LIVE Нидерланды
@@ -434,11 +439,6 @@ https://streaming01.divercom.be/notele_live/_definst_/direct.stream/playlist.m3u
 http://edge14.vedge.infomaniak.com/livecast/ik:telebielinguech/chunklist.m3u8
 #EXTINF:0 group-title="Другие русские" tvg-name="Австрия 4",Австрия 4
 http://stream1.panocloud.com/KlagenfurtNeuerPlatz/KlagenfurtNeuerPlatz.stream/playlist.m3u8
-#EXTINF:-1 group-title="Другие русские" tvg-name="Ключайка",Ключайка
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.0
-https://bl.rutube.ru/livestream/ed497bdb28846536f3928849f8f7e469/index.m3u8?s=UAWcLzKcj-C-G5UY5TNmyQ&e=2069889347&scheme=https
-#EXTINF:-1 group-title="Другие русские" tvg-name="Продвижение",Продвижение
-http://prodvizhenie.bonus-tv.ru/cdn/prodvizhenie/playlist.m3u8
 #EXTINF:0 tvg-rec="0" group-title="18+" tvg-name="BCU Charm",BCU Charm HD
 #EXTGRP:Взрослые
 http://aebd0e3f.akadatel.com/iptv/AYYSWWLWY9MHT9W4YNWLDZM4/18053/index.m3u8

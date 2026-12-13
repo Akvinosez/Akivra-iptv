@@ -253,6 +253,9 @@ http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/2004/index.m3u8
 #EXTINF:0 tvg-rec="7" group-title="Познавательные и природа" tvg-name="Дикая рыбалка",Дикая рыбалка HD
 #EXTGRP:Познавательные
 http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/2005/index.m3u8
+#EXTINF:0 tvg-rec="3" group-title="Познавательные и природа" tvg-name="Конгресс ТВ",Конгресс ТВ HD
+#EXTGRP:познавательные
+http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/2176/index.m3u8
 #EXTINF:0 group-title="Познавательные и природа" tvg-rec="7" catchup-days="7" tvg-name="Лапки Live",Лапки Live HD
 http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/2028/index.m3u8
 #EXTINF:0 group-title="Познавательные и природа" tvg-rec="7" catchup-days="7" tvg-name="Океан",Океан HD
@@ -307,6 +310,9 @@ http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/5037/index.m3u8
 http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/2112/index.m3u8
 #EXTINF:0 group-title="Познавательные и природа" tvg-rec="7" catchup-days="7" tvg-name="Моя стихия",Моя стихия
 http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/9221/index.m3u8
+#EXTINF:0 tvg-rec="7" group-title="Познавательные и природа" tvg-name="РЖД ТВ",РЖД ТВ
+#EXTGRP:другие
+http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/9118/index.m3u8
 #EXTINF:0 group-title="Познавательные и природа" tvg-rec="3" catchup-days="3" tvg-name="Т24",Т24
 http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/5047/index.m3u8
 #EXTINF:0 group-title="Познавательные и природа" tvg-rec="3" catchup-days="3" tvg-name="Тайна",Тайна
@@ -321,18 +327,12 @@ http://rumis.akadatel.com/iptv/DW7LVT93YXVUAB/9328/index.m3u8
 #EXTINF:0 tvg-rec="3" group-title="Развлекательные и юмор" tvg-name="Точка ТВ",Точка ТВ
 #EXTGRP:Общие
 http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/2053/index.m3u8
-#EXTINF:0 tvg-rec="3" group-title="Другие русские" tvg-name="Конгресс ТВ",Конгресс ТВ HD
-#EXTGRP:познавательные
-http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/2176/index.m3u8
-#EXTINF:0 tvg-rec="7" group-title="Другие русские" tvg-name="Грозный",Грозный
+#EXTINF:0 tvg-rec="7" group-title="Региональные РФ" tvg-name="Грозный",Грозный
 #EXTGRP:другие
 http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/855/index.m3u8
 #EXTINF:0 tvg-rec="3" group-title="Другие русские" tvg-name="Пёс и Ко",Пёс и Ко
 #EXTGRP:познавательные
 http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/2123/index.m3u8
-#EXTINF:0 tvg-rec="7" group-title="Другие русские" tvg-name="РЖД ТВ",РЖД ТВ
-#EXTGRP:другие
-http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/9118/index.m3u8
 #EXTINF:0 group-title="18+" tvg-rec="3" catchup-days="3" tvg-name="Penthouse Reality TV",Penthouse Reality TV FHD
 http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/5012/index.m3u8
 #EXTINF:0 group-title="18+" tvg-rec="3" catchup-days="3" tvg-name="Penthouse Gold",Penthouse Gold HD
