@@ -2,7 +2,6 @@
 # Можно вручную дописать любой @username или ID закрытого чата по одному на строку
 iptv270
 iptv_playlist_24_7
-online_sport_tv
 IPTV_VIPdz
 iptv_aggregator
 free_tv_update
@@ -14,6 +13,7 @@ iptv_aggregator_bot
 iptv_m3u_playlist
 leomatchbot
 loopuh_kakoyta
+online_sport_tv
 OttPlayerTvBot
 samaraznakomstvoo
 skysmart_ans_bot

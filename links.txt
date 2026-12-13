@@ -1045,3 +1045,4 @@ https://gist.githubusercontent.com/chimex290/4b132c4c1f8f84f8e1233447a9081245/ra
 https://raw.githubusercontent.com/Metruee/IPTV4self/main/output/cn.m3u
 https://raw.githubusercontent.com/Metruee/IPTV4self/main/output/iptv.m3u
 https://gist.githubusercontent.com/Sk2025365/b10df213b4ec461695a5814f19c88250/raw/456bef4de954953b1f7a79b8527bf812f7fe3103/mv.m3u
+https://teleonline.github.io/listas/tv.m3u8
