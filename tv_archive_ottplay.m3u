@@ -43,6 +43,9 @@ http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/125/index.m3u8
 #EXTINF:0 tvg-rec="7" group-title="Кино и сериалы" tvg-name="Кинокомедия",Кинокомедия
 #EXTGRP:кино
 http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/145/index.m3u8
+#EXTINF:0 tvg-rec="7" group-title="Кино и сериалы" tvg-name="Киносерия",Киносерия
+#EXTGRP:кино
+http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/148/index.m3u8
 #EXTINF:0 tvg-rec="7" group-title="Кино и сериалы" tvg-name="Наше Новое Кино",Наше Новое Кино
 #EXTGRP:кино
 http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/517/index.m3u8
@@ -73,10 +76,22 @@ http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/229/index.m3u8
 #EXTINF:0 tvg-rec="7" group-title="Кино и сериалы" tvg-name="Amedia 2",Amedia 2 HD
 #EXTGRP:HD
 http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/2046/index.m3u8
+#EXTINF:0 tvg-rec="7" group-title="Кино и сериалы" tvg-name="НСТ",НСТ
+#EXTGRP:кино
+http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/726/index.m3u8
+#EXTINF:0 tvg-rec="3" group-title="Кино и сериалы" tvg-name="Премиальное",Премиальное FHD
+#EXTGRP:HD Orig
+http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/2410/index.m3u8
 #EXTINF:0 group-title="Кино и сериалы" tvg-rec="7" catchup-days="7" tvg-name="PG РуКино",PG РуКино HD
 http://6blz5c3f.virelloso.top/iptv/BL23R8K282QAY4D2U49CYBDW/11096/index.m3u8
+#EXTINF:0 tvg-rec="7" group-title="Кино и сериалы" tvg-name="Душевное",Душевное HD
+#EXTGRP:HD
+http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/914/index.m3u8
 #EXTINF:0 group-title="Кино и сериалы" tvg-rec="7" catchup-days="7" tvg-name="Капитан Фантастика",Капитан Фантастика HD orig
 http://6blz5c3f.virelloso.top/iptv/BL23R8K282QAY4D2U49CYBDW/9196/index.m3u8
+#EXTINF:0 tvg-rec="3" group-title="Кино и сериалы" tvg-name="Киноужас",Киноужас HD
+#EXTGRP:HD
+http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/2056/index.m3u8
 #EXTINF:0 tvg-rec="7" group-title="Кино и сериалы" tvg-name="Комедийное",Комедийное HD
 #EXTGRP:HD
 http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/912/index.m3u8
@@ -85,9 +100,18 @@ http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/912/index.m3u8
 http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/2034/index.m3u8
 #EXTINF:0 group-title="Кино и сериалы" tvg-rec="3" catchup-days="3" tvg-name="Наш Кинопоказ",Наш Кинопоказ HD
 http://rumis.akadatel.com/iptv/DW7LVT93YXVUAB/2434/index.m3u8
+#EXTINF:0 tvg-rec="7" group-title="Кино и сериалы" tvg-name="Остросюжетное",Остросюжетное HD
+#EXTGRP:HD
+http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/904/index.m3u8
+#EXTINF:0 tvg-rec="3" group-title="Кино и сериалы" tvg-name="Романтичное",Романтичное HD
+#EXTGRP:Кино
+http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/5053/index.m3u8
 #EXTINF:0 tvg-rec="3" group-title="Кино и сериалы" tvg-name="Советская киноклассика",Советская киноклассика HD
 #EXTGRP:Кино
 http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/2146/index.m3u8
+#EXTINF:0 tvg-rec="3" group-title="Кино и сериалы" tvg-name="Шокирующее",Шокирующее HD
+#EXTGRP:HD
+http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/6299/index.m3u8
 #EXTINF:0 group-title="Кино и сериалы" tvg-rec="3" catchup-days="3" tvg-name="VHS-ка",VHS-ка
 http://6blz5c3f.virelloso.top/iptv/BL23R8K282QAY4D2U49CYBDW/5006/index.m3u8
 #EXTINF:0 tvg-rec="7" group-title="Кино и сериалы" tvg-name="Индийское Кино",Индийское Кино
@@ -101,8 +125,14 @@ http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/550/index.m3u8
 #EXTINF:0 tvg-rec="7" group-title="Кино и сериалы" tvg-name="Любимое Кино",Любимое Кино
 #EXTGRP:кино
 http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/722/index.m3u8
+#EXTINF:0 tvg-rec="7" group-title="Кино и сериалы" tvg-name="Ностальгия",Ностальгия
+#EXTGRP:Общие
+http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/102/index.m3u8
 #EXTINF:0 group-title="Кино и сериалы" tvg-rec="7" catchup-days="7" tvg-name="НТВ СТИЛЬ",НТВ СТИЛЬ
 http://dtfcw0dz.vexiumis.top/iptv/QL63XCPSAXD83XW54XEES2PB/745/index.m3u8
+#EXTINF:0 tvg-rec="7" group-title="Кино и сериалы" tvg-name="ТВ 21",ТВ 21 orig
+#EXTGRP:Кино
+http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/9130/index.m3u8
 #EXTINF:0 tvg-rec="7" group-title="Кино и сериалы" tvg-name="Феникс плюс Кино",Феникс плюс Кино
 #EXTGRP:Кино
 http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/2039/index.m3u8
@@ -152,6 +182,9 @@ http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/10057/index.m3u8
 http://rumis.akadatel.com/iptv/DW7LVT93YXVUAB/5050/index.m3u8
 #EXTINF:0 group-title="Спорт" tvg-rec="7" catchup-days="7" tvg-name="Матч! Планета",Матч! Планета SD
 http://rumis.akadatel.com/iptv/DW7LVT93YXVUAB/123/index.m3u8
+#EXTINF:0 tvg-rec="7" group-title="Спорт" tvg-name="Точка Отрыва",Точка Отрыва
+#EXTGRP:Познавательные
+http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/159/index.m3u8
 #EXTINF:0 group-title="Новости" tvg-rec="7" catchup-days="7" tvg-name="Euronews Россия",Euronews Россия
 http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/828/index.m3u8
 #EXTINF:0 tvg-rec="7" group-title="Новости" tvg-name="Дождь",Дождь
@@ -264,12 +297,24 @@ http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/2016/index.m3u8
 #EXTINF:0 tvg-rec="3" group-title="Религиозные" tvg-name="Союзный",Союзный
 #EXTGRP:Беларусь | Беларускія
 http://magnum.amazzin.pw/iptv/5BX4BGWT6LV8LN/5062/index.m3u8
+#EXTINF:0 tvg-rec="7" group-title="Познавательные и природа" tvg-name="RTG",RTG HD
+#EXTGRP:HD
+http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/210/index.m3u8
 #EXTINF:0 tvg-rec="7" group-title="Познавательные и природа" tvg-name="Большая Азия",Большая Азия HD
 #EXTGRP:HD
 http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/2009/index.m3u8
+#EXTINF:0 tvg-rec="3" group-title="Познавательные и природа" tvg-name="В мире животных",В мире животных HD
+#EXTGRP:Познавательные
+http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/2089/index.m3u8
+#EXTINF:0 tvg-rec="3" group-title="Познавательные и природа" tvg-name="Глазами Туриста",Глазами Туриста HD
+#EXTGRP:Познавательные
+http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/2104/index.m3u8
 #EXTINF:0 tvg-rec="3" group-title="Познавательные и природа" tvg-name="Диалоги о рыбалке",Диалоги о рыбалке HD
 #EXTGRP:Познавательные
 http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/2394/index.m3u8
+#EXTINF:0 tvg-rec="7" group-title="Познавательные и природа" tvg-name="Дикая охота",Дикая охота HD
+#EXTGRP:Познавательные
+http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/2004/index.m3u8
 #EXTINF:0 tvg-rec="7" group-title="Познавательные и природа" tvg-name="Дикая рыбалка",Дикая рыбалка HD
 #EXTGRP:Познавательные
 http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/2005/index.m3u8
@@ -287,8 +332,14 @@ http://rumis.akadatel.com/iptv/DW7LVT93YXVUAB/703/index.m3u8
 http://l7yc3pim.alfalt.fun/iptv/N8XCZUBS8ZU8C6DXVU5MW58Z/917/index.m3u8
 #EXTINF:0 group-title="Познавательные и природа" tvg-rec="7" catchup-days="7" tvg-name="Первый вегетарианский",Первый вегетарианский HD
 http://l7yc3pim.alfalt.fun/iptv/N8XCZUBS8ZU8C6DXVU5MW58Z/833/index.m3u8
+#EXTINF:0 tvg-rec="7" group-title="Познавательные и природа" tvg-name="Первый космический",Первый космический HD
+#EXTGRP:Познавательные
+http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/908/index.m3u8
 #EXTINF:0 group-title="Познавательные и природа" tvg-rec="7" catchup-days="7" tvg-name="Поехали",Поехали HD
 http://l7yc3pim.alfalt.fun/iptv/N8XCZUBS8ZU8C6DXVU5MW58Z/135/index.m3u8
+#EXTINF:0 tvg-rec="7" group-title="Познавательные и природа" tvg-name="Приключения",Приключения HD
+#EXTGRP:Познавательные
+http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/920/index.m3u8
 #EXTINF:0 group-title="Познавательные и природа" tvg-rec="3" catchup-days="3" tvg-name="365 Дней",365 Дней
 http://rumis.akadatel.com/iptv/DW7LVT93YXVUAB/2040/index.m3u8
 #EXTINF:0 tvg-rec="3" group-title="Познавательные и природа" tvg-name="National Geographic",National Geographic orig
@@ -353,58 +404,7 @@ http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/702/index.m3u8
 #EXTINF:0 tvg-rec="7" group-title="Развлекательные и юмор" tvg-name="Суббота!",Суббота!
 #EXTGRP:развлекательные
 http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/826/index.m3u8
-#EXTINF:0 tvg-rec="3" group-title="Другие русские" tvg-name="Премиальное",Премиальное FHD
-#EXTGRP:HD Orig
-http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/2410/index.m3u8
-#EXTINF:0 tvg-rec="7" group-title="Другие русские" tvg-name="RTG",RTG HD
-#EXTGRP:HD
-http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/210/index.m3u8
-#EXTINF:0 tvg-rec="3" group-title="Другие русские" tvg-name="В мире животных",В мире животных HD
-#EXTGRP:Познавательные
-http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/2089/index.m3u8
-#EXTINF:0 tvg-rec="3" group-title="Другие русские" tvg-name="Глазами Туриста",Глазами Туриста HD
-#EXTGRP:Познавательные
-http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/2104/index.m3u8
-#EXTINF:0 tvg-rec="7" group-title="Другие русские" tvg-name="Дикая охота",Дикая охота HD
-#EXTGRP:Познавательные
-http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/2004/index.m3u8
-#EXTINF:0 tvg-rec="7" group-title="Другие русские" tvg-name="Душевное",Душевное HD
-#EXTGRP:HD
-http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/914/index.m3u8
-#EXTINF:0 tvg-rec="3" group-title="Другие русские" tvg-name="Киноужас",Киноужас HD
-#EXTGRP:HD
-http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/2056/index.m3u8
-#EXTINF:0 tvg-rec="7" group-title="Другие русские" tvg-name="Остросюжетное",Остросюжетное HD
-#EXTGRP:HD
-http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/904/index.m3u8
-#EXTINF:0 tvg-rec="7" group-title="Другие русские" tvg-name="Первый космический",Первый космический HD
-#EXTGRP:Познавательные
-http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/908/index.m3u8
-#EXTINF:0 tvg-rec="7" group-title="Другие русские" tvg-name="Приключения",Приключения HD
-#EXTGRP:Познавательные
-http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/920/index.m3u8
-#EXTINF:0 tvg-rec="3" group-title="Другие русские" tvg-name="Романтичное",Романтичное HD
-#EXTGRP:Кино
-http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/5053/index.m3u8
-#EXTINF:0 tvg-rec="3" group-title="Другие русские" tvg-name="Шокирующее",Шокирующее HD
-#EXTGRP:HD
-http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/6299/index.m3u8
-#EXTINF:0 tvg-rec="7" group-title="Другие русские" tvg-name="Киносерия",Киносерия
-#EXTGRP:кино
-http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/148/index.m3u8
-#EXTINF:0 tvg-rec="7" group-title="Другие русские" tvg-name="Ностальгия",Ностальгия
-#EXTGRP:Общие
-http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/102/index.m3u8
-#EXTINF:0 tvg-rec="7" group-title="Другие русские" tvg-name="НСТ",НСТ
-#EXTGRP:кино
-http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/726/index.m3u8
-#EXTINF:0 tvg-rec="7" group-title="Другие русские" tvg-name="ТВ 21",ТВ 21 orig
-#EXTGRP:Кино
-http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/9130/index.m3u8
-#EXTINF:0 tvg-rec="7" group-title="Другие русские" tvg-name="Точка Отрыва",Точка Отрыва
-#EXTGRP:Познавательные
-http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/159/index.m3u8
-#EXTINF:0 tvg-rec="3" group-title="Другие русские" tvg-name="Точка ТВ",Точка ТВ
+#EXTINF:0 tvg-rec="3" group-title="Развлекательные и юмор" tvg-name="Точка ТВ",Точка ТВ
 #EXTGRP:Общие
 http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/2053/index.m3u8
 #EXTINF:0 group-title="18+" tvg-rec="3" catchup-days="3" tvg-name="Penthouse Reality TV",Penthouse Reality TV FHD
