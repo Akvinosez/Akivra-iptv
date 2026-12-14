@@ -1,3 +1,4 @@
+https://raw.githubusercontent.com/DenisMF/iptv/main/iptvrch.m3u
 http://tvzen.ru/atv/ATVBOX.m3u8
 https://raw.githubusercontent.com/substanc1/iptv-russia/main/streams/ru.m3u
 https://substanc1.github.io/iptv-russia/streams/ru.m3u
@@ -870,20 +871,6 @@ https://ngrch.github.io/iptv/cartoons.m3u
 http://iptv-cheb.narod.ru/etherway101/etherway101http.m3u
 http://iptv-cheb.narod.ru/chebnet108/chebnet108http.m3u
 https://pastebin.com/raw/w1yLi8RG
-http://myott.top/stream/1VGPHYLZTH/87.m3u8
-http://myott.top/stream/1VGPHYLZTH/165.m3u8
-http://myott.top/stream/1VGPHYLZTH/89.m3u8
-http://myott.top/stream/1VGPHYLZTH/215.m3u8
-http://myott.top/stream/1VGPHYLZTH/88.m3u8
-https://hls.tv.3angels.ru/stream.m3u8
-https://sitv.ru/hls/s86.m3u8
-https://songtv.hls.iptvdc.com/web-russia/playlist.m3u8
-https://cdn-dvr.ntv.ru/5_minut_tishiny/index.m3u8
-https://stream8.cinerama.uz/1423/tracks-v1a1/mono.m3u8
-https://stream8.cinerama.uz/1407/tracks-v1a1/mono.m3u8
-https://stream8.cinerama.uz/1421/tracks-v1a1/mono.m3u8
-https://stream8.cinerama.uz/1413/tracks-v1a1/mono.m3u8
-https://apptrailers.itunes.apple.com/itunes-assets/PurpleVideo221/v4/f9/42/54/f9425468-ac6a-1d81-b671-dbe6e4be6f6f/P1554861001_default.m3u8
 https://pastebin.com/raw/aKEP8Rgh
 https://pastebin.com/raw/vaw6K4mq
 https://pastebin.com/raw/8PPJaZgi
@@ -1047,3 +1034,5 @@ https://raw.githubusercontent.com/Metruee/IPTV4self/main/output/cn.m3u
 https://raw.githubusercontent.com/Metruee/IPTV4self/main/output/iptv.m3u
 https://gist.githubusercontent.com/Sk2025365/b10df213b4ec461695a5814f19c88250/raw/456bef4de954953b1f7a79b8527bf812f7fe3103/mv.m3u
 https://teleonline.github.io/listas/tv.m3u8
+https://gist.github.com/francoisjacques/0ca384a294b9078e58b29c65fda730a9/raw
+https://www.dropbox.com/scl/fi/mcrfo25pqviw99u1gktuj/kinostreams.m3u8?rlkey=3zs8irzwsoc5x418ehr9ei0ry&st=nqer7kvi&dl=1

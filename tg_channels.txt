@@ -22,5 +22,6 @@ samaraznakomstvoo
 skysmart_ans_bot
 strbypass
 VPNprankbot
+VseTvPro
 whitenetvpn_bot
 znakomstwasamara
