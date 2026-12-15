@@ -1038,3 +1038,5 @@ https://gist.github.com/francoisjacques/0ca384a294b9078e58b29c65fda730a9/raw
 https://www.dropbox.com/scl/fi/mcrfo25pqviw99u1gktuj/kinostreams.m3u8?rlkey=3zs8irzwsoc5x418ehr9ei0ry&st=nqer7kvi&dl=1
 https://jmorahan.net/stuff/tibtv/playlist.m3u
 https://raw.githubusercontent.com/bdlivetv24/Bangladesh-BDIX-IPTV-M3U/main/live_tv.m3u
+https://raw.githubusercontent.com/l984-451/Rivulet/main/RivuletTests/Fixtures/M3U/edge_case_unicode.m3u
+https://raw.githubusercontent.com/l984-451/Rivulet/master/RivuletTests/Fixtures/M3U/edge_case_unicode.m3u
