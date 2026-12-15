@@ -1036,3 +1036,7 @@ https://raw.githubusercontent.com/l984-451/Rivulet/master/RivuletTests/Fixtures/
 https://gist.githubusercontent.com/projetoGolytics/8bdf7456a238026d1710ce878ed2c9b8/raw/3810682732266df5cd179bd42e2b2e9046f1bc89/OliPlay.m3u
 https://gist.githubusercontent.com/projetoGolytics/781d3b2ba5014499fa793fa09867753e/raw/c89670454662defd7a50b02b1ad1174beae3de13/Infantis.m3u
 https://pastebin.com/raw/HaMPTQna
+https://raw.githubusercontent.com/cicivi/jsyd-iptv/refs/heads/main/m3u/iptv.m3u8
+https://raw.githubusercontent.com/qiuhaotc/AnHuiLianTongIPTV/refs/heads/main/%E5%AE%89%E5%BE%BD%E8%81%94%E9%80%9AIPTV.m3u8
+https://github.com/qiuhaotc/AnHuiLianTongIPTV/releases/latest/download/IPTV.m3u8
+http://wwdazpro.top:8080/get.php?username=pro4261773174126&password=1f8655ba20e8&type=m3u_plus
