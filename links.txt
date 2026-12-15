@@ -185,18 +185,11 @@ https://m3u.su/d5
 https://m3u.su/dz
 https://m3u.su/ds
 https://m3u.su/dr
-https://m3u.su/so
-https://m3u.su/so2
-https://m3u.su/ss
 https://m3u.su/mult
-https://m3u.su/mus2
 https://m3u.su/mus3
 https://m3u.su/mus4
-https://m3u.su/cam
-https://m3u.su/cam2
 https://m3u.su/diz
 https://m3u.su/dic
-https://m3u.su/de-1
 https://m3u.su/de0
 https://m3u.su/de1
 https://m3u.su/de2
@@ -1040,3 +1033,6 @@ https://jmorahan.net/stuff/tibtv/playlist.m3u
 https://raw.githubusercontent.com/bdlivetv24/Bangladesh-BDIX-IPTV-M3U/main/live_tv.m3u
 https://raw.githubusercontent.com/l984-451/Rivulet/main/RivuletTests/Fixtures/M3U/edge_case_unicode.m3u
 https://raw.githubusercontent.com/l984-451/Rivulet/master/RivuletTests/Fixtures/M3U/edge_case_unicode.m3u
+https://gist.githubusercontent.com/projetoGolytics/8bdf7456a238026d1710ce878ed2c9b8/raw/3810682732266df5cd179bd42e2b2e9046f1bc89/OliPlay.m3u
+https://gist.githubusercontent.com/projetoGolytics/781d3b2ba5014499fa793fa09867753e/raw/c89670454662defd7a50b02b1ad1174beae3de13/Infantis.m3u
+https://pastebin.com/raw/HaMPTQna
