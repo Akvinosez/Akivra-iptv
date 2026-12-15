@@ -100,7 +100,7 @@
   "fails": 0
  },
  "https://iptv-org.github.io/iptv/countries/us.m3u": {
-  "ru": 85,
+  "ru": 84,
   "arch": 0,
   "fails": 0
  },
@@ -120,7 +120,7 @@
   "fails": 0
  },
  "https://iptv-org.github.io/iptv/languages/rus.m3u": {
-  "ru": 129,
+  "ru": 130,
   "arch": 0,
   "fails": 0
  },
@@ -305,7 +305,7 @@
   "fails": 0
  },
  "https://iptv-org.github.io/iptv/categories/entertainment.m3u": {
-  "ru": 61,
+  "ru": 64,
   "arch": 0,
   "fails": 0
  },
@@ -335,7 +335,7 @@
   "fails": 0
  },
  "https://iptv-org.github.io/iptv/categories/kids.m3u": {
-  "ru": 96,
+  "ru": 99,
   "arch": 0,
   "fails": 0
  },
@@ -360,7 +360,7 @@
   "fails": 0
  },
  "https://iptv-org.github.io/iptv/categories/movies.m3u": {
-  "ru": 124,
+  "ru": 126,
   "arch": 0,
   "fails": 0
  },
@@ -405,7 +405,7 @@
   "fails": 0
  },
  "https://iptv-org.github.io/iptv/regions/balkan.m3u": {
-  "ru": 67,
+  "ru": 72,
   "arch": 0,
   "fails": 0
  },
@@ -415,7 +415,7 @@
   "fails": 0
  },
  "https://iptv-org.github.io/iptv/regions/cis.m3u": {
-  "ru": 136,
+  "ru": 137,
   "arch": 0,
   "fails": 0
  },
@@ -425,17 +425,17 @@
   "fails": 0
  },
  "https://iptv-org.github.io/iptv/regions/asia.m3u": {
-  "ru": 184,
+  "ru": 194,
   "arch": 0,
   "fails": 0
  },
  "https://iptv-org.github.io/iptv/regions/eur.m3u": {
-  "ru": 317,
+  "ru": 323,
   "arch": 0,
   "fails": 0
  },
  "https://iptv-org.github.io/iptv/regions/eu.m3u": {
-  "ru": 182,
+  "ru": 188,
   "arch": 0,
   "fails": 0
  },
@@ -460,7 +460,7 @@
   "fails": 0
  },
  "https://iptv-org.github.io/iptv/regions/cee.m3u": {
-  "ru": 235,
+  "ru": 236,
   "arch": 0,
   "fails": 0
  },
@@ -570,7 +570,7 @@
   "fails": 0
  },
  "https://iptv-org.github.io/iptv/regions/ww.m3u": {
-  "ru": 571,
+  "ru": 593,
   "arch": 0,
   "fails": 0
  },
@@ -685,7 +685,7 @@
   "fails": 0
  },
  "https://romaxa55.github.io/world_ip_tv/output/index.m3u": {
-  "ru": 417,
+  "ru": 403,
   "arch": 0,
   "fails": 0
  },
@@ -720,11 +720,6 @@
   "fails": 1
  },
  "https://m3u.su/dic": {
-  "ru": 0,
-  "arch": 0,
-  "fails": 1
- },
- "https://m3u.su/de-1": {
   "ru": 0,
   "arch": 0,
   "fails": 1
@@ -1316,12 +1311,12 @@
  },
  "https://dearbulut.github.io/iptv/playlists/country/ru.m3u": {
   "ru": 104,
-  "arch": 2,
+  "arch": 1,
   "fails": 0
  },
  "https://dearbulut.github.io/iptv/playlists/language/rus.m3u": {
   "ru": 121,
-  "arch": 2,
+  "arch": 1,
   "fails": 0
  },
  "https://dearbulut.github.io/iptv/playlists/country/de.m3u": {
@@ -1446,12 +1441,12 @@
  },
  "https://dearbulut.github.io/iptv/playlists/best.m3u": {
   "ru": 490,
-  "arch": 2,
+  "arch": 1,
   "fails": 0
  },
  "https://dearbulut.github.io/iptv/playlists/online.m3u": {
-  "ru": 410,
-  "arch": 2,
+  "ru": 404,
+  "arch": 1,
   "fails": 0
  },
  "https://dearbulut.github.io/iptv/playlists/country/pk.m3u": {
@@ -1475,7 +1470,7 @@
   "fails": 0
  },
  "https://dearbulut.github.io/iptv/playlists/index.m3u": {
-  "ru": 907,
+  "ru": 905,
   "arch": 10,
   "fails": 0
  },
@@ -1735,7 +1730,7 @@
   "fails": 0
  },
  "https://dearbulut.github.io/iptv/playlists/category/movies.m3u": {
-  "ru": 105,
+  "ru": 106,
   "arch": 0,
   "fails": 0
  },
@@ -1761,7 +1756,7 @@
  },
  "https://dearbulut.github.io/iptv/playlists/category/entertainment.m3u": {
   "ru": 54,
-  "arch": 1,
+  "arch": 0,
   "fails": 0
  },
  "https://dearbulut.github.io/iptv/playlists/category/animation.m3u": {
@@ -1920,22 +1915,22 @@
   "fails": 0
  },
  "https://iptv-org.github.io/iptv/index.m3u": {
-  "ru": 571,
+  "ru": 593,
   "arch": 0,
   "fails": 0
  },
  "https://iptv-org.github.io/iptv/index.language.m3u": {
-  "ru": 634,
+  "ru": 665,
   "arch": 0,
   "fails": 0
  },
  "https://iptv-org.github.io/iptv/index.category.m3u": {
-  "ru": 622,
+  "ru": 645,
   "arch": 0,
   "fails": 0
  },
  "https://iptv-org.github.io/iptv/index.country.m3u": {
-  "ru": 675,
+  "ru": 689,
   "arch": 0,
   "fails": 0
  },
@@ -2045,8 +2040,8 @@
   "fails": 0
  },
  "http://fd2ef249bb79.ottclub.net/playlists/uplist/4bcf918e5d6504a345dfb25fdec0058f/playlist.m3u8": {
-  "ru": 1348,
-  "arch": 667,
+  "ru": 2,
+  "arch": 0,
   "fails": 0
  },
  "http://2ee1ab8e57cc.goodstreem.org/playlists/uplist/bf87dd0fe88aa094bcbb9d95f519c2df/playlist.m3u8": {
@@ -2124,32 +2119,7 @@
   "arch": 0,
   "fails": 0
  },
- "http://myott.top/stream/1VGPHYLZTH/87.m3u8": {
-  "ru": 0,
-  "arch": 0,
-  "fails": 0
- },
  "http://iptv-cheb.narod.ru/chebnet43/chebnet43.m3u": {
-  "ru": 0,
-  "arch": 0,
-  "fails": 0
- },
- "http://myott.top/stream/1VGPHYLZTH/89.m3u8": {
-  "ru": 0,
-  "arch": 0,
-  "fails": 0
- },
- "http://myott.top/stream/1VGPHYLZTH/215.m3u8": {
-  "ru": 0,
-  "arch": 0,
-  "fails": 0
- },
- "http://myott.top/stream/1VGPHYLZTH/88.m3u8": {
-  "ru": 0,
-  "arch": 0,
-  "fails": 0
- },
- "https://sitv.ru/hls/s86.m3u8": {
   "ru": 0,
   "arch": 0,
   "fails": 0
@@ -2169,16 +2139,6 @@
   "arch": 0,
   "fails": 0
  },
- "https://hls.tv.3angels.ru/stream.m3u8": {
-  "ru": 0,
-  "arch": 0,
-  "fails": 0
- },
- "http://myott.top/stream/1VGPHYLZTH/165.m3u8": {
-  "ru": 0,
-  "arch": 0,
-  "fails": 0
- },
  "http://iptv-cheb.narod.ru/etherway101/etherway101http.m3u": {
   "ru": 108,
   "arch": 0,
@@ -2186,16 +2146,6 @@
  },
  "http://iptv-cheb.narod.ru/chebnet108/chebnet108http.m3u": {
   "ru": 98,
-  "arch": 0,
-  "fails": 0
- },
- "https://apptrailers.itunes.apple.com/itunes-assets/PurpleVideo221/v4/f9/42/54/f9425468-ac6a-1d81-b671-dbe6e4be6f6f/P1554861001_default.m3u8": {
-  "ru": 0,
-  "arch": 0,
-  "fails": 0
- },
- "https://cdn-dvr.ntv.ru/5_minut_tishiny/index.m3u8": {
-  "ru": 0,
   "arch": 0,
   "fails": 0
  },
@@ -2244,11 +2194,6 @@
   "arch": 0,
   "fails": 0
  },
- "https://stream8.cinerama.uz/1407/tracks-v1a1/mono.m3u8": {
-  "ru": 0,
-  "arch": 0,
-  "fails": 0
- },
  "https://pastebin.com/raw/aKEP8Rgh": {
   "ru": 21,
   "arch": 0,
@@ -2264,21 +2209,6 @@
   "arch": 0,
   "fails": 0
  },
- "https://stream8.cinerama.uz/1421/tracks-v1a1/mono.m3u8": {
-  "ru": 0,
-  "arch": 0,
-  "fails": 0
- },
- "https://songtv.hls.iptvdc.com/web-russia/playlist.m3u8": {
-  "ru": 0,
-  "arch": 0,
-  "fails": 1
- },
- "https://stream8.cinerama.uz/1423/tracks-v1a1/mono.m3u8": {
-  "ru": 0,
-  "arch": 0,
-  "fails": 0
- },
  "https://smart-iptv.ru/kaz.m3u": {
   "ru": 0,
   "arch": 0,
@@ -2286,11 +2216,6 @@
  },
  "https://pastebin.com/raw/vaw6K4mq": {
   "ru": 24,
-  "arch": 0,
-  "fails": 0
- },
- "https://stream8.cinerama.uz/1413/tracks-v1a1/mono.m3u8": {
-  "ru": 0,
   "arch": 0,
   "fails": 0
  },
@@ -2535,7 +2460,7 @@
   "fails": 0
  },
  "https://dearbulut.github.io/iptv/playlists/language/eng.m3u": {
-  "ru": 175,
+  "ru": 177,
   "arch": 0,
   "fails": 0
  },
@@ -2687,6 +2612,381 @@
  "https://dearbulut.github.io/iptv/playlists/language/kir.m3u": {
   "ru": 1,
   "arch": 0,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/xantianes/xantiesTVapp1/master/tv-dec-15.m3u": {
+  "ru": 86,
+  "arch": 69,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/OlDom/BaltTV/main/https:/www.ottclub.cc/1.m3u": {
+  "ru": 181,
+  "arch": 175,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/OlDom/BaltTV/main/Tomas.m3u": {
+  "ru": 847,
+  "arch": 575,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/cliya/TVBox/master/live.m3u": {
+  "ru": 1,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/OlDom/1tv.m3u8/main/ottclub2.m3u": {
+  "ru": 156,
+  "arch": 154,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/neil0491/hello/master/public/mylist.m3u": {
+  "ru": 4,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/OlDom/BaltTV/main/LV+.m3u": {
+  "ru": 829,
+  "arch": 481,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/OlDom/BaltTV/main/LVint+.m3u": {
+  "ru": 824,
+  "arch": 542,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/Ventaliium1/2/main/8.m3u": {
+  "ru": 822,
+  "arch": 731,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/ItxSlade/JustAPlaylist/master/NewPacket.m3u": {
+  "ru": 54,
+  "arch": 33,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/OlDom/1tv.m3u8/master/ottclub2.m3u": {
+  "ru": 156,
+  "arch": 154,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/egypsiano/egypsiano.github.io/master/IPTV/Inter/playlist.m3u": {
+  "ru": 179,
+  "arch": 179,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/Ventaliium1/2/master/1.m3u": {
+  "ru": 546,
+  "arch": 415,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/dry-spb/Rapid/main/docs/slilimyott.m3u": {
+  "ru": 199,
+  "arch": 186,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/OlDom/BaltTV/master/akcia.m3u": {
+  "ru": 703,
+  "arch": 575,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/OlDom/1tv.m3u8/master/ottclub.cc.m3u": {
+  "ru": 175,
+  "arch": 171,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/dimasuhum/dimasuhum.github.io/master/xml/streams-1.m3u": {
+  "ru": 814,
+  "arch": 576,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/Ventaliium1/2/main/1.m3u": {
+  "ru": 546,
+  "arch": 415,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/Ventaliium1/2/master/2.m3u": {
+  "ru": 575,
+  "arch": 415,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/dimasuhum/dimasuhum.github.io/master/xml/stream-1.m3u": {
+  "ru": 1344,
+  "arch": 720,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/egypsiano/egypsiano.github.io/main/IPTV/Inter/playlist.m3u": {
+  "ru": 179,
+  "arch": 179,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/OlDom/BaltTV/master/LVint+.m3u": {
+  "ru": 824,
+  "arch": 542,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/OlDom/1tv.m3u8/main/ottclub.cc.m3u": {
+  "ru": 175,
+  "arch": 171,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/dry-spb/Rapid/main/docs/configs/edem_razbor.m3u": {
+  "ru": 343,
+  "arch": 250,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/OlDom/1tv.m3u8/main/ilook.m3u": {
+  "ru": 847,
+  "arch": 575,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/Ventaliium1/2/master/8.m3u": {
+  "ru": 822,
+  "arch": 731,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/quantumducky/ducktv/master/iptv/data/playlists/(10.02.20)otttarmsenq_no_save.m3u": {
+  "ru": 114,
+  "arch": 99,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/dry-spb/Rapid/master/docs/slilimyott.m3u": {
+  "ru": 199,
+  "arch": 186,
+  "fails": 0
+ },
+ "https://ngrch.github.io/iptv/ru.m3u": {
+  "ru": 375,
+  "arch": 62,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/quantumducky/ducktv/master/iptv/data/playlists/(21.01.20)otttarmsenqv_no_save.m3u": {
+  "ru": 114,
+  "arch": 99,
+  "fails": 0
+ },
+ "https://ngrch.github.io/iptv/music.m3u": {
+  "ru": 124,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/Ventaliium1/2/main/2.m3u": {
+  "ru": 575,
+  "arch": 415,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/dry-spb/Rapid/master/docs/configs/edem_razbor.m3u": {
+  "ru": 343,
+  "arch": 250,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/kilirushi/iptv/master/ru_zabava.m3u": {
+  "ru": 0,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/kilirushi/iptv/master/ru_s18209.m3u": {
+  "ru": 18,
+  "arch": 18,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/OlDom/1tv.m3u8/master/ilook.m3u": {
+  "ru": 847,
+  "arch": 575,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u": {
+  "ru": 175,
+  "arch": 2,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/hushujiang/hushujiang.github.io/main/lib/Lonely.m3u": {
+  "ru": 66,
+  "arch": 13,
+  "fails": 0
+ },
+ "https://pastebin.com/raw/XADMKj0U": {
+  "ru": 206,
+  "arch": 32,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/ngrch/iptv/main/ru.m3u": {
+  "ru": 375,
+  "arch": 62,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/MaximKiselev/iptv/main/playlist.m3u": {
+  "ru": 502,
+  "arch": 29,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/hushujiang/hushujiang.github.io/master/lib/Lonely.m3u": {
+  "ru": 66,
+  "arch": 13,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/loganettv/playlists/main/news.m3u": {
+  "ru": 16,
+  "arch": 1,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/loganettv/playlists/main/kids.m3u": {
+  "ru": 23,
+  "arch": 2,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/loganettv/playlists/main/movie.m3u": {
+  "ru": 91,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/dvm1975/IPTV/main/Playlist.m3u": {
+  "ru": 454,
+  "arch": 25,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/loganettv/playlists/main/strawberry.m3u": {
+  "ru": 22,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/loganettv/playlists/main/music.m3u": {
+  "ru": 20,
+  "arch": 1,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/loganettv/playlists/main/sport.m3u": {
+  "ru": 34,
+  "arch": 1,
+  "fails": 0
+ },
+ "https://iman-py.github.io/open-tv-atlas/playlists/rus/sd.m3u": {
+  "ru": 300,
+  "arch": 16,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/loganettv/playlists/main/all.m3u": {
+  "ru": 365,
+  "arch": 28,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/twisterdw/IPTV/main/all.m3u": {
+  "ru": 388,
+  "arch": 32,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/loganettv/playlists/main/mega.m3u": {
+  "ru": 387,
+  "arch": 28,
+  "fails": 0
+ },
+ "https://gist.github.com/ityshchenko/2ab16ce214f03740883428fb789c5cde/raw": {
+  "ru": 113,
+  "arch": 2,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/loganettv/playlists/main/leisure.m3u": {
+  "ru": 132,
+  "arch": 13,
+  "fails": 0
+ },
+ "https://gist.githubusercontent.com/alexpekt/2bc5720f3ef739f56a6a5ef9b35f53af/raw": {
+  "ru": 873,
+  "arch": 178,
+  "fails": 0
+ },
+ "https://iman-py.github.io/open-tv-atlas/playlists/rus/hd.m3u": {
+  "ru": 204,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/blackbirdstudiorus/LoganetXIPTV/main/LoganetXAll.m3u": {
+  "ru": 500,
+  "arch": 29,
+  "fails": 0
+ },
+ "https://live.hacks.tools/iptv/languages/rus.m3u": {
+  "ru": 129,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/blog1703/tv/main/iptv.m3u": {
+  "ru": 841,
+  "arch": 175,
+  "fails": 0
+ },
+ "https://telekarta-tv.ru/wp-content/uploads/ru-all-1.m3u": {
+  "ru": 167,
+  "arch": 94,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/gitcbi/iptv/main/IPTV.m3u": {
+  "ru": 785,
+  "arch": 130,
+  "fails": 0
+ },
+ "https://gist.github.com/Vitaleksi/15d57d137d997135d3993a9024a04856/raw": {
+  "ru": 1332,
+  "arch": 7,
+  "fails": 0
+ },
+ "https://gist.githubusercontent.com/endfilma/844dbf7b98d43f6400c21854f4c87517/raw": {
+  "ru": 363,
+  "arch": 28,
+  "fails": 0
+ },
+ "https://m3u.su/tru": {
+  "ru": 167,
+  "arch": 94,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/SlavaBite/IPTV/main/Playlist2.3.m3u": {
+  "ru": 519,
+  "arch": 7,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/Karnei4/Karnei4.github.io/refs/heads/master/s/Mediacentr/Zabava-FREE-Karnei4.m3u": {
+  "ru": 110,
+  "arch": 109,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/igorexakoks/IPTV/main/ru.m3u": {
+  "ru": 83,
+  "arch": 2,
+  "fails": 0
+ },
+ "https://m3u.su/h": {
+  "ru": 23,
+  "arch": 4,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/Kirich8/iptv/main/playlist.m3u": {
+  "ru": 46,
+  "arch": 2,
+  "fails": 0
+ },
+ "https://m3u.su/lgu": {
+  "ru": 20,
+  "arch": 1,
+  "fails": 0
+ },
+ "https://m3u.su/kk2": {
+  "ru": 110,
+  "arch": 109,
+  "fails": 0
+ },
+ "https://m3u.su/lgn": {
+  "ru": 16,
+  "arch": 1,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/Colt47pc/iptv/main/playlist.m3u": {
+  "ru": 463,
+  "arch": 410,
+  "fails": 0
+ },
+ "https://web.archive.org/web/20250823153808id_/https://raw.githubusercontent.com/smolnp/IPTVru/refs/heads/gh-pages/IPTVstable.m3u8": {
+  "ru": 152,
+  "arch": 13,
   "fails": 0
  }
 }
