@@ -1041,3 +1041,4 @@ https://raw.githubusercontent.com/cicivi/jsyd-iptv/refs/heads/main/m3u/iptv.m3u8
 https://raw.githubusercontent.com/qiuhaotc/AnHuiLianTongIPTV/refs/heads/main/%E5%AE%89%E5%BE%BD%E8%81%94%E9%80%9AIPTV.m3u8
 https://github.com/qiuhaotc/AnHuiLianTongIPTV/releases/latest/download/IPTV.m3u8
 http://wwdazpro.top:8080/get.php?username=pro4261773174126&password=1f8655ba20e8&type=m3u_plus
+https://gitlab.com/andbrunes/listaiptvnova/-/raw/main/magayver-tv.m3u
