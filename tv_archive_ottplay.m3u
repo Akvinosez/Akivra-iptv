@@ -395,7 +395,7 @@ http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/826/index.m3u8
 #EXTINF:0 tvg-rec="3" group-title="Развлекательные и юмор" tvg-name="Точка ТВ",Точка ТВ
 #EXTGRP:Общие
 http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/2053/index.m3u8
-#EXTINF:0 tvg-rec="7" group-title="Другие русские" tvg-name="VF Бесстыжие",VF Бесстыжие
+#EXTINF:0 tvg-rec="7" group-title="Фильмы (VOD)" tvg-name="VF Бесстыжие",VF Бесстыжие
 #EXTGRP:Кино
 http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/10075/index.m3u8
 #EXTINF:0 group-title="18+" tvg-rec="3" catchup-days="3" tvg-name="Penthouse Reality TV",Penthouse Reality TV FHD

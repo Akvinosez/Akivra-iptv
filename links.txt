@@ -1,3 +1,5 @@
+https://web.archive.org/web/20250711152855id_/https://iptv.org.ua/iptv/avto-full.m3u
+https://web.archive.org/web/20250908120057id_/https://iptv.org.ua/iptv/avto-full.m3u
 https://gitlab.com/popsersq/my-playlist-iptv/-/raw/main/playlist.m3u
 https://raw.githubusercontent.com/DenisMF/iptv/main/iptvrch.m3u
 http://tvzen.ru/atv/ATVBOX.m3u8
@@ -1042,3 +1044,15 @@ https://raw.githubusercontent.com/qiuhaotc/AnHuiLianTongIPTV/refs/heads/main/%E5
 https://github.com/qiuhaotc/AnHuiLianTongIPTV/releases/latest/download/IPTV.m3u8
 http://wwdazpro.top:8080/get.php?username=pro4261773174126&password=1f8655ba20e8&type=m3u_plus
 https://gitlab.com/andbrunes/listaiptvnova/-/raw/main/magayver-tv.m3u
+https://unusual-cpu.github.io/iptv-live-hub/cctv-weishi.m3u8
+https://raw.githubusercontent.com/unusual-cpu/iptv-live-hub/main/public/playlist.m3u8
+https://unusual-cpu.github.io/iptv-live-hub/playlist.m3u8
+https://raw.githubusercontent.com/unusual-cpu/iptv-live-hub/gh-pages/cctv-weishi.m3u8
+https://raw.githubusercontent.com/unusual-cpu/iptv-live-hub/gh-pages/playlist.m3u8
+https://demo.playova.app/get.php?username=formats&password=formats&type=m3u_plus&output=ts`
+https://raw.githubusercontent.com/unusual-cpu/iptv-live-hub/gh-pages/backup-2pass.m3u8
+https://gh-proxy.com/https://raw.githubusercontent.com/unusual-cpu/iptv-live-hub/gh-pages/cctv-weishi.m3u8
+https://gh-proxy.com/https://raw.githubusercontent.com/unusual-cpu/iptv-live-hub/gh-pages/playlist.m3u8
+https://gcore.jsdelivr.net/gh/unusual-cpu/iptv-live-hub@gh-pages/playlist.m3u8
+https://gcore.jsdelivr.net/gh/unusual-cpu/iptv-live-hub@main/public/playlist.m3u8
+https://fastly.jsdelivr.net/gh/unusual-cpu/iptv-live-hub@gh-pages/playlist.m3u8

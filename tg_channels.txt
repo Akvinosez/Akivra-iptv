@@ -9,6 +9,7 @@ IPTV_ANIMETOMOVIE_RU
 strimkitop
 tvBrezGranic
 akivra_iptv_bot
+astracatvpnX_bot
 AtlantaVPN
 darkbitVPN
 iptv_aggregator_bot

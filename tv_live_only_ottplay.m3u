@@ -39,6 +39,9 @@ http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/18072/index.m3u8
 http://91.205.196.7:8000/play/a02j
 #EXTINF:0 group-title="Кино и сериалы" tvg-name="КиноКульт",КиноКульт HD
 http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/31914/index.m3u8
+#EXTINF:0 tvg-rec="0" group-title="Кино и сериалы" tvg-name="Криминальное",Криминальное HD
+#EXTGRP:Познавательные
+http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/14033/index.m3u8
 #EXTINF:0 tvg-rec="0" group-title="Кино и сериалы" tvg-name="Окко Спорт",Окко Спорт HD
 #EXTGRP:Спорт
 http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/20138/index.m3u8
@@ -423,9 +426,6 @@ https://marionetka.com/get/ironiya-sudqby-ili-s-legkim-parom-?original
 https://marionetka.com/get/kommunalka?original
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-name="Хроника «Ада»",Хроника «Ада»
 https://marionetka.com/get/hronika-ada?original
-#EXTINF:0 tvg-rec="0" group-title="Другие русские" tvg-name="Криминальное",Криминальное HD
-#EXTGRP:Познавательные
-http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/14033/index.m3u8
 #EXTINF:0 group-title="Другие русские" tvg-name="2M Monde Марокко",2M Monde Марокко
 https://d2qh3gh0k5vp3v.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-n6pess5lwbghr/2M_ES.m3u8
 #EXTINF:0 group-title="Другие русские" tvg-name="MA LIVE Нидерланды",MA LIVE Нидерланды
