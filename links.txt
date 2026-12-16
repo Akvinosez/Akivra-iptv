@@ -713,7 +713,6 @@ https://iptv-org.github.io/iptv/regions/mideast.m3u
 https://iptv-org.github.io/iptv/subdivisions/us-ca.m3u
 https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8
 https://iptv.org.ua/iptv/avto.m3u
-https://iptv.org.ua/iptv/avto-full.m3u
 https://raw.githubusercontent.com/slava-67/TV/IPTV/avto.m3u
 https://raw.githubusercontent.com/slava-67/TV/IPTV/avtomini.m3u
 https://raw.githubusercontent.com/slava-67/TV/IPTV/avtox.m3u
@@ -1062,3 +1061,4 @@ https://raw.githubusercontent.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/main/cocuk.
 https://cdn.jsdelivr.net/gh/YosemiteSam6/turkiye-iptv-m3u-m3u8@main/top50.m3u
 https://cdn.jsdelivr.net/gh/YosemiteSam6/turkiye-iptv-m3u-m3u8@main/cocuk.m3u
 https://cdn.jsdelivr.net/gh/YosemiteSam6/turkiye-iptv-m3u-m3u8@main/kanallar.m3u
+http://predator007.com:8080/get.php?username=Armelino_Kaja&password=cXgt1pbxa5&type=m3u_plus
