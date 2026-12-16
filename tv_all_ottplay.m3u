@@ -1,127 +1,320 @@
 #EXTM3U url-tvg="http://epg.one/epg2.xml.gz" tvg-shift=0
-#EXTINF:0 group-title="Федеральные" tvg-rec="3" catchup-days="3" tvg-name="СПАС",СПАС
+#EXTINF:-1  group-title="⭐ Стабильные" tvg-name="TV ГУБЕРНИЯ",TV ГУБЕРНИЯ
+https://s68149.cdn.ngenix.net/s68149-media-origin/lvs/tvgub/tracks-v1a1/mono.m3u8
+#EXTINF:0 group-title="⭐ Стабильные" tvg-rec="3" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" tvg-name="КРАСНАЯ ЛИНИЯ",КРАСНАЯ ЛИНИЯ
+#EXTVLCOPT:http-user-agent=WINK
+https://s55766.cdn.ngenix.net/s55766-media-origin/rline_high/index.m3u8
+#EXTINF:0 group-title="⭐ Стабильные" tvg-id="krasnaya-linia" tvg-rec="3" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" tvg-name="Красная линия 360",Красная линия 360
+#EXTVLCOPT:http-user-agent=WINK
+https://s55766.cdn.ngenix.net/s55766-media-origin/rline_low/index.m3u8
+#EXTINF:-1 group-title="⭐ Стабильные" tvg-name="КАРУСЕЛЬ",КАРУСЕЛЬ
+http://5.188.221.43:8080/play/karusel
+#EXTINF:-1 group-title="⭐ Стабильные" tvg-name="СТС",СТС
+http://5.188.221.43:8080/play/sts
+#EXTINF:-1 tvg-id="Zvezda.ru@HD" tvg-logo="https://i.imgur.com/4PAcpfM.png" group-title="⭐ Стабильные" tvg-name="Zvezda",Zvezda HD
+https://tvzvezda.bonus-tv.ru/cdn/tvzvezda/playlist.m3u8
+#EXTINF:0 group-title="⭐ Стабильные" tvg-logo="https://i.imgur.com/ti4OMBv.png" tvg-name="Первый Республиканский (Донецк) FD",Первый Республиканский (Донецк) FD
+https://streaming.televizor-24-tochka.ru/live/27-1k_v5.m3u8
+#EXTINF:0 group-title="⭐ Стабильные" tvg-name="Россия-РТР",Россия-РТР
+https://streaming.thestream.cyou/live/211-req_offset_28000000-req_window_0-1k_v5.m3u8
+#EXTINF:-1 tvg-id="gubernia-samara" tvg-logo="https://iptvx.one/picons/gubernia-samara.png" group-title="⭐ Стабильные" tvg-name="Губерния Самара",Губерния Самара
+http://live.guberniatv.cdnvideo.ru/guberniatv/guberniatv.sdp/playlist.m3u8
+#EXTINF:-1 group-title="⭐ Стабильные" tvg-name="Самара ГИС",Самара ГИС
+https://tv.samaragis.ru/new/new/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="FILMBOXPlusFestival.pl@HD" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bfestival.png" group-title="⭐ Стабильные" tvg-name="FILMBOX+ Festival",FILMBOX+ Festival HD
+https://nosignal1.antenaplay.ro/hls/fb-festival-hd/index.m3u8
+#EXTINF:-1 group-title="⭐ Стабильные" tvg-name="VIJU TV 1000",VIJU TV 1000 HD
+http://91.205.196.7:8000/play/a02j
+#EXTINF:0 group-title="⭐ Стабильные" tvg-name="Смотрим",Смотрим HD
+https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-01.smil/tracks-v5a1/mono.m3u8
+#EXTINF:0 group-title="⭐ Стабильные" tvg-id="nemeckoe" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/nemeckoe/picon.png" tvg-name="ANTENNA Немецкое кино",ANTENNA Немецкое кино
+https://cdn.rostelekom-cdn.sbs/live/s9iV0d-Vf9d6e9iB.m3u8
+#EXTINF:0 group-title="⭐ Стабильные" tvg-id="triller" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/triller/picon.png" tvg-name="ANTENNA Триллер",ANTENNA Триллер
+https://cdn.rostelekom-cdn.sbs/live/JbQT8T_1v3dno78r.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/bZWoDTg.png" group-title="⭐ Стабильные" tvg-name="Cine Sony",Cine Sony
+https://a-cdn.klowdtv.com/live1/cine_720p/playlist.m3u8
+#EXTINF:-1 group-title="⭐ Стабильные" tvg-name="Hollywood",Hollywood
+http://212.42.102.51:802/play/hollywood
+#EXTINF:-1 tvg-id="Kino1.ru" tvg-chno="7026" tvg-name="Kino 1" tvg-logo="https://i.imgur.com/zsCPLs4.png" tvg-country="RU" tvg-language="rus" group-title="⭐ Стабильные" nexus-score="100",Kino 1
+http://kino-1.catcast.tv/content/38617/index.m3u8
+#EXTINF:0 group-title="⭐ Стабильные" tvg-id="LiveNOWfromFOX.us@SD" tvg-logo="https://i.imgur.com/1JnyzHv.png" tvg-name="LiveNOW from FOX",LiveNOW from FOX
+https://fox-foxnewsnow-vizio.amagi.tv/playlist.m3u8
+#EXTINF:0 group-title="⭐ Стабильные" tvg-id="sony-one-thriller-tv-en" tvg-name="Thriller TV Sony",Thriller TV Sony
+https://d6a5148dead548129263366bc74f0486.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-808-UK-SONYONETHRILLERTV-RAKUTEN_UK/playlist.m3u8?ads.QP_amznbrmid&ads.QP_amznregion&ads.QP_amznslots&ads.QP_app_version&ads.QP_channel_id=808&ads.QP_device_make&ads.QP_device_type=web&ads.QP_device_year&ads.QP_env=prod&ads.QP_market=uk&ads.QP_os_language&ads.QP_pod_type=playerpage_midroll&ads.QP_rtv_content_id=7934&ads.QP_streaming_id=e840047f-4a6b-4f4e-81b5-061ff63280fd&ads.QP_tivo_devcountry&ads.QP_tivo_devmakedate&ads.QP_tivo_mvpd&ads.QP_tivo_platform&ads.QP_tivo_usid&ads.QP_tivo_uxloc&ads.QP_user_type=visitor&ads.app_bundle=&ads.app_name=RakutenTV&ads.app_store_url=rakuten.tv&ads.consent_string&ads.content_categories=IAB1&ads.content_genre=thriller&ads.content_livestream=0&ads.device_id&ads.device_language&ads.device_make&ads.device_model&ads.dnt=1&ads.extra_eids&ads.gam_correlator&ads.gdpr_applies=1&ads.ifa_type&ads.inv_partner_domain=rakuten.tv&ads.ip=51.89.194.151&ads.limit_ad_tracking=1&ads.nonce&ads.placement=1&ads.player_height&ads.player_width&ads.ppid&ads.prodq=1&ads.rating=15&ads.rtv_channel_name=sony-one-thriller-tv-en_uk&ads.rtv_content_language=en
+#EXTINF:0 group-title="⭐ Стабильные" tvg-id="VB Российские сериалы" tvg-logo="https://raw.githubusercontent.com/itaalo67/epg_picons/refs/heads/main/VB%20%d0%a0%d0%be%d1%81%d1%81%d0%b8%d0%b9%d1%81%d0%ba%d0%b8%d0%b5%20%d1%81%d0%b5%d1%80%d0%b8%d0%b0%d0%bb%d1%8b.png" tvg-name="VB Российские сериалы",VB Российские сериалы
+https://183.giatvcdn.com/ssh101/ssh101/russerials/playlist.m3u8
+#EXTINF:0 group-title="⭐ Стабильные" tvg-id="LN_72384889-EEEB-4EEA-93B3-F26FF4E12D6B" tvg-logo="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/72384889-EEEB-4EEA-93B3-F26FF4E12D6B/3-1x1.png" tvg-name="WFXB Myrtle Beach SC (FOX)",WFXB Myrtle Beach SC (FOX)
+https://s11host4.localnow.api.cms.amdvids.com/v1/master/c189661feba961c19bc5fb60b57879ee9b84548a/config14/m2/localnow/641d550ed8c3a230b66a59b6a57c765e066f08d8443406c1adf40ec4e7437527013b58146417/master.m3u8?ads.cdnhost=s11host4.localnow.api.cms.amdvids.com&ads.playbackid=72384889-EEEB-4EEA-93B3-F26FF4E12D6B&ads.n1=rule_id&ads.v1=3DD25AFA-F895-4BAA-9D6D-089AAD5E7187-1781621125&ads.n3=qp_content_id&ads.v3=72384889-EEEB-4EEA-93B3-F26FF4E12D6B&ads.n4=content_name&ads.v4=WFXB%20Myrtle%20Beach%20SC&ads.n21=gpp&ads.v21=&ads.n22=ifa_type&ads.v22=&ads.n23=ua&ads.v23=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F122.0.0.0%20Safari%2F537.36&ads.n24=channel_genre&ads.v24=News&ads.n25=network_name&ads.v25=wfxb-fox&ads.n26=channel_corp&ads.v26=Bahakel%20Communications&ads.n27=app_name&ads.v27=&ads.n28=channel_title&ads.v28=WFXB%20Myrtle%20Beach%20SC&ads.n29=content_provider&ads.v29=wfxb-fox&ads.n30=ip&ads.v30=187.14.239.54&ads.n31=channel_company_id&ads.v31=AMDP500569&ads.n32=content_livestream&ads.v32=1&ads.n33=app_store_url&ads.v33=&ads.n34=device_model&ads.v34=&ads.n35=channel_language&ads.v35=en&ads.n36=us_privacy&ads.v36=1NYY&ads.n37=dnt&ads.v37=&ads.n38=channel_name&ads.v38=WFXB%20Myrtle%20Beach%20SC&ads.n39=gpp_sid&ads.v39=&ads.n40=h&ads.v40=1080&ads.n41=app_bundle&ads.v41=&ads.n42=app_version&ads.v42=0.0.0&ads.n43=channel_id&ads.v43=72384889-EEEB-4EEA-93B3-F26FF4E12D6B&ads.n44=content_producer_name&ads.v44=Bahakel%20Communications&ads.n45=url&ads.v45=https%25253A%25252F%25252Flocalnow.com%25252Fchannels%25252Fcbs-news-chicago-hyperlocal&ads.n46=cust_devicename&ads.v46=desktop_web&ads.n47=did&ads.v47=&ads.n48=pos&ads.v48=midroll&ads.n49=channel_ext_id&ads.v49=&ads.n50=channel_rating&ads.v50=TV-PG&ads.n51=device_make&ads.v51=&ads.n52=content_type&ads.v52=channel&ads.n53=channel_brand_id&ads.v53=AMDB013687&ads.n54=content_custom_1_param&ads.v54=72384889-EEEB-4EEA-93B3-F26FF4E12D6B&ads.n55=content_custom_3_param&ads.v55=channel&ads.n56=device_type&ads.v56=&ads.n57=w&ads.v57=1920&ads.n58=content_custom_2_param&ads.v58=AMDB013687
+#EXTINF:-1 tvg-id="AISTTV.ru@SD" tvg-logo="https://i.imgur.com/bcw0s4V.png" group-title="⭐ Стабильные" tvg-name="Аист ТВ",Аист ТВ
+http://live2-aisttv.cdnvideo.ru/aisttv2/aisttv.sdp/playlist.m3u8
+#EXTINF:-1 group-title="⭐ Стабильные" tvg-name="Бестселлер",Бестселлер
+http://176.113.48.221:8986/44
+#EXTINF:-1 group-title="⭐ Стабильные" tvg-name="Детектив",Детектив
+http://176.113.48.221:8986/45
+#EXTINF:0 group-title="⭐ Стабильные" tvg-name="Кино и сериалы",Кино и сериалы
+http://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-01.smil/tracks-v5a1/mono.m3u8
+#EXTINF:0 group-title="⭐ Стабильные" tvg-id="no_epg_cinema" tvg-logo="https://cdn2-static.ntv.ru/home/promo/24740/5minut_live.jpg" tvg-name="НТВ Сериалы.Пять минут тишины",НТВ Сериалы.Пять минут тишины
+https://cdn-dvr.ntv.ru/5_minut_tishiny/tracks-v1a1/rewind-240.ts.m3u8
+#EXTINF:0 group-title="⭐ Стабильные" tvg-name="СМОТРИМ Кино и сериалы",СМОТРИМ Кино и сериалы
+http://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-01.smil/tracks-v5a1/mono.m3u8
+#EXTINF:0 group-title="⭐ Стабильные" tvg-name="Соседка",Соседка
+https://o8.anwap.be/ohls/6Xy5LxJQdCyWNdHTk2fiag/1710493300/Sosedka-38786_(anwap.org).m3u8
+#EXTINF:0 group-title="⭐ Стабильные" tvg-name="Третьего не дано",Третьего не дано
+https://o1.anwap.be/ohls/yGmNaZksGSoRT02ebC3Log/1710530659/Tretqego_ne_dano-8460_(anwap.org).m3u8
+#EXTINF:0 group-title="⭐ Стабильные" tvg-name="Ты супер !",Ты супер !
+https://cdn-dvr.ntv.ru/Super/tracks-v1a1/rewind-240.ts.m3u8
+#EXTINF:0 group-title="⭐ Стабильные" tvg-name="Шеф",Шеф
+https://cdn-dvr.ntv.ru/Shef/tracks-v1a1/rewind-240.ts.m3u8
+#EXTINF:0 group-title="⭐ Стабильные" tvg-id="Eurosport1.fr@Hungary" tvg-logo="https://i.imgur.com/olQJgm7.png" tvg-name="Eurosport 1 Hungary",Eurosport 1 Hungary
+http://88.212.7.14/live/esp1_hun/index.m3u8
+#EXTINF:0 group-title="⭐ Стабильные" tvg-id="Eurosport2.fr@Hungary" tvg-logo="https://i.imgur.com/f56dHgR.png" tvg-name="Eurosport 2 Hungary",Eurosport 2 Hungary
+http://88.212.7.14/live/esp2_hun/index.m3u8
+#EXTINF:0 group-title="⭐ Стабильные" tvg-logo="https://bonus-betting.ru/wp-content/uploads/2021/10/nhl-logo.png" tvg-name="NHL (Интересные моменты)",NHL (Интересные моменты)
+https://nhl-firetv.amagi.tv/playlist.m3u8
+#EXTINF:0 group-title="⭐ Стабильные" tvg-name="Мото Драйв",Мото Драйв
+https://stitch.teletarget.ru/vintera/motodrive/index.m3u8
+#EXTINF:-1 group-title="⭐ Стабильные" tvg-name="360 Новости",360 Новости HD
+https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-04-srt.smil/tracks-v5a1/mono.m3u8
+#EXTINF:-1 group-title="⭐ Стабильные" tvg-name="FREE ДОМ",FREE ДОМ
+https://dash2.antik.sk/live/test_uatv/playlist.m3u8
+#EXTINF:0 group-title="⭐ Стабильные" tvg-id="LN_CD6FBCE3-AAE2-4602-8CBD-7C26B897243C" tvg-logo="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/CD6FBCE3-AAE2-4602-8CBD-7C26B897243C/3-1x1.png" tvg-name="WFXT (FOX) News 25 Boston MA",WFXT (FOX) News 25 Boston MA
+https://s7host1.localnow.api.cms.amdvids.com/v1/master/c189661feba961c19bc5fb60b57879ee9b84548a/config6/playlist.m3u8?ads.cdnhost=s7host1.localnow.api.cms.amdvids.com&ads.playbackid=CD6FBCE3-AAE2-4602-8CBD-7C26B897243C&ads.n1=rule_id&ads.v1=3DD25AFA-F895-4BAA-9D6D-089AAD5E7187-1781621125&ads.n3=qp_content_id&ads.v3=CD6FBCE3-AAE2-4602-8CBD-7C26B897243C&ads.n4=content_name&ads.v4=WFXT%20Boston%20Fox%2025&ads.n21=channel_ext_id&ads.v21=6227bf92b3d0ea4b995d47b2&ads.n22=channel_id&ads.v22=CD6FBCE3-AAE2-4602-8CBD-7C26B897243C&ads.n23=content_custom_3_param&ads.v23=channel&ads.n24=dnt&ads.v24=&ads.n25=channel_corp&ads.v25=Cox%20Broadcasting&ads.n26=pos&ads.v26=midroll&ads.n27=network_name&ads.v27=wfxt&ads.n28=content_custom_2_param&ads.v28=AMDB012155&ads.n29=ifa_type&ads.v29=&ads.n30=channel_rating&ads.v30=TV-PG&ads.n31=channel_genre&ads.v31=News&ads.n32=app_store_url&ads.v32=&ads.n33=device_model&ads.v33=&ads.n34=device_type&ads.v34=&ads.n35=content_producer_name&ads.v35=Cox%20Broadcasting&ads.n36=h&ads.v36=1080&ads.n37=w&ads.v37=1920&ads.n38=us_privacy&ads.v38=1NYY&ads.n39=did&ads.v39=&ads.n40=app_bundle&ads.v40=&ads.n41=device_make&ads.v41=&ads.n42=channel_company_id&ads.v42=AMDP500165&ads.n43=channel_name&ads.v43=WFXT%20Boston%20Fox%2025&ads.n44=channel_brand_id&ads.v44=AMDB012155&ads.n45=content_livestream&ads.v45=1&ads.n46=content_provider&ads.v46=wfxt&ads.n47=app_name&ads.v47=&ads.n48=ip&ads.v48=187.14.239.54&ads.n49=url&ads.v49=https%25253A%25252F%25252Flocalnow.com%25252Fchannels%25252Fcbs-news-chicago-hyperlocal&ads.n50=content_custom_1_param&ads.v50=CD6FBCE3-AAE2-4602-8CBD-7C26B897243C&ads.n51=app_version&ads.v51=0.0.0&ads.n52=ua&ads.v52=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F122.0.0.0%20Safari%2F537.36&ads.n53=cust_devicename&ads.v53=desktop_web&ads.n54=channel_title&ads.v54=WFXT%20Boston%20Fox%2025&ads.n55=gpp&ads.v55=&ads.n56=gpp_sid&ads.v56=&ads.n57=channel_language&ads.v57=en&ads.n58=content_type&ads.v58=channel
+#EXTINF:0 group-title="⭐ Стабильные" tvg-name="ОСН",ОСН
+http://osnmedia.servicecdn.ru/streams/17603_88089/playlist.m3u8
+#EXTINF:0 group-title="⭐ Стабильные" tvg-id="NickelodeonFlanders.be" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Nickelodeon_2009_logo.svg/960px-Nickelodeon_2009_logo.svg.png" tvg-name="Nickelodeon Flanders",Nickelodeon Flanders
+http://93.92.17.139:9981/stream/channelid/788918401?profile=pass
+#EXTINF:0 group-title="⭐ Стабильные" tvg-id="NickelodeonJunior.fr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Nickelodeon_Junior.png/960px-Nickelodeon_Junior.png" tvg-name="Nickelodeon Junior",Nickelodeon Junior
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/nickelodeon_junior/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="CartoonNetworkCEE.uk" tvg-chno="8397" tvg-name="Cartoon Network CEE" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" tvg-country="UK" tvg-language="bul;ces;dan;eng;deu;hun;pol;ron;rus;fra" group-title="⭐ Стабильные" nexus-score="100",Cartoon Network CEE
+http://213.91.179.28:8000/play/a08g
+#EXTINF:0 group-title="⭐ Стабильные" tvg-name="Детское кино",Детское кино HD
+https://kino-1.catcast.tv/content/40427/index.m3u8
+#EXTINF:0 group-title="⭐ Стабильные" tvg-id="DisneyJunior.cz" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg" tvg-name="Disney Junior",Disney Junior
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://88.212.15.50/live/test_disney_junior/playlist.m3u8
+#EXTINF:0 group-title="⭐ Стабильные" tvg-id="IPTVPLAY10KOROLEVSTVO.tv" tvg-logo="https://light.tvp.pp.ru/picons/e3298fc1c4e3c2e08f084d9cbfbccdc8f9656e75c6f11a8f3b1d9d90da521bf4.png" tvg-name="IPTVPLAY ДЕСЯТОЕ КОРОЛЕВСТВО",IPTVPLAY ДЕСЯТОЕ КОРОЛЕВСТВО
+https://social.tvp.pp.ru/public-playlist/q3sndMn4jxOpMXOiAx_OauuobFGwrYWiWO9SGtLt7nI/3988.m3u8
+#EXTINF:0 group-title="⭐ Стабильные" tvg-name="[Sc] Первый отдел",[Sc] Первый отдел
+https://cdn-dvr.ntv.ru/Perviy_otdel/tracks-v1a1/rewind-240.ts.m3u8
+#EXTINF:0 group-title="⭐ Стабильные" tvg-id="epos" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/epos/picon.png" tvg-name="ANTENNA Эпосы и легенды",ANTENNA Эпосы и легенды
+https://cdn.rostelekom-cdn.sbs/live/edHuPooVHrTMBQ1H.m3u8
+#EXTINF:-1 tvg-id="FilmBoxArthouse.nl@SD" tvg-logo="https://i.imgur.com/hDg35ne.png" group-title="⭐ Стабильные" tvg-name="FilmBox Arthouse",FilmBox Arthouse
+https://dash3.antik.sk/live/test_filmbox_arthouse_atk_1200/playlist.m3u8
+#EXTINF:-1 tvg-id="FILMBOXPlusComedy.pl" tvg-chno="6343" tvg-name="FILMBOX+ Comedy" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bcomedy.png" tvg-country="PL" tvg-language="eng;cze;hun;pol" group-title="⭐ Стабильные" nexus-score="100",FILMBOX+ Comedy
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+http://88.212.15.50/live/test_filmbox_family_hun_atk_1200/playlist.m3u8
+#EXTINF:0 group-title="⭐ Стабильные" tvg-id="FILMBOXPlusComedy.pl@Romania" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bcomedy.png" tvg-name="FILMBOX+ Comedy Romania",FILMBOX+ Comedy Romania
+https://nosignal1.antenaplay.ro/hls/fb-comedy-hd/index.m3u8
+#EXTINF:0 group-title="⭐ Стабильные" tvg-id="FILMBOXPlusEmotion.pl" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bemotion.png" tvg-name="FILMBOX+ Emotion",FILMBOX+ Emotion
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+http://88.212.15.50/live/test_filmbox_extra_hd_hun_atk_1200/playlist.m3u8
+#EXTINF:0 group-title="⭐ Стабильные" tvg-id="FILMBOXPlusHits.pl" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bhits.png" tvg-name="FILMBOX+ Hits",FILMBOX+ Hits
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://88.212.7.14/live/fb_premium_hungary/index.m3u8
+#EXTINF:-1 tvg-id="FILMBOXPlusLoveCrime.pl@Czechia" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Blove-and-crime.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3" group-title="⭐ Стабильные" tvg-name="FILMBOX+ Love & Crime",FILMBOX+ Love & Crime
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
+http://88.212.15.50/live/test_filmbox_plus_atk_1200/playlist.m3u8
+#EXTINF:0 group-title="⭐ Стабильные" tvg-id="FILMBOXPlusLoveCrime.pl@Magyar" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Blove-and-crime.png" tvg-name="FILMBOX+ Love & Crime Magyar",FILMBOX+ Love & Crime Magyar
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+http://88.212.7.14/live/test_filmbox_plus_hun_atk_1200/playlist.m3u8
+#EXTINF:0 group-title="⭐ Стабильные" tvg-id="FILMBOXPlusLoveCrime.pl@Romania" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Blove-and-crime.png" tvg-name="FILMBOX+ Love & Crime Romania",FILMBOX+ Love & Crime Romania
+https://nosignal1.antenaplay.ro/hls/fb-love-and-crime-sd/index.m3u8
+#EXTINF:-1 tvg-id="FILMBOXPlusOne.pl" tvg-chno="6348" tvg-name="FILMBOX+ One" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bone.png" tvg-country="PL" tvg-language="bul;cze;hun;nld;pol;ron;eng;rus" group-title="⭐ Стабильные" nexus-score="100",FILMBOX+ One
+http://88.212.7.14/live/filmbox_hungary/index.m3u8
+#EXTINF:0 group-title="⭐ Стабильные" tvg-id="FoxSports1.us" tvg-logo="https://images.fubo.tv/channel-config-ui/station-logos/on-white/fs1_logo_2015_blue-4k_2.png" tvg-name="Fox Sports 1",Fox Sports 1
+http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8
+#EXTINF:-1 tvg-id="SonyAath.in" tvg-chno="4352" tvg-name="Sony Aath" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG002YP08L.png?lock=720x540" tvg-country="IN" tvg-language="ben" group-title="⭐ Стабильные" nexus-score="100",Sony Aath
+https://drk6xq0vhn.gpcdn.net/hls/sony_c1kn7tv9qm3lx5w_720/index.m3u8
+#EXTINF:0 group-title="⭐ Стабильные" tvg-id="SonyMovies.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Sony_Movies_Logo.svg/500px-Sony_Movies_Logo.svg.png" tvg-name="Sony Movies (United States)",Sony Movies (United States)
+https://a-cdn.klowdtv.com/live1/smc_720p/playlist.m3u8
+#EXTINF:0 group-title="⭐ Стабильные" tvg-logo="https://images.vizio.com/v4/btv/1/1736243040/1/267/150/0.jpg" tvg-name="Sony One Dramon",Sony One Dramon
+https://bcc67e0c22804985b174e9b30ed52079.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-1184-SONYONEDRAMON-MEX-VIZIO/playlist.m3u8?ads.did=%7bADID%7d&ads.us_privacy=%7bUSPRIVACY%7d&ads.lmt=%7bLMT%7d&ads.ifa_type=%7bIFATYPE%7d&vizdartoken=eyJhdWQiOiIxNDkiLCJ3ZnBjaWQiOjQ3NzIzMDY2MzN9
+#EXTINF:0 group-title="⭐ Стабильные" tvg-logo="https://i.imgur.com/pXsZEsR.png" tvg-name="Sony One Hits Action",Sony One Hits Action
+https://d1tvu4639eiqii.cloudfront.net/playlist.m3u8
+#EXTINF:0 group-title="⭐ Стабильные" tvg-logo="https://avatars.mds.yandex.net/get-dialogs/1535439/f0bcea0e95e1a0f0811e/orig" tvg-name="Кинозал",Кинозал
+http://185.57.68.33/237/mpegts
+#EXTINF:0 group-title="⭐ Стабильные" tvg-name="ТВОЁ ТВ 1",ТВОЁ ТВ 1
+http://tvoetv.space:8080/tvoetv/playlist.m3u8
+#EXTINF:0 group-title="⭐ Стабильные" tvg-name="ТВОЁ ТВ 3",ТВОЁ ТВ 3
+http://tvoetv.space:8080/tvoetv/tracks-v1a1/mono.m3u8
+#EXTINF:0 group-title="⭐ Стабильные" tvg-name="ТВОЁ ТВ 4",ТВОЁ ТВ 4
+http://tvoetv.space:8080/tvoetv/video.m3u8
+#EXTINF:0 group-title="⭐ Стабильные" tvg-name="ТВОЁ ТВ 6",ТВОЁ ТВ 6
+https://tvoetv.space/tvoetv/index.m3u8
+#EXTINF:0 group-title="⭐ Стабильные" tvg-name="ТВОЁ ТВ 8",ТВОЁ ТВ 8
+https://tvoetv.space/tvoetv/video.m3u8
+#EXTINF:0 group-title="⭐ Стабильные" tvg-name="ТВОЁ ТВ 9",ТВОЁ ТВ 9
+https://tvoetv.space/tvoetv/tracks-v1a1/mono.m3u8
+#EXTINF:0 group-title="⭐ Стабильные" tvg-id="tnt-music" tvg-name="ТНТ Music",ТНТ Music
+http://cdn-01.bonus-tv.ru/tntmusic/playlist.m3u8
+#EXTINF:0 group-title="⭐ Стабильные" tvg-name="Первый музыкальный FHD (Бел)",Первый музыкальный FHD (Бел)
+http://hz1.teleport.cc/HLS/HD.m3u8
+#EXTINF:0 group-title="⭐ Стабильные" tvg-name="Радио Город FM (ЕКБ)",Радио Город FM (ЕКБ) HD
+http://www.gorodfm.ru/hls/test.m3u8
+#EXTINF:-1 tvg-id="VIVARussia.ru@SD" tvg-logo="https://i.imgur.com/OFhQQCD.png" group-title="⭐ Стабильные" tvg-name="VIVA Russia",VIVA Russia
+https://183.giatvcdn.com/ssh101/ssh101/vivarussia/playlist.m3u8
+#EXTINF:-1 tvg-name="Вести ФМ" tvg-logo="https://cdn-st3.smotrim.ru/vh/pictures/r/371/033/8.png" tvg-country="RU" group-title="⭐ Стабильные",Вести ФМ
+https://stream.smotrim.ru/hls/vesti_fm/playlist.m3u8?entity=channel&id=199&sign=7a04ce47ac48dd9b7ee0a99025656417
+#EXTINF:0 group-title="⭐ Стабильные" tvg-name="Taivas TV7 (Финляндия)",Taivas TV7 (Финляндия)
+http://vod.tv7.fi:1935/tv7-fi/tv7-fi.stream_720p/playlist.m3u8
+#EXTINF:0 group-title="⭐ Стабильные" tvg-name="TV ХРАМ",TV ХРАМ
+https://vod1.laki.eu/live/hram/index.m3u8
+#EXTINF:0 group-title="⭐ Стабильные" tvg-name="Глас",Глас
+http://85.238.112.69:8811/hls_sec/239.0.4.18-.m3u8
+#EXTINF:0 group-title="⭐ Стабильные" tvg-name="Три Ангела",Три Ангела SD
+https://hls.tv.3angels.ru/stream.m3u8
+#EXTINF:0 group-title="⭐ Стабильные" tvg-name="Хочу Всё Знать",Хочу Всё Знать HD
+http://stitch.teletarget.ru/vintera/hochuvseznat/index.m3u8
+#EXTINF:0 group-title="⭐ Стабильные" tvg-id="DiscoveryChannelMiddleEastAfrica.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png" tvg-name="Discovery Channel Middle East & Africa",Discovery Channel Middle East & Africa
+http://85.237.89.159:3342/ar-s/Discovery-HD/index.m3u8
+#EXTINF:0 tvg-rec="7" group-title="Федеральные" tvg-name="Первый канал" catchup="flussonic" catchup-days="7",Первый канал
+#EXTGRP:новости
+http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/127/index.m3u8
+#EXTINF:0 group-title="Федеральные" tvg-rec="3" catchup-days="3" tvg-name="СПАС" catchup="flussonic",СПАС
 http://6blz5c3f.virelloso.top/iptv/BL23R8K282QAY4D2U49CYBDW/983/index.m3u8
-#EXTINF:0 tvg-rec="7" group-title="Федеральные" tvg-name="СТС Kids",СТС Kids HD
+#EXTINF:0 tvg-rec="7" group-title="Федеральные" tvg-name="СТС Kids" catchup="flussonic" catchup-days="7",СТС Kids HD
 #EXTGRP:Детские
 http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/2001/index.m3u8
-#EXTINF:0 tvg-rec="7" group-title="Федеральные" tvg-name="Звезда Плюс",Звезда Плюс
+#EXTINF:0 tvg-rec="7" group-title="Федеральные" tvg-name="Домашний" catchup="flussonic" catchup-days="7",Домашний
+#EXTGRP:другие
+http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/514/index.m3u8
+#EXTINF:0 tvg-rec="7" group-title="Федеральные" tvg-name="Звезда" catchup="flussonic" catchup-days="7",Звезда
+#EXTGRP:другие
+http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/544/index.m3u8
+#EXTINF:0 tvg-rec="7" group-title="Федеральные" tvg-name="Звезда Плюс" catchup="flussonic" catchup-days="7",Звезда Плюс
 #EXTGRP:Общие
 http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/10059/index.m3u8
-#EXTINF:0 group-title="Федеральные" tvg-rec="7" catchup-days="7" tvg-name="Мир",Мир
+#EXTINF:0 group-title="Федеральные" tvg-rec="7" catchup-days="7" tvg-name="Мир" catchup="flussonic",Мир
 http://6blz5c3f.virelloso.top/iptv/BL23R8K282QAY4D2U49CYBDW/113/index.m3u8
-#EXTINF:0 tvg-rec="7" group-title="Федеральные" tvg-name="Мир Сериала",Мир Сериала
+#EXTINF:0 tvg-rec="7" group-title="Федеральные" tvg-name="Мир Сериала" catchup="flussonic" catchup-days="7",Мир Сериала
 #EXTGRP:Кино
 http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/856/index.m3u8
-#EXTINF:0 group-title="Федеральные" tvg-rec="7" catchup-days="7" tvg-name="Ю",Ю SD
+#EXTINF:0 group-title="Федеральные" tvg-rec="7" catchup-days="7" tvg-name="Ю" catchup="flussonic",Ю SD
 http://6blz5c3f.virelloso.top/iptv/BL23R8K282QAY4D2U49CYBDW/534/index.m3u8
-#EXTINF:0 tvg-rec="7" group-title="Федеральные" tvg-name="Че!",Че! orig
+#EXTINF:0 tvg-rec="7" group-title="Федеральные" tvg-name="Че!" catchup="flussonic" catchup-days="7",Че! orig
 #EXTGRP:HD Orig
 http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/9101/index.m3u8
-#EXTINF:0 group-title="Федеральные" tvg-rec="7" catchup-days="7" tvg-name="Муз ТВ",Муз ТВ
+#EXTINF:0 group-title="Федеральные" tvg-rec="7" catchup-days="7" tvg-name="Муз ТВ" catchup="flussonic",Муз ТВ
 http://6blz5c3f.virelloso.top/iptv/BL23R8K282QAY4D2U49CYBDW/116/index.m3u8
-#EXTINF:0 group-title="Федеральные" tvg-rec="7" catchup-days="7" tvg-name="Россия-24",Россия-24
+#EXTINF:0 group-title="Федеральные" tvg-rec="7" catchup-days="7" tvg-name="Россия-24" catchup="flussonic",Россия-24
 http://6blz5c3f.virelloso.top/iptv/BL23R8K282QAY4D2U49CYBDW/507/index.m3u8
-#EXTINF:0 group-title="Федеральные" tvg-rec="3" catchup-days="3" tvg-name="Центральное телевидение",Центральное телевидение
+#EXTINF:0 group-title="Федеральные" tvg-rec="3" catchup-days="3" tvg-name="Центральное телевидение" catchup="flussonic",Центральное телевидение
 http://6blz5c3f.virelloso.top/iptv/BL23R8K282QAY4D2U49CYBDW/2064/index.m3u8
 #EXTINF:-1  group-title="Самара" tvg-name="TV ГУБЕРНИЯ",TV ГУБЕРНИЯ
 https://s68149.cdn.ngenix.net/s68149-media-origin/lvs/tvgub/tracks-v1a1/mono.m3u8
-#EXTINF:0 tvg-rec="7" group-title="Кино и сериалы" tvg-name="Viju TV1000 Новелла",Viju TV1000 Новелла HD
+#EXTINF:0 tvg-rec="7" group-title="Кино и сериалы" tvg-name="Viju TV1000 Новелла" catchup="flussonic" catchup-days="7",Viju TV1000 Новелла HD
 #EXTGRP:кино
 http://aebd0e3f.akadatel.com/iptv/AYYSWWLWY9MHT9W4YNWLDZM4/2002/index.m3u8
-#EXTINF:0 tvg-rec="7" group-title="Кино и сериалы" tvg-name="Amedia Premium",Amedia Premium
+#EXTINF:0 tvg-rec="7" group-title="Кино и сериалы" tvg-name="Amedia Premium" catchup="flussonic" catchup-days="7",Amedia Premium
 #EXTGRP:кино
 http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/555/index.m3u8
-#EXTINF:0 tvg-rec="7" group-title="Кино и сериалы" tvg-name="BCU Мультсериал",BCU Мультсериал HD
+#EXTINF:0 tvg-rec="7" group-title="Кино и сериалы" tvg-name="Amedia 2" catchup="flussonic" catchup-days="7",Amedia 2 HD
+#EXTGRP:HD
+http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/2046/index.m3u8
+#EXTINF:0 tvg-rec="7" group-title="Кино и сериалы" tvg-name="BCU Мультсериал" catchup="flussonic" catchup-days="7",BCU Мультсериал HD
 #EXTGRP:HD
 http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/11025/index.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-rec="7" catchup-days="7" tvg-name="PG РуКино",PG РуКино HD
+#EXTINF:0 group-title="Кино и сериалы" tvg-rec="7" catchup-days="7" tvg-name="PG РуКино" catchup="flussonic",PG РуКино HD
 http://6blz5c3f.virelloso.top/iptv/BL23R8K282QAY4D2U49CYBDW/11096/index.m3u8
-#EXTINF:0 tvg-rec="3" group-title="Кино и сериалы" tvg-name="Блокбастер",Блокбастер HD
+#EXTINF:0 tvg-rec="3" group-title="Кино и сериалы" tvg-name="VHS-ка" catchup="flussonic" catchup-days="3",VHS-ка HD
+#EXTGRP:Кино
+http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/5006/index.m3u8
+#EXTINF:0 tvg-rec="3" group-title="Кино и сериалы" tvg-name="Блокбастер" catchup="flussonic" catchup-days="3",Блокбастер HD
 #EXTGRP:Кино
 http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/2436/index.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-rec="7" catchup-days="7" tvg-name="Капитан Фантастика",Капитан Фантастика HD orig
+#EXTINF:0 group-title="Кино и сериалы" tvg-rec="7" catchup-days="7" tvg-name="Капитан Фантастика" catchup="flussonic",Капитан Фантастика HD orig
 http://6blz5c3f.virelloso.top/iptv/BL23R8K282QAY4D2U49CYBDW/9196/index.m3u8
-#EXTINF:0 tvg-rec="7" group-title="Кино и сериалы" tvg-name="Лавстори",Лавстори HD
+#EXTINF:0 tvg-rec="7" group-title="Кино и сериалы" tvg-name="Лавстори" catchup="flussonic" catchup-days="7",Лавстори HD
 #EXTGRP:Кино
 http://aebd0e3f.akadatel.com/iptv/AYYSWWLWY9MHT9W4YNWLDZM4/2034/index.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-rec="3" catchup-days="3" tvg-name="Наш Кинопоказ",Наш Кинопоказ HD
+#EXTINF:0 group-title="Кино и сериалы" tvg-rec="3" catchup-days="3" tvg-name="Наш Кинопоказ" catchup="flussonic",Наш Кинопоказ HD
 http://rumis.akadatel.com/iptv/DW7LVT93YXVUAB/2434/index.m3u8
-#EXTINF:0 tvg-rec="3" group-title="Кино и сериалы" tvg-name="Наше Мужское",Наше Мужское HD
+#EXTINF:0 tvg-rec="3" group-title="Кино и сериалы" tvg-name="Наше Мужское" catchup="flussonic" catchup-days="3",Наше Мужское HD
 #EXTGRP:Кино
 http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/2440/index.m3u8
-#EXTINF:0 tvg-rec="3" group-title="Кино и сериалы" tvg-name="Про Любовь",Про Любовь HD
+#EXTINF:0 tvg-rec="3" group-title="Кино и сериалы" tvg-name="Про Любовь" catchup="flussonic" catchup-days="3",Про Любовь HD
 #EXTGRP:Кино
 http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/2430/index.m3u8
-#EXTINF:0 tvg-rec="3" group-title="Кино и сериалы" tvg-name="Романтичное",Романтичное HD
+#EXTINF:0 tvg-rec="3" group-title="Кино и сериалы" tvg-name="Романтичное" catchup="flussonic" catchup-days="3",Романтичное HD
 #EXTGRP:Кино
 http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/5053/index.m3u8
-#EXTINF:0 tvg-rec="3" group-title="Кино и сериалы" tvg-name="Советская киноклассика",Советская киноклассика HD
+#EXTINF:0 tvg-rec="3" group-title="Кино и сериалы" tvg-name="Советская киноклассика" catchup="flussonic" catchup-days="3",Советская киноклассика HD
 #EXTGRP:Кино
 http://aebd0e3f.akadatel.com/iptv/AYYSWWLWY9MHT9W4YNWLDZM4/2146/index.m3u8
-#EXTINF:0 tvg-rec="7" group-title="Кино и сериалы" tvg-name="CineMan РуКино",CineMan РуКино
+#EXTINF:0 tvg-rec="7" group-title="Кино и сериалы" tvg-name="CineMan Комедия" catchup="flussonic" catchup-days="7",CineMan Комедия
+#EXTGRP:Кино
+http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/11011/index.m3u8
+#EXTINF:0 tvg-rec="7" group-title="Кино и сериалы" tvg-name="CineMan РуКино" catchup="flussonic" catchup-days="7",CineMan РуКино
 #EXTGRP:кино
 http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/11013/index.m3u8
-#EXTINF:0 tvg-rec="7" group-title="Кино и сериалы" tvg-name="CineMan Сваты",CineMan Сваты
+#EXTINF:0 tvg-rec="7" group-title="Кино и сериалы" tvg-name="CineMan Сваты" catchup="flussonic" catchup-days="7",CineMan Сваты
 #EXTGRP:Кино
 http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/11014/index.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-rec="3" catchup-days="3" tvg-name="VHS-ка",VHS-ка
-http://6blz5c3f.virelloso.top/iptv/BL23R8K282QAY4D2U49CYBDW/5006/index.m3u8
-#EXTINF:0 tvg-rec="7" group-title="Кино и сериалы" tvg-name="Viju Nature",Viju Nature orig
+#EXTINF:0 tvg-rec="7" group-title="Кино и сериалы" tvg-name="Viju Nature" catchup="flussonic" catchup-days="7",Viju Nature orig
 #EXTGRP:Познавательные
 http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/9295/index.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-rec="3" catchup-days="3" tvg-name="Индия",Индия
+#EXTINF:0 group-title="Кино и сериалы" tvg-rec="3" catchup-days="3" tvg-name="Индия" catchup="flussonic",Индия
 http://6blz5c3f.virelloso.top/iptv/BL23R8K282QAY4D2U49CYBDW/1001/index.m3u8
-#EXTINF:0 tvg-rec="7" group-title="Кино и сериалы" tvg-name="Ностальгия",Ностальгия
+#EXTINF:0 tvg-rec="7" group-title="Кино и сериалы" tvg-name="Ностальгия" catchup="flussonic" catchup-days="7",Ностальгия
 #EXTGRP:Общие
 http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/102/index.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-rec="7" catchup-days="7" tvg-name="НТВ СТИЛЬ",НТВ СТИЛЬ
+#EXTINF:0 group-title="Кино и сериалы" tvg-rec="7" catchup-days="7" tvg-name="НТВ СТИЛЬ" catchup="flussonic",НТВ СТИЛЬ
 http://dtfcw0dz.vexiumis.top/iptv/QL63XCPSAXD83XW54XEES2PB/745/index.m3u8
-#EXTINF:0 tvg-rec="7" group-title="Кино и сериалы" tvg-name="ТВ 21",ТВ 21 orig
+#EXTINF:0 tvg-rec="7" group-title="Кино и сериалы" tvg-name="ТВ 21" catchup="flussonic" catchup-days="7",ТВ 21 orig
 #EXTGRP:Кино
 http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/9130/index.m3u8
-#EXTINF:0 tvg-rec="7" group-title="Кино и сериалы" tvg-name="Феникс плюс Кино",Феникс плюс Кино
+#EXTINF:0 tvg-rec="7" group-title="Кино и сериалы" tvg-name="Феникс плюс Кино" catchup="flussonic" catchup-days="7",Феникс плюс Кино
 #EXTGRP:Кино
 http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/2039/index.m3u8
-#EXTINF:0 tvg-rec="7" group-title="Спорт" tvg-name="Матч! Премьер",Матч! Премьер
+#EXTINF:0 tvg-rec="7" group-title="Спорт" tvg-name="Матч! Премьер" catchup="flussonic" catchup-days="7",Матч! Премьер
 #EXTGRP:спорт
 http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/531/index.m3u8
-#EXTINF:0 group-title="Спорт" tvg-rec="3" catchup-days="3" tvg-name="Матч! Футбол 1",Матч! Футбол 1 HD
+#EXTINF:0 group-title="Спорт" tvg-rec="3" catchup-days="3" tvg-name="Матч! Футбол 1" catchup="flussonic",Матч! Футбол 1 HD
 http://l7yc3pim.alfalt.fun/iptv/N8XCZUBS8ZU8C6DXVU5MW58Z/2407/index.m3u8
-#EXTINF:0 tvg-rec="7" group-title="Спорт" tvg-name="Матч! Футбол 2",Матч! Футбол 2
+#EXTINF:0 tvg-rec="7" group-title="Спорт" tvg-name="Матч! Футбол 2" catchup="flussonic" catchup-days="7",Матч! Футбол 2
 #EXTGRP:спорт
 http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/530/index.m3u8
-#EXTINF:0 tvg-rec="7" group-title="Спорт" tvg-name="Матч! Футбол 3",Матч! Футбол 3
+#EXTINF:0 tvg-rec="7" group-title="Спорт" tvg-name="Матч! Футбол 3" catchup="flussonic" catchup-days="7",Матч! Футбол 3
 #EXTGRP:спорт
 http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/522/index.m3u8
-#EXTINF:0 tvg-rec="7" group-title="Спорт" tvg-name="Матч! Арена",Матч! Арена
+#EXTINF:0 tvg-rec="7" group-title="Спорт" tvg-name="Матч! Арена" catchup="flussonic" catchup-days="7",Матч! Арена
 #EXTGRP:спорт
 http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/528/index.m3u8
-#EXTINF:0 group-title="Спорт" tvg-rec="3" catchup-days="3" tvg-name="Матч! Игра",Матч! Игра HD
+#EXTINF:0 group-title="Спорт" tvg-rec="3" catchup-days="3" tvg-name="Матч! Игра" catchup="flussonic",Матч! Игра HD
 http://l7yc3pim.alfalt.fun/iptv/N8XCZUBS8ZU8C6DXVU5MW58Z/2406/index.m3u8
-#EXTINF:0 group-title="Спорт" tvg-rec="7" catchup-days="7" tvg-name="МАТЧ! Страна",МАТЧ! Страна
+#EXTINF:0 group-title="Спорт" tvg-rec="7" catchup-days="7" tvg-name="МАТЧ! Страна" catchup="flussonic",МАТЧ! Страна
 http://l7yc3pim.alfalt.fun/iptv/N8XCZUBS8ZU8C6DXVU5MW58Z/107/index.m3u8
-#EXTINF:0 group-title="Спорт" tvg-rec="3" catchup-days="3" tvg-name="KHL Prime",KHL Prime HD
+#EXTINF:0 tvg-rec="7" group-title="Спорт" tvg-name="Eurosport 1" catchup="flussonic" catchup-days="7",Eurosport 1 HD
+#EXTGRP:HD
+http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/228/index.m3u8
+#EXTINF:0 tvg-rec="7" group-title="Спорт" tvg-name="Eurosport 2" catchup="flussonic" catchup-days="7",Eurosport 2 HD
+#EXTGRP:HD
+http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/234/index.m3u8
+#EXTINF:0 tvg-rec="7" group-title="Спорт" tvg-name="KHL" catchup="flussonic" catchup-days="7",KHL HD
+#EXTGRP:HD
+http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/215/index.m3u8
+#EXTINF:0 group-title="Спорт" tvg-rec="3" catchup-days="3" tvg-name="KHL Prime" catchup="flussonic",KHL Prime HD
 http://rumis.akadatel.com/iptv/DW7LVT93YXVUAB/9003/index.m3u8
-#EXTINF:0 group-title="Спорт" tvg-rec="3" catchup-days="3" tvg-name="Setanta Baltic 1",Setanta Baltic 1 HD orig
+#EXTINF:0 group-title="Спорт" tvg-rec="3" catchup-days="3" tvg-name="Setanta Baltic 1" catchup="flussonic",Setanta Baltic 1 HD orig
 http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/5069/index.m3u8
-#EXTINF:0 group-title="Спорт" tvg-rec="7" catchup-days="7" tvg-name="Мяч",Мяч HD
+#EXTINF:0 group-title="Спорт" tvg-rec="7" catchup-days="7" tvg-name="Мяч" catchup="flussonic",Мяч HD
 http://rumis.akadatel.com/iptv/DW7LVT93YXVUAB/10058/index.m3u8
-#EXTINF:0 tvg-rec="7" group-title="Спорт" tvg-name="ТВ Спорт",ТВ Спорт HD
+#EXTINF:0 tvg-rec="7" group-title="Спорт" tvg-name="ТВ Спорт" catchup="flussonic" catchup-days="7",ТВ Спорт HD
 #EXTGRP:спорт
 http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/10057/index.m3u8
-#EXTINF:0 group-title="Спорт" tvg-rec="3" catchup-days="3" tvg-name="Футбол",Футбол HD
+#EXTINF:0 group-title="Спорт" tvg-rec="3" catchup-days="3" tvg-name="Футбол" catchup="flussonic",Футбол HD
 http://rumis.akadatel.com/iptv/DW7LVT93YXVUAB/5050/index.m3u8
-#EXTINF:0 group-title="Спорт" tvg-rec="7" catchup-days="7" tvg-name="Матч! Планета",Матч! Планета SD
+#EXTINF:0 group-title="Спорт" tvg-rec="7" catchup-days="7" tvg-name="Матч! Планета" catchup="flussonic",Матч! Планета SD
 http://rumis.akadatel.com/iptv/DW7LVT93YXVUAB/123/index.m3u8
-#EXTINF:0 tvg-rec="7" group-title="Спорт" tvg-name="Точка Отрыва",Точка Отрыва
+#EXTINF:0 tvg-rec="7" group-title="Спорт" tvg-name="Точка Отрыва" catchup="flussonic" catchup-days="7",Точка Отрыва
 #EXTGRP:Познавательные
 http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/159/index.m3u8
-#EXTINF:0 group-title="Новости" tvg-rec="7" catchup-days="7" tvg-name="Euronews Россия",Euronews Россия
+#EXTINF:0 group-title="Новости" tvg-rec="7" catchup-days="7" tvg-name="Euronews Россия" catchup="flussonic",Euronews Россия
 http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/828/index.m3u8
-#EXTINF:0 tvg-rec="3" group-title="Новости" tvg-name="RT Док",RT Док
+#EXTINF:0 tvg-rec="3" group-title="Новости" tvg-name="RT Док" catchup="flussonic" catchup-days="3",RT Док
 #EXTGRP:другие
 http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/839/index.m3u8
-#EXTINF:0 tvg-rec="7" group-title="Новости" tvg-name="Дождь",Дождь
+#EXTINF:0 tvg-rec="7" group-title="Новости" tvg-name="Дождь" catchup="flussonic" catchup-days="7",Дождь
 #EXTGRP:Общие
 http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/2030/index.m3u8
 #EXTINF:0 group-title="Новости" tvg-rec="3" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" tvg-name="КРАСНАЯ ЛИНИЯ",КРАСНАЯ ЛИНИЯ
@@ -130,250 +323,280 @@ https://s55766.cdn.ngenix.net/s55766-media-origin/rline_high/index.m3u8
 #EXTINF:0 group-title="Новости" tvg-id="krasnaya-linia" tvg-rec="3" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" tvg-name="Красная линия 360",Красная линия 360
 #EXTVLCOPT:http-user-agent=WINK
 https://s55766.cdn.ngenix.net/s55766-media-origin/rline_low/index.m3u8
-#EXTINF:0 tvg-rec="7" group-title="Детские и мультфильмы" tvg-name="Мультимузыка",Мультимузыка orig
+#EXTINF:0 tvg-rec="7" group-title="Детские и мультфильмы" tvg-name="Мультимузыка" catchup="flussonic" catchup-days="7",Мультимузыка orig
 #EXTGRP:Детские
 http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/9262/index.m3u8
-#EXTINF:0 tvg-rec="7" group-title="Детские и мультфильмы" tvg-name="В гостях у сказки",В гостях у сказки orig
+#EXTINF:0 tvg-rec="7" group-title="Детские и мультфильмы" tvg-name="В гостях у сказки" catchup="flussonic" catchup-days="7",В гостях у сказки orig
 #EXTGRP:HD Orig
 http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/9263/index.m3u8
-#EXTINF:0 tvg-rec="7" group-title="Детские и мультфильмы" tvg-name="Tiji TV",Tiji TV
+#EXTINF:0 tvg-rec="7" group-title="Детские и мультфильмы" tvg-name="Tiji TV" catchup="flussonic" catchup-days="7",Tiji TV
 #EXTGRP:Детские
 http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/108/index.m3u8
-#EXTINF:0 tvg-rec="7" group-title="Детские и мультфильмы" tvg-name="Gulli Girl",Gulli Girl
+#EXTINF:0 tvg-rec="7" group-title="Детские и мультфильмы" tvg-name="Gulli Girl" catchup="flussonic" catchup-days="7",Gulli Girl
 #EXTGRP:Детские
 http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/109/index.m3u8
-#EXTINF:0 group-title="Детские и мультфильмы" tvg-rec="7" catchup-days="7" tvg-name="Детский",Детский HD
+#EXTINF:0 group-title="Детские и мультфильмы" tvg-rec="7" catchup-days="7" tvg-name="Детский" catchup="flussonic",Детский HD
 http://rumis.akadatel.com/iptv/DW7LVT93YXVUAB/9191/index.m3u8
-#EXTINF:0 tvg-rec="7" group-title="Детские и мультфильмы" tvg-name="NickToons",NickToons
+#EXTINF:0 tvg-rec="7" group-title="Детские и мультфильмы" tvg-name="NickToons" catchup="flussonic" catchup-days="7",NickToons
 #EXTGRP:Детские
 http://aebd0e3f.akadatel.com/iptv/AYYSWWLWY9MHT9W4YNWLDZM4/849/index.m3u8
-#EXTINF:0 tvg-rec="3" group-title="Детские и мультфильмы" tvg-name="Пёс и Ко",Пёс и Ко
+#EXTINF:0 tvg-rec="3" group-title="Детские и мультфильмы" tvg-name="Пёс и Ко" catchup="flussonic" catchup-days="3",Пёс и Ко
 #EXTGRP:познавательные
 http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/2123/index.m3u8
-#EXTINF:0 tvg-rec="3" group-title="Детские и мультфильмы" tvg-name="СуперГерои",СуперГерои
+#EXTINF:0 tvg-rec="3" group-title="Детские и мультфильмы" tvg-name="Солнце" catchup="flussonic" catchup-days="3",Солнце
+#EXTGRP:Развлекательные
+http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/872/index.m3u8
+#EXTINF:0 tvg-rec="3" group-title="Детские и мультфильмы" tvg-name="СуперГерои" catchup="flussonic" catchup-days="3",СуперГерои
 #EXTGRP:Детские
 http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/1041/index.m3u8
-#EXTINF:0 tvg-rec="3" group-title="4K / UHD" tvg-name="Окко Футбол",Окко Футбол HD
+#EXTINF:0 tvg-rec="3" group-title="4K / UHD" tvg-name="Окко Футбол" catchup="flussonic" catchup-days="3",Окко Футбол HD
 #EXTGRP:Спорт
 http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/6554/index.m3u8
-#EXTINF:0 group-title="Кинозалы и марафоны" tvg-rec="7" catchup-days="7" tvg-name="BCU Fantastic",BCU Fantastic HD
+#EXTINF:0 group-title="Кинозалы и марафоны" tvg-rec="7" catchup-days="7" tvg-name="BCU Fantastic" catchup="flussonic",BCU Fantastic HD
 http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/11032/index.m3u8
-#EXTINF:0 group-title="Кинозалы и марафоны" tvg-rec="7" catchup-days="7" tvg-name="BCU Premiere 1",BCU Premiere 1 HD
+#EXTINF:0 tvg-rec="7" group-title="Кинозалы и марафоны" tvg-name="BCU FilMystic" catchup="flussonic" catchup-days="7",BCU FilMystic HD
+#EXTGRP:Кино
+http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/11033/index.m3u8
+#EXTINF:0 group-title="Кинозалы и марафоны" tvg-rec="7" catchup-days="7" tvg-name="BCU Premiere 1" catchup="flussonic",BCU Premiere 1 HD
 http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/11015/index.m3u8
-#EXTINF:0 group-title="Кинозалы и марафоны" tvg-rec="7" catchup-days="7" tvg-name="StrahTV Ералаш",StrahTV Ералаш HD
+#EXTINF:0 tvg-rec="7" group-title="Кинозалы и марафоны" tvg-name="BCU Premiere" catchup="flussonic" catchup-days="7",BCU Premiere HD
+#EXTGRP:Кино
+http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/11039/index.m3u8
+#EXTINF:0 tvg-rec="7" group-title="Кинозалы и марафоны" tvg-name="BCU RuSerial" catchup="flussonic" catchup-days="7",BCU RuSerial HD
+#EXTGRP:Кино
+http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/11046/index.m3u8
+#EXTINF:0 group-title="Кинозалы и марафоны" tvg-rec="7" catchup-days="7" tvg-name="StrahTV Ералаш" catchup="flussonic",StrahTV Ералаш HD
 http://rumis.akadatel.com/iptv/DW7LVT93YXVUAB/11058/index.m3u8
-#EXTINF:0 group-title="Кинозалы и марафоны" tvg-rec="7" catchup-days="7" tvg-name="StrahTV Космо",StrahTV Космо HD
+#EXTINF:0 group-title="Кинозалы и марафоны" tvg-rec="7" catchup-days="7" tvg-name="StrahTV Космо" catchup="flussonic",StrahTV Космо HD
 http://rumis.akadatel.com/iptv/DW7LVT93YXVUAB/11065/index.m3u8
-#EXTINF:0 tvg-rec="7" group-title="Кинозалы и марафоны" tvg-name="StrahTV Фантастика",StrahTV Фантастика HD
+#EXTINF:0 tvg-rec="7" group-title="Кинозалы и марафоны" tvg-name="StrahTV Фантастика" catchup="flussonic" catchup-days="7",StrahTV Фантастика HD
 #EXTGRP:Кино
 http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/11070/index.m3u8
-#EXTINF:0 group-title="Кинозалы и марафоны" tvg-rec="3" catchup-days="3" tvg-name="Зал Суда",Зал Суда HD
+#EXTINF:0 group-title="Кинозалы и марафоны" tvg-rec="3" catchup-days="3" tvg-name="Зал Суда" catchup="flussonic",Зал Суда HD
 http://rumis.akadatel.com/iptv/DW7LVT93YXVUAB/7141/index.m3u8
-#EXTINF:0 group-title="Кинозалы и марафоны" tvg-rec="7" catchup-days="7" tvg-name="StrahTV Назад в 90-e",StrahTV Назад в 90-e
+#EXTINF:0 group-title="Кинозалы и марафоны" tvg-rec="7" catchup-days="7" tvg-name="StrahTV Назад в 90-e" catchup="flussonic",StrahTV Назад в 90-e
 http://rumis.akadatel.com/iptv/DW7LVT93YXVUAB/11067/index.m3u8
-#EXTINF:0 group-title="Кинозалы и марафоны" tvg-rec="7" catchup-days="7" tvg-name="StrahTV Универ ТВ",StrahTV Универ ТВ
+#EXTINF:0 group-title="Кинозалы и марафоны" tvg-rec="7" catchup-days="7" tvg-name="StrahTV Универ ТВ" catchup="flussonic",StrahTV Универ ТВ
 http://rumis.akadatel.com/iptv/DW7LVT93YXVUAB/11063/index.m3u8
-#EXTINF:0 group-title="Кинозалы и марафоны" tvg-rec="7" catchup-days="7" tvg-name="VF Боевик",VF Боевик
-http://rumis.akadatel.com/iptv/DW7LVT93YXVUAB/10087/index.m3u8
-#EXTINF:0 group-title="Кинозалы и марафоны" tvg-rec="7" catchup-days="7" tvg-name="VF Владимир Высоцкий",VF Владимир Высоцкий
+#EXTINF:0 group-title="Кинозалы и марафоны" tvg-rec="7" catchup-days="7" tvg-name="VF Боевик" catchup="flussonic",VF Боевик
+http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/10087/index.m3u8
+#EXTINF:0 group-title="Кинозалы и марафоны" tvg-rec="7" catchup-days="7" tvg-name="VF Владимир Высоцкий" catchup="flussonic",VF Владимир Высоцкий
 http://rumis.akadatel.com/iptv/DW7LVT93YXVUAB/10066/index.m3u8
-#EXTINF:0 group-title="Кинозалы и марафоны" tvg-rec="7" catchup-days="7" tvg-name="VF Два с половиной человека",VF Два с половиной человека
+#EXTINF:0 group-title="Кинозалы и марафоны" tvg-rec="7" catchup-days="7" tvg-name="VF Два с половиной человека" catchup="flussonic",VF Два с половиной человека
 http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/10062/index.m3u8
-#EXTINF:0 group-title="Кинозалы и марафоны" tvg-rec="7" catchup-days="7" tvg-name="VF Катастрофы",VF Катастрофы
+#EXTINF:0 group-title="Кинозалы и марафоны" tvg-rec="7" catchup-days="7" tvg-name="VF Катастрофы" catchup="flussonic",VF Катастрофы
 http://rumis.akadatel.com/iptv/DW7LVT93YXVUAB/10080/index.m3u8
-#EXTINF:0 group-title="Кинозалы и марафоны" tvg-rec="7" catchup-days="7" tvg-name="VF Классика",VF Классика
+#EXTINF:0 group-title="Кинозалы и марафоны" tvg-rec="7" catchup-days="7" tvg-name="VF Классика" catchup="flussonic",VF Классика
 http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/10053/index.m3u8
-#EXTINF:0 group-title="Кинозалы и марафоны" tvg-rec="7" catchup-days="7" tvg-name="VF Мосфильм",VF Мосфильм
+#EXTINF:0 group-title="Кинозалы и марафоны" tvg-rec="7" catchup-days="7" tvg-name="VF Мосфильм" catchup="flussonic",VF Мосфильм
 http://rumis.akadatel.com/iptv/DW7LVT93YXVUAB/10084/index.m3u8
-#EXTINF:0 group-title="Кинозалы и марафоны" tvg-rec="7" catchup-days="7" tvg-name="VF Наша победа",VF Наша победа
+#EXTINF:0 group-title="Кинозалы и марафоны" tvg-rec="7" catchup-days="7" tvg-name="VF Наша победа" catchup="flussonic",VF Наша победа
 http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/10083/index.m3u8
-#EXTINF:0 group-title="Кинозалы и марафоны" tvg-rec="7" catchup-days="7" tvg-name="VF Счастливы Вместе",VF Счастливы Вместе
+#EXTINF:0 group-title="Кинозалы и марафоны" tvg-rec="7" catchup-days="7" tvg-name="VF Счастливы Вместе" catchup="flussonic",VF Счастливы Вместе
 http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/9242/index.m3u8
-#EXTINF:0 group-title="Кинозалы и марафоны" tvg-rec="7" catchup-days="7" tvg-name="VF Ужасы",VF Ужасы
+#EXTINF:0 group-title="Кинозалы и марафоны" tvg-rec="7" catchup-days="7" tvg-name="VF Ужасы" catchup="flussonic",VF Ужасы
 http://rumis.akadatel.com/iptv/DW7LVT93YXVUAB/10008/index.m3u8
-#EXTINF:0 tvg-rec="7" group-title="Кинозалы и марафоны" tvg-name="VF Ужасы VHS",VF Ужасы VHS
+#EXTINF:0 tvg-rec="7" group-title="Кинозалы и марафоны" tvg-name="VF Ужасы VHS" catchup="flussonic" catchup-days="7",VF Ужасы VHS
 #EXTGRP:Кино
 http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/10010/index.m3u8
-#EXTINF:0 group-title="Кинозалы и марафоны" tvg-rec="7" catchup-days="7" tvg-name="VF Фильмы СССР",VF Фильмы СССР
+#EXTINF:0 group-title="Кинозалы и марафоны" tvg-rec="7" catchup-days="7" tvg-name="VF Фильмы СССР" catchup="flussonic",VF Фильмы СССР
 http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/10085/index.m3u8
-#EXTINF:0 group-title="Кинозалы и марафоны" tvg-rec="7" catchup-days="7" tvg-name="viju+ Planet",viju+ Planet
+#EXTINF:0 group-title="Кинозалы и марафоны" tvg-rec="7" catchup-days="7" tvg-name="viju+ Planet" catchup="flussonic",viju+ Planet
 http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/9027/index.m3u8
-#EXTINF:0 group-title="Кинозалы и марафоны" tvg-rec="3" catchup-days="3" tvg-name="Зал 13 (Триколор)",Зал 13 (Триколор)
+#EXTINF:0 group-title="Кинозалы и марафоны" tvg-rec="3" catchup-days="3" tvg-name="Зал 13 (Триколор)" catchup="flussonic",Зал 13 (Триколор)
 http://rumis.akadatel.com/iptv/DW7LVT93YXVUAB/2579/index.m3u8
-#EXTINF:0 group-title="Кинозалы и марафоны" tvg-rec="3" catchup-days="3" tvg-name="Зал 26 (Триколор)",Зал 26 (Триколор)
+#EXTINF:0 group-title="Кинозалы и марафоны" tvg-rec="3" catchup-days="3" tvg-name="Зал 26 (Триколор)" catchup="flussonic",Зал 26 (Триколор)
 http://rumis.akadatel.com/iptv/DW7LVT93YXVUAB/6001/index.m3u8
-#EXTINF:0 group-title="Кинозалы и марафоны" tvg-rec="3" catchup-days="3" tvg-name="Зал 35 (Триколор)",Зал 35 (Триколор)
+#EXTINF:0 group-title="Кинозалы и марафоны" tvg-rec="3" catchup-days="3" tvg-name="Зал 35 (Триколор)" catchup="flussonic",Зал 35 (Триколор)
 http://rumis.akadatel.com/iptv/DW7LVT93YXVUAB/2575/index.m3u8
-#EXTINF:0 group-title="Кинозалы и марафоны" tvg-rec="3" catchup-days="3" tvg-name="Кинозал 4 (Триколор)",Кинозал 4 (Триколор)
+#EXTINF:0 tvg-rec="3" group-title="Кинозалы и марафоны" tvg-name="Кинозал 1 (Триколор)" catchup="flussonic" catchup-days="3",Кинозал 1 (Триколор)
+#EXTGRP:Кино
+http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/2568/index.m3u8
+#EXTINF:0 tvg-rec="3" group-title="Кинозалы и марафоны" tvg-name="Кинозал 2 (Триколор)" catchup="flussonic" catchup-days="3",Кинозал 2 (Триколор)
+#EXTGRP:Кино
+http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/2569/index.m3u8
+#EXTINF:0 tvg-rec="3" group-title="Кинозалы и марафоны" tvg-name="Кинозал 3 (Триколор)" catchup="flussonic" catchup-days="3",Кинозал 3 (Триколор)
+#EXTGRP:Кино
+http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/2570/index.m3u8
+#EXTINF:0 group-title="Кинозалы и марафоны" tvg-rec="3" catchup-days="3" tvg-name="Кинозал 4 (Триколор)" catchup="flussonic",Кинозал 4 (Триколор)
 http://rumis.akadatel.com/iptv/DW7LVT93YXVUAB/2571/index.m3u8
-#EXTINF:0 group-title="Кинозалы и марафоны" tvg-rec="3" catchup-days="3" tvg-name="Кинозал 5 (Триколор)",Кинозал 5 (Триколор)
+#EXTINF:0 group-title="Кинозалы и марафоны" tvg-rec="3" catchup-days="3" tvg-name="Кинозал 5 (Триколор)" catchup="flussonic",Кинозал 5 (Триколор)
 http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/2572/index.m3u8
-#EXTINF:0 group-title="Кинозалы и марафоны" tvg-rec="3" catchup-days="3" tvg-name="Кинозал 6 (Триколор)",Кинозал 6 (Триколор)
+#EXTINF:0 group-title="Кинозалы и марафоны" tvg-rec="3" catchup-days="3" tvg-name="Кинозал 6 (Триколор)" catchup="flussonic",Кинозал 6 (Триколор)
 http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/2573/index.m3u8
-#EXTINF:0 group-title="Кинозалы и марафоны" tvg-rec="3" catchup-days="3" tvg-name="Кинозал 7 (Триколор)",Кинозал 7 (Триколор)
+#EXTINF:0 group-title="Кинозалы и марафоны" tvg-rec="3" catchup-days="3" tvg-name="Кинозал 7 (Триколор)" catchup="flussonic",Кинозал 7 (Триколор)
 http://vadim.megogo.xyz/iptv/P5AREPVG62AQYAZFWGCL79YP/2574/index.m3u8
-#EXTINF:0 group-title="Кинозалы и марафоны" tvg-rec="3" catchup-days="3" tvg-name="Кинозал 8 (Триколор)",Кинозал 8 (Триколор)
+#EXTINF:0 group-title="Кинозалы и марафоны" tvg-rec="3" catchup-days="3" tvg-name="Кинозал 8 (Триколор)" catchup="flussonic",Кинозал 8 (Триколор)
 http://vadim.megogo.xyz/iptv/P5AREPVG62AQYAZFWGCL79YP/2575/index.m3u8
-#EXTINF:0 tvg-rec="7" group-title="Музыка" tvg-name="Шансон ТВ",Шансон ТВ orig
+#EXTINF:0 tvg-rec="7" group-title="Музыка" tvg-name="Шансон ТВ" catchup="flussonic" catchup-days="7",Шансон ТВ orig
 #EXTGRP:Музыка
 http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/9173/index.m3u8
-#EXTINF:0 tvg-rec="3" group-title="Музыка" tvg-name="Bridge Фрэш",Bridge Фрэш HD
+#EXTINF:0 tvg-rec="3" group-title="Музыка" tvg-name="Bridge Фрэш" catchup="flussonic" catchup-days="3",Bridge Фрэш HD
 #EXTGRP:Музыка
 http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/9053/index.m3u8
-#EXTINF:0 tvg-rec="7" group-title="Музыка" tvg-name="Bridge Classic",Bridge Classic orig
+#EXTINF:0 tvg-rec="7" group-title="Музыка" tvg-name="Bridge Classic" catchup="flussonic" catchup-days="7",Bridge Classic orig
 #EXTGRP:HD Orig
 http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/9259/index.m3u8
-#EXTINF:0 tvg-rec="7" group-title="Музыка" tvg-name="Bridge Hits",Bridge Hits
+#EXTINF:0 tvg-rec="7" group-title="Музыка" tvg-name="Bridge Hits" catchup="flussonic" catchup-days="7",Bridge Hits
 #EXTGRP:музыка
 http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/711/index.m3u8
-#EXTINF:0 tvg-rec="3" group-title="Музыка" tvg-name="Bridge Русский Хит",Bridge Русский Хит
+#EXTINF:0 tvg-rec="3" group-title="Музыка" tvg-name="Bridge Русский Хит" catchup="flussonic" catchup-days="3",Bridge Русский Хит
 #EXTGRP:музыка
 http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/120/index.m3u8
-#EXTINF:0 tvg-rec="7" group-title="Музыка" tvg-name="Mezzo",Mezzo
+#EXTINF:0 tvg-rec="7" group-title="Музыка" tvg-name="Mezzo" catchup="flussonic" catchup-days="7",Mezzo
 #EXTGRP:Музыка
 http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/707/index.m3u8
-#EXTINF:0 tvg-rec="7" group-title="Религиозные" tvg-name="Союз",Союз
+#EXTINF:0 tvg-rec="7" group-title="Религиозные" tvg-name="Союз" catchup="flussonic" catchup-days="7",Союз
 #EXTGRP:другие
 http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/2016/index.m3u8
-#EXTINF:0 tvg-rec="3" group-title="Религиозные" tvg-name="Союзный",Союзный
+#EXTINF:0 tvg-rec="3" group-title="Религиозные" tvg-name="Союзный" catchup="flussonic" catchup-days="3",Союзный
 #EXTGRP:Беларусь | Беларускія
-http://magnum.amazzin.pw/iptv/5BX4BGWT6LV8LN/5062/index.m3u8
-#EXTINF:0 tvg-rec="7" group-title="Познавательные и природа" tvg-name="RTG",RTG HD orig
+http://dff13dfa.ottrast.com/iptv/ZBE628EP2BYBP5/5062/index.m3u8
+#EXTINF:0 tvg-rec="7" group-title="Познавательные и природа" tvg-name="RTG" catchup="flussonic" catchup-days="7",RTG HD orig
 #EXTGRP:HD Orig
 http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/9021/index.m3u8
-#EXTINF:0 tvg-rec="7" group-title="Познавательные и природа" tvg-name="Большая Азия",Большая Азия HD
+#EXTINF:0 tvg-rec="7" group-title="Познавательные и природа" tvg-name="Большая Азия" catchup="flussonic" catchup-days="7",Большая Азия HD
 #EXTGRP:HD
 http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/2009/index.m3u8
-#EXTINF:0 tvg-rec="3" group-title="Познавательные и природа" tvg-name="В мире животных",В мире животных HD
+#EXTINF:0 tvg-rec="3" group-title="Познавательные и природа" tvg-name="В мире животных" catchup="flussonic" catchup-days="3",В мире животных HD
 #EXTGRP:Познавательные
 http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/2089/index.m3u8
-#EXTINF:0 tvg-rec="3" group-title="Познавательные и природа" tvg-name="Глазами Туриста",Глазами Туриста HD
+#EXTINF:0 tvg-rec="3" group-title="Познавательные и природа" tvg-name="Глазами Туриста" catchup="flussonic" catchup-days="3",Глазами Туриста HD
 #EXTGRP:Познавательные
 http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/2104/index.m3u8
-#EXTINF:0 tvg-rec="3" group-title="Познавательные и природа" tvg-name="Диалоги о рыбалке",Диалоги о рыбалке HD
+#EXTINF:0 tvg-rec="3" group-title="Познавательные и природа" tvg-name="Диалоги о рыбалке" catchup="flussonic" catchup-days="3",Диалоги о рыбалке HD
 #EXTGRP:Познавательные
 http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/2394/index.m3u8
-#EXTINF:0 tvg-rec="7" group-title="Познавательные и природа" tvg-name="Дикая охота",Дикая охота HD
+#EXTINF:0 tvg-rec="7" group-title="Познавательные и природа" tvg-name="Дикая охота" catchup="flussonic" catchup-days="7",Дикая охота HD
 #EXTGRP:Познавательные
 http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/2004/index.m3u8
-#EXTINF:0 tvg-rec="7" group-title="Познавательные и природа" tvg-name="Дикая рыбалка",Дикая рыбалка HD
+#EXTINF:0 tvg-rec="7" group-title="Познавательные и природа" tvg-name="Дикая рыбалка" catchup="flussonic" catchup-days="7",Дикая рыбалка HD
 #EXTGRP:Познавательные
 http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/2005/index.m3u8
-#EXTINF:0 tvg-rec="3" group-title="Познавательные и природа" tvg-name="Конгресс ТВ",Конгресс ТВ HD
+#EXTINF:0 tvg-rec="3" group-title="Познавательные и природа" tvg-name="Конгресс ТВ" catchup="flussonic" catchup-days="3",Конгресс ТВ HD
 #EXTGRP:познавательные
 http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/2176/index.m3u8
-#EXTINF:0 group-title="Познавательные и природа" tvg-rec="7" catchup-days="7" tvg-name="Лапки Live",Лапки Live HD
+#EXTINF:0 group-title="Познавательные и природа" tvg-rec="7" catchup-days="7" tvg-name="Лапки Live" catchup="flussonic",Лапки Live HD
 http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/2028/index.m3u8
-#EXTINF:0 group-title="Познавательные и природа" tvg-rec="7" catchup-days="7" tvg-name="Океан",Океан HD
+#EXTINF:0 group-title="Познавательные и природа" tvg-rec="7" catchup-days="7" tvg-name="Океан" catchup="flussonic",Океан HD
 http://rumis.akadatel.com/iptv/DW7LVT93YXVUAB/703/index.m3u8
-#EXTINF:0 tvg-rec="7" group-title="Познавательные и природа" tvg-name="Охотник и Рыболов",Охотник и Рыболов HD
+#EXTINF:0 tvg-rec="7" group-title="Познавательные и природа" tvg-name="Охотник и Рыболов" catchup="flussonic" catchup-days="7",Охотник и Рыболов HD
 #EXTGRP:Познавательные
 http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/917/index.m3u8
-#EXTINF:0 group-title="Познавательные и природа" tvg-rec="7" catchup-days="7" tvg-name="Первый вегетарианский",Первый вегетарианский HD
+#EXTINF:0 group-title="Познавательные и природа" tvg-rec="7" catchup-days="7" tvg-name="Первый вегетарианский" catchup="flussonic",Первый вегетарианский HD
 http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/833/index.m3u8
-#EXTINF:0 tvg-rec="7" group-title="Познавательные и природа" tvg-name="Первый космический",Первый космический HD
+#EXTINF:0 tvg-rec="7" group-title="Познавательные и природа" tvg-name="Первый космический" catchup="flussonic" catchup-days="7",Первый космический HD
 #EXTGRP:Познавательные
 http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/908/index.m3u8
-#EXTINF:0 group-title="Познавательные и природа" tvg-rec="7" catchup-days="7" tvg-name="Поехали",Поехали HD
+#EXTINF:0 group-title="Познавательные и природа" tvg-rec="7" catchup-days="7" tvg-name="Поехали" catchup="flussonic",Поехали HD
 http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/135/index.m3u8
-#EXTINF:0 tvg-rec="7" group-title="Познавательные и природа" tvg-name="Приключения",Приключения HD
+#EXTINF:0 tvg-rec="7" group-title="Познавательные и природа" tvg-name="Приключения" catchup="flussonic" catchup-days="7",Приключения HD
 #EXTGRP:Познавательные
 http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/920/index.m3u8
-#EXTINF:0 group-title="Познавательные и природа" tvg-rec="3" catchup-days="3" tvg-name="365 Дней",365 Дней
+#EXTINF:0 group-title="Познавательные и природа" tvg-rec="3" catchup-days="3" tvg-name="365 Дней" catchup="flussonic",365 Дней
 http://rumis.akadatel.com/iptv/DW7LVT93YXVUAB/2040/index.m3u8
-#EXTINF:0 group-title="Познавательные и природа" tvg-rec="3" catchup-days="3" tvg-name="National Geographic Wild",National Geographic Wild
+#EXTINF:0 group-title="Познавательные и природа" tvg-rec="3" catchup-days="3" tvg-name="National Geographic Wild" catchup="flussonic",National Geographic Wild
 http://l7yc3pim.alfalt.fun/iptv/N8XCZUBS8ZU8C6DXVU5MW58Z/2415/index.m3u8
-#EXTINF:0 group-title="Познавательные и природа" tvg-rec="7" catchup-days="7" tvg-name="Бобёр",Бобёр
+#EXTINF:0 group-title="Познавательные и природа" tvg-rec="7" catchup-days="7" tvg-name="Бобёр" catchup="flussonic",Бобёр
 http://l7yc3pim.alfalt.fun/iptv/N8XCZUBS8ZU8C6DXVU5MW58Z/725/index.m3u8
-#EXTINF:0 group-title="Познавательные и природа" tvg-rec="7" catchup-days="7" tvg-name="Вопросы и ответы",Вопросы и ответы
+#EXTINF:0 group-title="Познавательные и природа" tvg-rec="7" catchup-days="7" tvg-name="Вопросы и ответы" catchup="flussonic",Вопросы и ответы
 http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/9297/index.m3u8
-#EXTINF:0 tvg-rec="7" group-title="Познавательные и природа" tvg-name="Время",Время
+#EXTINF:0 tvg-rec="7" group-title="Познавательные и природа" tvg-name="Время" catchup="flussonic" catchup-days="7",Время
 #EXTGRP:познавательные
 http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/552/index.m3u8
-#EXTINF:0 group-title="Познавательные и природа" tvg-rec="7" catchup-days="7" tvg-name="Дикий",Дикий
+#EXTINF:0 group-title="Познавательные и природа" tvg-rec="7" catchup-days="7" tvg-name="Дикий" catchup="flussonic",Дикий
 http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/9282/index.m3u8
-#EXTINF:0 group-title="Познавательные и природа" tvg-rec="7" catchup-days="7" tvg-name="Доктор",Доктор
+#EXTINF:0 group-title="Познавательные и природа" tvg-rec="7" catchup-days="7" tvg-name="Доктор" catchup="flussonic",Доктор
 http://l7yc3pim.alfalt.fun/iptv/N8XCZUBS8ZU8C6DXVU5MW58Z/512/index.m3u8
-#EXTINF:0 tvg-rec="7" group-title="Познавательные и природа" tvg-name="Домашние Животные",Домашние Животные
+#EXTINF:0 tvg-rec="7" group-title="Познавательные и природа" tvg-name="Домашние Животные" catchup="flussonic" catchup-days="7",Домашние Животные
 #EXTGRP:познавательные
 http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/158/index.m3u8
-#EXTINF:0 group-title="Познавательные и природа" tvg-rec="7" catchup-days="7" tvg-name="Драйв",Драйв
+#EXTINF:0 group-title="Познавательные и природа" tvg-rec="7" catchup-days="7" tvg-name="Драйв" catchup="flussonic",Драйв
 http://l7yc3pim.alfalt.fun/iptv/N8XCZUBS8ZU8C6DXVU5MW58Z/2021/index.m3u8
-#EXTINF:0 group-title="Познавательные и природа" tvg-rec="3" catchup-days="3" tvg-name="Еда",Еда
+#EXTINF:0 group-title="Познавательные и природа" tvg-rec="3" catchup-days="3" tvg-name="Еда" catchup="flussonic",Еда
 http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/6009/index.m3u8
-#EXTINF:0 tvg-rec="7" group-title="Познавательные и природа" tvg-name="Живая Планета",Живая Планета orig
+#EXTINF:0 tvg-rec="7" group-title="Познавательные и природа" tvg-name="Живая Планета" catchup="flussonic" catchup-days="7",Живая Планета orig
 #EXTGRP:Познавательные
 http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/9325/index.m3u8
-#EXTINF:0 tvg-rec="7" group-title="Познавательные и природа" tvg-name="Загородная Жизнь",Загородная Жизнь
+#EXTINF:0 tvg-rec="7" group-title="Познавательные и природа" tvg-name="Загородная Жизнь" catchup="flussonic" catchup-days="7",Загородная Жизнь
 #EXTGRP:другие
 http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/852/index.m3u8
-#EXTINF:0 group-title="Познавательные и природа" tvg-rec="3" catchup-days="3" tvg-name="Зоо ТВ",Зоо ТВ
+#EXTINF:0 group-title="Познавательные и природа" tvg-rec="3" catchup-days="3" tvg-name="Зоо ТВ" catchup="flussonic",Зоо ТВ
 http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/2100/index.m3u8
-#EXTINF:0 group-title="Познавательные и природа" tvg-rec="7" catchup-days="7" tvg-name="Зоопарк",Зоопарк
+#EXTINF:0 group-title="Познавательные и природа" tvg-rec="7" catchup-days="7" tvg-name="Зоопарк" catchup="flussonic",Зоопарк
 http://rumis.akadatel.com/iptv/DW7LVT93YXVUAB/9097/index.m3u8
-#EXTINF:0 group-title="Познавательные и природа" tvg-rec="3" catchup-days="3" tvg-name="Калейдоскоп ТВ",Калейдоскоп ТВ
+#EXTINF:0 group-title="Познавательные и природа" tvg-rec="3" catchup-days="3" tvg-name="Калейдоскоп ТВ" catchup="flussonic",Калейдоскоп ТВ
 http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/5037/index.m3u8
-#EXTINF:0 group-title="Познавательные и природа" tvg-rec="3" catchup-days="3" tvg-name="Кто Куда",Кто Куда
+#EXTINF:0 group-title="Познавательные и природа" tvg-rec="3" catchup-days="3" tvg-name="Кто Куда" catchup="flussonic",Кто Куда
 http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/2112/index.m3u8
-#EXTINF:0 group-title="Познавательные и природа" tvg-rec="7" catchup-days="7" tvg-name="Моя стихия",Моя стихия
+#EXTINF:0 group-title="Познавательные и природа" tvg-rec="7" catchup-days="7" tvg-name="Моя стихия" catchup="flussonic",Моя стихия
 http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/9221/index.m3u8
-#EXTINF:0 tvg-rec="7" group-title="Познавательные и природа" tvg-name="РЖД ТВ",РЖД ТВ
+#EXTINF:0 tvg-rec="7" group-title="Познавательные и природа" tvg-name="РЖД ТВ" catchup="flussonic" catchup-days="7",РЖД ТВ
 #EXTGRP:другие
 http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/9118/index.m3u8
-#EXTINF:0 group-title="Познавательные и природа" tvg-rec="3" catchup-days="3" tvg-name="Т24",Т24
+#EXTINF:0 group-title="Познавательные и природа" tvg-rec="3" catchup-days="3" tvg-name="Т24" catchup="flussonic",Т24
 http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/5047/index.m3u8
-#EXTINF:0 group-title="Познавательные и природа" tvg-rec="3" catchup-days="3" tvg-name="Тайна",Тайна
+#EXTINF:0 group-title="Познавательные и природа" tvg-rec="3" catchup-days="3" tvg-name="Тайна" catchup="flussonic",Тайна
 http://rumis.akadatel.com/iptv/DW7LVT93YXVUAB/2059/index.m3u8
-#EXTINF:0 group-title="Познавательные и природа" tvg-rec="3" catchup-days="3" tvg-name="Телепутешествия",Телепутешествия
+#EXTINF:0 group-title="Познавательные и природа" tvg-rec="3" catchup-days="3" tvg-name="Телепутешествия" catchup="flussonic",Телепутешествия
 http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/2051/index.m3u8
-#EXTINF:0 tvg-rec="7" group-title="Развлекательные и юмор" tvg-name="Fashion TV",Fashion TV HD
+#EXTINF:0 tvg-rec="7" group-title="Развлекательные и юмор" tvg-name="Fashion TV" catchup="flussonic" catchup-days="7",Fashion TV HD
 #EXTGRP:HD
 http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/2045/index.m3u8
-#EXTINF:0 tvg-rec="3" group-title="Развлекательные и юмор" tvg-name="Камеди",Камеди HD
+#EXTINF:0 tvg-rec="3" group-title="Развлекательные и юмор" tvg-name="Камеди" catchup="flussonic" catchup-days="3",Камеди HD
 #EXTGRP:Кино
 http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/2441/index.m3u8
-#EXTINF:0 group-title="Развлекательные и юмор" tvg-rec="7" catchup-days="7" tvg-name="НТВ Стиль жизни",НТВ Стиль жизни HD
+#EXTINF:0 group-title="Развлекательные и юмор" tvg-rec="7" catchup-days="7" tvg-name="НТВ Стиль жизни" catchup="flussonic",НТВ Стиль жизни HD
 http://rumis.akadatel.com/iptv/DW7LVT93YXVUAB/9328/index.m3u8
-#EXTINF:0 tvg-rec="7" group-title="Развлекательные и юмор" tvg-name="ЖИВИ!",ЖИВИ!
+#EXTINF:0 tvg-rec="7" group-title="Развлекательные и юмор" tvg-name="ЖИВИ!" catchup="flussonic" catchup-days="7",ЖИВИ!
 #EXTGRP:Спорт
 http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/738/index.m3u8
-#EXTINF:0 tvg-rec="7" group-title="Развлекательные и юмор" tvg-name="Мужской",Мужской
+#EXTINF:0 tvg-rec="7" group-title="Развлекательные и юмор" tvg-name="Мужской" catchup="flussonic" catchup-days="7",Мужской
 #EXTGRP:Познавательные
 http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/2047/index.m3u8
-#EXTINF:0 tvg-rec="7" group-title="Развлекательные и юмор" tvg-name="Суббота!",Суббота!
+#EXTINF:0 tvg-rec="7" group-title="Развлекательные и юмор" tvg-name="Продвижение" catchup="flussonic" catchup-days="7",Продвижение
+#EXTGRP:другие
+http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/851/index.m3u8
+#EXTINF:0 tvg-rec="7" group-title="Развлекательные и юмор" tvg-name="Суббота!" catchup="flussonic" catchup-days="7",Суббота!
 #EXTGRP:Общие
 http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/826/index.m3u8
-#EXTINF:0 tvg-rec="3" group-title="Развлекательные и юмор" tvg-name="Точка ТВ",Точка ТВ
+#EXTINF:0 tvg-rec="3" group-title="Развлекательные и юмор" tvg-name="Точка ТВ" catchup="flussonic" catchup-days="3",Точка ТВ
 #EXTGRP:Общие
 http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/2053/index.m3u8
-#EXTINF:0 group-title="18+" tvg-rec="3" catchup-days="3" tvg-name="Penthouse Reality TV",Penthouse Reality TV FHD
+#EXTINF:0 tvg-rec="7" group-title="Другие русские" tvg-name="VF Бесстыжие" catchup="flussonic" catchup-days="7",VF Бесстыжие
+#EXTGRP:Кино
+http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/10075/index.m3u8
+#EXTINF:0 group-title="18+" tvg-rec="3" catchup-days="3" tvg-name="Penthouse Reality TV" catchup="flussonic",Penthouse Reality TV FHD
 http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/5012/index.m3u8
-#EXTINF:0 tvg-rec="3" group-title="18+" tvg-name="Dorcel TV",Dorcel TV HD
+#EXTINF:0 tvg-rec="3" group-title="18+" tvg-name="Dorcel TV" catchup="flussonic" catchup-days="3",Dorcel TV HD
 #EXTGRP:Взрослые
 http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/245/index.m3u8
-#EXTINF:0 group-title="18+" tvg-rec="3" catchup-days="3" tvg-name="Penthouse Gold",Penthouse Gold HD
+#EXTINF:0 group-title="18+" tvg-rec="3" catchup-days="3" tvg-name="Penthouse Gold" catchup="flussonic",Penthouse Gold HD
 http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/5011/index.m3u8
-#EXTINF:0 tvg-rec="3" group-title="18+" tvg-name="Penthouse Passion",Penthouse Passion HD
+#EXTINF:0 tvg-rec="3" group-title="18+" tvg-name="Penthouse Passion" catchup="flussonic" catchup-days="3",Penthouse Passion HD
 #EXTGRP:Взрослые
 http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/5010/index.m3u8
-#EXTINF:0 tvg-rec="3" group-title="18+" tvg-name="RedLight",RedLight HD
+#EXTINF:0 tvg-rec="3" group-title="18+" tvg-name="RedLight" catchup="flussonic" catchup-days="3",RedLight HD
 #EXTGRP:Взрослые
 http://aebd0e3f.akadatel.com/iptv/AYYSWWLWY9MHT9W4YNWLDZM4/242/index.m3u8
-#EXTINF:0 tvg-rec="7" group-title="18+" tvg-name="StrahTV Ох-Ах",StrahTV Ох-Ах HD
+#EXTINF:0 tvg-rec="7" group-title="18+" tvg-name="StrahTV Ох-Ах" catchup="flussonic" catchup-days="7",StrahTV Ох-Ах HD
 #EXTGRP:Взрослые
 http://aebd0e3f.akadatel.com/iptv/AYYSWWLWY9MHT9W4YNWLDZM4/11068/index.m3u8
-#EXTINF:0 tvg-rec="3" group-title="18+" tvg-name="Playboy TV",Playboy TV
+#EXTINF:0 tvg-rec="3" group-title="18+" tvg-name="Playboy TV" catchup="flussonic" catchup-days="3",Playboy TV
 #EXTGRP:Взрослые
 http://aebd0e3f.akadatel.com/iptv/AYYSWWLWY9MHT9W4YNWLDZM4/527/index.m3u8
-#EXTINF:0 tvg-rec="3" group-title="18+" tvg-name="Private TV",Private TV
+#EXTINF:0 tvg-rec="3" group-title="18+" tvg-name="Private TV" catchup="flussonic" catchup-days="3",Private TV
 #EXTGRP:Взрослые
 http://aebd0e3f.akadatel.com/iptv/AYYSWWLWY9MHT9W4YNWLDZM4/243/index.m3u8
-#EXTINF:0 tvg-rec="1" group-title="18+" tvg-name="Vivid Red",Vivid Red
+#EXTINF:0 tvg-rec="1" group-title="18+" tvg-name="Vivid Red" catchup="flussonic" catchup-days="1",Vivid Red
 #EXTGRP:Взрослые
 http://aebd0e3f.akadatel.com/iptv/AYYSWWLWY9MHT9W4YNWLDZM4/2162/index.m3u8
-#EXTINF:0 tvg-rec="3" group-title="18+" tvg-name="Русская Ночь",Русская Ночь
-#EXTGRP:Взрослые
-http://aebd0e3f.akadatel.com/iptv/AYYSWWLWY9MHT9W4YNWLDZM4/147/index.m3u8
+#EXTINF:0 tvg-rec="0" group-title="Федеральные" tvg-name="Россия 1 +1 (Приволжье)",Россия 1 +1 (Приволжье)
+#EXTGRP:Общие
+http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/15284/index.m3u8
+#EXTINF:0 tvg-rec="0" group-title="Федеральные" tvg-name="НТВ Мир",НТВ Мир
+#EXTGRP:Общие
+http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/14035/index.m3u8
 #EXTINF:-1 group-title="Федеральные" tvg-name="КАРУСЕЛЬ",КАРУСЕЛЬ
 http://5.188.221.43:8080/play/karusel
 #EXTINF:-1 group-title="Федеральные" tvg-name="СТС",СТС
@@ -402,14 +625,15 @@ https://tv.samaragis.ru/new/new/tracks-v1a1/mono.m3u8
 http://176.113.48.221:8986/36
 #EXTINF:-1 tvg-id="FILMBOXPlusFestival.pl@HD" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bfestival.png" group-title="Кино и сериалы" tvg-name="FILMBOX+ Festival",FILMBOX+ Festival HD
 https://nosignal1.antenaplay.ro/hls/fb-festival-hd/index.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-id="IPTVPLAYFANTASTIKA.tv" tvg-logo="https://light.tvp.pp.ru/picons/082a8fde4f8602f51c96f92ef066399788e4f7a1402fe879b4d0a6ee931832da.png" tvg-name="IPTVPLAY ФАНТАСТИКА",IPTVPLAY ФАНТАСТИКА HD
-https://social.tvp.pp.ru/public-playlist/q3sndMn4jxOpMXOiAx_OauuobFGwrYWiWO9SGtLt7nI/3914.m3u8
 #EXTINF:0 group-title="Кино и сериалы" tvg-name="Tviksel Военное кино",Tviksel Военное кино HD
 http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/18072/index.m3u8
 #EXTINF:-1 group-title="Кино и сериалы" tvg-name="VIJU TV 1000",VIJU TV 1000 HD
 http://91.205.196.7:8000/play/a02j
 #EXTINF:0 group-title="Кино и сериалы" tvg-name="КиноКульт",КиноКульт HD
 http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/31914/index.m3u8
+#EXTINF:0 tvg-rec="0" group-title="Кино и сериалы" tvg-name="Окко Спорт",Окко Спорт HD
+#EXTGRP:Спорт
+http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/20138/index.m3u8
 #EXTINF:0 group-title="Кино и сериалы" tvg-name="Смотрим",Смотрим HD
 https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-01.smil/tracks-v5a1/mono.m3u8
 #EXTINF:0 group-title="Кино и сериалы" tvg-logo="https://d1biytugnv36sr.cloudfront.net/resize?width=400&height=200&url=https://static.frequency.com/studio/sony/channels/1184-400x200.png" tvg-name="820 Dramon | Sony One",820 Dramon | Sony One
@@ -422,6 +646,9 @@ https://cdn.rostelekom-cdn.sbs/live/s9iV0d-Vf9d6e9iB.m3u8
 https://cdn.rostelekom-cdn.sbs/live/JbQT8T_1v3dno78r.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/bZWoDTg.png" group-title="Кино и сериалы" tvg-name="Cine Sony",Cine Sony
 https://a-cdn.klowdtv.com/live1/cine_720p/playlist.m3u8
+#EXTINF:0 tvg-rec="0" group-title="Кино и сериалы" tvg-name="CineMan Скорая Помощь",CineMan Скорая Помощь
+#EXTGRP:Кино
+http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/15100/index.m3u8
 #EXTINF:0 tvg-rec="0" group-title="Кино и сериалы" tvg-name="CineMan Фитнес",CineMan Фитнес
 #EXTGRP:Кино
 http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/31629/index.m3u8
@@ -445,9 +672,6 @@ http://176.113.48.221:8986/44
 http://176.113.48.221:8986/45
 #EXTINF:-1 group-title="Кино и сериалы" tvg-name="КИНЕКО",КИНЕКО
 http://176.113.48.221:8986/115
-#EXTINF:-1 group-title="Кино и сериалы" tvg-name="Кино и Жизнь",Кино и Жизнь
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/09e51eefa939595a4ac67182c6fb3e4e/index.m3u8?s=5Z6XUiXTN5xFPAFfg02tVQ&e=2077359309&scheme=https
 #EXTINF:0 group-title="Кино и сериалы" tvg-name="Кино и сериалы",Кино и сериалы
 http://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-01.smil/tracks-v5a1/mono.m3u8
 #EXTINF:0 group-title="Кино и сериалы" tvg-name="Киножелезо",Киножелезо
@@ -468,12 +692,10 @@ http://176.113.48.221:8986/129
 https://cdn-dvr.ntv.ru/5_minut_tishiny/tracks-v1a1/rewind-240.ts.m3u8
 #EXTINF:0 group-title="Кино и сериалы" tvg-id="movi" tvg-name="Приключенческие фильмы",Приключенческие фильмы
 https://bl.rutube.ru/livestream/202d41c36b5ed9245216f5288be3a235/index.m3u8?s=gUvov79mDAVXpxHgRM1K8A&e=2095982576&scheme=https
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Сангат",Сангат
-https://bl.rutube.ru/livestream/dce1080977de5e89dcbd1dd24d014b4e/index.m3u8?s=LijyWOx0G5EJZ2APVmtqlg&e=2090146997&scheme=https
 #EXTINF:0 group-title="Кино и сериалы" tvg-name="СМОТРИМ Кино и сериалы",СМОТРИМ Кино и сериалы
 http://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-01.smil/tracks-v5a1/mono.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-name="Смотрим Честный Детектив",Смотрим Честный Детектив
-https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-01.smil/playlist.m3u8
+#EXTINF:-1 group-title="Кино и сериалы" tvg-name="Смотрим Честный детектив",Смотрим Честный детектив
+http://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-01.smil/playlist.m3u8
 #EXTINF:-1 group-title="Кино и сериалы" tvg-name="Советское кино",Советское кино
 http://stitch.teletarget.ru/vintera/sovietmovie/index.m3u8
 #EXTINF:0 group-title="Кино и сериалы" tvg-name="Соседка",Соседка
@@ -542,8 +764,8 @@ http://213.91.179.28:8000/play/a08g
 https://kino-1.catcast.tv/content/40427/index.m3u8
 #EXTINF:0 group-title="Детские и мультфильмы" tvg-id="detskoe" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/detskoe/picon.png" tvg-name="ANTENNA Детское кино",ANTENNA Детское кино
 https://cdn.rostelekom-cdn.sbs/live/6mP3MMInozvddVyn.m3u8
-#EXTINF:-1 tvg-id="DisneyChannel.bg@SD" tvg-logo="https://i.imgur.com/UxrAiAe.png" group-title="Детские и мультфильмы" tvg-name="Disney Channel (Bulgaria) (576i)",Disney Channel (Bulgaria) (576i)
-http://87.120.179.187:8000/play/a010
+#EXTINF:-1 tvg-id="DisneyChannel.be@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg" group-title="Детские и мультфильмы" tvg-name="Disney Channel (Belgium)",Disney Channel (Belgium)
+http://93.92.17.139:9981/stream/channelid/2102298310?profile=pass
 #EXTINF:0 group-title="Детские и мультфильмы" tvg-id="DisneyJunior.cz" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg" tvg-name="Disney Junior",Disney Junior
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 http://88.212.15.50/live/test_disney_junior/playlist.m3u8
@@ -558,8 +780,6 @@ https://bl.rutube.ru/livestream/ed497bdb28846536f3928849f8f7e469/index.m3u8?s=UA
 https://bl.rutube.ru/livestream/5cc3ad508ccf825b275c2815ba05d2f7/index.m3u8?s=yDFQpHfM6TUJZujmv5mu8g&e=2095679017&scheme=https
 #EXTINF:0 group-title="Детские и мультфильмы" tvg-name="Смайлик ТВ",Смайлик ТВ SD
 https://bl.rutube.ru/livestream/2f052691c75d72b3ed7f3c33ea956a41/index.m3u8?s=YAP6H4HdmLiQ3ji9VIdFbg&e=2066519845&scheme=https
-#EXTINF:-1 group-title="Детские и мультфильмы" tvg-name="Солнце",Солнце
-http://5.188.221.43:8080/play/disney
 #EXTINF:0 tvg-rec="0" group-title="Кинозалы и марафоны" tvg-name="BCU Little",BCU Little HD
 #EXTGRP:Детские
 http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/19425/index.m3u8
@@ -604,12 +824,10 @@ http://88.212.7.14/live/test_filmbox_plus_hun_atk_1200/playlist.m3u8
 https://nosignal1.antenaplay.ro/hls/fb-love-and-crime-sd/index.m3u8
 #EXTINF:-1 tvg-id="FILMBOXPlusOne.pl" tvg-chno="6348" tvg-name="FILMBOX+ One" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bone.png" tvg-country="PL" tvg-language="bul;cze;hun;nld;pol;ron;eng;rus" group-title="Кинозалы и марафоны" nexus-score="100",FILMBOX+ One
 http://88.212.7.14/live/filmbox_hungary/index.m3u8
-#EXTINF:0 group-title="Кинозалы и марафоны" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/FOX_Sports_logo.svg/960px-FOX_Sports_logo.svg.png" tvg-name="FOX Sports (2)",FOX Sports (2)
-https://d1jzu95oc8fgt3.cloudfront.net/FOX_Sports.m3u8
+#EXTINF:-1 tvg-logo="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/2D77A7BA-2E3D-42AA-95DD-72494995A81E/3-1x1.png" tvg-id="LN_2D77A7BA-2E3D-42AA-95DD-72494995A81E" group-title="Кинозалы и марафоны" tvg-name="FOX Sports",FOX Sports
+https://s11host1.localnow.api.cms.amdvids.com/v1/master/c189661feba961c19bc5fb60b57879ee9b84548a/config13/lg.m3u8?ads.cdnhost=s11host1.localnow.api.cms.amdvids.com&ads.playbackid=2D77A7BA-2E3D-42AA-95DD-72494995A81E&ads.n1=rule_id&ads.v1=CA34390D-452C-4830-B084-998E2DB1A079-1755113457&ads.n3=qp_content_id&ads.v3=2D77A7BA-2E3D-42AA-95DD-72494995A81E&ads.n4=content_name&ads.v4=FOX%20Sports&ads.n21=content_livestream&ads.v21=1&ads.n22=content_custom_1_param&ads.v22=2D77A7BA-2E3D-42AA-95DD-72494995A81E&ads.n23=channel_ext_id&ads.v23=&ads.n24=ip&ads.v24=187.14.239.54&ads.n25=content_custom_2_param&ads.v25=AMDB013655&ads.n26=h&ads.v26=1080&ads.n27=device_make&ads.v27=&ads.n28=dnt&ads.v28=&ads.n29=channel_corp&ads.v29=Fox%20News%20Network&ads.n30=channel_rating&ads.v30=TV-PG&ads.n31=app_bundle&ads.v31=&ads.n32=app_store_url&ads.v32=&ads.n33=content_custom_3_param&ads.v33=channel&ads.n34=cust_devicename&ads.v34=desktop_web&ads.n35=did&ads.v35=&ads.n36=gpp&ads.v36=&ads.n37=channel_name&ads.v37=FOX%20Sports&ads.n38=url&ads.v38=https%25253A%25252F%25252Flocalnow.com%25252Fchannels%25252Fcbs-news-chicago-hyperlocal&ads.n39=device_type&ads.v39=&ads.n40=channel_language&ads.v40=en&ads.n41=channel_title&ads.v41=FOX%20Sports&ads.n42=ifa_type&ads.v42=&ads.n43=pos&ads.v43=midroll&ads.n44=content_type&ads.v44=channel&ads.n45=app_name&ads.v45=&ads.n46=w&ads.v46=1920&ads.n47=channel_company_id&ads.v47=AMDP500565&ads.n48=us_privacy&ads.v48=1YNY&ads.n49=channel_genre&ads.v49=Sports&ads.n50=channel_id&ads.v50=2D77A7BA-2E3D-42AA-95DD-72494995A81E&ads.n51=channel_brand_id&ads.v51=AMDB013655&ads.n52=network_name&ads.v52=fox-sports&ads.n53=gpp_sid&ads.v53=&ads.n54=device_model&ads.v54=&ads.n55=content_provider&ads.v55=fox-sports&ads.n56=ua&ads.v56=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F122.0.0.0%20Safari%2F537.36&ads.n57=app_version&ads.v57=0.0.0&ads.n58=content_producer_name&ads.v58=Fox%20News%20Network
 #EXTINF:0 group-title="Кинозалы и марафоны" tvg-id="FoxSports1.us" tvg-logo="https://images.fubo.tv/channel-config-ui/station-logos/on-white/fs1_logo_2015_blue-4k_2.png" tvg-name="Fox Sports 1",Fox Sports 1
 http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8
-#EXTINF:0 group-title="Кинозалы и марафоны" tvg-id="FoxWeather.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Fox_Weather_logo.svg/500px-Fox_Weather_logo.svg.png" tvg-name="Fox Weather",Fox Weather
-https://247wlive.foxweather.com/stream/index_1280x720.m3u8
 #EXTINF:-1 tvg-id="SonyAath.in" tvg-chno="4352" tvg-name="Sony Aath" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG002YP08L.png?lock=720x540" tvg-country="IN" tvg-language="ben" group-title="Кинозалы и марафоны" nexus-score="100",Sony Aath
 https://drk6xq0vhn.gpcdn.net/hls/sony_c1kn7tv9qm3lx5w_720/index.m3u8
 #EXTINF:0 group-title="Кинозалы и марафоны" tvg-id="SonyMovies.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Sony_Movies_Logo.svg/500px-Sony_Movies_Logo.svg.png" tvg-name="Sony Movies (United States)",Sony Movies (United States)
@@ -646,8 +864,9 @@ http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/15515/index.m3u8
 http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/14222/index.m3u8
 #EXTINF:0 group-title="Кинозалы и марафоны" tvg-name="Yosso TV Kids",Yosso TV Kids
 http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/14173/index.m3u8
-#EXTINF:0 group-title="Кинозалы и марафоны" tvg-name="Yosso TV Science",Yosso TV Science
-http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/31617/index.m3u8
+#EXTINF:0 tvg-rec="0" group-title="Кинозалы и марафоны" tvg-name="Yosso TV Science",Yosso TV Science
+#EXTGRP:Познавательные
+http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/31617/index.m3u8
 #EXTINF:-1 tvg-id="AntennaKadrNovinki.ru" tvg-name="КАДР Новинки" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-novinki/picon.png" group-title="Кинозалы и марафоны",КАДР Новинки
 https://live.antenna-tv.com/kadr-novinki/index.m3u8
 #EXTINF:0 group-title="Кинозалы и марафоны" tvg-logo="https://avatars.mds.yandex.net/get-dialogs/1535439/f0bcea0e95e1a0f0811e/orig" tvg-name="Кинозал",Кинозал
@@ -796,6 +1015,9 @@ https://marionetka.com/get/ironiya-sudqby-ili-s-legkim-parom-?original
 https://marionetka.com/get/kommunalka?original
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-name="Хроника «Ада»",Хроника «Ада»
 https://marionetka.com/get/hronika-ada?original
+#EXTINF:0 tvg-rec="0" group-title="Другие русские" tvg-name="Криминальное",Криминальное HD
+#EXTGRP:Познавательные
+http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/14033/index.m3u8
 #EXTINF:0 group-title="Другие русские" tvg-name="2M Monde Марокко",2M Monde Марокко
 https://d2qh3gh0k5vp3v.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-n6pess5lwbghr/2M_ES.m3u8
 #EXTINF:0 group-title="Другие русские" tvg-name="MA LIVE Нидерланды",MA LIVE Нидерланды
@@ -822,3 +1044,394 @@ https://streaming.thestream.cyou/live/210-req_offset_28000000-req_window_0-3k_v5
 https://bl.rutube.ru/livestream/ff5c11c9a51750f5d33427762abc315c/index.m3u8?s=WHZZBfXapQyglWukVMsSvw&e=2071742700&scheme=https
 #EXTINF:0 group-title="18+" tvg-name="Телеканал Краснодар",Телеканал Краснодар
 https://live-tvkrasnodar.cdnvideo.ru/tvkrasnodar/tvkrasnodar.sdp/playlist.m3u8
+#EXTINF:0 group-title="🛡 Резерв" tvg-rec="3" catchup-days="3" tvg-name="СПАС" catchup="flussonic",СПАС [Резерв]
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/983/index.m3u8
+#EXTINF:0 tvg-rec="7" group-title="🛡 Резерв" tvg-name="СТС Kids",СТС Kids HD [Резерв]
+#EXTGRP:Детские
+https://flussonic.mkpnet.ru/tv-4af112c31b77e2a8/video.m3u8
+#EXTINF:0 tvg-rec="7" group-title="🛡 Резерв" tvg-name="Домашний",Домашний [Резерв]
+#EXTGRP:другие
+https://flussonic.mkpnet.ru/tv-b515ccce67923f8a/video.m3u8
+#EXTINF:0 tvg-rec="7" group-title="🛡 Резерв" tvg-name="Звезда",Звезда [Резерв]
+#EXTGRP:другие
+https://tvchannelstream1.tvzvezda.ru/cdn/tvzvezda/playlist.m3u8
+#EXTINF:0 tvg-rec="7" group-title="🛡 Резерв" tvg-name="Звезда Плюс" catchup="flussonic" catchup-days="7",Звезда Плюс [Резерв]
+#EXTGRP:Общие
+http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/10059/index.m3u8
+#EXTINF:0 group-title="🛡 Резерв" tvg-rec="7" catchup-days="7" tvg-name="Мир" catchup="flussonic",Мир [Резерв]
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/113/index.m3u8
+#EXTINF:0 tvg-rec="7" group-title="🛡 Резерв" tvg-name="Че!",Че! orig [Резерв]
+#EXTGRP:HD Orig
+https://cdn4.skygo.mn/live/disk1/Che/HLSv3-FTA/Che.m3u8
+#EXTINF:0 group-title="🛡 Резерв" tvg-rec="7" catchup-days="7" tvg-name="Муз ТВ" catchup="flussonic",Муз ТВ [Резерв]
+http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/116/index.m3u8
+#EXTINF:0 group-title="🛡 Резерв" tvg-rec="7" catchup-days="7" tvg-name="Россия-24",Россия-24 [Резерв]
+https://stream8.cinerama.uz/1021/index.m3u8
+#EXTINF:0 group-title="🛡 Резерв" tvg-rec="3" catchup-days="3" tvg-name="Центральное телевидение" catchup="flussonic",Центральное телевидение [Резерв]
+http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/2064/index.m3u8
+#EXTINF:-1  group-title="🛡 Резерв" tvg-name="TV ГУБЕРНИЯ",TV ГУБЕРНИЯ [Резерв]
+http://live.guberniatv.cdnvideo.ru/guberniatv/guberniatv.sdp/playlist.m3u8
+#EXTINF:0 tvg-rec="7" group-title="🛡 Резерв" tvg-name="Viju TV1000 Новелла" catchup="flussonic" catchup-days="7",Viju TV1000 Новелла HD [Резерв]
+#EXTGRP:кино
+http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/2002/index.m3u8
+#EXTINF:0 tvg-rec="7" group-title="🛡 Резерв" tvg-name="Amedia 2",Amedia 2 HD [Резерв]
+#EXTGRP:HD
+https://flussonic.mkpnet.ru/tv-cad19a32f4a82824/video.m3u8
+#EXTINF:0 tvg-rec="7" group-title="🛡 Резерв" tvg-name="BCU Мультсериал" catchup="flussonic" catchup-days="7",BCU Мультсериал HD [Резерв]
+#EXTGRP:HD
+http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/11025/index.m3u8
+#EXTINF:0 group-title="🛡 Резерв" tvg-rec="7" catchup-days="7" tvg-name="PG РуКино" catchup="flussonic",PG РуКино HD [Резерв]
+http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/11096/index.m3u8
+#EXTINF:0 tvg-rec="3" group-title="🛡 Резерв" tvg-name="VHS-ка" catchup="flussonic" catchup-days="3",VHS-ка HD [Резерв]
+#EXTGRP:Кино
+http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/5006/index.m3u8
+#EXTINF:0 tvg-rec="3" group-title="🛡 Резерв" tvg-name="Блокбастер" catchup="flussonic" catchup-days="3",Блокбастер HD [Резерв]
+#EXTGRP:Кино
+http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/2436/index.m3u8
+#EXTINF:0 group-title="🛡 Резерв" tvg-rec="7" catchup-days="7" tvg-name="Капитан Фантастика" catchup="flussonic",Капитан Фантастика HD orig [Резерв]
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/9196/index.m3u8
+#EXTINF:0 tvg-rec="7" group-title="🛡 Резерв" tvg-name="Лавстори" catchup="flussonic" catchup-days="7",Лавстори HD [Резерв]
+#EXTGRP:Кино
+http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/2034/index.m3u8
+#EXTINF:0 group-title="🛡 Резерв" tvg-rec="3" catchup-days="3" tvg-name="Наш Кинопоказ" catchup="flussonic",Наш Кинопоказ HD [Резерв]
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/9086/index.m3u8
+#EXTINF:0 tvg-rec="3" group-title="🛡 Резерв" tvg-name="Про Любовь" catchup="flussonic" catchup-days="3",Про Любовь HD [Резерв]
+#EXTGRP:Кино
+http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/2430/index.m3u8
+#EXTINF:0 tvg-rec="3" group-title="🛡 Резерв" tvg-name="Романтичное" catchup="flussonic" catchup-days="3",Романтичное HD [Резерв]
+#EXTGRP:Кино
+http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/5053/index.m3u8
+#EXTINF:0 tvg-rec="3" group-title="🛡 Резерв" tvg-name="Советская киноклассика" catchup="flussonic" catchup-days="3",Советская киноклассика HD [Резерв]
+#EXTGRP:Кино
+http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/2146/index.m3u8
+#EXTINF:0 tvg-rec="7" group-title="🛡 Резерв" tvg-name="CineMan РуКино" catchup="flussonic" catchup-days="7",CineMan РуКино [Резерв]
+#EXTGRP:кино
+http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/11013/index.m3u8
+#EXTINF:0 tvg-rec="7" group-title="🛡 Резерв" tvg-name="Viju Nature",Viju Nature orig [Резерв]
+#EXTGRP:Познавательные
+https://stream8.cinerama.uz/1228/tracks-v1a1/mono.m3u8
+#EXTINF:0 group-title="🛡 Резерв" tvg-rec="3" catchup-days="3" tvg-name="Индия" catchup="flussonic",Индия [Резерв]
+http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/1001/index.m3u8
+#EXTINF:0 tvg-rec="7" group-title="🛡 Резерв" tvg-name="Ностальгия",Ностальгия [Резерв]
+#EXTGRP:Общие
+http://tv.ttk.mx:9195
+#EXTINF:0 group-title="🛡 Резерв" tvg-rec="7" catchup-days="7" tvg-name="НТВ СТИЛЬ" catchup="flussonic",НТВ СТИЛЬ [Резерв]
+http://janina123.ucomist.net/iptv/RB4GVHV8NDC7NCZZXEBQ2DAG/9328/index.m3u8
+#EXTINF:0 tvg-rec="7" group-title="🛡 Резерв" tvg-name="ТВ 21" catchup="flussonic" catchup-days="7",ТВ 21 orig [Резерв]
+#EXTGRP:Кино
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/525/index.m3u8
+#EXTINF:0 tvg-rec="7" group-title="🛡 Резерв" tvg-name="Феникс плюс Кино" catchup="flussonic" catchup-days="7",Феникс плюс Кино [Резерв]
+#EXTGRP:Кино
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/2039/index.m3u8
+#EXTINF:0 tvg-rec="7" group-title="🛡 Резерв" tvg-name="Матч! Премьер",Матч! Премьер [Резерв]
+#EXTGRP:спорт
+https://flussonic.mkpnet.ru/tv-ee3651e1e7ce5cbf/video.m3u8
+#EXTINF:0 group-title="🛡 Резерв" tvg-rec="3" catchup-days="3" tvg-name="Матч! Футбол 1",Матч! Футбол 1 HD [Резерв]
+http://31.148.5.241/Match_Football_1_HD/index.m3u8
+#EXTINF:0 tvg-rec="7" group-title="🛡 Резерв" tvg-name="Матч! Футбол 2",Матч! Футбол 2 [Резерв]
+#EXTGRP:спорт
+http://31.148.5.241/Match_Football_2_HD/index.m3u8
+#EXTINF:0 tvg-rec="7" group-title="🛡 Резерв" tvg-name="Матч! Футбол 3",Матч! Футбол 3 [Резерв]
+#EXTGRP:спорт
+http://31.148.5.241/Match_Football_3_HD/index.m3u8
+#EXTINF:0 tvg-rec="7" group-title="🛡 Резерв" tvg-name="Матч! Арена",Матч! Арена [Резерв]
+#EXTGRP:спорт
+https://flussonic.mkpnet.ru/tv-9dda1dd9d740a9a4/video.m3u8
+#EXTINF:0 group-title="🛡 Резерв" tvg-rec="3" catchup-days="3" tvg-name="Матч! Игра",Матч! Игра HD [Резерв]
+https://flussonic.mkpnet.ru/tv-1bfac9df3d938c1f/video.m3u8
+#EXTINF:0 group-title="🛡 Резерв" tvg-rec="7" catchup-days="7" tvg-name="МАТЧ! Страна" catchup="flussonic",МАТЧ! Страна [Резерв]
+http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/107/index.m3u8
+#EXTINF:0 tvg-rec="7" group-title="🛡 Резерв" tvg-name="Eurosport 1",Eurosport 1 HD [Резерв]
+#EXTGRP:HD
+http://31.148.5.241/Eurosport_1_HD/index.m3u8
+#EXTINF:0 tvg-rec="7" group-title="🛡 Резерв" tvg-name="Eurosport 2",Eurosport 2 HD [Резерв]
+#EXTGRP:HD
+http://31.148.5.241/Eurosport_2_HD/index.m3u8
+#EXTINF:0 tvg-rec="7" group-title="🛡 Резерв" tvg-name="KHL",KHL HD [Резерв]
+#EXTGRP:HD
+https://flussonic.mkpnet.ru/tv-e3d23fc7511b5fcd/video.m3u8
+#EXTINF:0 group-title="🛡 Резерв" tvg-rec="3" catchup-days="3" tvg-name="KHL Prime" catchup="flussonic",KHL Prime HD [Резерв]
+http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/9003/index.m3u8
+#EXTINF:0 group-title="🛡 Резерв" tvg-rec="3" catchup-days="3" tvg-name="Setanta Baltic 1" catchup="flussonic",Setanta Baltic 1 HD orig [Резерв]
+http://aebd0e3f.akadatel.com/iptv/AYYSWWLWY9MHT9W4YNWLDZM4/5069/index.m3u8
+#EXTINF:0 group-title="🛡 Резерв" tvg-rec="7" catchup-days="7" tvg-name="Мяч" catchup="flussonic",Мяч HD [Резерв]
+http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/10058/index.m3u8
+#EXTINF:0 tvg-rec="7" group-title="🛡 Резерв" tvg-name="ТВ Спорт" catchup="flussonic" catchup-days="7",ТВ Спорт HD [Резерв]
+#EXTGRP:спорт
+http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/10057/index.m3u8
+#EXTINF:0 group-title="🛡 Резерв" tvg-rec="3" catchup-days="3" tvg-name="Футбол" catchup="flussonic",Футбол HD [Резерв]
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/5050/index.m3u8
+#EXTINF:0 group-title="🛡 Резерв" tvg-rec="7" catchup-days="7" tvg-name="Матч! Планета" catchup="flussonic",Матч! Планета SD [Резерв]
+http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/123/index.m3u8
+#EXTINF:0 tvg-rec="7" group-title="🛡 Резерв" tvg-name="Точка Отрыва",Точка Отрыва [Резерв]
+#EXTGRP:Познавательные
+https://stream8.cinerama.uz/1031/tracks-v1a1/mono.m3u8
+#EXTINF:0 group-title="🛡 Резерв" tvg-rec="7" catchup-days="7" tvg-name="Euronews Россия" catchup="flussonic",Euronews Россия [Резерв]
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/9215/index.m3u8
+#EXTINF:0 tvg-rec="3" group-title="🛡 Резерв" tvg-name="RT Док" catchup="flussonic" catchup-days="3",RT Док [Резерв]
+#EXTGRP:другие
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/839/index.m3u8
+#EXTINF:0 tvg-rec="7" group-title="🛡 Резерв" tvg-name="Дождь" catchup="flussonic" catchup-days="7",Дождь [Резерв]
+#EXTGRP:Общие
+http://aebd0e3f.akadatel.com/iptv/AYYSWWLWY9MHT9W4YNWLDZM4/2030/index.m3u8
+#EXTINF:0 group-title="🛡 Резерв" tvg-rec="3" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" tvg-name="КРАСНАЯ ЛИНИЯ",КРАСНАЯ ЛИНИЯ [Резерв]
+#EXTVLCOPT:http-user-agent=WINK
+http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/2147/index.m3u8
+#EXTINF:0 tvg-rec="7" group-title="🛡 Резерв" tvg-name="Мультимузыка" catchup="flussonic" catchup-days="7",Мультимузыка orig [Резерв]
+#EXTGRP:Детские
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/9262/index.m3u8
+#EXTINF:0 tvg-rec="7" group-title="🛡 Резерв" tvg-name="В гостях у сказки",В гостях у сказки orig [Резерв]
+#EXTGRP:HD Orig
+https://stream8.cinerama.uz/1270/tracks-v1a1/mono.m3u8
+#EXTINF:0 tvg-rec="7" group-title="🛡 Резерв" tvg-name="Tiji TV",Tiji TV [Резерв]
+#EXTGRP:Детские
+https://stream8.cinerama.uz/1441/index.m3u8
+#EXTINF:0 tvg-rec="7" group-title="🛡 Резерв" tvg-name="Gulli Girl" catchup="flussonic" catchup-days="7",Gulli Girl [Резерв]
+#EXTGRP:Детские
+http://aebd0e3f.akadatel.com/iptv/AYYSWWLWY9MHT9W4YNWLDZM4/109/index.m3u8
+#EXTINF:0 group-title="🛡 Резерв" tvg-rec="7" catchup-days="7" tvg-name="Детский" catchup="flussonic",Детский HD [Резерв]
+http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/730/index.m3u8
+#EXTINF:0 tvg-rec="7" group-title="🛡 Резерв" tvg-name="NickToons" catchup="flussonic" catchup-days="7",NickToons [Резерв]
+#EXTGRP:Детские
+http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/849/index.m3u8
+#EXTINF:0 tvg-rec="3" group-title="🛡 Резерв" tvg-name="Пёс и Ко" catchup="flussonic" catchup-days="3",Пёс и Ко [Резерв]
+#EXTGRP:познавательные
+http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/2123/index.m3u8
+#EXTINF:0 tvg-rec="3" group-title="🛡 Резерв" tvg-name="Солнце",Солнце [Резерв]
+#EXTGRP:Развлекательные
+http://5.188.221.43:8080/play/disney
+#EXTINF:0 tvg-rec="3" group-title="🛡 Резерв" tvg-name="СуперГерои",СуперГерои [Резерв]
+#EXTGRP:Детские
+http://109.94.1.3:8080/132/index.m3u8
+#EXTINF:0 tvg-rec="3" group-title="🛡 Резерв" tvg-name="Окко Футбол" catchup="flussonic" catchup-days="3",Окко Футбол HD [Резерв]
+#EXTGRP:Спорт
+http://aebd0e3f.akadatel.com/iptv/AYYSWWLWY9MHT9W4YNWLDZM4/6554/index.m3u8
+#EXTINF:0 group-title="🛡 Резерв" tvg-rec="7" catchup-days="7" tvg-name="BCU Fantastic" catchup="flussonic",BCU Fantastic HD [Резерв]
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/11032/index.m3u8
+#EXTINF:0 group-title="🛡 Резерв" tvg-rec="7" catchup-days="7" tvg-name="BCU Premiere 1" catchup="flussonic",BCU Premiere 1 HD [Резерв]
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/11015/index.m3u8
+#EXTINF:0 tvg-rec="7" group-title="🛡 Резерв" tvg-name="BCU RuSerial" catchup="flussonic" catchup-days="7",BCU RuSerial HD [Резерв]
+#EXTGRP:Кино
+http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/11046/index.m3u8
+#EXTINF:0 group-title="🛡 Резерв" tvg-rec="7" catchup-days="7" tvg-name="StrahTV Ералаш" catchup="flussonic",StrahTV Ералаш HD [Резерв]
+http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/11058/index.m3u8
+#EXTINF:0 group-title="🛡 Резерв" tvg-rec="7" catchup-days="7" tvg-name="StrahTV Космо" catchup="flussonic",StrahTV Космо HD [Резерв]
+http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/11065/index.m3u8
+#EXTINF:0 tvg-rec="7" group-title="🛡 Резерв" tvg-name="StrahTV Фантастика" catchup="flussonic" catchup-days="7",StrahTV Фантастика HD [Резерв]
+#EXTGRP:Кино
+http://aebd0e3f.akadatel.com/iptv/AYYSWWLWY9MHT9W4YNWLDZM4/11070/index.m3u8
+#EXTINF:0 group-title="🛡 Резерв" tvg-rec="3" catchup-days="3" tvg-name="Зал Суда" catchup="flussonic",Зал Суда HD [Резерв]
+http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/7141/index.m3u8
+#EXTINF:0 group-title="🛡 Резерв" tvg-rec="7" catchup-days="7" tvg-name="StrahTV Назад в 90-e" catchup="flussonic",StrahTV Назад в 90-e [Резерв]
+http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/11067/index.m3u8
+#EXTINF:0 group-title="🛡 Резерв" tvg-rec="7" catchup-days="7" tvg-name="StrahTV Универ ТВ" catchup="flussonic",StrahTV Универ ТВ [Резерв]
+http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/11063/index.m3u8
+#EXTINF:0 group-title="🛡 Резерв" tvg-rec="7" catchup-days="7" tvg-name="VF Боевик" catchup="flussonic",VF Боевик [Резерв]
+http://aebd0e3f.akadatel.com/iptv/AYYSWWLWY9MHT9W4YNWLDZM4/10087/index.m3u8
+#EXTINF:0 group-title="🛡 Резерв" tvg-rec="7" catchup-days="7" tvg-name="VF Владимир Высоцкий" catchup="flussonic",VF Владимир Высоцкий [Резерв]
+http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/10066/index.m3u8
+#EXTINF:0 group-title="🛡 Резерв" tvg-rec="7" catchup-days="7" tvg-name="VF Два с половиной человека" catchup="flussonic",VF Два с половиной человека [Резерв]
+http://aebd0e3f.akadatel.com/iptv/AYYSWWLWY9MHT9W4YNWLDZM4/10062/index.m3u8
+#EXTINF:0 group-title="🛡 Резерв" tvg-rec="7" catchup-days="7" tvg-name="VF Катастрофы" catchup="flussonic",VF Катастрофы [Резерв]
+http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/10080/index.m3u8
+#EXTINF:0 group-title="🛡 Резерв" tvg-rec="7" catchup-days="7" tvg-name="VF Классика" catchup="flussonic",VF Классика [Резерв]
+http://aebd0e3f.akadatel.com/iptv/AYYSWWLWY9MHT9W4YNWLDZM4/10053/index.m3u8
+#EXTINF:0 group-title="🛡 Резерв" tvg-rec="7" catchup-days="7" tvg-name="VF Мосфильм" catchup="flussonic",VF Мосфильм [Резерв]
+http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/10084/index.m3u8
+#EXTINF:0 group-title="🛡 Резерв" tvg-rec="7" catchup-days="7" tvg-name="VF Наша победа" catchup="flussonic",VF Наша победа [Резерв]
+http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/10083/index.m3u8
+#EXTINF:0 group-title="🛡 Резерв" tvg-rec="7" catchup-days="7" tvg-name="VF Счастливы Вместе" catchup="flussonic",VF Счастливы Вместе [Резерв]
+http://aebd0e3f.akadatel.com/iptv/AYYSWWLWY9MHT9W4YNWLDZM4/9242/index.m3u8
+#EXTINF:0 group-title="🛡 Резерв" tvg-rec="7" catchup-days="7" tvg-name="VF Ужасы" catchup="flussonic",VF Ужасы [Резерв]
+http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/10008/index.m3u8
+#EXTINF:0 tvg-rec="7" group-title="🛡 Резерв" tvg-name="VF Ужасы VHS" catchup="flussonic" catchup-days="7",VF Ужасы VHS [Резерв]
+#EXTGRP:Кино
+http://aebd0e3f.akadatel.com/iptv/AYYSWWLWY9MHT9W4YNWLDZM4/10010/index.m3u8
+#EXTINF:0 group-title="🛡 Резерв" tvg-rec="7" catchup-days="7" tvg-name="VF Фильмы СССР" catchup="flussonic",VF Фильмы СССР [Резерв]
+http://aebd0e3f.akadatel.com/iptv/AYYSWWLWY9MHT9W4YNWLDZM4/10085/index.m3u8
+#EXTINF:0 group-title="🛡 Резерв" tvg-rec="7" catchup-days="7" tvg-name="viju+ Planet" catchup="flussonic",viju+ Planet [Резерв]
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/9027/index.m3u8
+#EXTINF:0 group-title="🛡 Резерв" tvg-rec="3" catchup-days="3" tvg-name="Зал 13 (Триколор)" catchup="flussonic",Зал 13 (Триколор) [Резерв]
+http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/2579/index.m3u8
+#EXTINF:0 group-title="🛡 Резерв" tvg-rec="3" catchup-days="3" tvg-name="Зал 26 (Триколор)" catchup="flussonic",Зал 26 (Триколор) [Резерв]
+http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/6001/index.m3u8
+#EXTINF:0 group-title="🛡 Резерв" tvg-rec="3" catchup-days="3" tvg-name="Зал 35 (Триколор)" catchup="flussonic",Зал 35 (Триколор) [Резерв]
+http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/2575/index.m3u8
+#EXTINF:0 group-title="🛡 Резерв" tvg-rec="3" catchup-days="3" tvg-name="Кинозал 4 (Триколор)" catchup="flussonic",Кинозал 4 (Триколор) [Резерв]
+http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/2571/index.m3u8
+#EXTINF:0 group-title="🛡 Резерв" tvg-rec="3" catchup-days="3" tvg-name="Кинозал 5 (Триколор)" catchup="flussonic",Кинозал 5 (Триколор) [Резерв]
+http://aebd0e3f.akadatel.com/iptv/AYYSWWLWY9MHT9W4YNWLDZM4/2572/index.m3u8
+#EXTINF:0 group-title="🛡 Резерв" tvg-rec="3" catchup-days="3" tvg-name="Кинозал 6 (Триколор)" catchup="flussonic",Кинозал 6 (Триколор) [Резерв]
+http://aebd0e3f.akadatel.com/iptv/AYYSWWLWY9MHT9W4YNWLDZM4/2573/index.m3u8
+#EXTINF:0 tvg-rec="7" group-title="🛡 Резерв" tvg-name="Шансон ТВ" catchup="flussonic" catchup-days="7",Шансон ТВ orig [Резерв]
+#EXTGRP:Музыка
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/859/index.m3u8
+#EXTINF:0 tvg-rec="3" group-title="🛡 Резерв" tvg-name="Bridge Фрэш" catchup="flussonic" catchup-days="3",Bridge Фрэш HD [Резерв]
+#EXTGRP:Музыка
+http://aebd0e3f.akadatel.com/iptv/AYYSWWLWY9MHT9W4YNWLDZM4/9053/index.m3u8
+#EXTINF:0 tvg-rec="7" group-title="🛡 Резерв" tvg-name="Bridge Classic" catchup="flussonic" catchup-days="7",Bridge Classic orig [Резерв]
+#EXTGRP:HD Orig
+http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/9259/index.m3u8
+#EXTINF:0 tvg-rec="7" group-title="🛡 Резерв" tvg-name="Bridge Hits" catchup="flussonic" catchup-days="7",Bridge Hits [Резерв]
+#EXTGRP:музыка
+http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/711/index.m3u8
+#EXTINF:0 tvg-rec="3" group-title="🛡 Резерв" tvg-name="Bridge Русский Хит" catchup="flussonic" catchup-days="3",Bridge Русский Хит [Резерв]
+#EXTGRP:музыка
+http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/120/index.m3u8
+#EXTINF:0 tvg-rec="7" group-title="🛡 Резерв" tvg-name="Mezzo" catchup="flussonic" catchup-days="7",Mezzo [Резерв]
+#EXTGRP:Музыка
+http://aebd0e3f.akadatel.com/iptv/AYYSWWLWY9MHT9W4YNWLDZM4/707/index.m3u8
+#EXTINF:0 tvg-rec="7" group-title="🛡 Резерв" tvg-name="Союз" catchup="flussonic" catchup-days="7",Союз [Резерв]
+#EXTGRP:другие
+http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/2016/index.m3u8
+#EXTINF:0 tvg-rec="3" group-title="🛡 Резерв" tvg-name="Союзный" catchup="flussonic" catchup-days="3",Союзный [Резерв]
+#EXTGRP:Беларусь | Беларускія
+http://d61e3de2.ottrast.com/iptv/A4EAHHYHTN8X9QQVW43X8CHA/5062/index.m3u8
+#EXTINF:0 tvg-rec="7" group-title="🛡 Резерв" tvg-name="RTG",RTG HD orig [Резерв]
+#EXTGRP:HD Orig
+http://178.124.153.123:44400/rtg
+#EXTINF:0 tvg-rec="7" group-title="🛡 Резерв" tvg-name="Большая Азия" catchup="flussonic" catchup-days="7",Большая Азия HD [Резерв]
+#EXTGRP:HD
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/9267/index.m3u8
+#EXTINF:0 tvg-rec="3" group-title="🛡 Резерв" tvg-name="В мире животных" catchup="flussonic" catchup-days="3",В мире животных HD [Резерв]
+#EXTGRP:Познавательные
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/2089/index.m3u8
+#EXTINF:0 tvg-rec="3" group-title="🛡 Резерв" tvg-name="Глазами Туриста" catchup="flussonic" catchup-days="3",Глазами Туриста HD [Резерв]
+#EXTGRP:Познавательные
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/2104/index.m3u8
+#EXTINF:0 tvg-rec="3" group-title="🛡 Резерв" tvg-name="Диалоги о рыбалке" catchup="flussonic" catchup-days="3",Диалоги о рыбалке HD [Резерв]
+#EXTGRP:Познавательные
+http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/2394/index.m3u8
+#EXTINF:0 tvg-rec="7" group-title="🛡 Резерв" tvg-name="Дикая охота" catchup="flussonic" catchup-days="7",Дикая охота HD [Резерв]
+#EXTGRP:Познавательные
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/2004/index.m3u8
+#EXTINF:0 tvg-rec="7" group-title="🛡 Резерв" tvg-name="Дикая рыбалка" catchup="flussonic" catchup-days="7",Дикая рыбалка HD [Резерв]
+#EXTGRP:Познавательные
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/2005/index.m3u8
+#EXTINF:0 tvg-rec="3" group-title="🛡 Резерв" tvg-name="Конгресс ТВ" catchup="flussonic" catchup-days="3",Конгресс ТВ HD [Резерв]
+#EXTGRP:познавательные
+http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/2176/index.m3u8
+#EXTINF:0 group-title="🛡 Резерв" tvg-rec="7" catchup-days="7" tvg-name="Лапки Live" catchup="flussonic",Лапки Live HD [Резерв]
+http://aebd0e3f.akadatel.com/iptv/AYYSWWLWY9MHT9W4YNWLDZM4/2028/index.m3u8
+#EXTINF:0 group-title="🛡 Резерв" tvg-rec="7" catchup-days="7" tvg-name="Океан" catchup="flussonic",Океан HD [Резерв]
+http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/703/index.m3u8
+#EXTINF:0 tvg-rec="7" group-title="🛡 Резерв" tvg-name="Охотник и Рыболов",Охотник и Рыболов HD [Резерв]
+#EXTGRP:Познавательные
+https://bl.rutube.ru/livestream/1da5d92af8c55b16241f1eb12a27f00c/index.m3u8?s=AW9ceVw_x599FkVy4jBLIg&e=2077359307&scheme=https
+#EXTINF:0 group-title="🛡 Резерв" tvg-rec="7" catchup-days="7" tvg-name="Первый вегетарианский" catchup="flussonic",Первый вегетарианский HD [Резерв]
+http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/9320/index.m3u8
+#EXTINF:0 tvg-rec="7" group-title="🛡 Резерв" tvg-name="Первый космический" catchup="flussonic" catchup-days="7",Первый космический HD [Резерв]
+#EXTGRP:Познавательные
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/908/index.m3u8
+#EXTINF:0 group-title="🛡 Резерв" tvg-rec="7" catchup-days="7" tvg-name="Поехали" catchup="flussonic",Поехали HD [Резерв]
+http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/9318/index.m3u8
+#EXTINF:0 tvg-rec="7" group-title="🛡 Резерв" tvg-name="Приключения" catchup="flussonic" catchup-days="7",Приключения HD [Резерв]
+#EXTGRP:Познавательные
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/920/index.m3u8
+#EXTINF:0 group-title="🛡 Резерв" tvg-rec="3" catchup-days="3" tvg-name="365 Дней" catchup="flussonic",365 Дней [Резерв]
+http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/2040/index.m3u8
+#EXTINF:0 group-title="🛡 Резерв" tvg-rec="7" catchup-days="7" tvg-name="Бобёр",Бобёр [Резерв]
+https://flussonic.mkpnet.ru/tv-319cadb3fff5fb3e/video.m3u8
+#EXTINF:0 group-title="🛡 Резерв" tvg-rec="7" catchup-days="7" tvg-name="Вопросы и ответы" catchup="flussonic",Вопросы и ответы [Резерв]
+http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/9297/index.m3u8
+#EXTINF:0 tvg-rec="7" group-title="🛡 Резерв" tvg-name="Время" catchup="flussonic" catchup-days="7",Время [Резерв]
+#EXTGRP:познавательные
+http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/552/index.m3u8
+#EXTINF:0 group-title="🛡 Резерв" tvg-rec="7" catchup-days="7" tvg-name="Дикий" catchup="flussonic",Дикий [Резерв]
+http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/9282/index.m3u8
+#EXTINF:0 group-title="🛡 Резерв" tvg-rec="7" catchup-days="7" tvg-name="Доктор",Доктор [Резерв]
+https://stream8.cinerama.uz/1409/tracks-v1a1/mono.m3u8
+#EXTINF:0 tvg-rec="7" group-title="🛡 Резерв" tvg-name="Домашние Животные" catchup="flussonic" catchup-days="7",Домашние Животные [Резерв]
+#EXTGRP:познавательные
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/158/index.m3u8
+#EXTINF:0 group-title="🛡 Резерв" tvg-rec="7" catchup-days="7" tvg-name="Драйв" catchup="flussonic",Драйв [Резерв]
+http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/2021/index.m3u8
+#EXTINF:0 group-title="🛡 Резерв" tvg-rec="3" catchup-days="3" tvg-name="Еда" catchup="flussonic",Еда [Резерв]
+http://aebd0e3f.akadatel.com/iptv/AYYSWWLWY9MHT9W4YNWLDZM4/6009/index.m3u8
+#EXTINF:0 tvg-rec="7" group-title="🛡 Резерв" tvg-name="Живая Планета",Живая Планета orig [Резерв]
+#EXTGRP:Познавательные
+https://stream8.cinerama.uz/1250/tracks-v1a1/mono.m3u8
+#EXTINF:0 tvg-rec="7" group-title="🛡 Резерв" tvg-name="Загородная Жизнь" catchup="flussonic" catchup-days="7",Загородная Жизнь [Резерв]
+#EXTGRP:другие
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/852/index.m3u8
+#EXTINF:0 group-title="🛡 Резерв" tvg-rec="3" catchup-days="3" tvg-name="Зоо ТВ" catchup="flussonic",Зоо ТВ [Резерв]
+http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/9324/index.m3u8
+#EXTINF:0 group-title="🛡 Резерв" tvg-rec="7" catchup-days="7" tvg-name="Зоопарк" catchup="flussonic",Зоопарк [Резерв]
+http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/731/index.m3u8
+#EXTINF:0 group-title="🛡 Резерв" tvg-rec="3" catchup-days="3" tvg-name="Калейдоскоп ТВ" catchup="flussonic",Калейдоскоп ТВ [Резерв]
+http://aebd0e3f.akadatel.com/iptv/AYYSWWLWY9MHT9W4YNWLDZM4/5037/index.m3u8
+#EXTINF:0 group-title="🛡 Резерв" tvg-rec="3" catchup-days="3" tvg-name="Кто Куда" catchup="flussonic",Кто Куда [Резерв]
+http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/9329/index.m3u8
+#EXTINF:0 group-title="🛡 Резерв" tvg-rec="7" catchup-days="7" tvg-name="Моя стихия" catchup="flussonic",Моя стихия [Резерв]
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/9221/index.m3u8
+#EXTINF:0 tvg-rec="7" group-title="🛡 Резерв" tvg-name="РЖД ТВ" catchup="flussonic" catchup-days="7",РЖД ТВ [Резерв]
+#EXTGRP:другие
+http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/9118/index.m3u8
+#EXTINF:0 group-title="🛡 Резерв" tvg-rec="3" catchup-days="3" tvg-name="Т24" catchup="flussonic",Т24 [Резерв]
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/5047/index.m3u8
+#EXTINF:0 group-title="🛡 Резерв" tvg-rec="3" catchup-days="3" tvg-name="Тайна" catchup="flussonic",Тайна [Резерв]
+http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/2059/index.m3u8
+#EXTINF:0 group-title="🛡 Резерв" tvg-rec="3" catchup-days="3" tvg-name="Телепутешествия" catchup="flussonic",Телепутешествия [Резерв]
+http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/2051/index.m3u8
+#EXTINF:0 tvg-rec="7" group-title="🛡 Резерв" tvg-name="Fashion TV" catchup="flussonic" catchup-days="7",Fashion TV HD [Резерв]
+#EXTGRP:HD
+http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/2411/index.m3u8
+#EXTINF:0 group-title="🛡 Резерв" tvg-rec="7" catchup-days="7" tvg-name="НТВ Стиль жизни" catchup="flussonic",НТВ Стиль жизни HD [Резерв]
+http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/745/index.m3u8
+#EXTINF:0 tvg-rec="7" group-title="🛡 Резерв" tvg-name="ЖИВИ!",ЖИВИ! [Резерв]
+#EXTGRP:Спорт
+https://stream8.cinerama.uz/1419/tracks-v1a1/mono.m3u8
+#EXTINF:0 tvg-rec="7" group-title="🛡 Резерв" tvg-name="Мужской",Мужской [Резерв]
+#EXTGRP:Познавательные
+https://flussonic.mkpnet.ru/tv-55c94e838b306657/video.m3u8
+#EXTINF:0 tvg-rec="7" group-title="🛡 Резерв" tvg-name="Продвижение",Продвижение [Резерв]
+#EXTGRP:другие
+http://prodvizhenie.bonus-tv.ru/cdn/prodvizhenie/playlist.m3u8
+#EXTINF:0 tvg-rec="7" group-title="🛡 Резерв" tvg-name="Суббота!",Суббота! [Резерв]
+#EXTGRP:Общие
+https://flussonic.mkpnet.ru/tv-2e0a7cc949958b60/video.m3u8
+#EXTINF:0 tvg-rec="3" group-title="🛡 Резерв" tvg-name="Точка ТВ" catchup="flussonic" catchup-days="3",Точка ТВ [Резерв]
+#EXTGRP:Общие
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/2053/index.m3u8
+#EXTINF:0 group-title="🛡 Резерв" tvg-rec="3" catchup-days="3" tvg-name="Penthouse Reality TV" catchup="flussonic",Penthouse Reality TV FHD [Резерв]
+http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/5012/index.m3u8
+#EXTINF:0 tvg-rec="3" group-title="🛡 Резерв" tvg-name="Dorcel TV" catchup="flussonic" catchup-days="3",Dorcel TV HD [Резерв]
+#EXTGRP:Взрослые
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/245/index.m3u8
+#EXTINF:0 group-title="🛡 Резерв" tvg-rec="3" catchup-days="3" tvg-name="Penthouse Gold" catchup="flussonic",Penthouse Gold HD [Резерв]
+http://aebd0e3f.akadatel.com/iptv/AYYSWWLWY9MHT9W4YNWLDZM4/5011/index.m3u8
+#EXTINF:0 tvg-rec="3" group-title="🛡 Резерв" tvg-name="Penthouse Passion" catchup="flussonic" catchup-days="3",Penthouse Passion HD [Резерв]
+#EXTGRP:Взрослые
+http://aebd0e3f.akadatel.com/iptv/AYYSWWLWY9MHT9W4YNWLDZM4/5010/index.m3u8
+#EXTINF:0 tvg-rec="3" group-title="🛡 Резерв" tvg-name="RedLight" catchup="flussonic" catchup-days="3",RedLight HD [Резерв]
+#EXTGRP:Взрослые
+http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/242/index.m3u8
+#EXTINF:0 tvg-rec="7" group-title="🛡 Резерв" tvg-name="StrahTV Ох-Ах" catchup="flussonic" catchup-days="7",StrahTV Ох-Ах HD [Резерв]
+#EXTGRP:Взрослые
+http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/11068/index.m3u8
+#EXTINF:0 tvg-rec="3" group-title="🛡 Резерв" tvg-name="Playboy TV" catchup="flussonic" catchup-days="3",Playboy TV [Резерв]
+#EXTGRP:Взрослые
+http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/527/index.m3u8
+#EXTINF:0 tvg-rec="3" group-title="🛡 Резерв" tvg-name="Private TV" catchup="flussonic" catchup-days="3",Private TV [Резерв]
+#EXTGRP:Взрослые
+http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/243/index.m3u8
+#EXTINF:0 tvg-rec="1" group-title="🛡 Резерв" tvg-name="Vivid Red" catchup="flussonic" catchup-days="1",Vivid Red [Резерв]
+#EXTGRP:Взрослые
+http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/2162/index.m3u8
+#EXTINF:0 tvg-rec="0" group-title="🛡 Резерв" tvg-name="НТВ Мир",НТВ Мир [Резерв]
+#EXTGRP:Общие
+https://streaming.thestream.cyou/live/213.m3u8
+#EXTINF:-1 group-title="🛡 Резерв" tvg-name="КАРУСЕЛЬ",КАРУСЕЛЬ [Резерв]
+https://flussonic.mkpnet.ru/tv-132f51b35b47b897/video.m3u8
+#EXTINF:-1 group-title="🛡 Резерв" tvg-name="Самара ГИС",Самара ГИС [Резерв]
+http://aebd0e3f.akadatel.com/iptv/AYYSWWLWY9MHT9W4YNWLDZM4/19357/index.m3u8
+#EXTINF:0 group-title="🛡 Резерв" tvg-name="Россия 24 +0 (Алания)",Россия 24 +0 (Алания) [Резерв]
+http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/15329/index.m3u8
+#EXTINF:0 group-title="🛡 Резерв" tvg-name="КиноМульт",КиноМульт [Резерв]
+http://aebd0e3f.akadatel.com/iptv/AYYSWWLWY9MHT9W4YNWLDZM4/20009/index.m3u8
+#EXTINF:-1 group-title="🛡 Резерв" tvg-name="Мультиландия",Мультиландия [Резерв]
+https://stream8.cinerama.uz/1440/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="CartoonNetworkCEE.uk" tvg-chno="8397" tvg-name="Cartoon Network CEE" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" tvg-country="UK" tvg-language="bul;ces;dan;eng;deu;hun;pol;ron;rus;fra" group-title="🛡 Резерв" nexus-score="100",Cartoon Network CEE [Резерв]
+http://45.132.87.69:8080/cartoon_network/index.m3u8
+#EXTINF:0 group-title="🛡 Резерв" tvg-id="tnt-music" tvg-name="ТНТ Music",ТНТ Music [Резерв]
+https://tntm.mediacdn.ru/cdn/tntmusic/playlist.m3u8

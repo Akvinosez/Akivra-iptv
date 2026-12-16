@@ -465,7 +465,7 @@
   "fails": 0
  },
  "https://raw.githubusercontent.com/slava-67/TV/IPTV/provayder.m3u": {
-  "ru": 1028,
+  "ru": 956,
   "arch": 338,
   "fails": 0
  },
@@ -480,7 +480,7 @@
   "fails": 0
  },
  "https://raw.githubusercontent.com/slava-67/TV/IPTV/iptv.m3u": {
-  "ru": 1347,
+  "ru": 1341,
   "arch": 394,
   "fails": 0
  },
@@ -570,7 +570,7 @@
   "fails": 0
  },
  "https://iptv-org.github.io/iptv/regions/ww.m3u": {
-  "ru": 593,
+  "ru": 596,
   "arch": 0,
   "fails": 0
  },
@@ -1915,22 +1915,22 @@
   "fails": 0
  },
  "https://iptv-org.github.io/iptv/index.m3u": {
-  "ru": 593,
+  "ru": 596,
   "arch": 0,
   "fails": 0
  },
  "https://iptv-org.github.io/iptv/index.language.m3u": {
-  "ru": 665,
+  "ru": 668,
   "arch": 0,
   "fails": 0
  },
  "https://iptv-org.github.io/iptv/index.category.m3u": {
-  "ru": 645,
+  "ru": 648,
   "arch": 0,
   "fails": 0
  },
  "https://iptv-org.github.io/iptv/index.country.m3u": {
-  "ru": 689,
+  "ru": 691,
   "arch": 0,
   "fails": 0
  },
@@ -2755,7 +2755,7 @@
   "fails": 0
  },
  "https://ngrch.github.io/iptv/ru.m3u": {
-  "ru": 375,
+  "ru": 428,
   "arch": 62,
   "fails": 0
  },
@@ -2810,7 +2810,7 @@
   "fails": 0
  },
  "https://raw.githubusercontent.com/ngrch/iptv/main/ru.m3u": {
-  "ru": 375,
+  "ru": 428,
   "arch": 62,
   "fails": 0
  },
@@ -2988,5 +2988,215 @@
   "ru": 152,
   "arch": 13,
   "fails": 0
+ },
+ "https://iptv-ch.github.io/swisscom-uhd.m3u": {
+  "ru": 0,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://iptv.org.ua/iptv/radio.m3u": {
+  "ru": 0,
+  "arch": 0,
+  "fails": 1
+ },
+ "https://iptv.org.ua/iptv/11.11.m3u": {
+  "ru": 0,
+  "arch": 0,
+  "fails": 1
+ },
+ "https://iptv-ch.github.io/tvopenchen.m3u": {
+  "ru": 1,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://iptv.org.ua/iptv/iptv.m3u": {
+  "ru": 0,
+  "arch": 0,
+  "fails": 1
+ },
+ "https://iptv-ch.github.io/tvopenchfr.m3u": {
+  "ru": 0,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://iptv-ch.github.io/tvopenchit.m3u": {
+  "ru": 0,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://iptv-ch.github.io/ipradiofr.m3u": {
+  "ru": 0,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://iptv-ch.github.io/citycable.m3u": {
+  "ru": 0,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://iptv-ch.github.io/SwisscomIPTVfreeCA.m3u": {
+  "ru": 0,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/by.m3u": {
+  "ru": 7,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://api.init7.net/tvchannels.m3u": {
+  "ru": 0,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://api.init7.net/tvchannels.m3u?rp=true": {
+  "ru": 0,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://iptv-ch.github.io/netplus.m3u8": {
+  "ru": 9,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://iptv-ch.github.io/tvopenchde.m3u": {
+  "ru": 0,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://iptv-scraper-zilla.pages.dev/SamsungTVPlus-All.m3u": {
+  "ru": 0,
+  "arch": 0,
+  "fails": 1
+ },
+ "https://ottbangla-by-xfireflix.pages.dev/playlist.m3u": {
+  "ru": 0,
+  "arch": 0,
+  "fails": 1
+ },
+ "https://iptv-ch.github.io/webtv.m3u": {
+  "ru": 23,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://cdn-data-margify-tv-for-user.pages.dev/playlist.m3u": {
+  "ru": 0,
+  "arch": 0,
+  "fails": 1
+ },
+ "https://playlist-share-abux.pages.dev/sun-network.m3u": {
+  "ru": 0,
+  "arch": 0,
+  "fails": 1
+ },
+ "https://raw.githubusercontent.com/zunotv/iptv/refs/heads/main/zunotvplus.m3u": {
+  "ru": 7,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/mammadow/az-tr-iptv/main/dist/playlist.m3u": {
+  "ru": 31,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://iptv-ch.github.io/netplus-zappr.m3u8": {
+  "ru": 1,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/nonton2020dirumah-gif/indoiptv/main/playlists/daerah.m3u": {
+  "ru": 0,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://iptv-ch.github.io/ipradioch.m3u": {
+  "ru": 0,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/nonton2020dirumah-gif/indoiptv/main/playlists/nasional.m3u": {
+  "ru": 0,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/nonton2020dirumah-gif/indoiptv/main/playlist.m3u": {
+  "ru": 0,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/akuncadangans1tu-beep/Palembang-CCTV-Streams/main/streams.m3u8": {
+  "ru": 0,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/nonton2020dirumah-gif/indoiptv/main/playlists/religi.m3u": {
+  "ru": 0,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://iptv-ch.github.io/swisscom-sd.m3u": {
+  "ru": 0,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://gist.github.com/Sergeydigl3/810f1ed4ef17b76ea54be60812fd8147/raw": {
+  "ru": 120,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://gist.github.com/andrexx/40eace30c03fa288db2454e7c1261572/raw": {
+  "ru": 78,
+  "arch": 0,
+  "fails": 0
+ },
+ "http://inthemix.altervista.org/tv.m3u": {
+  "ru": 18,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ua.m3u": {
+  "ru": 27,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/iptv-org/iptv/a54f22a294241ce145f82f42400d8e2b63cac3cb/channels/it.m3u": {
+  "ru": 1,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://github.com/Tundrak/IPTV-Italia/raw/main/iptvitaplus.m3u": {
+  "ru": 1,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/abusaeeidx/Mrgify-Tv/refs/heads/main/playlist.m3u": {
+  "ru": 53,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://github.com/abusaeeidx/Ayna-BDIX-IPTV-Playlist/raw/main/ayna-playlist.m3u": {
+  "ru": 22,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://github.com/abusaeeidx/Mrgify-BDIX-IPTV/raw/main/playlist.m3u": {
+  "ru": 53,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://github.com/Tundrak/IPTV-Italia/raw/main/ipradioita.m3u": {
+  "ru": 0,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://dl.dropbox.com/s/f9pmi12ztcdrxbr/RadioEBM_Karnei4.m3u": {
+  "ru": 30,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://palembang-cctv-streams.akuncadangans1tu.workers.dev/streams.m3u8": {
+  "ru": 0,
+  "arch": 0,
+  "fails": 1
  }
 }
