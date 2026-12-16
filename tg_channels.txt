@@ -2,12 +2,12 @@
 # Можно вручную дописать любой @username или ID закрытого чата по одному на строку
 iptv270
 iptv_playlist_24_7
-tvBrezGranic
 IPTV_VIPdz
 iptv_aggregator
 strimkitop
 free_tv_update
 IPTV_ANIMETOMOVIE_RU
+tvBrezGranic
 akivra_iptv_bot
 AtlantaVPN
 darkbitVPN
