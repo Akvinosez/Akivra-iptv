@@ -570,7 +570,7 @@
   "fails": 0
  },
  "https://iptv-org.github.io/iptv/regions/ww.m3u": {
-  "ru": 596,
+  "ru": 603,
   "arch": 0,
   "fails": 0
  },
@@ -693,11 +693,6 @@
   "ru": 1227,
   "arch": 648,
   "fails": 0
- },
- "https://iptv.org.ua/iptv/avto-full.m3u": {
-  "ru": 0,
-  "arch": 0,
-  "fails": 1
  },
  "https://iptv.org.ua/iptv/avto.m3u": {
   "ru": 0,
@@ -1440,7 +1435,7 @@
   "fails": 0
  },
  "https://dearbulut.github.io/iptv/playlists/best.m3u": {
-  "ru": 500,
+  "ru": 509,
   "arch": 0,
   "fails": 0
  },
@@ -1470,7 +1465,7 @@
   "fails": 0
  },
  "https://dearbulut.github.io/iptv/playlists/index.m3u": {
-  "ru": 926,
+  "ru": 936,
   "arch": 10,
   "fails": 0
  },
@@ -1635,7 +1630,7 @@
   "fails": 0
  },
  "https://dearbulut.github.io/iptv/playlists/category/kids.m3u": {
-  "ru": 92,
+  "ru": 93,
   "arch": 0,
   "fails": 0
  },
@@ -1705,12 +1700,12 @@
   "fails": 0
  },
  "https://dearbulut.github.io/iptv/playlists/category/comedy.m3u": {
-  "ru": 16,
+  "ru": 17,
   "arch": 0,
   "fails": 0
  },
  "https://dearbulut.github.io/iptv/playlists/category/lifestyle.m3u": {
-  "ru": 20,
+  "ru": 22,
   "arch": 0,
   "fails": 0
  },
@@ -1720,7 +1715,7 @@
   "fails": 0
  },
  "https://dearbulut.github.io/iptv/playlists/category/news.m3u": {
-  "ru": 10,
+  "ru": 11,
   "arch": 0,
   "fails": 0
  },
@@ -1730,7 +1725,7 @@
   "fails": 0
  },
  "https://dearbulut.github.io/iptv/playlists/category/movies.m3u": {
-  "ru": 106,
+  "ru": 109,
   "arch": 0,
   "fails": 0
  },
@@ -1740,7 +1735,7 @@
   "fails": 0
  },
  "https://dearbulut.github.io/iptv/playlists/category/documentary.m3u": {
-  "ru": 33,
+  "ru": 38,
   "arch": 0,
   "fails": 0
  },
@@ -1755,12 +1750,12 @@
   "fails": 0
  },
  "https://dearbulut.github.io/iptv/playlists/category/entertainment.m3u": {
-  "ru": 54,
+  "ru": 57,
   "arch": 0,
   "fails": 0
  },
  "https://dearbulut.github.io/iptv/playlists/category/animation.m3u": {
-  "ru": 22,
+  "ru": 24,
   "arch": 0,
   "fails": 0
  },
@@ -1915,22 +1910,22 @@
   "fails": 0
  },
  "https://iptv-org.github.io/iptv/index.m3u": {
-  "ru": 596,
+  "ru": 603,
   "arch": 0,
   "fails": 0
  },
  "https://iptv-org.github.io/iptv/index.language.m3u": {
-  "ru": 668,
+  "ru": 675,
   "arch": 0,
   "fails": 0
  },
  "https://iptv-org.github.io/iptv/index.category.m3u": {
-  "ru": 648,
+  "ru": 656,
   "arch": 0,
   "fails": 0
  },
  "https://iptv-org.github.io/iptv/index.country.m3u": {
-  "ru": 691,
+  "ru": 703,
   "arch": 0,
   "fails": 0
  },
@@ -2025,7 +2020,7 @@
   "fails": 0
  },
  "http://5ba93df4ba8c.mylistbest.com/playlists/uplist/8c8260952ac4befeedc0158ddc9a7e26/playlist.m3u8": {
-  "ru": 1348,
+  "ru": 1346,
   "arch": 667,
   "fails": 0
  },
@@ -2045,22 +2040,22 @@
   "fails": 0
  },
  "http://2ee1ab8e57cc.goodstreem.org/playlists/uplist/bf87dd0fe88aa094bcbb9d95f519c2df/playlist.m3u8": {
-  "ru": 1280,
+  "ru": 1278,
   "arch": 657,
   "fails": 0
  },
  "http://b4c19fb4a182.faststreem.org/playlists/uplist/09227c1022bc85b2683c7ea7a23bbb48/playlist.m3u8": {
-  "ru": 1328,
+  "ru": 1326,
   "arch": 661,
   "fails": 0
  },
  "http://2ac86b8b27f6.mylistbest.com/playlists/uplist/9a5d52444eecb4d906a48a6d7c729630/playlist.m3u8": {
-  "ru": 1313,
+  "ru": 1311,
   "arch": 663,
   "fails": 0
  },
  "http://2963637a4260.yourlistbest.net/playlists/uplist/268222f9f03ed1cf318a56a11d81529c/playlist.m3u8": {
-  "ru": 1348,
+  "ru": 1346,
   "arch": 667,
   "fails": 0
  },
@@ -2070,7 +2065,7 @@
   "fails": 0
  },
  "http://e31881ff28cc.yourlistbest.net/playlists/uplist/cf1d31fad19dc4d4cab3b5ed838e782c/playlist.m3u8": {
-  "ru": 1348,
+  "ru": 1346,
   "arch": 667,
   "fails": 0
  },
@@ -2080,7 +2075,7 @@
   "fails": 0
  },
  "http://cc1189ace333.mylistbest.net/playlists/uplist/43563d87414cc212ba15ad5da897c1dc/playlist.m3u8": {
-  "ru": 1248,
+  "ru": 1246,
   "arch": 643,
   "fails": 0
  },
@@ -2100,12 +2095,12 @@
   "fails": 0
  },
  "http://6444b4ff2c98.mylistbest.com/playlists/uplist/ba643c0ed01186ce707481c117dfd7cd/playlist.m3u8": {
-  "ru": 1288,
+  "ru": 1286,
   "arch": 654,
   "fails": 0
  },
  "http://00200aa5b8a0.mylistbest.net/playlists/uplist/66e6a292dc7e6b2fe067604b7eb4deb9/playlist.m3u8": {
-  "ru": 1287,
+  "ru": 1285,
   "arch": 660,
   "fails": 0
  },
@@ -2410,7 +2405,7 @@
   "fails": 0
  },
  "https://dearbulut.github.io/iptv/playlists/language/tel.m3u": {
-  "ru": 2,
+  "ru": 1,
   "arch": 0,
   "fails": 0
  },
@@ -2465,7 +2460,7 @@
   "fails": 0
  },
  "https://dearbulut.github.io/iptv/playlists/language/kan.m3u": {
-  "ru": 1,
+  "ru": 0,
   "arch": 0,
   "fails": 0
  },
@@ -2505,7 +2500,7 @@
   "fails": 0
  },
  "https://dearbulut.github.io/iptv/playlists/language/mar.m3u": {
-  "ru": 2,
+  "ru": 1,
   "arch": 0,
   "fails": 0
  },
