@@ -10,6 +10,7 @@ akivra_iptv_bot
 astracatvpnX_bot
 AtlantaVPN
 darkbitVPN
+DrAdler_ATV
 iptv270
 iptv_aggregator_bot
 iptv_m3u_playlist
