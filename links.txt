@@ -1,3 +1,4 @@
+https://gist.github.com/ageresz/10526ae535635f9931fb8ab32b0f8220/raw
 https://web.archive.org/web/20250711152855id_/https://iptv.org.ua/iptv/avto-full.m3u
 https://web.archive.org/web/20250908120057id_/https://iptv.org.ua/iptv/avto-full.m3u
 https://gitlab.com/popsersq/my-playlist-iptv/-/raw/main/playlist.m3u
