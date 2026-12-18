@@ -169,6 +169,9 @@ http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/833/index.m3u8
 http://rumis.akadatel.com/iptv/DW7LVT93YXVUAB/2040/index.m3u8
 #EXTINF:0 group-title="Познавательные и природа" tvg-rec="3" catchup-days="3" tvg-name="National Geographic Wild",National Geographic Wild
 http://l7yc3pim.alfalt.fun/iptv/N8XCZUBS8ZU8C6DXVU5MW58Z/2415/index.m3u8
+#EXTINF:0 tvg-rec="7" group-title="Познавательные и природа" tvg-name="VF Военные",VF Военные
+#EXTGRP:кино
+http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/10082/index.m3u8
 #EXTINF:0 group-title="Познавательные и природа" tvg-rec="7" catchup-days="7" tvg-name="Бобёр",Бобёр
 http://l7yc3pim.alfalt.fun/iptv/N8XCZUBS8ZU8C6DXVU5MW58Z/725/index.m3u8
 #EXTINF:0 group-title="Познавательные и природа" tvg-rec="7" catchup-days="7" tvg-name="Вопросы и ответы",Вопросы и ответы
@@ -200,10 +203,7 @@ http://rumis.akadatel.com/iptv/DW7LVT93YXVUAB/9328/index.m3u8
 #EXTINF:0 tvg-rec="7" group-title="Региональные РФ" tvg-name="Грозный",Грозный
 #EXTGRP:другие
 http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/855/index.m3u8
-#EXTINF:0 tvg-rec="7" group-title="Другие русские" tvg-name="VF Военные",VF Военные
-#EXTGRP:кино
-http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/10082/index.m3u8
-#EXTINF:0 tvg-rec="3" group-title="Другие русские" tvg-name="Первый Крымский",Первый Крымский
+#EXTINF:0 tvg-rec="3" group-title="Региональные РФ" tvg-name="Первый Крымский",Первый Крымский
 #EXTGRP:другие
 http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/2139/index.m3u8
 #EXTINF:0 tvg-rec="3" group-title="18+" tvg-name="Penthouse Gold",Penthouse Gold HD

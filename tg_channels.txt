@@ -6,7 +6,6 @@ iptv_aggregator
 strimkitop
 free_tv_update
 IPTV_ANIMETOMOVIE_RU
-tvBrezGranic
 akivra_iptv_bot
 astracatvpnX_bot
 AtlantaVPN
@@ -24,6 +23,7 @@ otveti_vpr
 samaraznakomstvoo
 skysmart_ans_bot
 strbypass
+tvBrezGranic
 VPNprankbot
 VseTvPro
 whitenetvpn_bot
