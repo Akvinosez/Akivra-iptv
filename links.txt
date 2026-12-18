@@ -1,3 +1,4 @@
+https://kittv.ru/rus.m3u
 https://web.archive.org/web/20260101223330id_/http://320519e6ea35.faststreem.org/playlists/uplist/78a4836ee84a67bc71fa958f72ccb2a0/playlist.m3u8
 https://gist.github.com/ageresz/10526ae535635f9931fb8ab32b0f8220/raw
 https://web.archive.org/web/20250711152855id_/https://iptv.org.ua/iptv/avto-full.m3u
@@ -1065,3 +1066,7 @@ https://cdn.jsdelivr.net/gh/YosemiteSam6/turkiye-iptv-m3u-m3u8@main/cocuk.m3u
 https://cdn.jsdelivr.net/gh/YosemiteSam6/turkiye-iptv-m3u-m3u8@main/kanallar.m3u
 http://predator007.com:8080/get.php?username=Armelino_Kaja&password=cXgt1pbxa5&type=m3u_plus
 https://pastebin.com/raw/0cu6JY3U
+https://raw.githubusercontent.com/damisoft-ch/DamiTV-M3U8/main/original.m3u8
+https://gist.github.com/webplumbr/2001bc288fa176c1d83e8218e19e4edd/raw
+https://gist.githubusercontent.com/bpostalci/4fc55242ea16ce45800a777156479648/raw/7620f7fa9de13f1670a70006fc54c66bba8be510/pure-iptv-qa-sample.m3u
+https://gist.github.com/AmikArchive/22de8431fdb49256cc3a1eb79275d92b/raw
