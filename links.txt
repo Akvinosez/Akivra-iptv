@@ -1074,3 +1074,4 @@ http://185.249.173.133:3333/playlist.m3u8
 https://himelop.short.gy/playlist.m3u
 http://iptv.icsnleb.com:25461/get.php?username=12&password=12&type=m3u
 https://gist.github.com/regragi-younes/a77b56c45b3c086cc166b79d5cc45e4a/raw
+https://gist.github.com/LouziAmine/ff5b4ae62f707465a634887106646f8b/raw
