@@ -3,8 +3,6 @@
 https://tvzvezda.bonus-tv.ru/cdn/tvzvezda/playlist.m3u8
 #EXTINF:-1 tvg-id="RussiaK.ru" tvg-chno="7176" tvg-name="Russia-K" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Russia-Cultura.svg/960px-Russia-Cultura.svg.png" tvg-country="RU" tvg-language="rus" group-title="Федеральные" nexus-score="100",Russia-K
 https://live-gtrk.smotrim.ru/vgtrk/2/kultura-hd/index.m3u8
-#EXTINF:0 group-title="Федеральные" tvg-logo="https://i.imgur.com/ti4OMBv.png" tvg-name="Первый Республиканский (Донецк) FD",Первый Республиканский (Донецк) FD
-https://streaming.televizor-24-tochka.ru/live/27-1k_v5.m3u8
 #EXTINF:0 group-title="Федеральные" tvg-name="Россия-РТР",Россия-РТР
 https://stream.smotrim.ru/hls/planeta_rtr_euro/playlist_1.m3u8
 #EXTINF:-1 tvg-id="gubernia-samara" tvg-logo="https://iptvx.one/picons/gubernia-samara.png" group-title="Самара" tvg-name="Губерния Самара",Губерния Самара
@@ -49,8 +47,9 @@ http://stitch.teletarget.ru/vintera/kinomenu/index.m3u8?wmsAuthSign=c2VydmVyX3Rp
 http://stitch.teletarget.ru/vintera/movieseason/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9Mi8xNS8yMDI2IDExOjQ5OjIxIFBNJmhhc2hfdmFsdWU9NzBLbWM5SUpMWitZVEplblVPVDFHUT09JnZhbGlkbWludXRlcz00ODA=
 #EXTINF:0 group-title="Кино и сериалы" tvg-name="Классика Кино",Классика Кино SD
 http://stitch.teletarget.ru/vintera/movieclassic/index.m3u8
-#EXTINF:0 group-title="Кино и сериалы" tvg-id="movi" tvg-name="Криминальные фильмы",Криминальные фильмы
-https://bl.rutube.ru/livestream/87d8eb5aac1c9edae08717331f2adf3a/index.m3u8?s=inNnEnOQaYR-WjAz0Hc-vA&e=2095982573&scheme=https
+#EXTINF:-1 group-title="Кино и сериалы" tvg-name="Криминальные фильмы",Криминальные фильмы
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/87d8eb5aac1c9edae08717331f2adf3a/index.m3u8?s=UXmjIMtp8d6_9F3czU1VoA&e=2097366150&scheme=https
 #EXTINF:0 group-title="Кино и сериалы" tvg-logo="https://pic.rtbcdn.ru/video/2026-11-13/15/b0/15b058ea525c4699916ba955ac4e7727.jpg?width=500" tvg-name="ЛУЧШИЕ МЕЛОДРАМЫ",ЛУЧШИЕ МЕЛОДРАМЫ
 https://bl.rutube.ru/livestream/73cbe695b3c624629c2ff056e38ead75/index.m3u8?s=7nrm8W0ArTV3VbNAhf3Bfg&e=2095175539&scheme=https
 #EXTINF:0 group-title="Кино и сериалы" tvg-id="no_epg_cinema" tvg-logo="https://cdn2-static.ntv.ru/home/promo/24740/5minut_live.jpg" tvg-name="НТВ Сериалы.Пять минут тишины",НТВ Сериалы.Пять минут тишины
@@ -213,7 +212,7 @@ https://vod1.laki.eu/live/hram/index.m3u8
 #EXTINF:0 group-title="Религиозные" tvg-name="Глас",Глас
 http://85.238.112.69:8811/hls_sec/239.0.4.18-.m3u8
 #EXTINF:0 group-title="Религиозные" tvg-name="Три Ангела",Три Ангела SD
-https://hls.tv.3angels.ru/stream.m3u8
+http://hls.tv.3angels.ru/stream/HQ.m3u8
 #EXTINF:0 group-title="Познавательные и природа" tvg-name="Хочу Всё Знать",Хочу Всё Знать HD
 http://stitch.teletarget.ru/vintera/hochuvseznat/index.m3u8
 #EXTINF:0 group-title="Познавательные и природа" tvg-id="DiscoveryChannelMiddleEastAfrica.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png" tvg-name="Discovery Channel Middle East & Africa",Discovery Channel Middle East & Africa
@@ -227,8 +226,8 @@ http://88.212.15.29/live/test_epic_drama_atk_tv/playlist.m3u8
 http://stitch.teletarget.ru/vintera/aquatv/index.m3u8
 #EXTINF:0 group-title="Познавательные и природа" tvg-id="documentalca" tvg-name="Документалка",Документалка
 https://bl.rutube.ru/livestream/eddcc86d1dee0b5def546ea388eb38ea/index.m3u8?s=0DVkCEAQAHwf3L5Dwgq12g&e=2092867932&scheme=https
-#EXTINF:0 group-title="Познавательные и природа" tvg-id="kadr-istoriya" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-istoriya/picon.png" tvg-name="КАДР История",КАДР История
-https://cdn.rostelekom-cdn.sbs/live/Y6NZxDBnRmUx4fBF.m3u8
+#EXTINF:-1 tvg-id="AntennaKadrIstoriya.ru" tvg-name="КАДР История" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-istoriya/picon.png" group-title="Познавательные и природа",КАДР История
+https://live.antenna-tv.com/kadr-istoriya/index.m3u8
 #EXTINF:0 group-title="Познавательные и природа" tvg-name="Неизвестная Планета",Неизвестная Планета
 http://stitch.teletarget.ru/api/v1/hls/vintera/neplaneta/index.m3u8
 #EXTINF:0 group-title="Познавательные и природа" tvg-name="Полёт ТВ",Полёт ТВ
@@ -261,8 +260,6 @@ http://tvoetv.space:8080/tvoetv_humor/tracks-v1a1/mono.m3u8
 http://84.38.180.145:8080/tvoetv_humor/index.m3u8
 #EXTINF:0 group-title="Развлекательные и юмор" tvg-logo="https://iptvx.one/picons/yu.png" tvg-name="Ю ТВ rutube",Ю ТВ rutube
 https://bl.rutube.ru/livestream/5c9327074e25ca86f3111d4085cbbb65/index.m3u8?e=2066519758&s=9cPc1rCGu6M932eqrifRhQ&scheme=https
-#EXTINF:-1 group-title="Развлекательные и юмор" tvg-name="Ювелирочка ТВ",Ювелирочка ТВ
-http://live-uvelirochka.cdnvideo.ru/uvelirochka/uvelirochka_720p3/playlist.m3u8
 #EXTINF:0 group-title="Региональные РФ" tvg-name="Губерния 33",Губерния 33
 https://bl.rutube.ru/livestream/52a1592710d8803b0570bfef9d2fbeff/index.m3u8?s=iDliiWDqRSKFWqt7Lm9INQ&e=2081939596&scheme=https
 #EXTINF:0 group-title="Сериалы (VOD)" tvg-id="no_epg_cinema" tvg-logo="https://cdn.ruwiki.ru/ruwiki/files/thumb/a/ab/Криминальная_Россия.jpg/274px-Криминальная_Россия.jpg" tvg-name="206 Серия Криминальная Россия",206 Серия Криминальная Россия
@@ -285,8 +282,6 @@ http://data00-cdn.11cdn.org/fi2lm/c2274b0aaee3d39b57027d58dc249322/7f_Kriminalna
 http://data00-cdn.11cdn.org/fi2lm/c2274b0aaee3d39b57027d58dc249322/7f_Kriminalnaya.Rossiya.347.201428.10.2014[SATRrip].v1a1.10.02.23.mp4
 #EXTINF:0 group-title="Сериалы (VOD)" tvg-id="no_epg_cinema" tvg-logo="https://cdn.ruwiki.ru/ruwiki/files/thumb/a/ab/Криминальная_Россия.jpg/274px-Криминальная_Россия.jpg" tvg-name="348 Серия Криминальная Россия",348 Серия Криминальная Россия
 http://data00-cdn.11cdn.org/fi2lm/c2274b0aaee3d39b57027d58dc249322/7f_Kriminalnaya.Rossiya.348.201411.11.2014[SATRrip].v1a1.10.02.23.mp4
-#EXTINF:0 group-title="Сериалы (VOD)" tvg-id="kriminal" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kriminal/picon.png" tvg-name="ANTENNA Криминальная Россия",ANTENNA Криминальная Россия
-https://cdn.rostelekom-cdn.sbs/live/KGJLbz0se9s_q7H2.m3u8
 #EXTINF:0 group-title="Фильмы (VOD)" tvg-name="Коммуналка",Коммуналка
 https://marionetka.com/get/kommunalka?original
 #EXTINF:0 group-title="Другие русские" tvg-name="2M Monde Марокко",2M Monde Марокко
@@ -300,8 +295,8 @@ http://edge14.vedge.infomaniak.com/livecast/ik:telebielinguech/chunklist.m3u8
 #EXTINF:0 group-title="Другие русские" tvg-name="Австрия 4",Австрия 4
 http://stream1.panocloud.com/KlagenfurtNeuerPlatz/KlagenfurtNeuerPlatz.stream/playlist.m3u8
 #EXTINF:0 tvg-rec="0" group-title="18+" tvg-name="Tviksel Кино 18+",Tviksel Кино 18+ HD
-#EXTGRP:Взрослые
-http://2477fd5f.cbilant.com/iptv/2EZAKDSGZZRHAQ/18075/index.m3u8
+#EXTGRP:взрослые
+http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/18075/index.m3u8
 #EXTINF:0 group-title="18+" tvg-name="10 канал",10 канал
 http://rmhkuzbass.ru:8082/10kanal/10kanal_720/playlist.m3u8
 #EXTINF:-1 group-title="18+" tvg-name="EROX",EROX
