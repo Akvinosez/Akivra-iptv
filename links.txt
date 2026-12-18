@@ -794,7 +794,6 @@ https://loganettv.github.io/playlists/leisure.m3u
 http://278883a4add2.mylistbest.com/playlists/uplist/fe9bee8a83cca8f2b378484304353da9/playlist.m3u8
 http://cdea39fc47f0.goodstreem.org/playlists/uplist/c1d399bcaa514d0d35f7b30f44aa7b79/playlist.m3u8
 http://6462119d55bd.akciatv.org/playlists/uplist/b9cf8a88c690a87db4373b4a5951a22e/playlist.m3u8
-http://320519e6ea35.faststreem.org/playlists/uplist/78a4836ee84a67bc71fa958f72ccb2a0/playlist.m3u8
 http://aa6b7f44c703.zatikov.net/playlists/uplist/77ef352e38ec2bd62da2a246263155d7/playlist.m3u8
 http://d7963396d374.faststreem.org/playlists/uplist/a1e0e67df8f65dcb2690d95784f8b028/playlist.m3u8
 http://160753cf5dd7.zatikov.net/playlists/uplist/97e7dfd997e331fab241b093a36ccf1e/playlist.m3u8
@@ -830,7 +829,6 @@ http://935b1d070a57.mylistbest.net/playlists/uplist/7935604d2e7a2ec3725a89ccde3b
 http://380e11797643.mylistbest.com/playlists/uplist/7929e85437b4ee269461f7b56c9929bf/playlist.m3u8
 http://9d313336568a.iedem.com/playlists/uplist/0f3a5d17e8ae4141d93e6d1a932fa7e7/playlist.m3u8
 http://e3b6e02c50b9.yourlistbest.net/playlists/uplist/4b8974de55c8d675f46b1036356e32d2/playlist.m3u8
-http://link-pile.ch/iptv/p/472XFELWL7TSLF/Sharavoz.Tv.ott.m3u?p=1
 http://f1ed590b6f76.mylistbest.com/playlists/uplist/7046a73774ccfb96b5f4bf83866467e9/playlist.m3u8
 http://73b9d0ab8250.iedem.com/playlists/uplist/fc570f91ff32d2c3146ef216b0541e3b/playlist.m3u8
 https://raw.githubusercontent.com/IPTVSHARED/VeronaTV/refs/heads/main/VeronaTV.m3u
@@ -1070,3 +1068,8 @@ https://raw.githubusercontent.com/damisoft-ch/DamiTV-M3U8/main/original.m3u8
 https://gist.github.com/webplumbr/2001bc288fa176c1d83e8218e19e4edd/raw
 https://gist.githubusercontent.com/bpostalci/4fc55242ea16ce45800a777156479648/raw/7620f7fa9de13f1670a70006fc54c66bba8be510/pure-iptv-qa-sample.m3u
 https://gist.github.com/AmikArchive/22de8431fdb49256cc3a1eb79275d92b/raw
+https://raw.githubusercontent.com/siam3310/cdn-tv/refs/heads/main/siamcdnplaylist.m3u
+https://raw.githubusercontent.com/abusaeeidx/IP-Stream/refs/heads/main/playlist.m3u
+http://185.249.173.133:3333/playlist.m3u8
+https://himelop.short.gy/playlist.m3u
+http://iptv.icsnleb.com:25461/get.php?username=12&password=12&type=m3u
