@@ -19,8 +19,8 @@ http://6blz5c3f.virelloso.top/iptv/BL23R8K282QAY4D2U49CYBDW/9196/index.m3u8
 #EXTINF:0 group-title="Кино и сериалы" tvg-rec="3" catchup-days="3" tvg-name="Наш Кинопоказ",Наш Кинопоказ HD
 http://rumis.akadatel.com/iptv/DW7LVT93YXVUAB/2434/index.m3u8
 #EXTINF:0 tvg-rec="3" group-title="Кино и сериалы" tvg-name="Романтичное",Романтичное HD
-#EXTGRP:Кино
-http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/5053/index.m3u8
+#EXTGRP:HD
+http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/5053/index.m3u8
 #EXTINF:0 tvg-rec="7" group-title="Кино и сериалы" tvg-name="CineMan РуКино",CineMan РуКино
 #EXTGRP:Кино
 http://aebd0e3f.akadatel.com/iptv/AYYSWWLWY9MHT9W4YNWLDZM4/11013/index.m3u8
@@ -38,24 +38,30 @@ http://l7yc3pim.alfalt.fun/iptv/N8XCZUBS8ZU8C6DXVU5MW58Z/2407/index.m3u8
 http://l7yc3pim.alfalt.fun/iptv/N8XCZUBS8ZU8C6DXVU5MW58Z/2406/index.m3u8
 #EXTINF:0 group-title="Спорт" tvg-rec="7" catchup-days="7" tvg-name="МАТЧ! Страна",МАТЧ! Страна
 http://l7yc3pim.alfalt.fun/iptv/N8XCZUBS8ZU8C6DXVU5MW58Z/107/index.m3u8
-#EXTINF:0 group-title="Спорт" tvg-rec="3" catchup-days="3" tvg-name="KHL Prime",KHL Prime HD
-http://rumis.akadatel.com/iptv/DW7LVT93YXVUAB/9003/index.m3u8
-#EXTINF:0 group-title="Спорт" tvg-rec="3" catchup-days="3" tvg-name="Setanta Baltic 1",Setanta Baltic 1 HD orig
-http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/5069/index.m3u8
-#EXTINF:0 group-title="Спорт" tvg-rec="7" catchup-days="7" tvg-name="Мяч",Мяч HD
-http://rumis.akadatel.com/iptv/DW7LVT93YXVUAB/10058/index.m3u8
+#EXTINF:0 tvg-rec="3" group-title="Спорт" tvg-name="KHL Prime",KHL Prime FHD
+#EXTGRP:HD Orig
+http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/2403/index.m3u8
+#EXTINF:0 tvg-rec="3" group-title="Спорт" tvg-name="Setanta Baltic 1",Setanta Baltic 1 HD orig
+#EXTGRP:Спорт
+http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/5069/index.m3u8
+#EXTINF:0 tvg-rec="7" group-title="Спорт" tvg-name="Мяч",Мяч HD
+#EXTGRP:Спорт
+http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/10058/index.m3u8
 #EXTINF:0 tvg-rec="7" group-title="Спорт" tvg-name="ТВ Спорт",ТВ Спорт HD
 #EXTGRP:Спорт
 http://aebd0e3f.akadatel.com/iptv/AYYSWWLWY9MHT9W4YNWLDZM4/10057/index.m3u8
-#EXTINF:0 group-title="Спорт" tvg-rec="3" catchup-days="3" tvg-name="Футбол",Футбол HD
-http://rumis.akadatel.com/iptv/DW7LVT93YXVUAB/5050/index.m3u8
 #EXTINF:0 tvg-rec="7" group-title="Спорт" tvg-name="VF Премьера",VF Премьера
 #EXTGRP:кино
 http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/10051/index.m3u8
-#EXTINF:0 group-title="Спорт" tvg-rec="7" catchup-days="7" tvg-name="Матч! Планета",Матч! Планета SD
-http://rumis.akadatel.com/iptv/DW7LVT93YXVUAB/123/index.m3u8
-#EXTINF:0 group-title="Новости" tvg-rec="7" catchup-days="7" tvg-name="Euronews Россия",Euronews Россия
-http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/828/index.m3u8
+#EXTINF:0 tvg-rec="7" group-title="Спорт" tvg-name="Матч! Планета",Матч! Планета
+#EXTGRP:спорт
+http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/123/index.m3u8
+#EXTINF:0 tvg-rec="3" group-title="Спорт" tvg-name="Футбол",Футбол
+#EXTGRP:спорт
+http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/5050/index.m3u8
+#EXTINF:0 tvg-rec="7" group-title="Новости" tvg-name="Euronews Россия",Euronews Россия
+#EXTGRP:новости
+http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/828/index.m3u8
 #EXTINF:0 tvg-rec="3" group-title="Новости" tvg-name="RT Док",RT Док
 #EXTGRP:другие
 http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/839/index.m3u8
@@ -71,70 +77,87 @@ https://s55766.cdn.ngenix.net/s55766-media-origin/rline_low/index.m3u8
 #EXTINF:0 tvg-rec="7" group-title="Детские и мультфильмы" tvg-name="Gulli Girl",Gulli Girl
 #EXTGRP:Детские
 http://aebd0e3f.akadatel.com/iptv/AYYSWWLWY9MHT9W4YNWLDZM4/109/index.m3u8
-#EXTINF:0 group-title="Детские и мультфильмы" tvg-rec="7" catchup-days="7" tvg-name="Детский",Детский HD
-http://rumis.akadatel.com/iptv/DW7LVT93YXVUAB/9191/index.m3u8
+#EXTINF:0 tvg-rec="7" group-title="Детские и мультфильмы" tvg-name="Детский",Детский HD orig
+#EXTGRP:Детские
+http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/9077/index.m3u8
 #EXTINF:0 tvg-rec="7" group-title="Детские и мультфильмы" tvg-name="NickToons",NickToons
 #EXTGRP:детские
 http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/849/index.m3u8
 #EXTINF:0 tvg-rec="3" group-title="4K / UHD" tvg-name="Окко Футбол",Окко Футбол HD
 #EXTGRP:Спорт
 http://aebd0e3f.akadatel.com/iptv/AYYSWWLWY9MHT9W4YNWLDZM4/6554/index.m3u8
-#EXTINF:0 group-title="Кинозалы и марафоны" tvg-rec="7" catchup-days="7" tvg-name="BCU Fantastic",BCU Fantastic HD
-http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/11032/index.m3u8
+#EXTINF:0 tvg-rec="7" group-title="Кинозалы и марафоны" tvg-name="BCU Fantastic",BCU Fantastic HD
+#EXTGRP:Кино
+http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/11032/index.m3u8
 #EXTINF:0 tvg-rec="7" group-title="Кинозалы и марафоны" tvg-name="BCU Premiere 1",BCU Premiere 1 HD
 #EXTGRP:Кино
 http://aebd0e3f.akadatel.com/iptv/AYYSWWLWY9MHT9W4YNWLDZM4/11015/index.m3u8
 #EXTINF:0 tvg-rec="7" group-title="Кинозалы и марафоны" tvg-name="StrahTV Ералаш",StrahTV Ералаш HD
 #EXTGRP:Детские
 http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/11058/index.m3u8
-#EXTINF:0 group-title="Кинозалы и марафоны" tvg-rec="7" catchup-days="7" tvg-name="StrahTV Космо",StrahTV Космо HD
-http://rumis.akadatel.com/iptv/DW7LVT93YXVUAB/11065/index.m3u8
+#EXTINF:0 tvg-rec="7" group-title="Кинозалы и марафоны" tvg-name="StrahTV Космо",StrahTV Космо HD
+#EXTGRP:Кино
+http://49cf4bfb.ucomist.net/iptv/PZZHZCVZBL7P7GEXLZNAC9NS/11065/index.m3u8
 #EXTINF:0 tvg-rec="7" group-title="Кинозалы и марафоны" tvg-name="StrahTV Фантастика",StrahTV Фантастика HD
 #EXTGRP:Кино
 http://aebd0e3f.akadatel.com/iptv/AYYSWWLWY9MHT9W4YNWLDZM4/11070/index.m3u8
-#EXTINF:0 group-title="Кинозалы и марафоны" tvg-rec="3" catchup-days="3" tvg-name="Зал Суда",Зал Суда HD
-http://rumis.akadatel.com/iptv/DW7LVT93YXVUAB/7141/index.m3u8
-#EXTINF:0 group-title="Кинозалы и марафоны" tvg-rec="7" catchup-days="7" tvg-name="StrahTV Назад в 90-e",StrahTV Назад в 90-e
-http://rumis.akadatel.com/iptv/DW7LVT93YXVUAB/11067/index.m3u8
-#EXTINF:0 group-title="Кинозалы и марафоны" tvg-rec="7" catchup-days="7" tvg-name="StrahTV Универ ТВ",StrahTV Универ ТВ
-http://rumis.akadatel.com/iptv/DW7LVT93YXVUAB/11063/index.m3u8
+#EXTINF:0 tvg-rec="3" group-title="Кинозалы и марафоны" tvg-name="Зал Суда",Зал Суда HD
+#EXTGRP:Развлекательные
+http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/7141/index.m3u8
+#EXTINF:0 tvg-rec="7" group-title="Кинозалы и марафоны" tvg-name="StrahTV Назад в 90-e",StrahTV Назад в 90-e
+#EXTGRP:Развлекательные
+http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/11067/index.m3u8
+#EXTINF:0 tvg-rec="7" group-title="Кинозалы и марафоны" tvg-name="StrahTV Универ ТВ",StrahTV Универ ТВ
+#EXTGRP:Кино
+http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/11063/index.m3u8
 #EXTINF:0 tvg-rec="7" group-title="Кинозалы и марафоны" tvg-name="VF Боевик",VF Боевик
 #EXTGRP:кино
 http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/10087/index.m3u8
-#EXTINF:0 group-title="Кинозалы и марафоны" tvg-rec="7" catchup-days="7" tvg-name="VF Владимир Высоцкий",VF Владимир Высоцкий
-http://rumis.akadatel.com/iptv/DW7LVT93YXVUAB/10066/index.m3u8
+#EXTINF:0 tvg-rec="7" group-title="Кинозалы и марафоны" tvg-name="VF Владимир Высоцкий",VF Владимир Высоцкий
+#EXTGRP:Кино
+http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/10066/index.m3u8
 #EXTINF:0 tvg-rec="7" group-title="Кинозалы и марафоны" tvg-name="VF Два с половиной человека",VF Два с половиной человека
 #EXTGRP:Кино
 http://aebd0e3f.akadatel.com/iptv/AYYSWWLWY9MHT9W4YNWLDZM4/10062/index.m3u8
-#EXTINF:0 group-title="Кинозалы и марафоны" tvg-rec="7" catchup-days="7" tvg-name="VF Катастрофы",VF Катастрофы
-http://rumis.akadatel.com/iptv/DW7LVT93YXVUAB/10080/index.m3u8
+#EXTINF:0 tvg-rec="7" group-title="Кинозалы и марафоны" tvg-name="VF Катастрофы",VF Катастрофы
+#EXTGRP:кино
+http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/10080/index.m3u8
 #EXTINF:0 tvg-rec="7" group-title="Кинозалы и марафоны" tvg-name="VF Классика",VF Классика
 #EXTGRP:кино
 http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/10053/index.m3u8
-#EXTINF:0 group-title="Кинозалы и марафоны" tvg-rec="7" catchup-days="7" tvg-name="VF Мосфильм",VF Мосфильм
-http://rumis.akadatel.com/iptv/DW7LVT93YXVUAB/10084/index.m3u8
-#EXTINF:0 group-title="Кинозалы и марафоны" tvg-rec="7" catchup-days="7" tvg-name="VF Наша победа",VF Наша победа
-http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/10083/index.m3u8
-#EXTINF:0 group-title="Кинозалы и марафоны" tvg-rec="7" catchup-days="7" tvg-name="VF Счастливы Вместе",VF Счастливы Вместе
-http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/9242/index.m3u8
+#EXTINF:0 tvg-rec="7" group-title="Кинозалы и марафоны" tvg-name="VF Мосфильм",VF Мосфильм
+#EXTGRP:кино
+http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/10084/index.m3u8
+#EXTINF:0 tvg-rec="7" group-title="Кинозалы и марафоны" tvg-name="VF Наша победа",VF Наша победа
+#EXTGRP:кино
+http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/10083/index.m3u8
+#EXTINF:0 tvg-rec="7" group-title="Кинозалы и марафоны" tvg-name="VF Счастливы Вместе",VF Счастливы Вместе
+#EXTGRP:Кино
+http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/9242/index.m3u8
 #EXTINF:0 tvg-rec="7" group-title="Кинозалы и марафоны" tvg-name="VF Ужасы",VF Ужасы
 #EXTGRP:кино
 http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/10008/index.m3u8
 #EXTINF:0 tvg-rec="7" group-title="Кинозалы и марафоны" tvg-name="VF Ужасы VHS",VF Ужасы VHS
+#EXTGRP:кино
+http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/10010/index.m3u8
+#EXTINF:0 tvg-rec="7" group-title="Кинозалы и марафоны" tvg-name="VF Фильмы СССР",VF Фильмы СССР
+#EXTGRP:кино
+http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/10085/index.m3u8
+#EXTINF:0 tvg-rec="3" group-title="Кинозалы и марафоны" tvg-name="Зал 13 (Триколор)",Зал 13 (Триколор)
 #EXTGRP:Кино
-http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/10010/index.m3u8
-#EXTINF:0 group-title="Кинозалы и марафоны" tvg-rec="7" catchup-days="7" tvg-name="VF Фильмы СССР",VF Фильмы СССР
-http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/10085/index.m3u8
-#EXTINF:0 group-title="Кинозалы и марафоны" tvg-rec="3" catchup-days="3" tvg-name="Зал 13 (Триколор)",Зал 13 (Триколор)
-http://rumis.akadatel.com/iptv/DW7LVT93YXVUAB/2579/index.m3u8
-#EXTINF:0 group-title="Кинозалы и марафоны" tvg-rec="3" catchup-days="3" tvg-name="Зал 26 (Триколор)",Зал 26 (Триколор)
-http://rumis.akadatel.com/iptv/DW7LVT93YXVUAB/6001/index.m3u8
-#EXTINF:0 group-title="Кинозалы и марафоны" tvg-rec="3" catchup-days="3" tvg-name="Зал 35 (Триколор)",Зал 35 (Триколор)
-http://rumis.akadatel.com/iptv/DW7LVT93YXVUAB/2575/index.m3u8
-#EXTINF:0 group-title="Кинозалы и марафоны" tvg-rec="3" catchup-days="3" tvg-name="Кинозал 4 (Триколор)",Кинозал 4 (Триколор)
-http://rumis.akadatel.com/iptv/DW7LVT93YXVUAB/2571/index.m3u8
-#EXTINF:0 group-title="Кинозалы и марафоны" tvg-rec="3" catchup-days="3" tvg-name="Кинозал 5 (Триколор)",Кинозал 5 (Триколор)
-http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/2572/index.m3u8
+http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/2579/index.m3u8
+#EXTINF:0 tvg-rec="3" group-title="Кинозалы и марафоны" tvg-name="Зал 26 (Триколор)",Зал 26 (Триколор)
+#EXTGRP:Познавательные
+http://aebd0e3f.akadatel.com/iptv/AYYSWWLWY9MHT9W4YNWLDZM4/6001/index.m3u8
+#EXTINF:0 tvg-rec="3" group-title="Кинозалы и марафоны" tvg-name="Зал 35 (Триколор)",Зал 35 (Триколор)
+#EXTGRP:Кино
+http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/2575/index.m3u8
+#EXTINF:0 tvg-rec="3" group-title="Кинозалы и марафоны" tvg-name="Кинозал 4 (Триколор)",Кинозал 4 (Триколор)
+#EXTGRP:Кино
+http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/2571/index.m3u8
+#EXTINF:0 tvg-rec="3" group-title="Кинозалы и марафоны" tvg-name="Кинозал 5 (Триколор)",Кинозал 5 (Триколор)
+#EXTGRP:Кино
+http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/2572/index.m3u8
 #EXTINF:0 tvg-rec="3" group-title="Кинозалы и марафоны" tvg-name="Кинозал 6 (Триколор)",Кинозал 6 (Триколор)
 #EXTGRP:Кино
 http://aebd0e3f.akadatel.com/iptv/AYYSWWLWY9MHT9W4YNWLDZM4/2573/index.m3u8
@@ -142,9 +165,9 @@ http://aebd0e3f.akadatel.com/iptv/AYYSWWLWY9MHT9W4YNWLDZM4/2573/index.m3u8
 http://vadim.megogo.xyz/iptv/P5AREPVG62AQYAZFWGCL79YP/2574/index.m3u8
 #EXTINF:0 group-title="Кинозалы и марафоны" tvg-rec="3" catchup-days="3" tvg-name="Кинозал 8 (Триколор)",Кинозал 8 (Триколор)
 http://vadim.megogo.xyz/iptv/P5AREPVG62AQYAZFWGCL79YP/2575/index.m3u8
-#EXTINF:0 tvg-rec="3" group-title="Музыка" tvg-name="Bridge Фрэш",Bridge Фрэш HD
+#EXTINF:0 tvg-rec="7" group-title="Музыка" tvg-name="Bridge Фрэш",Bridge Фрэш HD
 #EXTGRP:Музыка
-http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/9053/index.m3u8
+http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/9053/index.m3u8
 #EXTINF:0 tvg-rec="7" group-title="Музыка" tvg-name="Mezzo",Mezzo
 #EXTGRP:Музыка
 http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/707/index.m3u8
@@ -156,18 +179,16 @@ http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/2016/index.m3u8
 http://magnum.amazzin.pw/iptv/5BX4BGWT6LV8LN/5062/index.m3u8
 #EXTINF:0 tvg-rec="7" group-title="Познавательные и природа" tvg-name="Большая Азия",Большая Азия HD
 #EXTGRP:HD
-http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/2009/index.m3u8
+http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/2009/index.m3u8
 #EXTINF:0 tvg-rec="3" group-title="Познавательные и природа" tvg-name="Диалоги о рыбалке",Диалоги о рыбалке HD
-#EXTGRP:Познавательные
-http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/2394/index.m3u8
-#EXTINF:0 group-title="Познавательные и природа" tvg-rec="7" catchup-days="7" tvg-name="Лапки Live",Лапки Live HD
-http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/2028/index.m3u8
-#EXTINF:0 group-title="Познавательные и природа" tvg-rec="7" catchup-days="7" tvg-name="Океан",Океан HD
-http://rumis.akadatel.com/iptv/DW7LVT93YXVUAB/703/index.m3u8
-#EXTINF:0 group-title="Познавательные и природа" tvg-rec="7" catchup-days="7" tvg-name="Первый вегетарианский",Первый вегетарианский HD
-http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/833/index.m3u8
-#EXTINF:0 group-title="Познавательные и природа" tvg-rec="3" catchup-days="3" tvg-name="365 Дней",365 Дней
-http://rumis.akadatel.com/iptv/DW7LVT93YXVUAB/2040/index.m3u8
+#EXTGRP:HD
+http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/2394/index.m3u8
+#EXTINF:0 tvg-rec="7" group-title="Познавательные и природа" tvg-name="Лапки Live",Лапки Live HD
+#EXTGRP:Развлекательные
+http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/2028/index.m3u8
+#EXTINF:0 tvg-rec="3" group-title="Познавательные и природа" tvg-name="365 дней ТВ",365 дней ТВ
+#EXTGRP:познавательные
+http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/2040/index.m3u8
 #EXTINF:0 group-title="Познавательные и природа" tvg-rec="3" catchup-days="3" tvg-name="National Geographic Wild",National Geographic Wild
 http://l7yc3pim.alfalt.fun/iptv/N8XCZUBS8ZU8C6DXVU5MW58Z/2415/index.m3u8
 #EXTINF:0 tvg-rec="7" group-title="Познавательные и природа" tvg-name="VF Военные",VF Военные
@@ -175,13 +196,15 @@ http://l7yc3pim.alfalt.fun/iptv/N8XCZUBS8ZU8C6DXVU5MW58Z/2415/index.m3u8
 http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/10082/index.m3u8
 #EXTINF:0 group-title="Познавательные и природа" tvg-rec="7" catchup-days="7" tvg-name="Бобёр",Бобёр
 http://l7yc3pim.alfalt.fun/iptv/N8XCZUBS8ZU8C6DXVU5MW58Z/725/index.m3u8
-#EXTINF:0 group-title="Познавательные и природа" tvg-rec="7" catchup-days="7" tvg-name="Вопросы и ответы",Вопросы и ответы
-http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/9297/index.m3u8
+#EXTINF:0 tvg-rec="7" group-title="Познавательные и природа" tvg-name="Вопросы и ответы",Вопросы и ответы
+#EXTGRP:другие
+http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/2026/index.m3u8
 #EXTINF:0 tvg-rec="7" group-title="Познавательные и природа" tvg-name="Время",Время
 #EXTGRP:познавательные
 http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/552/index.m3u8
-#EXTINF:0 group-title="Познавательные и природа" tvg-rec="7" catchup-days="7" tvg-name="Дикий",Дикий
-http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/9282/index.m3u8
+#EXTINF:0 tvg-rec="7" group-title="Познавательные и природа" tvg-name="Дикий",Дикий
+#EXTGRP:познавательные
+http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/847/index.m3u8
 #EXTINF:0 group-title="Познавательные и природа" tvg-rec="7" catchup-days="7" tvg-name="Доктор",Доктор
 http://l7yc3pim.alfalt.fun/iptv/N8XCZUBS8ZU8C6DXVU5MW58Z/512/index.m3u8
 #EXTINF:0 group-title="Познавательные и природа" tvg-rec="7" catchup-days="7" tvg-name="Драйв",Драйв
@@ -189,18 +212,27 @@ http://l7yc3pim.alfalt.fun/iptv/N8XCZUBS8ZU8C6DXVU5MW58Z/2021/index.m3u8
 #EXTINF:0 tvg-rec="3" group-title="Познавательные и природа" tvg-name="Еда",Еда
 #EXTGRP:познавательные
 http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/6009/index.m3u8
-#EXTINF:0 group-title="Познавательные и природа" tvg-rec="7" catchup-days="7" tvg-name="Зоопарк",Зоопарк
-http://rumis.akadatel.com/iptv/DW7LVT93YXVUAB/9097/index.m3u8
+#EXTINF:0 tvg-rec="7" group-title="Познавательные и природа" tvg-name="Зоопарк",Зоопарк
+#EXTGRP:познавательные
+http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/731/index.m3u8
 #EXTINF:0 tvg-rec="3" group-title="Познавательные и природа" tvg-name="Калейдоскоп ТВ",Калейдоскоп ТВ
 #EXTGRP:другие
 http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/5037/index.m3u8
 #EXTINF:0 tvg-rec="7" group-title="Познавательные и природа" tvg-name="Моя Стихия",Моя Стихия
 #EXTGRP:познавательные
 http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/9221/index.m3u8
-#EXTINF:0 group-title="Познавательные и природа" tvg-rec="3" catchup-days="3" tvg-name="Тайна",Тайна
-http://rumis.akadatel.com/iptv/DW7LVT93YXVUAB/2059/index.m3u8
-#EXTINF:0 group-title="Развлекательные и юмор" tvg-rec="7" catchup-days="7" tvg-name="НТВ Стиль жизни",НТВ Стиль жизни HD
-http://rumis.akadatel.com/iptv/DW7LVT93YXVUAB/9328/index.m3u8
+#EXTINF:0 tvg-rec="7" group-title="Познавательные и природа" tvg-name="Океан",Океан
+#EXTGRP:Познавательные
+http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/703/index.m3u8
+#EXTINF:0 tvg-rec="7" group-title="Познавательные и природа" tvg-name="Первый Вегетарианский",Первый Вегетарианский
+#EXTGRP:другие
+http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/833/index.m3u8
+#EXTINF:0 tvg-rec="3" group-title="Познавательные и природа" tvg-name="Тайна",Тайна
+#EXTGRP:познавательные
+http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/2059/index.m3u8
+#EXTINF:0 tvg-rec="7" group-title="Развлекательные и юмор" tvg-name="НТВ Стиль жизни",НТВ Стиль жизни orig
+#EXTGRP:Познавательные
+http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/9328/index.m3u8
 #EXTINF:0 tvg-rec="3" group-title="18+" tvg-name="Penthouse Gold",Penthouse Gold HD
 #EXTGRP:взрослые
 http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/5011/index.m3u8

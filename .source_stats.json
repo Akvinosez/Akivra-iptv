@@ -2790,7 +2790,7 @@
   "fails": 0
  },
  "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u": {
-  "ru": 175,
+  "ru": 177,
   "arch": 2,
   "fails": 0
  },
@@ -3193,5 +3193,325 @@
   "ru": 0,
   "arch": 0,
   "fails": 1
+ },
+ "https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u": {
+  "ru": 0,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/ipv6.m3u": {
+  "ru": 0,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://ngrch.github.io/iptv/ru_full.m3u": {
+  "ru": 480,
+  "arch": 68,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/YueChan/Live/main/IPTV.m3u": {
+  "ru": 0,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/Invalid/bst.m3u": {
+  "ru": 0,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/fanmingming/live/master/tv/m3u/ipv6.m3u": {
+  "ru": 0,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/suxuang/myIPTV/main/back/ipv6_20250114.m3u": {
+  "ru": 5,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/suxuang/myIPTV/main/ipv4.m3u": {
+  "ru": 3,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/stackia/rtp2httpd/main/tools/fixtures/sample.m3u": {
+  "ru": 0,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/stackia/rtp2httpd/master/tools/fixtures/sample.m3u": {
+  "ru": 0,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/ngo5/IPTV/main/m3u/ipv6Plus.m3u": {
+  "ru": 0,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/Meroser/IPTV/main/IPTV-demo.m3u": {
+  "ru": 0,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/suxuang/myIPTV/master/back/ipv6_20250129.m3u": {
+  "ru": 5,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/hououinkami/AppleTV/master/China_v6.m3u": {
+  "ru": 0,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/jinenge/tvbox/master/lib/iptv.m3u": {
+  "ru": 0,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/hououinkami/AppleTV/main/Source/APTV_v4.m3u": {
+  "ru": 0,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/jinenge/tvbox/main/lib/iptv.m3u": {
+  "ru": 0,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/suxuang/myIPTV/main/back/ipv6_20250117.m3u": {
+  "ru": 5,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/tushen6/Tomorrow/master/TV/Webview.m3u": {
+  "ru": 0,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/jinenge/tvbox/main/lib/3d75a78a0fc7ede372c03598d6d10367.m3u": {
+  "ru": 0,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/wang987742/fanmingming/main/tv/m3u/ipv6.m3u": {
+  "ru": 0,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/suxuang/myIPTV/master/ipv4.m3u": {
+  "ru": 3,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/hououinkami/AppleTV/master/Source/APTV_v4.m3u": {
+  "ru": 0,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://gist.github.com/izdatyi/5a55d67c183a5bc5cd15fe5b2ea16905/raw": {
+  "ru": 401,
+  "arch": 280,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/suxuang/myIPTV/main/back/ipv4_20260327.m3u": {
+  "ru": 3,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/hououinkami/AppleTV/main/China_v6.m3u": {
+  "ru": 0,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/ngo5/IPTV/master/m3u/ipv6Plus.m3u": {
+  "ru": 0,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/fanmingming/live/master/tv/m3u/Invalid/bst.m3u": {
+  "ru": 0,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/jinenge/tvbox/master/lib/3d75a78a0fc7ede372c03598d6d10367.m3u": {
+  "ru": 0,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/wang987742/fanmingming/master/tv/m3u/ipv6.m3u": {
+  "ru": 0,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/Meroser/IPTV/master/IPTV-demo.m3u": {
+  "ru": 0,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/tushen6/Tomorrow/master/TV/live.m3u": {
+  "ru": 0,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/suxuang/myIPTV/master/back/ipv6_20250117.m3u": {
+  "ru": 5,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/mytv-android/China-TV-Live-M3U8/main/iptv.m3u": {
+  "ru": 0,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/suxuang/myIPTV/master/back/ipv6_20250114.m3u": {
+  "ru": 5,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/suxuang/myIPTV/master/back/ipv6_20250131.m3u": {
+  "ru": 5,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/suxuang/myIPTV/main/back/ipv6_20250131.m3u": {
+  "ru": 5,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/mytv-android/China-TV-Live-M3U8/master/iptv.m3u": {
+  "ru": 0,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/suxuang/myIPTV/master/back/ipv4_20260327.m3u": {
+  "ru": 3,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/suxuang/myIPTV/main/back/ipv6_20250129.m3u": {
+  "ru": 5,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/liu673cn/box/master/libs/tv/ipv6.m3u": {
+  "ru": 0,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/zhi35/iptv/master/iptv.m3u": {
+  "ru": 0,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/cliya/TVBox/main/live.m3u": {
+  "ru": 1,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/liu673cn/box/main/libs/tv/ipv6.m3u": {
+  "ru": 0,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/kyleabrahams/tv/main/list/Active2/x.m3u": {
+  "ru": 24,
+  "arch": 6,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/zaeboba/portable_config/main/iptv/654s.m3u": {
+  "ru": 329,
+  "arch": 100,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/Rafail1082GitHUB/rafail1982.ru/master/MIX2.m3u": {
+  "ru": 0,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/OlDom/BaltTV/main/akcia.m3u": {
+  "ru": 703,
+  "arch": 575,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/YueChan/Live/master/IPTV.m3u": {
+  "ru": 0,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/Rafail1082GitHUB/rafail1982.ru/master/DMITRIY.m3u": {
+  "ru": 54,
+  "arch": 48,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/blackbirdstudiorus/LoganetXIPTV/master/LoganetXAll.m3u": {
+  "ru": 500,
+  "arch": 29,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/Rafail1082GitHUB/rafail1982.ru/main/MIX2.m3u": {
+  "ru": 0,
+  "arch": 0,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/OlDom/BaltTV/master/Uno.m3u": {
+  "ru": 703,
+  "arch": 575,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/Rafail1082GitHUB/rafail1982.ru/main/DMITRIY.m3u": {
+  "ru": 54,
+  "arch": 48,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/xantianes/xantiesTVapp1/main/tv-dec-15.m3u": {
+  "ru": 86,
+  "arch": 69,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/zaeboba/portable_config/master/iptv/654s.m3u": {
+  "ru": 329,
+  "arch": 100,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/ItxSlade/JustAPlaylist/main/NewPacket.m3u": {
+  "ru": 54,
+  "arch": 33,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/OlDom/BaltTV/master/https:/www.ottclub.cc/1.m3u": {
+  "ru": 181,
+  "arch": 175,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/OlDom/BaltTV/main/Uno.m3u": {
+  "ru": 703,
+  "arch": 575,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/OlDom/BaltTV/master/Tomas.m3u": {
+  "ru": 847,
+  "arch": 575,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/OlDom/BaltTV/master/LV+.m3u": {
+  "ru": 829,
+  "arch": 481,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/OlDom/BaltTV/master/LV++.m3u": {
+  "ru": 1357,
+  "arch": 746,
+  "fails": 0
+ },
+ "https://raw.githubusercontent.com/OlDom/BaltTV/main/LV++.m3u": {
+  "ru": 1357,
+  "arch": 746,
+  "fails": 0
+ },
+ "https://web.archive.org/web/20260424031749id_/http://25f44bca5f69.mylistbest.com/playlists/uplist/25724edcd116e9e1729846dbf5a1018b/playlist.m3u8": {
+  "ru": 1353,
+  "arch": 677,
+  "fails": 0
  }
 }

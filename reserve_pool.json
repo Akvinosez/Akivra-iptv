@@ -162,13 +162,13 @@
   {
    "url": "http://85.237.89.159:3342/ar-s/Discovery-HD/index.m3u8",
    "name": "Discovery Channel Middle East & Africa (720p)",
-   "score": 264.2,
+   "score": 264.3,
    "height": 720,
-   "bitrate_kbps": 4020,
-   "latency_ms": 233,
+   "bitrate_kbps": 4030,
+   "latency_ms": 250,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "капитанфантастика": [
@@ -306,6 +306,17 @@
  ],
  "бобер": [
   {
+   "url": "https://live.uspeh.my/8172/video.m3u8?token=JNbLLwxquHVfzGHP",
+   "name": "БОБЁР",
+   "score": 216.7,
+   "height": 576,
+   "bitrate_kbps": 2150,
+   "latency_ms": 766,
+   "has_archive": true,
+   "tv_verified": false,
+   "checked_at": "2026-12-19T06:16:59Z"
+  },
+  {
    "url": "http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/725/index.m3u8",
    "name": "Бобёр",
    "score": 80.0,
@@ -314,7 +325,7 @@
    "latency_ms": 281,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-18T13:57:23Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "https://flussonic.mkpnet.ru/tv-319cadb3fff5fb3e/video.m3u8",
@@ -357,10 +368,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 155,
+   "latency_ms": 157,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "antennaдетскоекино": [
@@ -370,10 +381,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 562,
+   "latency_ms": 578,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "https://live.antenna-tv.com/detskoe/index.m3u8",
@@ -381,10 +392,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 280,
+   "latency_ms": 687,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "viasatepicdrama": [
@@ -456,7 +467,7 @@
    "latency_ms": 171,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "кинотека": [
@@ -879,11 +890,22 @@
    "name": "Смотрим Честный детектив",
    "score": 396.0,
    "height": 1080,
-   "bitrate_kbps": 11560,
-   "latency_ms": 50,
+   "bitrate_kbps": 11230,
+   "latency_ms": 108,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
+  },
+  {
+   "url": "https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-01.smil/playlist.m3u8",
+   "name": "Смотрим Честный Детектив (1080p)",
+   "score": 396.0,
+   "height": 1080,
+   "bitrate_kbps": 11230,
+   "latency_ms": 141,
+   "has_archive": false,
+   "tv_verified": false,
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-01.smil/tracks-v3a1/mono.m3u8",
@@ -891,10 +913,21 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 92,
+   "latency_ms": 125,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
+  },
+  {
+   "url": "https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-01.smil/tracks-v5a1/mono.m3u8",
+   "name": "Смотрим Честный детектив (HD)",
+   "score": 80.0,
+   "height": 0,
+   "bitrate_kbps": 0,
+   "latency_ms": 125,
+   "has_archive": false,
+   "tv_verified": false,
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "мир": [
@@ -990,24 +1023,24 @@
   {
    "url": "http://tvoetv.space:8080/tvoetv_humor/index.m3u8",
    "name": "Твоё ТВ HD Юмор",
-   "score": 344.7,
+   "score": 344.5,
    "height": 1080,
-   "bitrate_kbps": 4870,
-   "latency_ms": 62,
+   "bitrate_kbps": 4850,
+   "latency_ms": 108,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://tvoetv.space:8080/tvoetv_humor/video.m3u8",
    "name": "Твоё ТВ HD Юмор",
-   "score": 344.7,
+   "score": 344.5,
    "height": 1080,
-   "bitrate_kbps": 4870,
-   "latency_ms": 94,
+   "bitrate_kbps": 4850,
+   "latency_ms": 78,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://tvoetv.space:8080/tvoetv_humor/tracks-v1a1/mono.m3u8",
@@ -1049,28 +1082,6 @@
  ],
  "filmboxfestival": [
   {
-   "url": "https://nosignal1.antenaplay.ro/hls/fb-festival-hd/index.m3u8",
-   "name": "FILMBOX+ Festival HD (1080p)",
-   "score": 80.0,
-   "height": 1080,
-   "bitrate_kbps": 0,
-   "latency_ms": 250,
-   "has_archive": false,
-   "tv_verified": true,
-   "checked_at": "2026-12-11T23:55:28Z"
-  },
-  {
-   "url": "https://webtvstream.bhtelecom.ba/filmbox_arthouse.m3u8",
-   "name": "FILMBOX+ Festival HD",
-   "score": 246.24,
-   "height": 720,
-   "bitrate_kbps": 2223,
-   "latency_ms": 516,
-   "has_archive": false,
-   "tv_verified": false,
-   "checked_at": "2026-12-06T14:45:39Z"
-  },
-  {
    "url": "http://92.114.85.87:8018/play/a009/index.m3u8",
    "name": "FILMBOX+ Festival",
    "score": 93.06,
@@ -1098,10 +1109,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 280,
+   "latency_ms": 312,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/32111/index.m3u8",
@@ -1109,10 +1120,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 203,
+   "latency_ms": 233,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "фауна": [
@@ -1129,6 +1140,28 @@
   }
  ],
  "матчстрана": [
+  {
+   "url": "http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/107/index.m3u8",
+   "name": "Матч! Страна",
+   "score": 80.0,
+   "height": 0,
+   "bitrate_kbps": 0,
+   "latency_ms": 282,
+   "has_archive": true,
+   "tv_verified": false,
+   "checked_at": "2026-12-19T06:16:59Z"
+  },
+  {
+   "url": "http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/9157/index.m3u8",
+   "name": "Матч! Страна orig",
+   "score": 80.0,
+   "height": 0,
+   "bitrate_kbps": 0,
+   "latency_ms": 297,
+   "has_archive": true,
+   "tv_verified": false,
+   "checked_at": "2026-12-19T06:16:59Z"
+  },
   {
    "url": "https://flussonic.mkpnet.ru/tv-6db4f59c21aec361/video.m3u8",
    "name": "Матч! Страна",
@@ -1207,10 +1240,10 @@
    "score": 230.9,
    "height": 720,
    "bitrate_kbps": 690,
-   "latency_ms": 312,
+   "latency_ms": 437,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://176.113.48.221:8986/44",
@@ -1218,21 +1251,21 @@
    "score": 110.0,
    "height": 576,
    "bitrate_kbps": 0,
-   "latency_ms": 860,
+   "latency_ms": 608,
    "has_archive": false,
    "tv_verified": true,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "https://flussonic.mkpnet.ru/tv-ccf8c891702508a7/video.m3u8",
    "name": "Бестселлер",
-   "score": 214.7,
+   "score": 213.0,
    "height": 576,
-   "bitrate_kbps": 1950,
-   "latency_ms": 110,
+   "bitrate_kbps": 1780,
+   "latency_ms": 141,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://tv.ttk.mx:9043",
@@ -1240,10 +1273,10 @@
    "score": 110.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 671,
+   "latency_ms": 687,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "камин": [
@@ -1263,13 +1296,13 @@
   {
    "url": "http://tvoetv.space:8080/tvoetv/index.m3u8",
    "name": "Твоё ТВ HD",
-   "score": 347.3,
+   "score": 344.0,
    "height": 1080,
-   "bitrate_kbps": 5130,
-   "latency_ms": 62,
+   "bitrate_kbps": 4800,
+   "latency_ms": 50,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "https://tvoetv.space/tvoetv/index.m3u8",
@@ -1288,10 +1321,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 125,
+   "latency_ms": 157,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/14229/index.m3u8",
@@ -1299,10 +1332,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 297,
+   "latency_ms": 296,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/14229/index.m3u8",
@@ -1310,10 +1343,21 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
+   "latency_ms": 218,
+   "has_archive": false,
+   "tv_verified": false,
+   "checked_at": "2026-12-19T06:16:59Z"
+  },
+  {
+   "url": "http://49cf4bfb.ucomist.net/iptv/PZZHZCVZBL7P7GEXLZNAC9NS/14229/index.m3u8",
+   "name": "Твое ТВ HD",
+   "score": 80.0,
+   "height": 0,
+   "bitrate_kbps": 0,
    "latency_ms": 217,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "viasatkinoworld": [
@@ -1397,17 +1441,6 @@
    "has_archive": false,
    "tv_verified": false,
    "checked_at": "2026-12-13T13:20:18Z"
-  },
-  {
-   "url": "https://183.giatvcdn.com/ssh101/ssh101/vivarussia/playlist.m3u8",
-   "name": "VIVA Russia (1080p)",
-   "score": 341.72,
-   "height": 1080,
-   "bitrate_kbps": 4571,
-   "latency_ms": 530,
-   "has_archive": false,
-   "tv_verified": false,
-   "checked_at": "2026-12-17T17:01:21Z"
   },
   {
    "url": "https://ipv4.bozztv.com/ssh101/ssh101/vivarussia/playlist.m3u8",
@@ -1635,21 +1668,21 @@
    "score": 346.59,
    "height": 1080,
    "bitrate_kbps": 5058,
-   "latency_ms": 328,
+   "latency_ms": 219,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://s2.00x00.es/10419/index.m3u8?token=541452D7C056",
    "name": "NHL",
-   "score": 274.9,
+   "score": 277.4,
    "height": 720,
-   "bitrate_kbps": 5090,
-   "latency_ms": 359,
+   "bitrate_kbps": 5340,
+   "latency_ms": 391,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "продвижение": [
@@ -1976,10 +2009,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 265,
+   "latency_ms": 282,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/32070/index.m3u8",
@@ -1987,10 +2020,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 265,
+   "latency_ms": 296,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "кадркино": [
@@ -2266,10 +2299,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 280,
+   "latency_ms": 266,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://myott.top/stream/4Z53A43TH6/402.m3u8",
@@ -2277,10 +2310,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 250,
+   "latency_ms": 280,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://myott.tv/stream/P4H2M76YRH/402.m3u8",
@@ -2288,10 +2321,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 375,
+   "latency_ms": 296,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://stitch.teletarget.ru/vintera/terra/index.m3u8",
@@ -2305,6 +2338,17 @@
    "checked_at": "2026-12-06T13:23:27Z"
   },
   {
+   "url": "http://s2.00x00.es/10795/index.m3u8?token=541452D7C056",
+   "name": "Терра",
+   "score": 234.6,
+   "height": 576,
+   "bitrate_kbps": 3940,
+   "latency_ms": 360,
+   "has_archive": false,
+   "tv_verified": false,
+   "checked_at": "2026-12-19T06:16:59Z"
+  },
+  {
    "url": "http://138.201.201.47//playlist.php?id=terra",
    "name": "Терра",
    "score": 227.17,
@@ -2314,17 +2358,6 @@
    "has_archive": false,
    "tv_verified": false,
    "checked_at": "2026-12-11T23:55:28Z"
-  },
-  {
-   "url": "http://s2.00x00.es/10795/index.m3u8?token=541452D7C056",
-   "name": "Терра",
-   "score": 229.5,
-   "height": 576,
-   "bitrate_kbps": 3430,
-   "latency_ms": 407,
-   "has_archive": false,
-   "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
   }
  ],
  "antennaканадаиавстралия": [
@@ -2454,10 +2487,10 @@
    "score": 230.9,
    "height": 720,
    "bitrate_kbps": 690,
-   "latency_ms": 437,
+   "latency_ms": 328,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://176.113.48.221:8986/45",
@@ -2465,21 +2498,21 @@
    "score": 110.0,
    "height": 576,
    "bitrate_kbps": 0,
-   "latency_ms": 750,
+   "latency_ms": 812,
    "has_archive": false,
    "tv_verified": true,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "https://flussonic.mkpnet.ru/tv-2997fed720614567/video.m3u8",
    "name": "Детектив",
-   "score": 213.3,
+   "score": 215.5,
    "height": 576,
-   "bitrate_kbps": 1810,
-   "latency_ms": 109,
+   "bitrate_kbps": 2030,
+   "latency_ms": 108,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "кадрдок": [
@@ -2572,10 +2605,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 312,
+   "latency_ms": 296,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/32110/index.m3u8",
@@ -2583,10 +2616,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 233,
+   "latency_ms": 219,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://aebd0e3f.akadatel.com/iptv/AYYSWWLWY9MHT9W4YNWLDZM4/32110/index.m3u8",
@@ -2816,6 +2849,17 @@
    "checked_at": "2026-12-07T12:19:27Z"
   },
   {
+   "url": "https://serv25.vintera.tv/dai/k_kino_dai_scte-35/playlist.m3u8",
+   "name": "Классика Кино",
+   "score": 247.82,
+   "height": 720,
+   "bitrate_kbps": 2382,
+   "latency_ms": 202,
+   "has_archive": false,
+   "tv_verified": false,
+   "checked_at": "2026-12-19T06:16:59Z"
+  },
+  {
    "url": "https://stitch.teletarget.ru/vintera/movieclassic/index.m3u8",
    "name": "Классика Кино (2)",
    "score": 246.52,
@@ -2895,10 +2939,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 282,
+   "latency_ms": 342,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "кадрартхаус": [
@@ -3179,10 +3223,10 @@
    "score": 351.0,
    "height": 1080,
    "bitrate_kbps": 5500,
-   "latency_ms": 202,
+   "latency_ms": 203,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "https://bl.rutube.ru/livestream/4965b7b928c4a143d708ab424be01d37/index.m3u8?s=p-Nz4-iw4-aBLhi24RlUIw&e=2069889314&scheme=https",
@@ -3212,10 +3256,10 @@
    "score": 351.0,
    "height": 1080,
    "bitrate_kbps": 5500,
-   "latency_ms": 312,
+   "latency_ms": 203,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "gulligirl": [
@@ -3225,10 +3269,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 125,
+   "latency_ms": 155,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/109/index.m3u8",
@@ -3236,10 +3280,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 282,
+   "latency_ms": 296,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://janina123.ucomist.net/iptv/RB4GVHV8NDC7NCZZXEBQ2DAG/109/index.m3u8",
@@ -3258,10 +3302,21 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 235,
+   "latency_ms": 233,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
+  },
+  {
+   "url": "http://49cf4bfb.ucomist.net/iptv/PZZHZCVZBL7P7GEXLZNAC9NS/109/index.m3u8",
+   "name": "Gulli Girl",
+   "score": 80.0,
+   "height": 0,
+   "bitrate_kbps": 0,
+   "latency_ms": 233,
+   "has_archive": true,
+   "tv_verified": false,
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "https://stream8.cinerama.uz/1445/index.m3u8",
@@ -3343,13 +3398,24 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 235,
+   "latency_ms": 250,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "доктор": [
+  {
+   "url": "http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/512/index.m3u8",
+   "name": "Доктор",
+   "score": 80.0,
+   "height": 0,
+   "bitrate_kbps": 0,
+   "latency_ms": 296,
+   "has_archive": true,
+   "tv_verified": false,
+   "checked_at": "2026-12-19T06:16:59Z"
+  },
   {
    "url": "https://stream8.cinerama.uz/1409/tracks-v1a1/mono.m3u8",
    "name": "Доктор",
@@ -3587,10 +3653,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 125,
+   "latency_ms": 155,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/31889/index.m3u8",
@@ -3598,10 +3664,21 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 265,
+   "latency_ms": 312,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
+  },
+  {
+   "url": "http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/31889/index.m3u8",
+   "name": "КиноСезон HD",
+   "score": 80.0,
+   "height": 0,
+   "bitrate_kbps": 0,
+   "latency_ms": 219,
+   "has_archive": false,
+   "tv_verified": false,
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "кадрдетектив": [
@@ -3794,10 +3871,10 @@
    "score": 110.0,
    "height": 1080,
    "bitrate_kbps": 0,
-   "latency_ms": 812,
+   "latency_ms": 671,
    "has_archive": false,
    "tv_verified": true,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "firstmusicchannelrussia": [
@@ -3955,21 +4032,21 @@
    "score": 351.0,
    "height": 1080,
    "bitrate_kbps": 5500,
-   "latency_ms": 234,
+   "latency_ms": 108,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "https://bl.rutube.ru/livestream/c9e26bf5c003fd8d477200065ca1a05f/index.m3u8?s=Ws-ntIb5cBgLyeOCHCgpWQ&e=2069889341&scheme=https",
    "name": "10 канал",
-   "score": 347.67,
+   "score": 351.0,
    "height": 1080,
    "bitrate_kbps": 5500,
-   "latency_ms": 1125,
+   "latency_ms": 92,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://rmhkuzbass.ru:8082/10kanal/10kanal_720/playlist.m3u8",
@@ -3977,10 +4054,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 50,
+   "latency_ms": 62,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "музсоюз": [
@@ -4066,10 +4143,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 375,
+   "latency_ms": 296,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "https://rt-doc.rttv.com/dvr/rtdru/playlist.m3u8",
@@ -4110,10 +4187,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 375,
+   "latency_ms": 312,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/32242/index.m3u8",
@@ -4121,10 +4198,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 342,
+   "latency_ms": 280,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "салям": [
@@ -4164,29 +4241,40 @@
  ],
  "ретроаниме": [
   {
-   "url": "https://bl.rutube.ru/livestream/5cc3ad508ccf825b275c2815ba05d2f7/index.m3u8?s=yDFQpHfM6TUJZujmv5mu8g&e=2095679017",
-   "name": "Ретро Аниме",
-   "score": 351.0,
-   "height": 1080,
-   "bitrate_kbps": 5500,
-   "latency_ms": 219,
-   "has_archive": false,
-   "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
-  },
-  {
    "url": "https://bl.rutube.ru/livestream/5cc3ad508ccf825b275c2815ba05d2f7/index.m3u8?s=yDFQpHfM6TUJZujmv5mu8g&e=2095679017&scheme=https",
    "name": "РЕТРО АНИМЕ",
    "score": 351.0,
    "height": 1080,
    "bitrate_kbps": 5500,
-   "latency_ms": 187,
+   "latency_ms": 250,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
+  },
+  {
+   "url": "https://bl.rutube.ru/livestream/5cc3ad508ccf825b275c2815ba05d2f7/index.m3u8?s=yDFQpHfM6TUJZujmv5mu8g&e=2095679017",
+   "name": "Ретро Аниме",
+   "score": 347.67,
+   "height": 1080,
+   "bitrate_kbps": 5500,
+   "latency_ms": 1125,
+   "has_archive": false,
+   "tv_verified": false,
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "волейбол": [
+  {
+   "url": "https://live.uspeh.my/9192/video.m3u8?token=JNbLLwxquHVfzGHP",
+   "name": "Волейбол HD",
+   "score": 338.2,
+   "height": 1080,
+   "bitrate_kbps": 4220,
+   "latency_ms": 764,
+   "has_archive": true,
+   "tv_verified": false,
+   "checked_at": "2026-12-19T06:16:59Z"
+  },
   {
    "url": "https://bl.rutube.ru/livestream/cc1b56aa4955a144f324ad58998513bb/index.m3u8?s=5eCXZGvblic9uGykEPvBYw&e=2082370462&scheme=https",
    "name": "Волейбол",
@@ -4215,10 +4303,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 171,
+   "latency_ms": 140,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://janina123.ucomist.net/iptv/RB4GVHV8NDC7NCZZXEBQ2DAG/31920/index.m3u8",
@@ -4240,18 +4328,7 @@
    "latency_ms": 282,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
-  },
-  {
-   "url": "http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/31920/index.m3u8",
-   "name": "Волейбол HD",
-   "score": 80.0,
-   "height": 0,
-   "bitrate_kbps": 0,
-   "latency_ms": 233,
-   "has_archive": false,
-   "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "стрк": [
@@ -4324,21 +4401,21 @@
    "score": 300.3,
    "height": 1080,
    "bitrate_kbps": 430,
-   "latency_ms": 280,
+   "latency_ms": 187,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://s2.00x00.es/11015/index.m3u8?token=541452D7C056",
    "name": "Детское кино",
-   "score": 269.0,
+   "score": 263.2,
    "height": 720,
-   "bitrate_kbps": 4500,
-   "latency_ms": 375,
+   "bitrate_kbps": 3920,
+   "latency_ms": 359,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "https://kino-1.catcast.tv/content/40427/index.m3u8",
@@ -4346,10 +4423,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 327,
+   "latency_ms": 344,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://kino-1.catcast.tv/content/40427/index.m3u8",
@@ -4780,10 +4857,10 @@
    "score": 230.67,
    "height": 720,
    "bitrate_kbps": 667,
-   "latency_ms": 78,
+   "latency_ms": 62,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "https://mhd128.iptv2022.com/p/JXdVNpcnY52CUMN_3QCafg,1743195607/streaming/sovietmovs/324/1/tracks-v5a1/mono.m3u8",
@@ -4791,10 +4868,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 281,
+   "latency_ms": 233,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "тулунулленинацентр": [
@@ -5106,10 +5183,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 110,
+   "latency_ms": 92,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-18T13:57:23Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://aebd0e3f.akadatel.com/iptv/AYYSWWLWY9MHT9W4YNWLDZM4/19375/index.m3u8",
@@ -5117,10 +5194,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 125,
+   "latency_ms": 140,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/19375/index.m3u8",
@@ -5128,10 +5205,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 282,
+   "latency_ms": 296,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://janina123.ucomist.net/iptv/RB4GVHV8NDC7NCZZXEBQ2DAG/19375/index.m3u8",
@@ -5354,10 +5431,10 @@
    "score": 321.09,
    "height": 1080,
    "bitrate_kbps": 2508,
-   "latency_ms": 78,
+   "latency_ms": 92,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://stitch.teletarget.ru/api/v1/hls/vintera/neplaneta/index.m3u8",
@@ -5368,7 +5445,7 @@
    "latency_ms": 50,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "https://mhd128.iptv2022.com/p/4RT32RrZUCFbuNOSmmyXKQ,1743195609/streaming/np/324/1/tracks-v5a1/mono.m3u8",
@@ -5376,10 +5453,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 280,
+   "latency_ms": 328,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "первыйевропа": [
@@ -5400,10 +5477,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 312,
+   "latency_ms": 296,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://janina123.ucomist.net/iptv/RB4GVHV8NDC7NCZZXEBQ2DAG/12023/index.m3u8",
@@ -5415,6 +5492,17 @@
    "has_archive": false,
    "tv_verified": false,
    "checked_at": "2026-12-18T13:57:23Z"
+  },
+  {
+   "url": "http://dff13dfa.ottrast.com/iptv/ZBE628EP2BYBP5/12023/index.m3u8",
+   "name": "Первый Канал Европа",
+   "score": 80.0,
+   "height": 0,
+   "bitrate_kbps": 0,
+   "latency_ms": 389,
+   "has_archive": false,
+   "tv_verified": false,
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "запад24": [
@@ -5588,13 +5676,13 @@
   {
    "url": "https://live-tvkrasnodar.cdnvideo.ru/tvkrasnodar/tvkrasnodar.sdp/playlist.m3u8",
    "name": "Телеканал Краснодар (1080p)",
-   "score": 337.7,
+   "score": 338.8,
    "height": 1080,
-   "bitrate_kbps": 4170,
-   "latency_ms": 155,
+   "bitrate_kbps": 4280,
+   "latency_ms": 92,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "cartoonnetwork": [
@@ -5701,7 +5789,7 @@
    "latency_ms": 296,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/14142/index.m3u8",
@@ -5709,10 +5797,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 264,
+   "latency_ms": 280,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://aebd0e3f.akadatel.com/iptv/AYYSWWLWY9MHT9W4YNWLDZM4/14143/index.m3u8",
@@ -5944,10 +6032,21 @@
    "score": 216.16,
    "height": 576,
    "bitrate_kbps": 2096,
-   "latency_ms": 735,
+   "latency_ms": 796,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
+  },
+  {
+   "url": "https://streaming.televizor-24-tochka.ru/live/211.m3u8",
+   "name": "Россия РТР (2)",
+   "score": 216.16,
+   "height": 576,
+   "bitrate_kbps": 2096,
+   "latency_ms": 187,
+   "has_archive": false,
+   "tv_verified": false,
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "https://streaming.thestream.cyou/live/211-req_offset_28000000-req_window_0-1k_v5.m3u8",
@@ -5966,10 +6065,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 93,
+   "latency_ms": 78,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-15T02:45:34Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "брэилакольцеваяразвязка": [
@@ -6082,7 +6181,7 @@
    "latency_ms": 62,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://stitch.teletarget.ru/vintera/kinomenu/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MS8xMC8yMDI2IDc6NDk6NDcgUE0maGFzaF92YWx1ZT1qUlgvaDF3a2IvNkM1cWFnK3lqN2tBPT0mdmFsaWRtaW51dGVzPTQ4MA==",
@@ -6090,10 +6189,10 @@
    "score": 313.4,
    "height": 1080,
    "bitrate_kbps": 1740,
-   "latency_ms": 62,
+   "latency_ms": 78,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "https://stitch.teletarget.ru/vintera/kinomenu/index.m3u8",
@@ -6101,10 +6200,10 @@
    "score": 313.4,
    "height": 1080,
    "bitrate_kbps": 1740,
-   "latency_ms": 78,
+   "latency_ms": 94,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "https://mhd128.iptv2022.com/p/IGhWCamJ6Xi_ZXuH-9v54w,1743195605/streaming/kinomenu/324/1/index.m3u8",
@@ -6112,10 +6211,10 @@
    "score": 300.3,
    "height": 1080,
    "bitrate_kbps": 430,
-   "latency_ms": 282,
+   "latency_ms": 266,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "penthousegold": [
@@ -6125,10 +6224,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 280,
+   "latency_ms": 297,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "озерск2": [
@@ -6151,10 +6250,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 375,
+   "latency_ms": 281,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "союзный": [
@@ -6178,7 +6277,7 @@
    "latency_ms": 250,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://1baeb674.ucomist.net/iptv/DM5Z5ZG799WVM2/5062/index.m3u8",
@@ -6190,6 +6289,17 @@
    "has_archive": true,
    "tv_verified": false,
    "checked_at": "2026-12-06T13:23:27Z"
+  },
+  {
+   "url": "http://dff13dfa.ottrast.com/iptv/ZBE628EP2BYBP5/5062/index.m3u8",
+   "name": "Союзный",
+   "score": 80.0,
+   "height": 0,
+   "bitrate_kbps": 0,
+   "latency_ms": 296,
+   "has_archive": true,
+   "tv_verified": false,
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "нашспорт5": [
@@ -6273,10 +6383,10 @@
    "score": 371.36,
    "height": 1080,
    "bitrate_kbps": 7536,
-   "latency_ms": 77,
+   "latency_ms": 78,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://stitch.teletarget.ru/vintera/motodrive/index.m3u8",
@@ -6284,10 +6394,10 @@
    "score": 371.36,
    "height": 1080,
    "bitrate_kbps": 7536,
-   "latency_ms": 62,
+   "latency_ms": 50,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "ломоносов5": [
@@ -6310,10 +6420,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 281,
+   "latency_ms": 280,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-18T13:57:23Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "https://stream8.cinerama.uz/1021/index.m3u8",
@@ -6566,13 +6676,13 @@
   {
    "url": "http://live.stranafm.cdnvideo.ru/stranafm/stranafm_hd.sdp/playlist.m3u8",
    "name": "Страна FM ТВ HD",
-   "score": 252.2,
+   "score": 252.6,
    "height": 720,
-   "bitrate_kbps": 2820,
-   "latency_ms": 94,
+   "bitrate_kbps": 2860,
+   "latency_ms": 77,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "https://live-stranafm.cdnvideo.ru/stranafm/smil:stranafm.smil/playlist.m3u8",
@@ -6599,13 +6709,13 @@
   {
    "url": "http://live.stranafm.cdnvideo.ru/stranafm/stranafm.sdp/playlist.m3u8",
    "name": "Страна FM ТВ",
-   "score": 235.3,
+   "score": 235.9,
    "height": 720,
-   "bitrate_kbps": 1130,
-   "latency_ms": 110,
+   "bitrate_kbps": 1190,
+   "latency_ms": 108,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "котельники13": [
@@ -6707,7 +6817,7 @@
    "latency_ms": 78,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "радиоцентрfm": [
@@ -6849,18 +6959,18 @@
  ],
  "аист": [
   {
-   "url": "http://live2-aisttv.cdnvideo.ru/aisttv2/aisttv.sdp/playlist.m3u8",
+   "url": "https://live2-aisttv.cdnvideo.ru/aisttv2/aisttv.sdp/playlist.m3u8",
    "name": "Аист ТВ",
-   "score": 330.9,
+   "score": 331.2,
    "height": 1080,
-   "bitrate_kbps": 3490,
-   "latency_ms": 94,
+   "bitrate_kbps": 3520,
+   "latency_ms": 92,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
-   "url": "https://live2-aisttv.cdnvideo.ru/aisttv2/aisttv.sdp/playlist.m3u8",
+   "url": "http://live2-aisttv.cdnvideo.ru/aisttv2/aisttv.sdp/playlist.m3u8",
    "name": "Аист ТВ",
    "score": 330.9,
    "height": 1080,
@@ -6884,13 +6994,13 @@
   {
    "url": "http://141.101.205.134:8080/hls/tvaist.m3u8",
    "name": "TV Аист (Ликино-Дулево)",
-   "score": 80.0,
+   "score": 78.22,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 203,
+   "latency_ms": 1062,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-18T13:57:23Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "киржач2": [
@@ -6950,10 +7060,10 @@
    "score": 321.09,
    "height": 1080,
    "bitrate_kbps": 2508,
-   "latency_ms": 50,
+   "latency_ms": 62,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "https://mhd128.iptv2022.com/p/vFgYx3E18Xxe8d14-b_O_Q,1743195609/streaming/terra/324/1/index.m3u8",
@@ -6961,10 +7071,10 @@
    "score": 300.3,
    "height": 1080,
    "bitrate_kbps": 430,
-   "latency_ms": 342,
+   "latency_ms": 344,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://178.124.153.123:44400/terra",
@@ -6972,10 +7082,10 @@
    "score": 110.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 467,
+   "latency_ms": 516,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "сейм": [
@@ -7151,13 +7261,13 @@
   {
    "url": "http://91.205.196.7:8000/play/a032",
    "name": "EROX",
-   "score": 96.56,
+   "score": 97.45,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 1812,
+   "latency_ms": 1719,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-18T13:57:23Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://212.102.38.45/live/test_erox_hd_hevc/playlist.m3u8",
@@ -7169,19 +7279,30 @@
    "has_archive": false,
    "tv_verified": false,
    "checked_at": "2026-12-18T13:57:23Z"
+  },
+  {
+   "url": "http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/6296/index.m3u8",
+   "name": "Erox HD",
+   "score": 80.0,
+   "height": 0,
+   "bitrate_kbps": 0,
+   "latency_ms": 687,
+   "has_archive": false,
+   "tv_verified": false,
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "австрия4": [
   {
    "url": "http://stream1.panocloud.com/KlagenfurtNeuerPlatz/KlagenfurtNeuerPlatz.stream/playlist.m3u8",
    "name": "Австрия 4",
-   "score": 229.71,
+   "score": 229.34,
    "height": 720,
-   "bitrate_kbps": 570,
-   "latency_ms": 342,
+   "bitrate_kbps": 533,
+   "latency_ms": 328,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "тулун7": [
@@ -7267,10 +7388,10 @@
    "score": 80.0,
    "height": 720,
    "bitrate_kbps": 0,
-   "latency_ms": 92,
+   "latency_ms": 108,
    "has_archive": true,
    "tv_verified": true,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://live.guberniatv.cdnvideo.ru/guberniatv/guberniatv.sdp/playlist.m3u8",
@@ -7300,10 +7421,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 282,
+   "latency_ms": 281,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "звездаплюс": [
@@ -7471,7 +7592,7 @@
    "latency_ms": 187,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://88.212.7.14/live/fb_premium_hungary/index.m3u8",
@@ -7479,10 +7600,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 141,
+   "latency_ms": 187,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "https://nosignal1.antenaplay.ro/hls/fb-hits-sd/index.m3u8",
@@ -7490,10 +7611,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 266,
+   "latency_ms": 296,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "investigationdiscoverylatinamerica": [
@@ -7529,10 +7650,10 @@
    "score": 351.0,
    "height": 1080,
    "bitrate_kbps": 5500,
-   "latency_ms": 625,
+   "latency_ms": 77,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "https://bl.rutube.ru/livestream/e08e513c4e33f52fce3a975b5cb6932c/index.m3u8?s=-s-Va3Ej8ckmiU3AMvDbpQ&e=2097192843",
@@ -7540,32 +7661,32 @@
    "score": 351.0,
    "height": 1080,
    "bitrate_kbps": 5500,
-   "latency_ms": 264,
+   "latency_ms": 78,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "https://bl.rutube.ru/livestream/e08e513c4e33f52fce3a975b5cb6932c/index.m3u8?s=r9EhbQde07GMC-1OPK0SHw&e=2096158993&scheme=https",
    "name": "Твой кинотеатр",
-   "score": 348.45,
+   "score": 351.0,
    "height": 1080,
    "bitrate_kbps": 5500,
-   "latency_ms": 1092,
+   "latency_ms": 77,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "https://bl.rutube.ru/livestream/300560a65014ec501a25b1f79df9ad90/index.m3u8?s=MuxkhTCH6gBs_G6hYqD_gA&e=2092824599&scheme=https",
    "name": "Твой кинотеатр",
-   "score": 254.0,
+   "score": 253.56,
    "height": 720,
    "bitrate_kbps": 3000,
-   "latency_ms": 171,
+   "latency_ms": 1015,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "песико": [
@@ -7668,19 +7789,6 @@
    "checked_at": "2026-12-06T13:23:27Z"
   }
  ],
- "2mmondeмарокко": [
-  {
-   "url": "https://d2qh3gh0k5vp3v.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-n6pess5lwbghr/2M_ES.m3u8",
-   "name": "2M Monde Марокко",
-   "score": 346.47,
-   "height": 1080,
-   "bitrate_kbps": 5046,
-   "latency_ms": 219,
-   "has_archive": false,
-   "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
-  }
- ],
  "maliveнидерланды": [
   {
    "url": "https://live.salto.nl/hls/malive_high.m3u8?hls_ctx=llm8ye86",
@@ -7688,10 +7796,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 312,
+   "latency_ms": 282,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "первоуральск": [
@@ -7753,10 +7861,10 @@
    "score": 351.0,
    "height": 1080,
    "bitrate_kbps": 5500,
-   "latency_ms": 171,
+   "latency_ms": 187,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "ситиэдемкиносемья": [
@@ -7838,10 +7946,10 @@
    "score": 351.0,
    "height": 1080,
    "bitrate_kbps": 5500,
-   "latency_ms": 203,
+   "latency_ms": 906,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "https://bl.rutube.ru/livestream/351f0e84a7db69a73658bbf61debcf62/index.m3u8?s=n9iVxFTq6lpjgO9tszRPwg&e=2069025349&scheme=https",
@@ -7849,10 +7957,10 @@
    "score": 351.0,
    "height": 1080,
    "bitrate_kbps": 5500,
-   "latency_ms": 203,
+   "latency_ms": 217,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "https://bl.rutube.ru/livestream/351f0e84a7db69a73658bbf61debcf62/index.m3u8?s=meuE-vlQdfRMdA3WeExxHQ&e=2066519858&scheme=https",
@@ -7860,10 +7968,10 @@
    "score": 351.0,
    "height": 1080,
    "bitrate_kbps": 5500,
-   "latency_ms": 235,
+   "latency_ms": 219,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "сибай": [
@@ -7886,23 +7994,10 @@
    "score": 319.36,
    "height": 1080,
    "bitrate_kbps": 2335,
-   "latency_ms": 50,
+   "latency_ms": 62,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
-  }
- ],
- "noteleбельгия": [
-  {
-   "url": "https://streaming01.divercom.be/notele_live/_definst_/direct.stream/playlist.m3u8",
-   "name": "Notele TV Бельгия",
-   "score": 348.52,
-   "height": 1080,
-   "bitrate_kbps": 5252,
-   "latency_ms": 328,
-   "has_archive": false,
-   "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "foxweather": [
@@ -7955,13 +8050,13 @@
   {
    "url": "https://183.giatvcdn.com/ssh101/ssh101/russerials/playlist.m3u8",
    "name": "VB Российские сериалы",
-   "score": 246.09,
+   "score": 246.15,
    "height": 720,
-   "bitrate_kbps": 2208,
-   "latency_ms": 452,
+   "bitrate_kbps": 2214,
+   "latency_ms": 516,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "boltроссия": [
@@ -7995,10 +8090,10 @@
    "score": 351.0,
    "height": 1080,
    "bitrate_kbps": 5500,
-   "latency_ms": 203,
+   "latency_ms": 500,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "https://bl.rutube.ru/livestream/b5f4e1d43e11888455a0a66f0872e77b/index.m3u8?s=A1gDxSnXpVxHcbJzvS87Jw&e=2069889350&scheme=https",
@@ -8006,10 +8101,10 @@
    "score": 351.0,
    "height": 1080,
    "bitrate_kbps": 5500,
-   "latency_ms": 187,
+   "latency_ms": 702,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "https://bl.rutube.ru/livestream/b5f4e1d43e11888455a0a66f0872e77b/index.m3u8?s=4OLi_h-c0TrsOWTBkXhQsg&e=2066519859&scheme=https",
@@ -8054,21 +8149,21 @@
    "score": 351.0,
    "height": 1080,
    "bitrate_kbps": 5500,
-   "latency_ms": 360,
+   "latency_ms": 94,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "https://bl.rutube.ru/livestream/202d41c36b5ed9245216f5288be3a235/index.m3u8?s=gUvov79mDAVXpxHgRM1K8A&e=2095982576&scheme=https",
    "name": "Приключенческие фильмы",
-   "score": 347.67,
+   "score": 351.0,
    "height": 1080,
    "bitrate_kbps": 5500,
-   "latency_ms": 1125,
+   "latency_ms": 109,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "foxlive": [
@@ -8130,10 +8225,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 296,
+   "latency_ms": 297,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "кхл": [
@@ -8164,13 +8259,13 @@
   {
    "url": "https://bl.rutube.ru/livestream/eddcc86d1dee0b5def546ea388eb38ea/index.m3u8?s=0DVkCEAQAHwf3L5Dwgq12g&e=2092867932&scheme=https",
    "name": "Документалка",
-   "score": 238.33,
-   "height": 720,
-   "bitrate_kbps": 3000,
-   "latency_ms": 2094,
+   "score": 160.0,
+   "height": 360,
+   "bitrate_kbps": 800,
+   "latency_ms": 187,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "starcinemaроссия": [
@@ -8219,10 +8314,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 78,
+   "latency_ms": 92,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "культмедиа": [
@@ -8303,13 +8398,13 @@
   {
    "url": "http://edge14.vedge.infomaniak.com/livecast/ik:telebielinguech/chunklist.m3u8",
    "name": "Tele Bielingue Швейцария",
-   "score": 236.03,
+   "score": 236.04,
    "height": 720,
    "bitrate_kbps": 1203,
-   "latency_ms": 282,
+   "latency_ms": 562,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "foxnewsradio": [
@@ -8382,10 +8477,10 @@
    "score": 351.0,
    "height": 1080,
    "bitrate_kbps": 5500,
-   "latency_ms": 219,
+   "latency_ms": 110,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "https://live.antenna-tv.com/uzhasy/index.m3u8",
@@ -8393,10 +8488,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 108,
+   "latency_ms": 500,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "восток": [
@@ -8427,13 +8522,13 @@
   {
    "url": "https://bl.rutube.ru/livestream/e08e513c4e33f52fce3a975b5cb6932c/index.m3u8?s=B6JMfdTIThtGHG-69CYVJA&e=2092824603&scheme=https",
    "name": "Фильмач",
-   "score": 344.7,
+   "score": 351.0,
    "height": 1080,
    "bitrate_kbps": 5500,
-   "latency_ms": 1265,
+   "latency_ms": 78,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "https://bl.rutube.ru/livestream/300560a65014ec501a25b1f79df9ad90/index.m3u8?s=OMI-3JXcCXRRlfCiFGAYuQ&e=2096158999&scheme=https",
@@ -8441,10 +8536,10 @@
    "score": 254.0,
    "height": 720,
    "bitrate_kbps": 3000,
-   "latency_ms": 921,
+   "latency_ms": 78,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "https://bl.rutube.ru/livestream/300560a65014ec501a25b1f79df9ad90/index.m3u8?s=TqNxflrcicBEMYhVUPdqZg&e=2096217988&scheme=https",
@@ -8452,10 +8547,10 @@
    "score": 254.0,
    "height": 720,
    "bitrate_kbps": 3000,
-   "latency_ms": 312,
+   "latency_ms": 94,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "https://bl.rutube.ru/livestream/300560a65014ec501a25b1f79df9ad90/index.m3u8?s=0L32GntJ_DtoD5tSnaNwlw&e=2097366153&scheme=https",
@@ -8463,10 +8558,10 @@
    "score": 254.0,
    "height": 720,
    "bitrate_kbps": 3000,
-   "latency_ms": 203,
+   "latency_ms": 108,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "gln24": [
@@ -8524,10 +8619,10 @@
    "score": 351.0,
    "height": 1080,
    "bitrate_kbps": 5500,
-   "latency_ms": 139,
+   "latency_ms": 171,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "тдк42": [
@@ -8596,10 +8691,10 @@
    "score": 351.0,
    "height": 1080,
    "bitrate_kbps": 5500,
-   "latency_ms": 828,
+   "latency_ms": 109,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "https://bl.rutube.ru/livestream/87d8eb5aac1c9edae08717331f2adf3a/index.m3u8?s=inNnEnOQaYR-WjAz0Hc-vA&e=2095982573&scheme=https",
@@ -8607,10 +8702,10 @@
    "score": 351.0,
    "height": 1080,
    "bitrate_kbps": 5500,
-   "latency_ms": 203,
+   "latency_ms": 94,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "твцентр": [
@@ -8701,10 +8796,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 264,
+   "latency_ms": 296,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-18T13:57:23Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "worldfashionchannel": [
@@ -8729,19 +8824,6 @@
    "has_archive": false,
    "tv_verified": false,
    "checked_at": "2026-12-07T12:19:27Z"
-  }
- ],
- "filmboxlovecrimeromania": [
-  {
-   "url": "https://nosignal1.antenaplay.ro/hls/fb-love-and-crime-sd/index.m3u8",
-   "name": "FILMBOX+ Love & Crime Romania",
-   "score": 80.0,
-   "height": 0,
-   "bitrate_kbps": 0,
-   "latency_ms": 282,
-   "has_archive": false,
-   "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
   }
  ],
  "ситиэдемкиноновелла": [
@@ -8777,10 +8859,10 @@
    "score": 351.0,
    "height": 1080,
    "bitrate_kbps": 5500,
-   "latency_ms": 92,
+   "latency_ms": 437,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "https://bl.rutube.ru/livestream/ed497bdb28846536f3928849f8f7e469/index.m3u8?s=8hKIWF5Ng40B0-kW7qvWBA&e=2070122249&scheme=https",
@@ -8788,10 +8870,10 @@
    "score": 351.0,
    "height": 1080,
    "bitrate_kbps": 5500,
-   "latency_ms": 78,
+   "latency_ms": 234,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "https://bl.rutube.ru/livestream/ed497bdb28846536f3928849f8f7e469/index.m3u8?s=uUbzccZIDah4GJ3_oW5kDA&e=2096159008&scheme=https",
@@ -8799,10 +8881,10 @@
    "score": 351.0,
    "height": 1080,
    "bitrate_kbps": 5500,
-   "latency_ms": 78,
+   "latency_ms": 202,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "https://bl.rutube.ru/livestream/ed497bdb28846536f3928849f8f7e469/index.m3u8?s=WWdk4KZ8pSY3wiQ3X4qrhA&e=2097192874",
@@ -8810,23 +8892,23 @@
    "score": 351.0,
    "height": 1080,
    "bitrate_kbps": 5500,
-   "latency_ms": 92,
+   "latency_ms": 217,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "шеф": [
   {
    "url": "http://s2.00x00.es/12030/index.m3u8?token=541452D7C056",
    "name": "[Sc] Шеф",
-   "score": 384.3,
+   "score": 382.0,
    "height": 1080,
-   "bitrate_kbps": 8830,
-   "latency_ms": 422,
+   "bitrate_kbps": 8600,
+   "latency_ms": 453,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "https://cdn-dvr.ntv.ru/Shef/tracks-v1a1/rewind-240.ts.m3u8",
@@ -8847,10 +8929,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 62,
+   "latency_ms": 78,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "ситиэдемсиртакитв": [
@@ -8897,10 +8979,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 562,
+   "latency_ms": 610,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "https://live.antenna-tv.com/epos/index.m3u8",
@@ -8908,23 +8990,23 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 155,
+   "latency_ms": 735,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "первыйотдел": [
   {
    "url": "http://s2.00x00.es/12031/index.m3u8?token=541452D7C056",
    "name": "[Sc] Первый отдел",
-   "score": 350.0,
+   "score": 339.0,
    "height": 1080,
-   "bitrate_kbps": 5400,
-   "latency_ms": 421,
+   "bitrate_kbps": 4300,
+   "latency_ms": 437,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "https://cdn-dvr.ntv.ru/Perviy_otdel/tracks-v1a1/rewind-240.ts.m3u8",
@@ -8969,10 +9051,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 562,
+   "latency_ms": 625,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "https://live.antenna-tv.com/nemeckoe/index.m3u8",
@@ -8980,10 +9062,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 156,
+   "latency_ms": 578,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "кадркульт": [
@@ -9119,10 +9201,10 @@
    "score": 110.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 343,
+   "latency_ms": 375,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "ситиэдем": [
@@ -9269,10 +9351,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 203,
+   "latency_ms": 500,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "https://cdn.rostelekom-cdn.sbs/live/Y6NZxDBnRmUx4fBF.m3u8",
@@ -9280,10 +9362,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 594,
+   "latency_ms": 530,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "antennaкриминальныекомедии": [
@@ -9345,10 +9427,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 141,
+   "latency_ms": 469,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "кулоб": [
@@ -9460,10 +9542,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 530,
+   "latency_ms": 78,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "рибалка": [
@@ -9520,13 +9602,13 @@
   {
    "url": "https://tvoetv.space/tvoetv_humor/index.m3u8",
    "name": "ТВОЁ ТВ ЮМОР 2",
-   "score": 344.7,
+   "score": 344.5,
    "height": 1080,
-   "bitrate_kbps": 4870,
-   "latency_ms": 155,
+   "bitrate_kbps": 4850,
+   "latency_ms": 171,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "киномистика": [
@@ -9565,7 +9647,7 @@
    "latency_ms": 92,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "antennaсупергерои": [
@@ -9751,10 +9833,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 203,
+   "latency_ms": 390,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "ск1": [
@@ -9799,10 +9881,10 @@
    "score": 321.09,
    "height": 1080,
    "bitrate_kbps": 2508,
-   "latency_ms": 62,
+   "latency_ms": 94,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "котельники6": [
@@ -9936,10 +10018,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 139,
+   "latency_ms": 172,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://88.212.15.29/live/test_epic_drama_atk_tv/playlist.m3u8",
@@ -9950,7 +10032,7 @@
    "latency_ms": 171,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "люкствтутаев": [
@@ -9977,19 +10059,6 @@
    "has_archive": false,
    "tv_verified": false,
    "checked_at": "2026-12-06T14:45:39Z"
-  }
- ],
- "губерниясамара": [
-  {
-   "url": "http://live.guberniatv.cdnvideo.ru/guberniatv/guberniatv.sdp/playlist.m3u8",
-   "name": "Губерния Самара",
-   "score": 205.4,
-   "height": 576,
-   "bitrate_kbps": 1020,
-   "latency_ms": 78,
-   "has_archive": false,
-   "tv_verified": true,
-   "checked_at": "2026-12-19T05:17:12Z"
   }
  ],
  "известияприосколья": [
@@ -10123,10 +10192,10 @@
    "score": 343.16,
    "height": 1080,
    "bitrate_kbps": 4715,
-   "latency_ms": 327,
+   "latency_ms": 344,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "https://jmp2.uk/stvp-US2700001QY",
@@ -10191,10 +10260,10 @@
    "score": 252.86,
    "height": 720,
    "bitrate_kbps": 2886,
-   "latency_ms": 531,
+   "latency_ms": 655,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-18T13:57:23Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "https://amg00488-foxdigital-livenowbyfox-lgus-y0a81.amagi.tv/playlist/amg00488-foxdigital-livenowbyfox-lgus/playlist.m3u8",
@@ -10202,21 +10271,21 @@
    "score": 252.86,
    "height": 720,
    "bitrate_kbps": 2886,
-   "latency_ms": 735,
+   "latency_ms": 782,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00488-foxdigital-livenowbyfox-lgus/playlist.m3u8",
    "name": "LiveNOW from FOX (720p)",
-   "score": 252.86,
+   "score": 249.53,
    "height": 720,
    "bitrate_kbps": 2886,
-   "latency_ms": 1000,
+   "latency_ms": 1125,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "ufc": [
@@ -10343,13 +10412,13 @@
   {
    "url": "http://s2.00x00.es/20660/index.m3u8?token=541452D7C056",
    "name": "Disney Junior",
-   "score": 218.7,
+   "score": 219.0,
    "height": 576,
-   "bitrate_kbps": 2350,
+   "bitrate_kbps": 2380,
    "latency_ms": 390,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://111.88.7.92:8000/play/a00o/index.m3u8",
@@ -10379,10 +10448,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 171,
+   "latency_ms": 157,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "disneychannellatinamerica": [
@@ -10426,13 +10495,13 @@
   {
    "url": "http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8",
    "name": "Fox Sports 1 (720p)",
-   "score": 380.0,
+   "score": 375.3,
    "height": 1080,
-   "bitrate_kbps": 8400,
-   "latency_ms": 250,
+   "bitrate_kbps": 7930,
+   "latency_ms": 233,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "караван": [
@@ -10465,24 +10534,24 @@
   {
    "url": "https://a-cdn.klowdtv.com/live1/cine_720p/playlist.m3u8",
    "name": "Cine Sony (720p)",
-   "score": 263.06,
+   "score": 263.37,
    "height": 720,
-   "bitrate_kbps": 3906,
-   "latency_ms": 407,
+   "bitrate_kbps": 3936,
+   "latency_ms": 359,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://186.148.196.82:8001/play/a0a4",
    "name": "Cine Sony (720p)",
-   "score": 100.0,
+   "score": 101.1,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 1500,
+   "latency_ms": 1421,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "foxksaz": [
@@ -10531,10 +10600,10 @@
    "score": 110.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 327,
+   "latency_ms": 405,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "foxwtvt": [
@@ -10659,10 +10728,10 @@
    "score": 346.11,
    "height": 1080,
    "bitrate_kbps": 5011,
-   "latency_ms": 671,
+   "latency_ms": 733,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "https://d1tvu4639eiqii.cloudfront.net/playlist.m3u8",
@@ -10670,10 +10739,10 @@
    "score": 346.11,
    "height": 1080,
    "bitrate_kbps": 5011,
-   "latency_ms": 421,
+   "latency_ms": 375,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "foxkcpq": [
@@ -10693,13 +10762,13 @@
   {
    "url": "http://s2.00x00.es/20654/index.m3u8?token=541452D7C056",
    "name": "Disney channel",
-   "score": 219.0,
+   "score": 232.5,
    "height": 576,
-   "bitrate_kbps": 2380,
-   "latency_ms": 407,
+   "bitrate_kbps": 3730,
+   "latency_ms": 421,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "https://rundle.tv/proxy5.php?src=https://galandriel1.thobias001.cfd/dysnee/usergendx0k2rnd.m3u8",
@@ -10726,13 +10795,13 @@
   {
    "url": "http://87.120.179.187:8000/play/a010",
    "name": "Disney Channel (Bulgaria) (576i)",
-   "score": 97.77,
+   "score": 96.56,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 1687,
+   "latency_ms": 1812,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://88.212.15.50/live/test_disney/playlist.m3u8",
@@ -10743,7 +10812,7 @@
    "latency_ms": 171,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://88.212.7.14/live/disney_channel_hun/index.m3u8",
@@ -10764,10 +10833,10 @@
    "score": 275.92,
    "height": 720,
    "bitrate_kbps": 5192,
-   "latency_ms": 546,
+   "latency_ms": 467,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "живиактивно": [
@@ -10794,19 +10863,6 @@
    "checked_at": "2026-12-15T02:45:34Z"
   }
  ],
- "filmboxcomedyromania": [
-  {
-   "url": "https://nosignal1.antenaplay.ro/hls/fb-comedy-hd/index.m3u8",
-   "name": "FILMBOX+ Comedy Romania",
-   "score": 80.0,
-   "height": 0,
-   "bitrate_kbps": 0,
-   "latency_ms": 296,
-   "has_archive": false,
-   "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
-  }
- ],
  "filmboxcomedy": [
   {
    "url": "http://92.114.85.87:8008/play/a009/index.m3u8",
@@ -10825,10 +10881,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 171,
+   "latency_ms": 187,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://88.212.15.50/live/test_filmbox_family_atk_1200/playlist.m3u8",
@@ -10836,10 +10892,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 155,
+   "latency_ms": 171,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "https://nosignal1.antenaplay.ro/hls/fb-comedy-hd/index.m3u8",
@@ -10940,24 +10996,24 @@
   {
    "url": "https://a-cdn.klowdtv.com/live1/smc_720p/playlist.m3u8",
    "name": "Sony Movies (United States) (720p)",
-   "score": 263.17,
+   "score": 262.92,
    "height": 720,
-   "bitrate_kbps": 3917,
-   "latency_ms": 375,
+   "bitrate_kbps": 3892,
+   "latency_ms": 344,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://170.83.16.50/SONY_MOVIES/index.m3u8",
    "name": "Sony Movies (720p)",
-   "score": 258.6,
+   "score": 258.2,
    "height": 720,
-   "bitrate_kbps": 3460,
-   "latency_ms": 515,
+   "bitrate_kbps": 3420,
+   "latency_ms": 500,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "нст": [
@@ -10988,13 +11044,13 @@
   {
    "url": "https://drk6xq0vhn.gpcdn.net/hls/sony_c1kn7tv9qm3lx5w_720/index.m3u8",
    "name": "Sony Aath (720p)",
-   "score": 75.27,
+   "score": 75.95,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 1187,
+   "latency_ms": 1156,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "paramountnetwork": [
@@ -11038,13 +11094,13 @@
   {
    "url": "http://213.91.179.28:8000/play/a066",
    "name": "FILMBOX+ Love & Crime",
-   "score": 109.53,
+   "score": 108.25,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 1016,
+   "latency_ms": 1062,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "https://nosignal1.antenaplay.ro/hls/fb-love-and-crime-sd/index.m3u8",
@@ -11063,10 +11119,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 155,
+   "latency_ms": 141,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-16T17:32:57Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://88.212.15.50/live/test_filmbox_plus_atk_1200/playlist.m3u8",
@@ -11074,10 +11130,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 187,
+   "latency_ms": 171,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "нашеновоекино": [
@@ -11185,10 +11241,10 @@
    "score": 110.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 640,
+   "latency_ms": 734,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://88.212.15.50/live/test_filmbox_extra_hd_hun_atk_1200/playlist.m3u8",
@@ -11196,10 +11252,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 203,
+   "latency_ms": 171,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://88.212.15.50/live/test_film_boxextra_hd_hevc/playlist.m3u8",
@@ -11207,10 +11263,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 171,
+   "latency_ms": 155,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "кинохит": [
@@ -11359,13 +11415,13 @@
   {
    "url": "http://45.132.87.69:8080/cartoon_network/index.m3u8",
    "name": "Cartoon Network CEE (576p)",
-   "score": 209.9,
+   "score": 209.8,
    "height": 576,
-   "bitrate_kbps": 1470,
-   "latency_ms": 156,
+   "bitrate_kbps": 1460,
+   "latency_ms": 139,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://92.114.85.87:8007/play/a009",
@@ -11381,13 +11437,13 @@
   {
    "url": "http://213.91.179.28:8000/play/a08g",
    "name": "Cartoon Network CEE",
-   "score": 109.1,
+   "score": 110.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 1031,
+   "latency_ms": 1000,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://88.212.7.14/live/test_cartoon_network_tizen/playlist.m3u8",
@@ -11395,10 +11451,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 140,
+   "latency_ms": 157,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "трофей": [
@@ -11468,24 +11524,35 @@
   {
    "url": "http://190.93.224.42/NAT-GEO/index.m3u8",
    "name": "National Geographic Latin America (1080p)",
-   "score": 322.3,
+   "score": 323.9,
    "height": 1080,
-   "bitrate_kbps": 2630,
-   "latency_ms": 437,
+   "bitrate_kbps": 2790,
+   "latency_ms": 469,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://38.250.174.39:8199/play/a03a/index.m3u8",
    "name": "National Geographic Latin America (1080p)",
-   "score": 102.53,
+   "score": 105.44,
    "height": 0,
-   "bitrate_kbps": 2253,
-   "latency_ms": 500,
+   "bitrate_kbps": 2544,
+   "latency_ms": 483,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
+  },
+  {
+   "url": "http://181.78.12.119:16123/play/ch30",
+   "name": "National Geographic Latin America (1080p)",
+   "score": 97.94,
+   "height": 0,
+   "bitrate_kbps": 0,
+   "latency_ms": 1672,
+   "has_archive": false,
+   "tv_verified": false,
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://181.78.79.131:8000/play/a0pt",
@@ -11497,17 +11564,6 @@
    "has_archive": false,
    "tv_verified": false,
    "checked_at": "2026-12-17T17:01:21Z"
-  },
-  {
-   "url": "http://181.78.12.119:16123/play/ch30",
-   "name": "National Geographic Latin America (1080p)",
-   "score": 97.29,
-   "height": 0,
-   "bitrate_kbps": 0,
-   "latency_ms": 1734,
-   "has_archive": false,
-   "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
   }
  ],
  "tnt": [
@@ -11565,10 +11621,10 @@
    "score": 396.0,
    "height": 1080,
    "bitrate_kbps": 18363,
-   "latency_ms": 109,
+   "latency_ms": 108,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "https://live.smotrim.ru/vgtrk/0/kultura-hd/index.m3u8",
@@ -11576,10 +11632,10 @@
    "score": 396.0,
    "height": 1080,
    "bitrate_kbps": 18363,
-   "latency_ms": 62,
+   "latency_ms": 77,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "https://stream.smotrim.ru/hls2/russia_k/playlist_5.m3u8",
@@ -11587,10 +11643,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 50,
+   "latency_ms": 94,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "https://stream.smotrim.ru/hls2/russia_k_dubl2/playlist_5.m3u8",
@@ -11622,10 +11678,10 @@
    "score": 348.54,
    "height": 1080,
    "bitrate_kbps": 5253,
-   "latency_ms": 62,
+   "latency_ms": 50,
    "has_archive": false,
    "tv_verified": true,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "https://tvchannelstream1.tvzvezda.ru/cdn/tvzvezda/playlist.m3u8",
@@ -11715,15 +11771,26 @@
  ],
  "футбол": [
   {
+   "url": "https://live.uspeh.my/8147/video.m3u8?token=JNbLLwxquHVfzGHP",
+   "name": "Футбол HD",
+   "score": 390.3,
+   "height": 1080,
+   "bitrate_kbps": 9430,
+   "latency_ms": 937,
+   "has_archive": true,
+   "tv_verified": false,
+   "checked_at": "2026-12-19T06:16:59Z"
+  },
+  {
    "url": "http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/5050/index.m3u8",
    "name": "Футбол",
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 264,
+   "latency_ms": 297,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-18T13:57:23Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://tv.ttk.mx:9065",
@@ -11846,10 +11913,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 297,
+   "latency_ms": 282,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-18T13:57:23Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://176.113.48.221:8986/135",
@@ -11996,10 +12063,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 250,
+   "latency_ms": 266,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://myott.tv/stream/P4H2M76YRH/395.m3u8",
@@ -12007,10 +12074,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 250,
+   "latency_ms": 266,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://myott.top/stream/4Z53A43TH6/395.m3u8",
@@ -12018,10 +12085,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 282,
+   "latency_ms": 312,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://kino-1.catcast.tv/content/38617/index.m3u8",
@@ -12088,10 +12155,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 171,
+   "latency_ms": 141,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/16002/index.m3u8",
@@ -12099,10 +12166,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 312,
+   "latency_ms": 296,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://janina123.ucomist.net/iptv/RB4GVHV8NDC7NCZZXEBQ2DAG/16002/index.m3u8",
@@ -12114,6 +12181,17 @@
    "has_archive": false,
    "tv_verified": false,
    "checked_at": "2026-12-18T13:57:23Z"
+  },
+  {
+   "url": "http://dff13dfa.ottrast.com/iptv/ZBE628EP2BYBP5/16002/index.m3u8",
+   "name": "Среда HD (Каспийск)",
+   "score": 80.0,
+   "height": 0,
+   "bitrate_kbps": 0,
+   "latency_ms": 280,
+   "has_archive": false,
+   "tv_verified": false,
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "дорама": [
@@ -12147,10 +12225,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 141,
+   "latency_ms": 155,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/7141/index.m3u8",
@@ -12158,10 +12236,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 296,
+   "latency_ms": 312,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/7141/index.m3u8",
@@ -12169,10 +12247,21 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
+   "latency_ms": 250,
+   "has_archive": true,
+   "tv_verified": false,
+   "checked_at": "2026-12-19T06:16:59Z"
+  },
+  {
+   "url": "http://49cf4bfb.ucomist.net/iptv/PZZHZCVZBL7P7GEXLZNAC9NS/7141/index.m3u8",
+   "name": "Зал Суда HD",
+   "score": 80.0,
+   "height": 0,
+   "bitrate_kbps": 0,
    "latency_ms": 233,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "сангат": [
@@ -12241,10 +12330,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 171,
+   "latency_ms": 156,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/18075/index.m3u8",
@@ -12255,7 +12344,7 @@
    "latency_ms": 296,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://janina123.ucomist.net/iptv/RB4GVHV8NDC7NCZZXEBQ2DAG/18075/index.m3u8",
@@ -12274,10 +12363,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 250,
+   "latency_ms": 203,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "ммтв": [
@@ -12298,21 +12387,21 @@
    "score": 351.0,
    "height": 1080,
    "bitrate_kbps": 5500,
-   "latency_ms": 500,
+   "latency_ms": 405,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "https://bl.rutube.ru/livestream/965a025e4ebbaf0957415f80c6de8534/index.m3u8?s=Mn0zcNb_7CJ_LE91r5mKdw&e=2066519853&scheme=https",
    "name": "ММТВ",
-   "score": 347.67,
+   "score": 351.0,
    "height": 1080,
    "bitrate_kbps": 5500,
-   "latency_ms": 1125,
+   "latency_ms": 500,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "мужскоекино": [
@@ -12424,10 +12513,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 125,
+   "latency_ms": 141,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/2573/index.m3u8",
@@ -12435,10 +12524,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 265,
+   "latency_ms": 296,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://janina123.ucomist.net/iptv/RB4GVHV8NDC7NCZZXEBQ2DAG/2573/index.m3u8",
@@ -12457,10 +12546,21 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 250,
+   "latency_ms": 235,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
+  },
+  {
+   "url": "http://49cf4bfb.ucomist.net/iptv/PZZHZCVZBL7P7GEXLZNAC9NS/2573/index.m3u8",
+   "name": "Кинозал 6 (Триколор)",
+   "score": 80.0,
+   "height": 0,
+   "bitrate_kbps": 0,
+   "latency_ms": 233,
+   "has_archive": true,
+   "tv_verified": false,
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "penthousepassion": [
@@ -12470,10 +12570,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 280,
+   "latency_ms": 312,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "strahtvфантастика": [
@@ -12483,10 +12583,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 156,
+   "latency_ms": 171,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/11070/index.m3u8",
@@ -12494,10 +12594,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 282,
+   "latency_ms": 296,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://janina123.ucomist.net/iptv/RB4GVHV8NDC7NCZZXEBQ2DAG/11070/index.m3u8",
@@ -12516,10 +12616,21 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 217,
+   "latency_ms": 233,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
+  },
+  {
+   "url": "http://49cf4bfb.ucomist.net/iptv/PZZHZCVZBL7P7GEXLZNAC9NS/11070/index.m3u8",
+   "name": "StrahTV Фантастика HD",
+   "score": 80.0,
+   "height": 0,
+   "bitrate_kbps": 0,
+   "latency_ms": 234,
+   "has_archive": true,
+   "tv_verified": false,
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "зал35": [
@@ -12529,10 +12640,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 141,
+   "latency_ms": 125,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/2575/index.m3u8",
@@ -12540,10 +12651,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 282,
+   "latency_ms": 264,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://janina123.ucomist.net/iptv/RB4GVHV8NDC7NCZZXEBQ2DAG/2575/index.m3u8",
@@ -12565,20 +12676,31 @@
    "latency_ms": 233,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
+  },
+  {
+   "url": "http://49cf4bfb.ucomist.net/iptv/PZZHZCVZBL7P7GEXLZNAC9NS/2575/index.m3u8",
+   "name": "Зал 35 (Триколор)",
+   "score": 80.0,
+   "height": 0,
+   "bitrate_kbps": 0,
+   "latency_ms": 250,
+   "has_archive": true,
+   "tv_verified": false,
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "bcupremiere1": [
   {
    "url": "https://live.uspeh.my/8468/video.m3u8?token=WhobqY9BarAQSVrK",
    "name": "BCU Premiere 1 HD",
-   "score": 362.3,
+   "score": 362.0,
    "height": 1080,
-   "bitrate_kbps": 6630,
-   "latency_ms": 953,
+   "bitrate_kbps": 6600,
+   "latency_ms": 750,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://aebd0e3f.akadatel.com/iptv/AYYSWWLWY9MHT9W4YNWLDZM4/11015/index.m3u8",
@@ -12586,10 +12708,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 109,
+   "latency_ms": 155,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/11015/index.m3u8",
@@ -12597,10 +12719,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 296,
+   "latency_ms": 280,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/11015/index.m3u8",
@@ -12608,10 +12730,21 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 218,
+   "latency_ms": 234,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
+  },
+  {
+   "url": "http://49cf4bfb.ucomist.net/iptv/PZZHZCVZBL7P7GEXLZNAC9NS/11015/index.m3u8",
+   "name": "BCU Premiere 1 HD",
+   "score": 80.0,
+   "height": 0,
+   "bitrate_kbps": 0,
+   "latency_ms": 234,
+   "has_archive": true,
+   "tv_verified": false,
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "оккофутбол": [
@@ -12621,10 +12754,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 157,
+   "latency_ms": 125,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/6554/index.m3u8",
@@ -12632,10 +12765,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 282,
+   "latency_ms": 280,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://janina123.ucomist.net/iptv/RB4GVHV8NDC7NCZZXEBQ2DAG/6554/index.m3u8",
@@ -12647,6 +12780,28 @@
    "has_archive": true,
    "tv_verified": false,
    "checked_at": "2026-12-18T13:57:23Z"
+  },
+  {
+   "url": "http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/6554/index.m3u8",
+   "name": "Окко Футбол HD",
+   "score": 80.0,
+   "height": 0,
+   "bitrate_kbps": 0,
+   "latency_ms": 234,
+   "has_archive": true,
+   "tv_verified": false,
+   "checked_at": "2026-12-19T06:16:59Z"
+  },
+  {
+   "url": "http://49cf4bfb.ucomist.net/iptv/PZZHZCVZBL7P7GEXLZNAC9NS/6554/index.m3u8",
+   "name": "Окко Футбол HD",
+   "score": 80.0,
+   "height": 0,
+   "bitrate_kbps": 0,
+   "latency_ms": 219,
+   "has_archive": true,
+   "tv_verified": false,
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/19430/index.m3u8",
@@ -12667,10 +12822,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 141,
+   "latency_ms": 187,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/10062/index.m3u8",
@@ -12681,7 +12836,7 @@
    "latency_ms": 282,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://janina123.ucomist.net/iptv/RB4GVHV8NDC7NCZZXEBQ2DAG/10062/index.m3u8",
@@ -12700,10 +12855,21 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 219,
+   "latency_ms": 217,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
+  },
+  {
+   "url": "http://49cf4bfb.ucomist.net/iptv/PZZHZCVZBL7P7GEXLZNAC9NS/10062/index.m3u8",
+   "name": "VF Два с половиной человека",
+   "score": 80.0,
+   "height": 0,
+   "bitrate_kbps": 0,
+   "latency_ms": 233,
+   "has_archive": true,
+   "tv_verified": false,
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "eurosport2es": [
@@ -12713,10 +12879,21 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 282,
+   "latency_ms": 296,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
+  },
+  {
+   "url": "http://dff13dfa.ottrast.com/iptv/ZBE628EP2BYBP5/31848/index.m3u8",
+   "name": "Eurosport 2 HD ES",
+   "score": 80.0,
+   "height": 0,
+   "bitrate_kbps": 0,
+   "latency_ms": 297,
+   "has_archive": false,
+   "tv_verified": false,
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "vividred": [
@@ -12726,10 +12903,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 375,
+   "latency_ms": 282,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "private": [
@@ -12739,10 +12916,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 280,
+   "latency_ms": 266,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "спорт": [
@@ -12752,10 +12929,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 202,
+   "latency_ms": 125,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/10057/index.m3u8",
@@ -12763,10 +12940,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 375,
+   "latency_ms": 282,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://janina123.ucomist.net/iptv/RB4GVHV8NDC7NCZZXEBQ2DAG/10057/index.m3u8",
@@ -12785,10 +12962,21 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 327,
+   "latency_ms": 219,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
+  },
+  {
+   "url": "http://49cf4bfb.ucomist.net/iptv/PZZHZCVZBL7P7GEXLZNAC9NS/10057/index.m3u8",
+   "name": "ТВ Спорт HD",
+   "score": 80.0,
+   "height": 0,
+   "bitrate_kbps": 0,
+   "latency_ms": 250,
+   "has_archive": true,
+   "tv_verified": false,
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "тивиком": [
@@ -12822,10 +13010,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 264,
+   "latency_ms": 265,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "гlasplus": [
@@ -12835,10 +13023,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 203,
+   "latency_ms": 202,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "amediahit": [
@@ -12858,13 +13046,13 @@
   {
    "url": "http://tvoetv.space:8080/tvoetv/playlist.m3u8",
    "name": "ТВОЁ ТВ 1",
-   "score": 347.3,
+   "score": 344.0,
    "height": 1080,
-   "bitrate_kbps": 5130,
-   "latency_ms": 78,
+   "bitrate_kbps": 4800,
+   "latency_ms": 92,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "телеканалпродвижение": [
@@ -12874,10 +13062,10 @@
    "score": 351.0,
    "height": 1080,
    "bitrate_kbps": 5500,
-   "latency_ms": 217,
+   "latency_ms": 187,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "храм": [
@@ -12887,10 +13075,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 437,
+   "latency_ms": 467,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "твое9": [
@@ -12900,10 +13088,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 139,
+   "latency_ms": 171,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "кинозал8": [
@@ -12926,10 +13114,10 @@
    "score": 351.0,
    "height": 1080,
    "bitrate_kbps": 5500,
-   "latency_ms": 219,
+   "latency_ms": 109,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "https://bl.rutube.ru/livestream/bc2933d28daf33f5a68257ebc72787cd/index.m3u8?s=B9Df9A3aXvQQBRptaxTPiA&e=2096158990&scheme=https",
@@ -12937,10 +13125,10 @@
    "score": 351.0,
    "height": 1080,
    "bitrate_kbps": 5500,
-   "latency_ms": 157,
+   "latency_ms": 92,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "https://bl.rutube.ru/livestream/bc2933d28daf33f5a68257ebc72787cd/index.m3u8?s=h1Q5YvdchTKMhDOjNONLSQ&e=2090147022&scheme=https",
@@ -12948,23 +13136,23 @@
    "score": 351.0,
    "height": 1080,
    "bitrate_kbps": 5500,
-   "latency_ms": 250,
+   "latency_ms": 92,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "твое6": [
   {
    "url": "https://tvoetv.space/tvoetv/index.m3u8",
    "name": "ТВОЁ ТВ 6",
-   "score": 347.3,
+   "score": 344.0,
    "height": 1080,
-   "bitrate_kbps": 5130,
-   "latency_ms": 157,
+   "bitrate_kbps": 4800,
+   "latency_ms": 187,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "лучшиемелодрамы": [
@@ -12974,10 +13162,10 @@
    "score": 351.0,
    "height": 1080,
    "bitrate_kbps": 5500,
-   "latency_ms": 532,
+   "latency_ms": 125,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "https://bl.rutube.ru/livestream/73cbe695b3c624629c2ff056e38ead75/index.m3u8?s=7nrm8W0ArTV3VbNAhf3Bfg&e=2095175539&scheme=https",
@@ -12985,10 +13173,10 @@
    "score": 351.0,
    "height": 1080,
    "bitrate_kbps": 5500,
-   "latency_ms": 500,
+   "latency_ms": 109,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "820dramonsonyone": [
@@ -13037,10 +13225,10 @@
    "score": 346.59,
    "height": 1080,
    "bitrate_kbps": 5059,
-   "latency_ms": 687,
+   "latency_ms": 671,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "834escapeperfectosonyone": [
@@ -13073,13 +13261,13 @@
   {
    "url": "https://s55766.cdn.ngenix.net/s55766-media-origin/rline_low/index.m3u8",
    "name": "Красная линия 360",
-   "score": 143.1,
+   "score": 143.2,
    "height": 288,
-   "bitrate_kbps": 550,
-   "latency_ms": 108,
+   "bitrate_kbps": 560,
+   "latency_ms": 110,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "двач": [
@@ -13089,10 +13277,10 @@
    "score": 254.0,
    "height": 720,
    "bitrate_kbps": 3000,
-   "latency_ms": 78,
+   "latency_ms": 219,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "мультаташечки": [
@@ -13102,10 +13290,10 @@
    "score": 351.0,
    "height": 1080,
    "bitrate_kbps": 5500,
-   "latency_ms": 171,
+   "latency_ms": 78,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "https://bl.rutube.ru/livestream/25a96d214a176541fba1d342ac760ee9/index.m3u8?s=f4JjhI17hfYZ2Jjki2I62A&e=2096218384&scheme=https",
@@ -13113,10 +13301,10 @@
    "score": 351.0,
    "height": 1080,
    "bitrate_kbps": 5500,
-   "latency_ms": 203,
+   "latency_ms": 78,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "https://bl.rutube.ru/livestream/25a96d214a176541fba1d342ac760ee9/index.m3u8?s=q0ETCnrGpYyXNnddD1IIJA&e=2096219227&scheme=https",
@@ -13124,10 +13312,10 @@
    "score": 351.0,
    "height": 1080,
    "bitrate_kbps": 5500,
-   "latency_ms": 171,
+   "latency_ms": 62,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "https://bl.rutube.ru/livestream/25a96d214a176541fba1d342ac760ee9/index.m3u8?s=Koa_0sl2VHILt72vXCvkbA&e=2097192873",
@@ -13135,10 +13323,10 @@
    "score": 351.0,
    "height": 1080,
    "bitrate_kbps": 5500,
-   "latency_ms": 530,
+   "latency_ms": 93,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "https://bl.rutube.ru/livestream/25a96d214a176541fba1d342ac760ee9/index.m3u8?s=CEQwNbKaZUCOZZU_sJD-qg&e=2096159001&scheme=https",
@@ -13146,10 +13334,10 @@
    "score": 351.0,
    "height": 1080,
    "bitrate_kbps": 5500,
-   "latency_ms": 484,
+   "latency_ms": 78,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "лучшиефантастическиефильмы": [
@@ -13211,10 +13399,10 @@
    "score": 210.2,
    "height": 576,
    "bitrate_kbps": 1500,
-   "latency_ms": 155,
+   "latency_ms": 108,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "https://bl.rutube.ru/livestream/b3019a8983105f5e33f038246f860c32/index.m3u8?s=ke0yL3nxYRpXUDpB4hwPCQ&e=2096159007&scheme=https",
@@ -13222,10 +13410,10 @@
    "score": 210.2,
    "height": 576,
    "bitrate_kbps": 1500,
-   "latency_ms": 312,
+   "latency_ms": 109,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "https://bl.rutube.ru/livestream/b3019a8983105f5e33f038246f860c32/index.m3u8?s=ZuJleoGubSKY3TuSmH3gKA&e=2097407852",
@@ -13233,10 +13421,10 @@
    "score": 210.2,
    "height": 576,
    "bitrate_kbps": 1500,
-   "latency_ms": 437,
+   "latency_ms": 125,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "https://bl.rutube.ru/livestream/b3019a8983105f5e33f038246f860c32/index.m3u8?s=CzSnxUfqTflFvOBWv93uHw&e=2096218146&scheme=https",
@@ -13244,10 +13432,10 @@
    "score": 210.2,
    "height": 576,
    "bitrate_kbps": 1500,
-   "latency_ms": 469,
+   "latency_ms": 94,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "thrillersony": [
@@ -13257,23 +13445,23 @@
    "score": 357.85,
    "height": 1080,
    "bitrate_kbps": 6184,
-   "latency_ms": 734,
+   "latency_ms": 765,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "твоеюмор7": [
   {
    "url": "http://84.38.180.145:8080/tvoetv_humor/index.m3u8",
    "name": "ТВОЁ ТВ ЮМОР 7",
-   "score": 344.0,
+   "score": 344.5,
    "height": 1080,
-   "bitrate_kbps": 4800,
-   "latency_ms": 78,
+   "bitrate_kbps": 4850,
+   "latency_ms": 77,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "твое3": [
@@ -13283,23 +13471,23 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 62,
+   "latency_ms": 78,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "твое4": [
   {
    "url": "http://tvoetv.space:8080/tvoetv/video.m3u8",
    "name": "ТВОЁ ТВ 4",
-   "score": 347.3,
+   "score": 344.0,
    "height": 1080,
-   "bitrate_kbps": 5130,
-   "latency_ms": 78,
+   "bitrate_kbps": 4800,
+   "latency_ms": 62,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "операцияыидругиеприключенияшурикаk": [
@@ -13319,13 +13507,13 @@
   {
    "url": "https://tvoetv.space/tvoetv/video.m3u8",
    "name": "ТВОЁ ТВ 8",
-   "score": 347.3,
+   "score": 344.0,
    "height": 1080,
-   "bitrate_kbps": 5130,
-   "latency_ms": 187,
+   "bitrate_kbps": 4800,
+   "latency_ms": 157,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "фэнтезифильмы": [
@@ -13335,10 +13523,10 @@
    "score": 351.0,
    "height": 1080,
    "bitrate_kbps": 5500,
-   "latency_ms": 405,
+   "latency_ms": 109,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "https://bl.rutube.ru/livestream/40fce8bc38735c864c0369228a72e59b/index.m3u8?s=ZZWWCrNs_Sk3m6eHWQkl5g&e=2097366149&scheme=https",
@@ -13346,36 +13534,10 @@
    "score": 351.0,
    "height": 1080,
    "bitrate_kbps": 5500,
-   "latency_ms": 218,
+   "latency_ms": 94,
    "has_archive": false,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
-  }
- ],
- "хочувсезнать": [
-  {
-   "url": "http://stitch.teletarget.ru/vintera/hochuvseznat/index.m3u8",
-   "name": "Хочу Всё Знать HD",
-   "score": 370.26,
-   "height": 1080,
-   "bitrate_kbps": 7425,
-   "latency_ms": 50,
-   "has_archive": false,
-   "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
-  }
- ],
- "antennaтриллер": [
-  {
-   "url": "https://cdn.rostelekom-cdn.sbs/live/JbQT8T_1v3dno78r.m3u8",
-   "name": "ANTENNA Триллер",
-   "score": 80.0,
-   "height": 0,
-   "bitrate_kbps": 0,
-   "latency_ms": 843,
-   "has_archive": false,
-   "tv_verified": false,
-   "checked_at": "2026-12-18T13:57:23Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "шанс1": [
@@ -13492,10 +13654,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 141,
+   "latency_ms": 125,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/11013/index.m3u8",
@@ -13503,10 +13665,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 281,
+   "latency_ms": 297,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://janina123.ucomist.net/iptv/RB4GVHV8NDC7NCZZXEBQ2DAG/11013/index.m3u8",
@@ -13525,10 +13687,21 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 233,
+   "latency_ms": 250,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
+  },
+  {
+   "url": "http://49cf4bfb.ucomist.net/iptv/PZZHZCVZBL7P7GEXLZNAC9NS/11013/index.m3u8",
+   "name": "CineMan РуКино",
+   "score": 80.0,
+   "height": 0,
+   "bitrate_kbps": 0,
+   "latency_ms": 234,
+   "has_archive": true,
+   "tv_verified": false,
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "bcuмультсериал": [
@@ -13538,10 +13711,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 125,
+   "latency_ms": 219,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/11025/index.m3u8",
@@ -13549,10 +13722,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 282,
+   "latency_ms": 375,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://janina123.ucomist.net/iptv/RB4GVHV8NDC7NCZZXEBQ2DAG/11025/index.m3u8",
@@ -13571,10 +13744,21 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 250,
+   "latency_ms": 344,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
+  },
+  {
+   "url": "http://49cf4bfb.ucomist.net/iptv/PZZHZCVZBL7P7GEXLZNAC9NS/11025/index.m3u8",
+   "name": "BCU Мультсериал HD",
+   "score": 80.0,
+   "height": 0,
+   "bitrate_kbps": 0,
+   "latency_ms": 312,
+   "has_archive": true,
+   "tv_verified": false,
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "кино": [
@@ -13631,26 +13815,15 @@
  ],
  "strahtvкосмо": [
   {
-   "url": "http://aebd0e3f.akadatel.com/iptv/AYYSWWLWY9MHT9W4YNWLDZM4/11065/index.m3u8",
-   "name": "StrahTV Космо HD",
-   "score": 80.0,
-   "height": 0,
-   "bitrate_kbps": 0,
-   "latency_ms": 125,
-   "has_archive": true,
-   "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
-  },
-  {
    "url": "http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/11065/index.m3u8",
    "name": "StrahTV Космо HD",
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 312,
+   "latency_ms": 297,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://janina123.ucomist.net/iptv/RB4GVHV8NDC7NCZZXEBQ2DAG/11065/index.m3u8",
@@ -13664,28 +13837,39 @@
    "checked_at": "2026-12-18T13:57:23Z"
   },
   {
-   "url": "http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/11065/index.m3u8",
+   "url": "http://49cf4bfb.ucomist.net/iptv/PZZHZCVZBL7P7GEXLZNAC9NS/11065/index.m3u8",
    "name": "StrahTV Космо HD",
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 202,
+   "latency_ms": 219,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "khlprime": [
+  {
+   "url": "https://live.uspeh.my/8297/video.m3u8?token=JNbLLwxquHVfzGHP",
+   "name": "KHL Prime HD",
+   "score": 335.4,
+   "height": 1080,
+   "bitrate_kbps": 3940,
+   "latency_ms": 735,
+   "has_archive": true,
+   "tv_verified": false,
+   "checked_at": "2026-12-19T06:16:59Z"
+  },
   {
    "url": "http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/9003/index.m3u8",
    "name": "KHL Prime HD orig",
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 313,
+   "latency_ms": 280,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-18T13:57:23Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/2403/index.m3u8",
@@ -13693,10 +13877,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 313,
+   "latency_ms": 296,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-18T13:57:23Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "еда": [
@@ -13706,10 +13890,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 281,
+   "latency_ms": 312,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "vfужасыvhs": [
@@ -13719,10 +13903,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 358,
+   "latency_ms": 296,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "океан": [
@@ -13732,10 +13916,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 157,
+   "latency_ms": 141,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/703/index.m3u8",
@@ -13743,10 +13927,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 296,
+   "latency_ms": 281,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://janina123.ucomist.net/iptv/RB4GVHV8NDC7NCZZXEBQ2DAG/703/index.m3u8",
@@ -13765,10 +13949,21 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 250,
+   "latency_ms": 219,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
+  },
+  {
+   "url": "http://49cf4bfb.ucomist.net/iptv/PZZHZCVZBL7P7GEXLZNAC9NS/703/index.m3u8",
+   "name": "Океан",
+   "score": 80.0,
+   "height": 0,
+   "bitrate_kbps": 0,
+   "latency_ms": 234,
+   "has_archive": true,
+   "tv_verified": false,
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "тайна": [
@@ -13778,10 +13973,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 281,
+   "latency_ms": 296,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-18T13:57:23Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "кинозал4": [
@@ -13791,10 +13986,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 139,
+   "latency_ms": 141,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/2571/index.m3u8",
@@ -13802,10 +13997,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 296,
+   "latency_ms": 280,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://janina123.ucomist.net/iptv/RB4GVHV8NDC7NCZZXEBQ2DAG/2571/index.m3u8",
@@ -13824,10 +14019,21 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
+   "latency_ms": 203,
+   "has_archive": true,
+   "tv_verified": false,
+   "checked_at": "2026-12-19T06:16:59Z"
+  },
+  {
+   "url": "http://49cf4bfb.ucomist.net/iptv/PZZHZCVZBL7P7GEXLZNAC9NS/2571/index.m3u8",
+   "name": "Кинозал 4 (Триколор)",
+   "score": 80.0,
+   "height": 0,
+   "bitrate_kbps": 0,
    "latency_ms": 219,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "матчпланета": [
@@ -13837,10 +14043,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 282,
+   "latency_ms": 264,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-18T13:57:23Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "диалогиорыбалке": [
@@ -13850,10 +14056,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 296,
+   "latency_ms": 280,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-18T13:57:23Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "strahtvназадв90e": [
@@ -13863,10 +14069,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 141,
+   "latency_ms": 140,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/11067/index.m3u8",
@@ -13877,7 +14083,7 @@
    "latency_ms": 282,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://janina123.ucomist.net/iptv/RB4GVHV8NDC7NCZZXEBQ2DAG/11067/index.m3u8",
@@ -13896,10 +14102,21 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 250,
+   "latency_ms": 235,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
+  },
+  {
+   "url": "http://49cf4bfb.ucomist.net/iptv/PZZHZCVZBL7P7GEXLZNAC9NS/11067/index.m3u8",
+   "name": "StrahTV Назад в 90-e",
+   "score": 80.0,
+   "height": 0,
+   "bitrate_kbps": 0,
+   "latency_ms": 233,
+   "has_archive": true,
+   "tv_verified": false,
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "vfклассика": [
@@ -13909,10 +14126,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 296,
+   "latency_ms": 297,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "nationalgeographicwild": [
@@ -13922,10 +14139,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 280,
+   "latency_ms": 297,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/2067/index.m3u8",
@@ -13936,7 +14153,7 @@
    "latency_ms": 297,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/2415/index.m3u8",
@@ -13944,10 +14161,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 282,
+   "latency_ms": 297,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/9264/index.m3u8",
@@ -13955,10 +14172,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 312,
+   "latency_ms": 280,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "vfфильмыссср": [
@@ -13968,10 +14185,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 312,
+   "latency_ms": 280,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "зал26": [
@@ -13981,10 +14198,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 140,
+   "latency_ms": 141,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/6001/index.m3u8",
@@ -13995,7 +14212,7 @@
    "latency_ms": 280,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://janina123.ucomist.net/iptv/RB4GVHV8NDC7NCZZXEBQ2DAG/6001/index.m3u8",
@@ -14014,10 +14231,21 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 233,
+   "latency_ms": 219,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
+  },
+  {
+   "url": "http://49cf4bfb.ucomist.net/iptv/PZZHZCVZBL7P7GEXLZNAC9NS/6001/index.m3u8",
+   "name": "Зал 26 (Триколор)",
+   "score": 80.0,
+   "height": 0,
+   "bitrate_kbps": 0,
+   "latency_ms": 219,
+   "has_archive": true,
+   "tv_verified": false,
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "bridgeфрэш": [
@@ -14038,10 +14266,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 282,
+   "latency_ms": 296,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/9053/index.m3u8",
@@ -14049,10 +14277,21 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 233,
+   "latency_ms": 218,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
+  },
+  {
+   "url": "http://49cf4bfb.ucomist.net/iptv/PZZHZCVZBL7P7GEXLZNAC9NS/9053/index.m3u8",
+   "name": "Bridge Фрэш HD",
+   "score": 80.0,
+   "height": 0,
+   "bitrate_kbps": 0,
+   "latency_ms": 219,
+   "has_archive": true,
+   "tv_verified": false,
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "setantabaltic1": [
@@ -14062,10 +14301,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 141,
+   "latency_ms": 157,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/5069/index.m3u8",
@@ -14073,10 +14312,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 282,
+   "latency_ms": 296,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://janina123.ucomist.net/iptv/RB4GVHV8NDC7NCZZXEBQ2DAG/5069/index.m3u8",
@@ -14095,10 +14334,21 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
+   "latency_ms": 217,
+   "has_archive": true,
+   "tv_verified": false,
+   "checked_at": "2026-12-19T06:16:59Z"
+  },
+  {
+   "url": "http://49cf4bfb.ucomist.net/iptv/PZZHZCVZBL7P7GEXLZNAC9NS/5069/index.m3u8",
+   "name": "Setanta Baltic 1 HD orig",
+   "score": 80.0,
+   "height": 0,
+   "bitrate_kbps": 0,
    "latency_ms": 233,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "индия": [
@@ -14114,15 +14364,26 @@
    "checked_at": "2026-12-19T05:17:12Z"
   },
   {
+   "url": "https://live.uspeh.my/8155/video.m3u8?token=WhobqY9BarAQSVrK",
+   "name": "Индия",
+   "score": 223.0,
+   "height": 576,
+   "bitrate_kbps": 2780,
+   "latency_ms": 766,
+   "has_archive": true,
+   "tv_verified": false,
+   "checked_at": "2026-12-19T06:16:59Z"
+  },
+  {
    "url": "http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/1001/index.m3u8",
    "name": "Индия",
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 282,
+   "latency_ms": 296,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-18T13:57:23Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/9149/index.m3u8",
@@ -14130,10 +14391,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 297,
+   "latency_ms": 296,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-18T13:57:23Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "мяч": [
@@ -14143,10 +14404,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 172,
+   "latency_ms": 157,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/10058/index.m3u8",
@@ -14154,10 +14415,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 312,
+   "latency_ms": 296,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://janina123.ucomist.net/iptv/RB4GVHV8NDC7NCZZXEBQ2DAG/10058/index.m3u8",
@@ -14176,10 +14437,21 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 203,
+   "latency_ms": 219,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
+  },
+  {
+   "url": "http://49cf4bfb.ucomist.net/iptv/PZZHZCVZBL7P7GEXLZNAC9NS/10058/index.m3u8",
+   "name": "Мяч HD",
+   "score": 80.0,
+   "height": 0,
+   "bitrate_kbps": 0,
+   "latency_ms": 234,
+   "has_archive": true,
+   "tv_verified": false,
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "детский": [
@@ -14189,10 +14461,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 282,
+   "latency_ms": 360,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/730/index.m3u8",
@@ -14200,10 +14472,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 296,
+   "latency_ms": 360,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/9077/index.m3u8",
@@ -14211,10 +14483,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 296,
+   "latency_ms": 375,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://aebd0e3f.akadatel.com/iptv/AYYSWWLWY9MHT9W4YNWLDZM4/9077/index.m3u8",
@@ -14257,10 +14529,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 280,
+   "latency_ms": 296,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "vfбоевик": [
@@ -14270,10 +14542,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 296,
+   "latency_ms": 282,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "vfнашапобеда": [
@@ -14283,10 +14555,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 296,
+   "latency_ms": 282,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "vfужасы": [
@@ -14296,34 +14568,34 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 296,
+   "latency_ms": 312,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "bcufantastic": [
   {
-   "url": "https://live.uspeh.my/8478/video.m3u8?token=WhobqY9BarAQSVrK",
-   "name": "BCU Fantastic HD",
-   "score": 342.6,
-   "height": 1080,
-   "bitrate_kbps": 4660,
-   "latency_ms": 968,
-   "has_archive": true,
-   "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
-  },
-  {
    "url": "https://live.uspeh.my/8478/video.m3u8?token=JNbLLwxquHVfzGHP&type=ott",
    "name": "BCU Fantastic HD",
-   "score": 337.3,
+   "score": 362.9,
    "height": 1080,
-   "bitrate_kbps": 4130,
-   "latency_ms": 733,
+   "bitrate_kbps": 6690,
+   "latency_ms": 780,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
+  },
+  {
+   "url": "https://live.uspeh.my/8478/video.m3u8?token=WhobqY9BarAQSVrK",
+   "name": "BCU Fantastic HD",
+   "score": 359.7,
+   "height": 1080,
+   "bitrate_kbps": 6370,
+   "latency_ms": 780,
+   "has_archive": true,
+   "tv_verified": false,
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://aebd0e3f.akadatel.com/iptv/AYYSWWLWY9MHT9W4YNWLDZM4/11032/index.m3u8",
@@ -14342,10 +14614,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 312,
+   "latency_ms": 296,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/11032/index.m3u8",
@@ -14356,7 +14628,18 @@
    "latency_ms": 219,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
+  },
+  {
+   "url": "http://49cf4bfb.ucomist.net/iptv/PZZHZCVZBL7P7GEXLZNAC9NS/11032/index.m3u8",
+   "name": "BCU Fantastic HD",
+   "score": 80.0,
+   "height": 0,
+   "bitrate_kbps": 0,
+   "latency_ms": 219,
+   "has_archive": true,
+   "tv_verified": false,
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "vfкатастрофы": [
@@ -14366,10 +14649,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 280,
+   "latency_ms": 281,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "калейдоскоп": [
@@ -14379,10 +14662,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 312,
+   "latency_ms": 296,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-18T13:57:23Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "кинозал5": [
@@ -14392,10 +14675,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 265,
+   "latency_ms": 139,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/2572/index.m3u8",
@@ -14403,10 +14686,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 375,
+   "latency_ms": 282,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://janina123.ucomist.net/iptv/RB4GVHV8NDC7NCZZXEBQ2DAG/2572/index.m3u8",
@@ -14425,10 +14708,21 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 342,
+   "latency_ms": 250,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
+  },
+  {
+   "url": "http://49cf4bfb.ucomist.net/iptv/PZZHZCVZBL7P7GEXLZNAC9NS/2572/index.m3u8",
+   "name": "Кинозал 5 (Триколор)",
+   "score": 80.0,
+   "height": 0,
+   "bitrate_kbps": 0,
+   "latency_ms": 250,
+   "has_archive": true,
+   "tv_verified": false,
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "зал13": [
@@ -14438,10 +14732,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 171,
+   "latency_ms": 155,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/2579/index.m3u8",
@@ -14449,10 +14743,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 296,
+   "latency_ms": 281,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://janina123.ucomist.net/iptv/RB4GVHV8NDC7NCZZXEBQ2DAG/2579/index.m3u8",
@@ -14471,10 +14765,21 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 250,
+   "latency_ms": 217,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
+  },
+  {
+   "url": "http://49cf4bfb.ucomist.net/iptv/PZZHZCVZBL7P7GEXLZNAC9NS/2579/index.m3u8",
+   "name": "Зал 13 (Триколор)",
+   "score": 80.0,
+   "height": 0,
+   "bitrate_kbps": 0,
+   "latency_ms": 218,
+   "has_archive": true,
+   "tv_verified": false,
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "cinemanфитнес": [
@@ -14519,10 +14824,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 171,
+   "latency_ms": 125,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/9242/index.m3u8",
@@ -14530,10 +14835,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 296,
+   "latency_ms": 312,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/9242/index.m3u8",
@@ -14541,10 +14846,21 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
+   "latency_ms": 217,
+   "has_archive": true,
+   "tv_verified": false,
+   "checked_at": "2026-12-19T06:16:59Z"
+  },
+  {
+   "url": "http://49cf4bfb.ucomist.net/iptv/PZZHZCVZBL7P7GEXLZNAC9NS/9242/index.m3u8",
+   "name": "VF Счастливы Вместе",
+   "score": 80.0,
+   "height": 0,
+   "bitrate_kbps": 0,
    "latency_ms": 233,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "strahtvералаш": [
@@ -14554,10 +14870,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 155,
+   "latency_ms": 125,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/11058/index.m3u8",
@@ -14565,10 +14881,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 280,
+   "latency_ms": 296,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://janina123.ucomist.net/iptv/RB4GVHV8NDC7NCZZXEBQ2DAG/11058/index.m3u8",
@@ -14587,10 +14903,21 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 233,
+   "latency_ms": 218,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
+  },
+  {
+   "url": "http://49cf4bfb.ucomist.net/iptv/PZZHZCVZBL7P7GEXLZNAC9NS/11058/index.m3u8",
+   "name": "StrahTV Ералаш HD",
+   "score": 80.0,
+   "height": 0,
+   "bitrate_kbps": 0,
+   "latency_ms": 203,
+   "has_archive": true,
+   "tv_verified": false,
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "моястихия": [
@@ -14600,23 +14927,34 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 311,
+   "latency_ms": 312,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-18T13:57:23Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "романтичное": [
   {
    "url": "https://live.uspeh.my/8948/video.m3u8?token=WhobqY9BarAQSVrK",
    "name": "Романтичное HD",
-   "score": 338.0,
+   "score": 333.7,
    "height": 1080,
-   "bitrate_kbps": 4200,
-   "latency_ms": 734,
+   "bitrate_kbps": 3770,
+   "latency_ms": 780,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-18T13:57:23Z"
+   "checked_at": "2026-12-19T06:16:59Z"
+  },
+  {
+   "url": "http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/5053/index.m3u8",
+   "name": "Романтичное HD",
+   "score": 80.0,
+   "height": 0,
+   "bitrate_kbps": 0,
+   "latency_ms": 264,
+   "has_archive": true,
+   "tv_verified": false,
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "penthousereality": [
@@ -14626,10 +14964,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 296,
+   "latency_ms": 375,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/5013/index.m3u8",
@@ -14637,10 +14975,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 280,
+   "latency_ms": 375,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "нтвстильжизни": [
@@ -14650,10 +14988,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 280,
+   "latency_ms": 264,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/745/index.m3u8",
@@ -14661,10 +14999,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 282,
+   "latency_ms": 264,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/745/index.m3u8",
@@ -14672,10 +15010,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 219,
+   "latency_ms": 235,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/9328/index.m3u8",
@@ -14683,10 +15021,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 218,
+   "latency_ms": 235,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://aebd0e3f.akadatel.com/iptv/AYYSWWLWY9MHT9W4YNWLDZM4/745/index.m3u8",
@@ -14718,10 +15056,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 140,
+   "latency_ms": 155,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/11063/index.m3u8",
@@ -14729,10 +15067,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 280,
+   "latency_ms": 296,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://janina123.ucomist.net/iptv/RB4GVHV8NDC7NCZZXEBQ2DAG/11063/index.m3u8",
@@ -14751,10 +15089,21 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 234,
+   "latency_ms": 233,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
+  },
+  {
+   "url": "http://49cf4bfb.ucomist.net/iptv/PZZHZCVZBL7P7GEXLZNAC9NS/11063/index.m3u8",
+   "name": "StrahTV Универ ТВ",
+   "score": 80.0,
+   "height": 0,
+   "bitrate_kbps": 0,
+   "latency_ms": 217,
+   "has_archive": true,
+   "tv_verified": false,
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "лапкиlive": [
@@ -14778,7 +15127,7 @@
    "latency_ms": 280,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/2028/index.m3u8",
@@ -14789,7 +15138,18 @@
    "latency_ms": 234,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
+  },
+  {
+   "url": "http://49cf4bfb.ucomist.net/iptv/PZZHZCVZBL7P7GEXLZNAC9NS/2028/index.m3u8",
+   "name": "Лапки Live HD",
+   "score": 80.0,
+   "height": 0,
+   "bitrate_kbps": 0,
+   "latency_ms": 234,
+   "has_archive": true,
+   "tv_verified": false,
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "vfвладимирвысоцкий": [
@@ -14799,10 +15159,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 125,
+   "latency_ms": 157,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/10066/index.m3u8",
@@ -14810,10 +15170,10 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
-   "latency_ms": 296,
+   "latency_ms": 280,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   },
   {
    "url": "http://janina123.ucomist.net/iptv/RB4GVHV8NDC7NCZZXEBQ2DAG/10066/index.m3u8",
@@ -14832,10 +15192,21 @@
    "score": 80.0,
    "height": 0,
    "bitrate_kbps": 0,
+   "latency_ms": 234,
+   "has_archive": true,
+   "tv_verified": false,
+   "checked_at": "2026-12-19T06:16:59Z"
+  },
+  {
+   "url": "http://49cf4bfb.ucomist.net/iptv/PZZHZCVZBL7P7GEXLZNAC9NS/10066/index.m3u8",
+   "name": "VF Владимир Высоцкий",
+   "score": 80.0,
+   "height": 0,
+   "bitrate_kbps": 0,
    "latency_ms": 250,
    "has_archive": true,
    "tv_verified": false,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "vfпремьера": [
@@ -14845,10 +15216,10 @@
    "score": 80.0,
    "height": 1080,
    "bitrate_kbps": 0,
-   "latency_ms": 280,
+   "latency_ms": 266,
    "has_archive": true,
    "tv_verified": true,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "vfкомедия": [
@@ -14858,10 +15229,10 @@
    "score": 80.0,
    "height": 1080,
    "bitrate_kbps": 0,
-   "latency_ms": 282,
+   "latency_ms": 296,
    "has_archive": true,
    "tv_verified": true,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "vfвоенные": [
@@ -14871,10 +15242,10 @@
    "score": 80.0,
    "height": 1080,
    "bitrate_kbps": 0,
-   "latency_ms": 296,
+   "latency_ms": 280,
    "has_archive": true,
    "tv_verified": true,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "vfмультфильмыссср": [
@@ -14884,10 +15255,10 @@
    "score": 80.0,
    "height": 1080,
    "bitrate_kbps": 0,
-   "latency_ms": 296,
+   "latency_ms": 266,
    "has_archive": true,
    "tv_verified": true,
-   "checked_at": "2026-12-19T05:17:12Z"
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ],
  "первыйкрымский": [
@@ -14951,6 +15322,84 @@
    "has_archive": true,
    "tv_verified": false,
    "checked_at": "2026-12-19T05:17:12Z"
+  }
+ ],
+ "euronewsроссия": [
+  {
+   "url": "http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/828/index.m3u8",
+   "name": "Euronews Россия",
+   "score": 80.0,
+   "height": 0,
+   "bitrate_kbps": 0,
+   "latency_ms": 344,
+   "has_archive": true,
+   "tv_verified": false,
+   "checked_at": "2026-12-19T06:16:59Z"
+  }
+ ],
+ "вопросыиответы": [
+  {
+   "url": "http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/2026/index.m3u8",
+   "name": "Вопросы и ответы",
+   "score": 80.0,
+   "height": 0,
+   "bitrate_kbps": 0,
+   "latency_ms": 281,
+   "has_archive": true,
+   "tv_verified": false,
+   "checked_at": "2026-12-19T06:16:59Z"
+  }
+ ],
+ "дикий": [
+  {
+   "url": "http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/847/index.m3u8",
+   "name": "Дикий",
+   "score": 80.0,
+   "height": 0,
+   "bitrate_kbps": 0,
+   "latency_ms": 297,
+   "has_archive": true,
+   "tv_verified": false,
+   "checked_at": "2026-12-19T06:16:59Z"
+  }
+ ],
+ "большаяазия": [
+  {
+   "url": "http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/2009/index.m3u8",
+   "name": "Большая Азия HD",
+   "score": 80.0,
+   "height": 0,
+   "bitrate_kbps": 0,
+   "latency_ms": 264,
+   "has_archive": true,
+   "tv_verified": false,
+   "checked_at": "2026-12-19T06:16:59Z"
+  }
+ ],
+ "зоопарк": [
+  {
+   "url": "http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/731/index.m3u8",
+   "name": "Зоопарк",
+   "score": 80.0,
+   "height": 0,
+   "bitrate_kbps": 0,
+   "latency_ms": 281,
+   "has_archive": true,
+   "tv_verified": false,
+   "checked_at": "2026-12-19T06:16:59Z"
+  }
+ ],
+ "первыйвегетарианский": [
+  {
+   "url": "http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/833/index.m3u8",
+   "name": "Первый Вегетарианский",
+   "score": 80.0,
+   "height": 0,
+   "bitrate_kbps": 0,
+   "latency_ms": 296,
+   "has_archive": true,
+   "tv_verified": false,
+   "checked_at": "2026-12-19T06:16:59Z"
   }
  ]
 }
