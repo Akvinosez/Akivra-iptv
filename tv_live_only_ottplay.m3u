@@ -9,8 +9,6 @@ https://stream.smotrim.ru/hls/planeta_rtr_euro/playlist_1.m3u8
 http://live.guberniatv.cdnvideo.ru/guberniatv/guberniatv.sdp/playlist.m3u8
 #EXTINF:-1 group-title="Самара" tvg-name="Самара ГИС",Самара ГИС
 https://tv.samaragis.ru/new/new/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="CineMan Фитнес HD" group-title="Кино и сериалы"  tvg-logo="https://icon.uspeh.my/icon/cineman-fitnes.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8771/video-${start}-${duration}.m3u8?token=WhobqY9BarAQSVrK" timeshift="1" tvg-name="CineMan Фитнес",CineMan Фитнес HD
-https://live.uspeh.my/8771/video.m3u8?token=WhobqY9BarAQSVrK
 #EXTINF:-1 tvg-id="FILMBOXPlusFestival.pl@HD" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bfestival.png" group-title="Кино и сериалы" tvg-name="FILMBOX+ Festival",FILMBOX+ Festival HD
 https://nosignal1.antenaplay.ro/hls/fb-festival-hd/index.m3u8
 #EXTINF:-1 group-title="Кино и сериалы" tvg-name="VIJU TV 1000",VIJU TV 1000 HD
@@ -44,7 +42,7 @@ https://bl.rutube.ru/livestream/4965b7b928c4a143d708ab424be01d37/index.m3u8?s=fO
 #EXTINF:0 group-title="Кино и сериалы" tvg-name="КиноМеню",КиноМеню
 http://stitch.teletarget.ru/vintera/kinomenu/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MS8xMC8yMDI2IDc6NDk6NDcgUE0maGFzaF92YWx1ZT1qUlgvaDF3a2IvNkM1cWFnK3lqN2tBPT0mdmFsaWRtaW51dGVzPTQ4MA==
 #EXTINF:0 group-title="Кино и сериалы" tvg-name="КиноСезон",КиноСезон
-http://stitch.teletarget.ru/vintera/movieseason/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9Mi8xNS8yMDI2IDExOjQ5OjIxIFBNJmhhc2hfdmFsdWU9NzBLbWM5SUpMWitZVEplblVPVDFHUT09JnZhbGlkbWludXRlcz00ODA=
+http://stitch.teletarget.ru/vintera/movieseason/index.m3u8
 #EXTINF:0 group-title="Кино и сериалы" tvg-name="Классика Кино",Классика Кино SD
 http://stitch.teletarget.ru/vintera/movieclassic/index.m3u8
 #EXTINF:-1 group-title="Кино и сериалы" tvg-name="Криминальные фильмы",Криминальные фильмы
@@ -90,14 +88,10 @@ https://stitch.teletarget.ru/vintera/motodrive/index.m3u8
 https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-04-srt.smil/tracks-v5a1/mono.m3u8
 #EXTINF:-1 group-title="Новости" tvg-name="FREE ДОМ",FREE ДОМ
 https://dash2.antik.sk/live/test_uatv/playlist.m3u8
-#EXTINF:0 group-title="Новости" tvg-name="ОСН",ОСН
-http://osnmedia.servicecdn.ru/streams/17603_88089/playlist.m3u8
 #EXTINF:0 group-title="Новости" tvg-name="Эхо ТВ 24",Эхо ТВ 24
 http://stream.novouralsk-news.ru/echotv24/echotv24-576p.m3u8
 #EXTINF:0 group-title="Детские и мультфильмы" tvg-logo="https://pic.rtbcdn.ru/video/2026-10-07/1b/0b/1b0b3e946ffe7f4c6ba2e73e588712e0.jpg?width=500" tvg-name="МУЛЬТАТАШЕЧКИ",МУЛЬТАТАШЕЧКИ
 https://bl.rutube.ru/livestream/25a96d214a176541fba1d342ac760ee9/index.m3u8?s=dG4WVnSTsODLa_bikdTiEQ&e=2092484367&scheme=https
-#EXTINF:0 group-title="Детские и мультфильмы" tvg-logo="https://pic.rtbcdn.ru/user/6a/0a/6a0a878f1c5c407dbaee949b1f6e8587.jpg" tvg-name="Мультач",Мультач
-https://bl.rutube.ru/livestream/76de13007ff82a001f786f148e9fd39a/index.m3u8?s=FeilP_uE31vB-YABWYMvhQ&e=2089743866&scheme=https
 #EXTINF:-1 group-title="Детские и мультфильмы" tvg-id="no_epg_mult" tvg-logo="https://pic.rtbcdn.ru/video/2026-08-24/7b/76/7b76859627f9cce825152c5f31054672.jpg?width=300" tvg-name="Мультимейшн",Мультимейшн
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/bc2933d28daf33f5a68257ebc72787cd/index.m3u8?s=B9Df9A3aXvQQBRptaxTPiA&e=2096158990&scheme=https
@@ -116,8 +110,6 @@ http://93.92.17.139:9981/stream/channelid/2102298310?profile=pass
 #EXTINF:0 group-title="Детские и мультфильмы" tvg-id="DisneyJunior.cz" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg" tvg-name="Disney Junior",Disney Junior
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 http://88.212.15.50/live/test_disney_junior/playlist.m3u8
-#EXTINF:0 group-title="Детские и мультфильмы" tvg-id="IPTVPLAY10KOROLEVSTVO.tv" tvg-logo="https://light.tvp.pp.ru/picons/e3298fc1c4e3c2e08f084d9cbfbccdc8f9656e75c6f11a8f3b1d9d90da521bf4.png" tvg-name="IPTVPLAY ДЕСЯТОЕ КОРОЛЕВСТВО",IPTVPLAY ДЕСЯТОЕ КОРОЛЕВСТВО
-https://social.tvp.pp.ru/public-playlist/q3sndMn4jxOpMXOiAx_OauuobFGwrYWiWO9SGtLt7nI/3988.m3u8
 #EXTINF:-1 group-title="Детские и мультфильмы" tvg-id="no_epg_mult" tvg-logo="https://pic.rtbcdn.ru/video/2026-09-25/51/5b/515ba20c74cb650d45b3d81f1e50f540.jpg?width=300" tvg-name="Анимач",Анимач
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/b3019a8983105f5e33f038246f860c32/index.m3u8?s=ke0yL3nxYRpXUDpB4hwPCQ&e=2096159007&scheme=https
@@ -205,8 +197,6 @@ https://183.giatvcdn.com/ssh101/ssh101/vivarussia/playlist.m3u8
 https://bl.rutube.ru/livestream/965a025e4ebbaf0957415f80c6de8534/index.m3u8?s=kRxjgUVuipEmNG9k_Ii59A&e=2069068473&scheme=https
 #EXTINF:0 group-title="Музыка" tvg-name="Страна FM",Страна FM SD
 http://live.stranafm.cdnvideo.ru/stranafm/stranafm_hd.sdp/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9Ny82LzIwMjUgMTo0OToyMyBQTSZoYXNoX3ZhbHVlPTVDZkpPbWo5L3dvM2tqNnQ5dDQvK3c9PSZ2YWxpZG1pbnV0ZXM9NDgw
-#EXTINF:0 group-title="Религиозные" tvg-name="Taivas TV7 (Финляндия)",Taivas TV7 (Финляндия)
-http://vod.tv7.fi:1935/tv7-fi/tv7-fi.stream_720p/playlist.m3u8
 #EXTINF:0 group-title="Религиозные" tvg-name="TV ХРАМ",TV ХРАМ
 https://vod1.laki.eu/live/hram/index.m3u8
 #EXTINF:0 group-title="Религиозные" tvg-name="Глас",Глас
@@ -295,8 +285,8 @@ http://edge14.vedge.infomaniak.com/livecast/ik:telebielinguech/chunklist.m3u8
 #EXTINF:0 group-title="Другие русские" tvg-name="Австрия 4",Австрия 4
 http://stream1.panocloud.com/KlagenfurtNeuerPlatz/KlagenfurtNeuerPlatz.stream/playlist.m3u8
 #EXTINF:0 tvg-rec="0" group-title="18+" tvg-name="Tviksel Кино 18+",Tviksel Кино 18+ HD
-#EXTGRP:взрослые
-http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/18075/index.m3u8
+#EXTGRP:Взрослые
+http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/18075/index.m3u8
 #EXTINF:0 group-title="18+" tvg-name="10 канал",10 канал
 http://rmhkuzbass.ru:8082/10kanal/10kanal_720/playlist.m3u8
 #EXTINF:-1 group-title="18+" tvg-name="EROX",EROX

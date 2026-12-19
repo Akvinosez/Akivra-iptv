@@ -1063,3 +1063,4 @@ http://iptv.icsnleb.com:25461/get.php?username=12&password=12&type=m3u
 https://gist.github.com/regragi-younes/a77b56c45b3c086cc166b79d5cc45e4a/raw
 https://gist.github.com/LouziAmine/ff5b4ae62f707465a634887106646f8b/raw
 https://gitlab.com/tangxl0604/iptv/-/raw/main/iptv.m3u
+https://gist.githubusercontent.com/turbo-car/badc48c0f55316cb9feaef0f515f8449/raw/01648e72cb9e177c481882d70f1e22686eabf239/IPTV_SHARED.M3U

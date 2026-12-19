@@ -84,8 +84,9 @@ http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/11032/index.m3u8
 #EXTINF:0 tvg-rec="7" group-title="Кинозалы и марафоны" tvg-name="BCU Premiere 1",BCU Premiere 1 HD
 #EXTGRP:Кино
 http://aebd0e3f.akadatel.com/iptv/AYYSWWLWY9MHT9W4YNWLDZM4/11015/index.m3u8
-#EXTINF:0 group-title="Кинозалы и марафоны" tvg-rec="7" catchup-days="7" tvg-name="StrahTV Ералаш",StrahTV Ералаш HD
-http://rumis.akadatel.com/iptv/DW7LVT93YXVUAB/11058/index.m3u8
+#EXTINF:0 tvg-rec="7" group-title="Кинозалы и марафоны" tvg-name="StrahTV Ералаш",StrahTV Ералаш HD
+#EXTGRP:Детские
+http://s7bf1pj0.virelloso.top/iptv/HUHD4R93BHAACTNFQWLBC3DZ/11058/index.m3u8
 #EXTINF:0 group-title="Кинозалы и марафоны" tvg-rec="7" catchup-days="7" tvg-name="StrahTV Космо",StrahTV Космо HD
 http://rumis.akadatel.com/iptv/DW7LVT93YXVUAB/11065/index.m3u8
 #EXTINF:0 tvg-rec="7" group-title="Кинозалы и марафоны" tvg-name="StrahTV Фантастика",StrahTV Фантастика HD
@@ -200,12 +201,6 @@ http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/9221/index.m3u8
 http://rumis.akadatel.com/iptv/DW7LVT93YXVUAB/2059/index.m3u8
 #EXTINF:0 group-title="Развлекательные и юмор" tvg-rec="7" catchup-days="7" tvg-name="НТВ Стиль жизни",НТВ Стиль жизни HD
 http://rumis.akadatel.com/iptv/DW7LVT93YXVUAB/9328/index.m3u8
-#EXTINF:0 tvg-rec="7" group-title="Региональные РФ" tvg-name="Грозный",Грозный
-#EXTGRP:другие
-http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/855/index.m3u8
-#EXTINF:0 tvg-rec="3" group-title="Региональные РФ" tvg-name="Первый Крымский",Первый Крымский
-#EXTGRP:другие
-http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/2139/index.m3u8
 #EXTINF:0 tvg-rec="3" group-title="18+" tvg-name="Penthouse Gold",Penthouse Gold HD
 #EXTGRP:взрослые
 http://tvnp9zmc.velstraso.top/iptv/NERH9UMA84Z6UU/5011/index.m3u8
