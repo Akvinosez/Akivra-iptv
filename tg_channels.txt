@@ -3,7 +3,6 @@
 iptv_playlist_24_7
 IPTV_VIPdz
 iptv_aggregator
-strimkitop
 free_tv_update
 IPTV_ANIMETOMOVIE_RU
 akivra_iptv_bot
@@ -23,6 +22,7 @@ otveti_vpr
 samaraznakomstvoo
 skysmart_ans_bot
 strbypass
+strimkitop
 tvBrezGranic
 VPNprankbot
 VseTvPro
